@@ -66,6 +66,21 @@ function decode(s) {
     .replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCodePoint(parseInt(n, 16)));
 }
 
+// Site chrome that some loads render and others don't (GOV.UK feedback form and manual search box).
+// Issue #39 was only these lines; they are never rule text.
+const CHROME_LINES = [
+  /^Search this manual$/i,
+  /^(Do not|Don[’']t) include personal or financial information/i,
+  /^This field is for robots only/i,
+  /^What were you doing\?$/i,
+  /^What went wrong\?$/i,
+  /^Is this page useful\?/i,
+  /^Report a problem with this page$/i,
+  /^Help us improve GOV\.UK/i,
+  /^Thank you for your feedback$/i,
+  /^There is something wrong with this page$/i,
+];
+
 // Visible text, one block per line. Dates, counters and tokens that change on every load are
 // dropped so that only real edits show up.
 function htmlToLines(html) {
@@ -79,7 +94,8 @@ function htmlToLines(html) {
   s = decode(s);
   return s.split("\n")
     .map((l) => l.replace(/\s+/g, " ").replace(/(\s*\|\s*)+$/, "").trim())
-    .filter((l) => l.length >= 12 && /[a-zçğıöşü]{3}/i.test(l));
+    .filter((l) => l.length >= 12 && /[a-zçğıöşü]{3}/i.test(l))
+    .filter((l) => !CHROME_LINES.some((re) => re.test(l)));
 }
 
 function lineDiff(oldLines, newLines) {
@@ -116,7 +132,9 @@ async function checkPage(p, st, out) {
   }
   rec.fails = 0; delete rec.lastError;
   rec.checked = new Date().toISOString();
-  const prev = fs.existsSync(file) ? fs.readFileSync(file, "utf8").split("\n").filter(Boolean) : null;
+  // Filter the stored baseline too, so a newly listed chrome line is not reported as removed.
+  const prev = fs.existsSync(file) ? fs.readFileSync(file, "utf8").split("\n").filter(Boolean)
+    .filter((l) => !CHROME_LINES.some((re) => re.test(l))) : null;
   if (!DRY) fs.writeFileSync(file, lines.join("\n") + "\n");
   if (!prev) { console.log(`base  ${p.id}: ${lines.length} lines stored`); return; }
   const d = lineDiff(prev, lines);
