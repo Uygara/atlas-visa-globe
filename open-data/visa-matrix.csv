@@ -5458,7 +5458,7 @@ BY,Belarus,NE,Niger,vr,
 BY,Belarus,NG,Nigeria,ev,30
 BY,Belarus,MK,North Macedonia,vr,
 BY,Belarus,NO,Norway,vr,
-BY,Belarus,OM,Oman,vf,14
+BY,Belarus,OM,Oman,vf,30
 BY,Belarus,PK,Pakistan,ev,90
 BY,Belarus,PW,Palau,voa,30
 BY,Belarus,PS,Palestine,vr,
@@ -17434,7 +17434,7 @@ JO,Jordan,AR,Argentina,vr,
 JO,Jordan,AM,Armenia,ev,120
 JO,Jordan,AU,Australia,ev,
 JO,Jordan,AT,Austria,vr,
-JO,Jordan,AZ,Azerbaijan,ev,30
+JO,Jordan,AZ,Azerbaijan,vf,90
 JO,Jordan,BS,Bahamas,ev,
 JO,Jordan,BH,Bahrain,ev,14
 JO,Jordan,BD,Bangladesh,vr,
@@ -23564,7 +23564,7 @@ MK,North Macedonia,VA,Vatican City,vf,90
 MK,North Macedonia,VE,Venezuela,ev,
 MK,North Macedonia,VN,Vietnam,ev,90
 MK,North Macedonia,YE,Yemen,vr,
-MK,North Macedonia,ZM,Zambia,ev,90
+MK,North Macedonia,ZM,Zambia,vf,90
 MK,North Macedonia,ZW,Zimbabwe,ev,90
 MK,North Macedonia,HK,Hong Kong,vf,90
 MK,North Macedonia,MO,Macao,vf,90
@@ -32245,7 +32245,7 @@ SG,Singapore,ET,Ethiopia,ev,90
 SG,Singapore,FJ,Fiji,vf,120
 SG,Singapore,FI,Finland,vf,90
 SG,Singapore,FR,France,vf,90
-SG,Singapore,GA,Gabon,ev,30
+SG,Singapore,GA,Gabon,ev,90
 SG,Singapore,GM,Gambia,vf,90
 SG,Singapore,GE,Georgia,vf,365
 SG,Singapore,DE,Germany,vf,90

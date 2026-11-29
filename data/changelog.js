@@ -9,6 +9,18 @@
 window.CHANGELOG = [
   {
     date: "2026-11-29",
+    title: "MK → ZM: ev → vf",
+    affects: { dest: "ZM", passports: ["MK"] },
+    statusFrom: "ev", statusTo: "vf",
+  },
+  {
+    date: "2026-11-29",
+    title: "JO → AZ: ev → vf",
+    affects: { dest: "AZ", passports: ["JO"] },
+    statusFrom: "ev", statusTo: "vf",
+  },
+  {
+    date: "2026-11-29",
     title: "ME → TO: vr → vf",
     affects: { dest: "TO", passports: ["ME"] },
     statusFrom: "vr", statusTo: "vf",

@@ -237,7 +237,7 @@ const RAW_PASSPORTS = {
       ],
       [
         "GA",
-        30
+        90
       ],
       [
         "IN",
@@ -21192,10 +21192,6 @@ const RAW_PASSPORTS = {
         90
       ],
       [
-        "ZM",
-        90
-      ],
-      [
         "ZW",
         90
       ]
@@ -24615,7 +24611,7 @@ const RAW_PASSPORTS = {
       ],
       [
         "OM",
-        14
+        30
       ],
       [
         "PA",
@@ -37516,6 +37512,10 @@ const RAW_PASSPORTS = {
     "defaultDays": null,
     "vf": [
       [
+        "AZ",
+        90
+      ],
+      [
         "BB",
         90
       ],
@@ -37625,10 +37625,6 @@ const RAW_PASSPORTS = {
         120
       ],
       "AU",
-      [
-        "AZ",
-        30
-      ],
       "BS",
       [
         "BH",

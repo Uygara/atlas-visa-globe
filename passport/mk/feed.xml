@@ -5,8 +5,14 @@
   <link>https://travelnow.info/passport/mk/</link>
   <description>Destinations whose entry rule changed for North Macedonia passport holders, found by the daily comparison of public visa-policy sources (mainly Wikipedia). Check the official source before you travel.</description>
   <language>en</language>
-  <lastBuildDate>Thu, 21 May 2026 00:00:00 GMT</lastBuildDate>
+  <lastBuildDate>Sun, 29 Nov 2026 00:00:00 GMT</lastBuildDate>
   <atom:link href="https://travelnow.info/passport/mk/feed.xml" rel="self" type="application/rss+xml"/>
-
+  <item>
+    <title>Zambia: eVisa → Visa-free</title>
+    <link>https://travelnow.info/visa/zm/</link>
+    <guid isPermaLink="false">travelnow-MK-ZM-2026-11-29-vf</guid>
+    <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+    <description>Zambia: eVisa before, visa-free now, for North Macedonia passport holders. Seen in the daily data check on 29 November 2026.</description>
+  </item>
 </channel>
 </rss>
