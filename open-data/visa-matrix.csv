@@ -22931,7 +22931,7 @@ ME,Montenegro,TZ,Tanzania,ev,90
 ME,Montenegro,TH,Thailand,ev,60
 ME,Montenegro,TL,Timor-Leste,voa,30
 ME,Montenegro,TG,Togo,ev,15
-ME,Montenegro,TO,Tonga,vr,
+ME,Montenegro,TO,Tonga,vf,90
 ME,Montenegro,TT,Trinidad and Tobago,vf,30
 ME,Montenegro,TN,Tunisia,vf,90
 ME,Montenegro,TR,Turkey,vr,
@@ -30781,7 +30781,7 @@ RU,Russia,CV,Cabo Verde,vf,60
 RU,Russia,KH,Cambodia,ev,30
 RU,Russia,CM,Cameroon,ev,
 RU,Russia,CA,Canada,vr,
-RU,Russia,CF,Central African Republic,vr,
+RU,Russia,CF,Central African Republic,ev,
 RU,Russia,TD,Chad,ev,
 RU,Russia,CL,Chile,vf,90
 RU,Russia,CN,China,vf,30
@@ -30845,7 +30845,7 @@ RU,Russia,KG,Kyrgyzstan,vf,90
 RU,Russia,LA,Laos,vf,30
 RU,Russia,LV,Latvia,ban,
 RU,Russia,LB,Lebanon,voa,30
-RU,Russia,LS,Lesotho,vr,
+RU,Russia,LS,Lesotho,ev,
 RU,Russia,LR,Liberia,voa,90
 RU,Russia,LY,Libya,ev,
 RU,Russia,LI,Liechtenstein,vr,
@@ -30855,7 +30855,7 @@ RU,Russia,MG,Madagascar,ev,90
 RU,Russia,MW,Malawi,ev,90
 RU,Russia,MY,Malaysia,vf,30
 RU,Russia,MV,Maldives,vf,90
-RU,Russia,ML,Mali,vr,
+RU,Russia,ML,Mali,ev,
 RU,Russia,MT,Malta,vr,
 RU,Russia,MH,Marshall Islands,voa,90
 RU,Russia,MR,Mauritania,ev,30
@@ -30930,7 +30930,7 @@ RU,Russia,TO,Tonga,voa,31
 RU,Russia,TT,Trinidad and Tobago,vf,90
 RU,Russia,TN,Tunisia,vf,90
 RU,Russia,TR,Turkey,vf,60
-RU,Russia,TM,Turkmenistan,vr,
+RU,Russia,TM,Turkmenistan,ev,
 RU,Russia,TV,Tuvalu,voa,30
 RU,Russia,UG,Uganda,ev,90
 RU,Russia,UA,Ukraine,vr,
@@ -30943,7 +30943,7 @@ RU,Russia,VU,Vanuatu,vf,120
 RU,Russia,VA,Vatican City,vr,
 RU,Russia,VE,Venezuela,vf,90
 RU,Russia,VN,Vietnam,vf,45
-RU,Russia,YE,Yemen,vr,
+RU,Russia,YE,Yemen,ev,
 RU,Russia,ZM,Zambia,ev,90
 RU,Russia,ZW,Zimbabwe,ev,30
 RU,Russia,HK,Hong Kong,vf,90

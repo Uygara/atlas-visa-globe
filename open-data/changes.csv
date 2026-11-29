@@ -1,4 +1,12 @@
 date,passport_iso2,destination_iso2,from,to
+2026-11-29,ME,TO,vr,vf
+2026-11-29,ME,TR,vf,vr
+2026-11-29,RU,CF,vr,ev
+2026-11-29,RU,LS,vr,ev
+2026-11-29,RU,ML,vr,ev
+2026-11-29,RU,TM,vr,ev
+2026-11-29,RU,YE,vr,ev
+2026-11-29,RU,VG,vr,ev
 2026-11-28,VU,ME,vf,vr
 2026-11-26,RS,PH,vr,ev
 2026-11-26,RS,ZA,vr,ev

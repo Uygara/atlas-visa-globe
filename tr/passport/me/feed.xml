@@ -5,8 +5,22 @@
   <link>https://travelnow.info/tr/passport/me/</link>
   <description>Karadağ pasaportuyla giriş kuralı değişen ülkeler. Kamuya açık vize politikası kaynaklarının (çoğunlukla Wikipedia) günlük karşılaştırmasından. Yola çıkmadan önce resmî kaynağa bak.</description>
   <language>tr</language>
-  <lastBuildDate>Mon, 02 Nov 2026 00:00:00 GMT</lastBuildDate>
+  <lastBuildDate>Sun, 29 Nov 2026 00:00:00 GMT</lastBuildDate>
   <atom:link href="https://travelnow.info/tr/passport/me/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Tonga: Vize gerekli → Vizesiz</title>
+    <link>https://travelnow.info/tr/visa/to/</link>
+    <guid isPermaLink="false">travelnow-ME-TO-2026-11-29-vf</guid>
+    <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+    <description>Karadağ pasaportu için Tonga: önce vize gerekli, şimdi vizesiz. 29 Kasım 2026 tarihli günlük veri kontrolünde görüldü.</description>
+  </item>
+  <item>
+    <title>Türkiye: Vizesiz → Vize gerekli</title>
+    <link>https://travelnow.info/tr/visa/tr/</link>
+    <guid isPermaLink="false">travelnow-ME-TR-2026-11-29-vr</guid>
+    <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+    <description>Karadağ pasaportu için Türkiye: önce vizesiz, şimdi vize gerekli. 29 Kasım 2026 tarihli günlük veri kontrolünde görüldü.</description>
+  </item>
   <item>
     <title>Belarus: Vizesiz → Vize gerekli</title>
     <link>https://travelnow.info/tr/visa/by/</link>

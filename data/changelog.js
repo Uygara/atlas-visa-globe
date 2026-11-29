@@ -8,6 +8,54 @@
 
 window.CHANGELOG = [
   {
+    date: "2026-11-29",
+    title: "ME → TO: vr → vf",
+    affects: { dest: "TO", passports: ["ME"] },
+    statusFrom: "vr", statusTo: "vf",
+  },
+  {
+    date: "2026-11-29",
+    title: "ME → TR: vf → vr",
+    affects: { dest: "TR", passports: ["ME"] },
+    statusFrom: "vf", statusTo: "vr",
+  },
+  {
+    date: "2026-11-29",
+    title: "RU → CF: vr → ev",
+    affects: { dest: "CF", passports: ["RU"] },
+    statusFrom: "vr", statusTo: "ev",
+  },
+  {
+    date: "2026-11-29",
+    title: "RU → LS: vr → ev",
+    affects: { dest: "LS", passports: ["RU"] },
+    statusFrom: "vr", statusTo: "ev",
+  },
+  {
+    date: "2026-11-29",
+    title: "RU → ML: vr → ev",
+    affects: { dest: "ML", passports: ["RU"] },
+    statusFrom: "vr", statusTo: "ev",
+  },
+  {
+    date: "2026-11-29",
+    title: "RU → TM: vr → ev",
+    affects: { dest: "TM", passports: ["RU"] },
+    statusFrom: "vr", statusTo: "ev",
+  },
+  {
+    date: "2026-11-29",
+    title: "RU → YE: vr → ev",
+    affects: { dest: "YE", passports: ["RU"] },
+    statusFrom: "vr", statusTo: "ev",
+  },
+  {
+    date: "2026-11-29",
+    title: "RU → VG: vr → ev",
+    affects: { dest: "VG", passports: ["RU"] },
+    statusFrom: "vr", statusTo: "ev",
+  },
+  {
     date: "2026-11-28",
     title: "VU → ME: vf → vr",
     affects: { dest: "ME", passports: ["VU"] },
