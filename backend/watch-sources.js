@@ -262,6 +262,39 @@ async function loadPending() {
 
 const pairKey = (p) => `${p.a}-${p.b}`;
 
+// Destination pages: every run re-reads all "Visa policy of X" pages and compares each page's
+// ordinary-passport lists with what this watch saw last time. A passport that newly appears in X's
+// visa-free list is how Jordan → Azerbaijan would have shown up the day the page was edited, before
+// the passport page caught up. Comparing a page with its own last version is safe even where the
+// page's layout misleads the parser (the same misreading on both sides cancels out). A page whose
+// lists change by more than DEST_BULK entries at once was most likely restructured: one line, no pairs.
+const DEST_BULK = 15;
+async function checkDestinationLists(st, out) {
+  let res;
+  try { res = await require("./fetch-destination-lists.js").fetchAll(); } catch (e) { console.log(`destination lists: ${e.message}`); return; }
+  if (res.withLists < 100) { console.log(`destination lists: only ${res.withLists} parsed, not compared`); return; }
+  const prev = st.destLists || null;
+  const next = {};
+  for (const [d, l] of Object.entries(res.dests)) {
+    next[d] = { revid: l.revid, vf: Object.keys(l.vf || {}), voa: Object.keys(l.voa || {}), ev: Object.keys(l.ev || {}) };
+    const o = prev && prev[d];
+    if (!o || o.revid === l.revid) continue;
+    const kindOf = (x, p) => ["vf", "voa", "ev"].find((k) => x[k].includes(p)) || null;
+    const all = new Set([...o.vf, ...o.voa, ...o.ev, ...next[d].vf, ...next[d].voa, ...next[d].ev]);
+    const moves = [];
+    for (const p of all) { const a = kindOf(o, p), b = kindOf(next[d], p); if (a !== b) moves.push({ p, a, b }); }
+    if (!moves.length) continue;
+    const url = `https://en.wikipedia.org/w/index.php?title=${encodeURIComponent(l.page)}&diff=${l.revid}&oldid=${o.revid}`;
+    if (moves.length > DEST_BULK) { out.destLists.push(`- **${d}** policy page rewritten (${moves.length} entries moved), check by hand: ${url}`); continue; }
+    for (const m of moves) {
+      const said = (k) => (k ? { vf: "visa-free", voa: "visa on arrival", ev: "eVisa/ETA" }[k] : "not listed");
+      out.destLists.push(`- **${m.p}→${d}**: ${said(m.a)} → ${said(m.b)} on the destination page (${url}) · ${ourStatus(m.p, d)}`);
+    }
+  }
+  st.destLists = next;
+  console.log(`destination lists: ${Object.keys(next).length} pages compared, ${out.destLists.length} report lines`);
+}
+
 async function checkPending(st, out) {
   const pending = await loadPending();
   if (!pending) { console.log("pending: no list"); return []; }
@@ -355,8 +388,9 @@ async function main() {
   if (!DRY) fs.mkdirSync(DIR, { recursive: true });
   const st = loadState();
   const first = !Object.keys(st.pages).length;
-  const out = { pages: [], gazette: [], news: [], broken: [], pending: [], pairs: [], conflicts: [] };
+  const out = { pages: [], gazette: [], news: [], broken: [], pending: [], pairs: [], conflicts: [], destLists: [] };
   checkConflicts(st, out);
+  if (!process.argv.includes("--no-dest")) await checkDestinationLists(st, out);
   const seenIds = new Set(PAGES.map((p) => p.url));
   for (const p of PAGES.concat(registryPages().filter((p) => !seenIds.has(p.url)))) await checkPage(p, st, out);
   await checkGazette(st, out);
@@ -369,6 +403,7 @@ async function main() {
   if (first) { console.log("first run: baseline stored, no report"); return; }
   const parts = [];
   if (out.pairs.length) parts.push(`## Signed agreements in the news (highest priority: these pairs are known to be coming)\n\n${out.pairs.slice(0, 30).join("\n")}`);
+  if (out.destLists.length) parts.push(`## Destination pages changed their lists (Wikipedia "Visa policy of …", usually edited first)\n\n${out.destLists.slice(0, 40).join("\n")}`);
   if (out.conflicts.length) parts.push(`## Sources disagree (cross-check: confirm on the official source, fix the wrong side)\n\n${out.conflicts.join("\n")}`);
   if (out.pending.length) parts.push(`## Pending-agreement list changed (Wikipedia "Future changes")\n\n${out.pending.join("\n")}`);
   if (out.pages.length) parts.push(`## Official pages that changed\n\n${out.pages.join("\n\n")}`);
@@ -381,8 +416,8 @@ async function main() {
     `with the source and a check in tools/audit-data.js. Close this issue when done or when nothing applies.\n\n` +
     parts.join("\n\n") + "\n";
   if (DRY) console.log(body); else fs.writeFileSync(REPORT, body);
-  console.log(`report: ${out.conflicts.length} conflicts, ${out.pairs.length} pair leads, ${out.pending.length} pending changes, ${out.pages.length} pages, ${out.gazette.length} gazette, ${out.news.length} news, ${out.broken.length} broken`);
+  console.log(`report: ${out.destLists.length} destination-list moves, ${out.conflicts.length} conflicts, ${out.pairs.length} pair leads, ${out.pending.length} pending changes, ${out.pages.length} pages, ${out.gazette.length} gazette, ${out.news.length} news, ${out.broken.length} broken`);
 }
 
 if (require.main === module) main().catch((e) => { console.error(e); process.exit(1); });
-module.exports = { htmlToLines, lineDiff, rssItems, NEWS_CHANGE, checkPending, checkPairNews, get };
+module.exports = { checkDestinationLists, htmlToLines, lineDiff, rssItems, NEWS_CHANGE, checkPending, checkPairNews, get };

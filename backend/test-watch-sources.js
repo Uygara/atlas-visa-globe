@@ -24,4 +24,20 @@ check(!hit("Uzbekistan Introduces Temporary Visa Restrictions On Nigerians", "en
 const { NEWS_CHANGE } = require("./watch-sources");
 check(NEWS_CHANGE.test("Visa-free regime between Jordan and Azerbaijan enters into force"), "general news: entry into force counts as a change");
 check(!NEWS_CHANGE.test("Top 10 visa-free beaches for 2027"), "general news: listicle is not a change");
-process.exit(fail ? 1 : 0);
+// Destination-page diff: Jordan newly listed as visa-free on Azerbaijan's page is reported once.
+(async () => {
+  const dl = require("./fetch-destination-lists");
+  const ws = require("./watch-sources");
+  const page = (revid, vf) => ({ page: "Visa_policy_of_Azerbaijan", revid, vf, voa: {}, ev: { JO: null } });
+  const filler = {}; for (let i = 0; i < 120; i++) filler["X" + i] = { page: "p", revid: 1, vf: { TR: 90 }, voa: {}, ev: {} };
+  const real = dl.fetchAll;
+  const st = {};
+  dl.fetchAll = async () => ({ withLists: 121, dests: { ...filler, AZ: page(1, { TR: 90 }) } });
+  let out = { destLists: [] }; await ws.checkDestinationLists(st, out);
+  check(out.destLists.length === 0, "first destination read stores a baseline");
+  dl.fetchAll = async () => ({ withLists: 121, dests: { ...filler, AZ: { ...page(2, { TR: 90, JO: 90 }), ev: {} } } });
+  out = { destLists: [] }; await ws.checkDestinationLists(st, out);
+  check(out.destLists.length === 1 && /JO→AZ.*eVisa\/ETA → visa-free/.test(out.destLists[0]), `JO moved to AZ's visa-free list is reported (${out.destLists[0] || "none"})`.slice(0, 120));
+  dl.fetchAll = real;
+  process.exit(fail ? 1 : 0);
+})();

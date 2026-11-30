@@ -9,7 +9,7 @@
 // backend/cross-check.js uses as the strongest source. Only entries whose list was checked by hand
 // carry a `status`; the rest are watched only, so a page listing several categories never becomes
 // one wrong list.
-// Usage: node official-pages.js [--dry-run] [--only <id>]
+// Usage: node official-pages.js [--dry-run] [--only <id>] [--dump <dir>]
 
 const fs = require("fs");
 const path = require("path");
@@ -20,6 +20,8 @@ const DATA = path.join(__dirname, "..", "data");
 const REG = path.join(DATA, "official-pages.json");
 const OUT = path.join(DATA, "official-lists.json");
 const DRY = process.argv.includes("--dry-run");
+// --dump <dir>: also save each page's text, to pick `start`/`end` markers for a new list entry.
+const DUMP = process.argv.includes("--dump") ? process.argv[process.argv.indexOf("--dump") + 1] : null;
 const UA = "Mozilla/5.0 (compatible; travelnow.info/1.0; +https://travelnow.info; visa rule watch)";
 
 function loadRegistry() {
@@ -112,6 +114,7 @@ async function main() {
     const rec = { dest: p.dest, url: p.url, kind: p.kind, ok: false, checkedAt: new Date().toISOString().replace(/\.\d+Z$/, "Z") };
     try {
       const text = await readPage(p);
+      if (DUMP) { fs.mkdirSync(DUMP, { recursive: true }); fs.writeFileSync(path.join(DUMP, `${p.id}.txt`), text); }
       rec.ok = text.length > 200;
       rec.chars = text.length;
       rec.countriesOnPage = extractCountries(text, p.lang, p.dest).length;

@@ -14,12 +14,10 @@ jobs:
         with: { node-version: "20" }
       - run: npm ci
         working-directory: backend
-      - name: Destination lists
-        run: node backend/fetch-destination-lists.js > tmp-test/dest-log.txt 2>&1 || true
-      - name: Official pages
-        run: node backend/official-pages.js > tmp-test/official-log.txt 2>&1 || true
-      - name: Cross-check
-        run: node backend/cross-check.js --print 60 > tmp-test/cross-log.txt 2>&1 || true
+      - name: Official pages (dump texts)
+        run: node backend/official-pages.js --dry-run --dump tmp-test/texts > tmp-test/official-log.txt 2>&1 || true
+      - name: Watch destination diff baseline
+        run: node backend/watch-sources.js --dry-run --no-pairs > tmp-test/watch-log.txt 2>&1 || true
       - name: Save results to the branch
         run: |
           git config user.name "atlas-bot"; git config user.email "bot@users.noreply.github.com"

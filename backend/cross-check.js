@@ -12,6 +12,12 @@
 //   agree      the destination page lists P with the same kind of entry as we publish
 //   single     only the passport page speaks to it
 //   conflict   a source says something else (see `conflicts`, with which page was edited last)
+//
+// Quality gate: a destination page is used only when its parsed lists agree with what we publish for
+// at least 85% of the passports it names. A page below that is far more often misread (transit-only
+// lists, ETA-exempt lists, regional schemes) than proof that our data is wrong across the board, so it
+// is listed in `unreliableLists` and ignored. Changes on those pages still reach the rule watch,
+// which diffs each page against its own previous version (watch-sources.js, checkDestinationLists).
 // Writes data/cross-check.json; scripts/export-data.js adds the `confidence` column; the rule watch
 // reports new conflicts. Nothing here changes visa data.
 // Usage: node backend/cross-check.js [--print 20]
@@ -70,6 +76,17 @@ function run({ now = new Date() } = {}) {
   }
 
   const dests = ctx.COUNTRIES.filter((c) => c.continent !== "AN").map((c) => c.iso2);
+  const TRUST = 0.85;
+  const unreliableLists = {};
+  for (const d of Object.keys(destLists)) {
+    let n = 0, same = 0;
+    for (const k of ["vf", "voa", "ev"]) for (const p of Object.keys(destLists[d][k] || {})) {
+      const pub = ctx.resolveStatus(p, d) || {};
+      if (!CLASS[pub.status]) continue;
+      n++; if (CLASS[pub.status] === CLASS[k]) same++;
+    }
+    if (n >= 3 && same / n < TRUST) unreliableLists[d] = +(same / n).toFixed(2);
+  }
   const counts = { official: 0, agree: 0, single: 0, conflict: 0 };
   const conflicts = [];
   const confidence = {};
@@ -83,7 +100,7 @@ function run({ now = new Date() } = {}) {
       if (!CLASS[pub.status]) continue;
       const pubC = CLASS[pub.status];
       const wpP = snap[src] ? rawStatus(snap[src], d) : null;
-      const de = destEntry(destLists[d], p);
+      const de = unreliableLists[d] == null ? destEntry(destLists[d], p) : null;
       const op = offPages[d];
       let opStatus = null;
       if (op) for (const k of ["vf", "voa", "ev", "vr"]) if (op[k] && op[k].has(p)) opStatus = k;
@@ -92,10 +109,7 @@ function run({ now = new Date() } = {}) {
       else if (opStatus || cov.has(p, d)) level = "official";
       else if (de && CLASS[de.status] === pubC) level = "agree";
       else if (de) { level = "conflict"; why = `destination page lists ${de.status}`; }
-      else if (pubC === "vf" && destLists[d] && Object.keys(destLists[d].vf || {}).length >= 10 && !(destLists[d].skipped || []).length) {
-        // We say visa-free, the destination's own (complete-looking) visa-free list does not name P.
-        level = "conflict"; why = "destination page's visa-free list does not name this passport";
-      } else level = "single";
+      else level = "single";
       counts[level]++;
       row[d] = level[0]; // o a s c
       if (level === "conflict") {
@@ -113,6 +127,7 @@ function run({ now = new Date() } = {}) {
   }
   conflicts.sort((a, b) => (b.strong - a.strong) || ((b.destNewer === true) - (a.destNewer === true)) || `${a.p}${a.d}`.localeCompare(`${b.p}${b.d}`));
   return { generated: now.toISOString().replace(/\.\d+Z$/, "Z"), counts,
+    unreliableLists,
     destinationsWithLists: Object.values(destLists).filter((x) => Object.keys(x.vf || {}).length + Object.keys(x.voa || {}).length + Object.keys(x.ev || {}).length > 0).length,
     governmentPagesWithLists: Object.keys(offPages).length,
     conflicts, confidence };
@@ -123,7 +138,7 @@ if (require.main === module) {
   const total = Object.values(r.counts).reduce((a, b) => a + b, 0);
   const pct = (n) => `${(n / total * 100).toFixed(1)}%`;
   console.log(`cross-check: ${total} pairs · official ${pct(r.counts.official)} · two Wikipedia pages agree ${pct(r.counts.agree)} · single source ${pct(r.counts.single)} · conflict ${pct(r.counts.conflict)} (${r.conflicts.filter((c) => c.strong).length} strong)`);
-  console.log(`destination pages with lists: ${r.destinationsWithLists}; government pages with lists: ${r.governmentPagesWithLists}`);
+  console.log(`destination pages with lists: ${r.destinationsWithLists} (${Object.keys(r.unreliableLists).length} set aside by the quality gate); government pages with lists: ${r.governmentPagesWithLists}`);
   const n = +(process.argv[process.argv.indexOf("--print") + 1] || 0) || 0;
   for (const c of r.conflicts.slice(0, n)) console.log(`${c.strong ? "STRONG" : "weak  "} ${c.p}→${c.d} we show ${c.published}, passport page ${c.passportPage}, other ${c.other}${c.destNewer ? " (destination page edited later)" : ""}`);
   // The per-pair map is rebuilt by scripts/export-data.js; the file keeps counts and conflicts only.

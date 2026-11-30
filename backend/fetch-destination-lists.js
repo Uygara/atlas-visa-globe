@@ -110,7 +110,8 @@ function loadCountries() {
   return ctx.window.COUNTRIES;
 }
 
-async function main() {
+// Reads every "Visa policy of X" page and returns { X: { page, revid, editedAt, vf, voa, ev, skipped } }.
+async function fetchAll() {
   const countries = loadCountries().filter((c) => c.continent !== "AN");
   const titleFor = (c) => (c.iso2 === "CN" ? "Visa policy of mainland China" : `Visa policy of ${c.name}`);
   const titles = countries.map(titleFor);
@@ -137,6 +138,11 @@ async function main() {
     dests[c.iso2] = { page: (texts[titleFor(c)] ? titleFor(c) : `Visa policy of the ${c.name}`).replace(/ /g, "_"),
       revid: page.revid, editedAt: page.editedAt, ...r };
   }
+  return { dests, withLists };
+}
+
+async function main() {
+  const { dests, withLists } = await fetchAll();
   console.log(`destination lists: ${Object.keys(dests).length} policy pages read, ${withLists} with at least one ordinary-passport list`);
   if (withLists < 100) { console.log("too few lists parsed; keeping the previous file"); process.exit(DRY ? 0 : 1); }
   const out = { generated: new Date().toISOString().replace(/\.\d+Z$/, "Z"),
@@ -146,4 +152,4 @@ async function main() {
 }
 
 if (require.main === module) main().catch((e) => { console.error(e); process.exit(1); });
-module.exports = { parsePolicyPage, sections, kindOf, flagsWithDays, OUT };
+module.exports = { fetchAll, parsePolicyPage, sections, kindOf, flagsWithDays, OUT };
