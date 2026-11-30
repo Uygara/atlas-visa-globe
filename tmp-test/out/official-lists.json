@@ -1,0 +1,899 @@
+{
+ "generated": "2026-11-30T17:21:51Z",
+ "pages": {
+  "al-1": {
+   "dest": "AL",
+   "url": "https://punetejashtme.gov.al/en/?p=553",
+   "kind": "rules",
+   "ok": true,
+   "checkedAt": "2026-11-30T17:16:08Z",
+   "chars": 7924,
+   "countriesOnPage": 6
+  },
+  "dz-1": {
+   "dest": "DZ",
+   "url": "https://cglondon.mfa.gov.dz/services-for-foreigners/entry-visa-to-algeria",
+   "kind": "list",
+   "ok": true,
+   "checkedAt": "2026-11-30T17:16:11Z",
+   "chars": 6155,
+   "countriesOnPage": 38
+  },
+  "ao-1": {
+   "dest": "AO",
+   "url": "https://angolaembassy.hu/en/isencao_de_vistos_conheca_a_lista_dos_98_paises_isentos_do_visto_de_turismo_89",
+   "kind": "list",
+   "ok": true,
+   "checkedAt": "2026-11-30T17:16:15Z",
+   "chars": 3463,
+   "countriesOnPage": 97
+  },
+  "ag-1": {
+   "dest": "AG",
+   "url": "https://www.abconsulate.nyc/applying-for-a-visa",
+   "kind": "rules",
+   "ok": true,
+   "checkedAt": "2026-11-30T17:16:18Z",
+   "chars": 2727,
+   "countriesOnPage": 10
+  },
+  "am-1": {
+   "dest": "AM",
+   "url": "https://mfa.am/en/whoneedvisa",
+   "kind": "list",
+   "ok": true,
+   "checkedAt": "2026-11-30T17:16:19Z",
+   "chars": 5765,
+   "countriesOnPage": 64
+  },
+  "az-1": {
+   "dest": "AZ",
+   "url": "https://migration.gov.az/en/page/49",
+   "kind": "list",
+   "ok": true,
+   "checkedAt": "2026-11-30T17:16:23Z",
+   "chars": 10473,
+   "countriesOnPage": 27
+  },
+  "bs-1": {
+   "dest": "BS",
+   "url": "https://mofa.gov.bs/consular-services/needs-visas-enter-bahamas/",
+   "kind": "list",
+   "ok": true,
+   "checkedAt": "2026-11-30T17:16:25Z",
+   "chars": 4822,
+   "countriesOnPage": 67
+  },
+  "bd-1": {
+   "dest": "BD",
+   "url": "https://voa.specialbranch.gov.bd/public/voa-info.html",
+   "kind": "rules",
+   "ok": true,
+   "checkedAt": "2026-11-30T17:16:30Z",
+   "chars": 3074,
+   "countriesOnPage": 18
+  },
+  "bb-1": {
+   "dest": "BB",
+   "url": "https://www.foreign.gov.bb/visa-information",
+   "kind": "rules",
+   "ok": true,
+   "checkedAt": "2026-11-30T17:16:32Z",
+   "chars": 8191,
+   "countriesOnPage": 0
+  },
+  "bz-1": {
+   "dest": "BZ",
+   "url": "https://immigration.gov.bz/visa/visa-who-qualify/",
+   "kind": "list",
+   "ok": true,
+   "checkedAt": "2026-11-30T17:16:34Z",
+   "chars": 7798,
+   "countriesOnPage": 188
+  },
+  "bt-1": {
+   "dest": "BT",
+   "url": "https://www.doi.gov.bt/?p=566",
+   "kind": "rules",
+   "ok": false,
+   "checkedAt": "2026-11-30T17:16:35Z",
+   "error": "network timeout at: https://www.doi.gov.bt/?p=566"
+  },
+  "bh-1": {
+   "dest": "BH",
+   "url": "https://www.evisa.gov.bh/list-of-onarrival-visa-country.html",
+   "kind": "list",
+   "ok": false,
+   "checkedAt": "2026-11-30T17:17:06Z",
+   "error": "HTTP 403"
+  },
+  "bh-2": {
+   "dest": "BH",
+   "url": "https://evisa.gov.bh/list-of-online-visa-country.html",
+   "kind": "list",
+   "ok": false,
+   "checkedAt": "2026-11-30T17:17:07Z",
+   "error": "HTTP 403"
+  },
+  "br-1": {
+   "dest": "BR",
+   "url": "https://www.gov.br/mre/pt-br/assuntos/portal-consular/vistos/informacoes-sobre-vistos-para-estrangeiros-viajarem-ao-brasil",
+   "kind": "rules",
+   "ok": true,
+   "checkedAt": "2026-11-30T17:17:08Z",
+   "chars": 34941,
+   "countriesOnPage": 12
+  },
+  "cn-1": {
+   "dest": "CN",
+   "url": "https://en.nia.gov.cn/n147418/n147463/c181350/content.html",
+   "kind": "list",
+   "ok": false,
+   "checkedAt": "2026-11-30T17:17:10Z",
+   "error": "HTTP 404"
+  },
+  "co-1": {
+   "dest": "CO",
+   "url": "https://cancilleria.gov.co/node/26926",
+   "kind": "list",
+   "ok": false,
+   "checkedAt": "2026-11-30T17:17:12Z",
+   "error": "HTTP 403"
+  },
+  "cu-1": {
+   "dest": "CU",
+   "url": "https://cubaminrex.cu/es/listado-de-acuerdos-exencion-de-visado",
+   "kind": "list",
+   "ok": false,
+   "checkedAt": "2026-11-30T17:17:13Z",
+   "error": "request to https://cubaminrex.cu/es/listado-de-acuerdos-exencion-de-visado failed, reason: Parse Error: Invalid header t"
+  },
+  "cy-1": {
+   "dest": "CY",
+   "url": "https://mfa.gov.cy/visa-information.html",
+   "kind": "rules",
+   "ok": false,
+   "checkedAt": "2026-11-30T17:17:18Z",
+   "error": "HTTP 403"
+  },
+  "dm-1": {
+   "dest": "DM",
+   "url": "https://www.dominica.gov.dm/services/passports-and-travel-documents-non-nationals/do-i-need-a-visa-to-enter-into-dominica",
+   "kind": "list",
+   "ok": true,
+   "checkedAt": "2026-11-30T17:17:20Z",
+   "chars": 3509,
+   "countriesOnPage": 38
+  },
+  "ec-1": {
+   "dest": "EC",
+   "url": "https://www.cancilleria.gob.ec/2020/06/30/lista-de-paises-que-deben-presentar-visa-al-ingresar-al-ecuador/",
+   "kind": "list",
+   "ok": false,
+   "checkedAt": "2026-11-30T17:17:22Z",
+   "error": "request to https://www.cancilleria.gob.ec/2020/06/30/lista-de-paises-que-deben-presentar-visa-al-ingresar-al-ecuador/ fa"
+  },
+  "sz-1": {
+   "dest": "SZ",
+   "url": "https://evisa.gov.sz/VisaApplicationGuidelines",
+   "kind": "rules",
+   "ok": true,
+   "checkedAt": "2026-11-30T17:17:24Z",
+   "chars": 4523,
+   "countriesOnPage": 0
+  },
+  "fj-1": {
+   "dest": "FJ",
+   "url": "https://www.foreignaffairs.gov.fj/?p=37132",
+   "kind": "list",
+   "ok": true,
+   "checkedAt": "2026-11-30T17:17:26Z",
+   "chars": 7824,
+   "countriesOnPage": 105
+  },
+  "gm-1": {
+   "dest": "GM",
+   "url": "https://gambia.gov.gm/?p=8640",
+   "kind": "rules",
+   "ok": false,
+   "checkedAt": "2026-11-30T17:17:36Z",
+   "error": "request to https://gambia.gov.gm/?p=8640 failed, reason: certificate has expired"
+  },
+  "gy-1": {
+   "dest": "GY",
+   "url": "https://minfor.gov.gy/node/173",
+   "kind": "list",
+   "ok": true,
+   "checkedAt": "2026-11-30T17:17:37Z",
+   "chars": 9078,
+   "countriesOnPage": 68
+  },
+  "gd-1": {
+   "dest": "GD",
+   "url": "https://grenadaembassyusa.org/consulate/consular-visitors/",
+   "kind": "rules",
+   "ok": true,
+   "checkedAt": "2026-11-30T17:17:39Z",
+   "chars": 2356,
+   "countriesOnPage": 1
+  },
+  "in-1": {
+   "dest": "IN",
+   "url": "https://indianvisaonline.gov.in/evisa/",
+   "kind": "list",
+   "ok": true,
+   "checkedAt": "2026-11-30T17:17:40Z",
+   "chars": 52882,
+   "countriesOnPage": 160
+  },
+  "id-1": {
+   "dest": "ID",
+   "url": "https://www.imigrasi.go.id/wna/daftar-visa-indonesia/A1?lang=en-US",
+   "kind": "rules",
+   "ok": false,
+   "checkedAt": "2026-11-30T17:17:43Z",
+   "error": "HTTP 403"
+  },
+  "ie-1": {
+   "dest": "IE",
+   "url": "https://www.dfa.ie/irish-embassy/uganda/our-services/visas/visas-for-ireland/who-needs-a-visa",
+   "kind": "list",
+   "ok": true,
+   "checkedAt": "2026-11-30T17:17:44Z",
+   "chars": 7530,
+   "countriesOnPage": 15
+  },
+  "iq-1": {
+   "dest": "IQ",
+   "url": "https://mofa.gov.iq/losangeles/en/obtaining-a-visa-on-arrival/",
+   "kind": "list",
+   "ok": false,
+   "checkedAt": "2026-11-30T17:17:46Z",
+   "error": "HTTP 403"
+  },
+  "et-1": {
+   "dest": "ET",
+   "url": "https://ethioembassy.org.uk/?p=444",
+   "kind": "portal",
+   "ok": true,
+   "checkedAt": "2026-11-30T17:17:47Z",
+   "chars": 3871,
+   "countriesOnPage": 1
+  },
+  "kz-1": {
+   "dest": "KZ",
+   "url": "https://www.gov.kz/memleket/entities/mfa-kiev/press/article/details/427?lang=en",
+   "kind": "list",
+   "ok": true,
+   "checkedAt": "2026-11-30T17:17:50Z",
+   "chars": 17039,
+   "countriesOnPage": 72
+  },
+  "kr-1": {
+   "dest": "KR",
+   "url": "https://www.mofa.go.kr/il-en/brd/m_11417/view.do?seq=759921",
+   "kind": "list",
+   "ok": true,
+   "checkedAt": "2026-11-30T17:17:53Z",
+   "chars": 7844,
+   "countriesOnPage": 1
+  },
+  "kg-1": {
+   "dest": "KG",
+   "url": "https://invest.gov.kg/investors-guide/visa",
+   "kind": "list",
+   "ok": false,
+   "checkedAt": "2026-11-30T17:18:02Z",
+   "error": "HTTP 404"
+  },
+  "la-1": {
+   "dest": "LA",
+   "url": "https://immigration.gov.la/?p=633",
+   "kind": "rules",
+   "ok": false,
+   "checkedAt": "2026-11-30T17:18:06Z",
+   "chars": 0,
+   "countriesOnPage": 0
+  },
+  "ls-1": {
+   "dest": "LS",
+   "url": "https://www.homeaffairs.gov.ls/do-i-need-a-visa/",
+   "kind": "rules",
+   "ok": true,
+   "checkedAt": "2026-11-30T17:18:08Z",
+   "chars": 1053,
+   "countriesOnPage": 0
+  },
+  "mw-1": {
+   "dest": "MW",
+   "url": "https://visitmalawi.mw/?p=2119",
+   "kind": "rules",
+   "ok": true,
+   "checkedAt": "2026-11-30T17:18:10Z",
+   "chars": 11846,
+   "countriesOnPage": 195
+  },
+  "my-1": {
+   "dest": "MY",
+   "url": "https://www.imi.gov.my/index.php/en/main-services/visa/visa-requirement-by-country/",
+   "kind": "list",
+   "ok": true,
+   "checkedAt": "2026-11-30T17:18:12Z",
+   "chars": 14701,
+   "countriesOnPage": 79
+  },
+  "mv-1": {
+   "dest": "MV",
+   "url": "https://mdvmission.gov.mv/un",
+   "kind": "rules",
+   "ok": true,
+   "checkedAt": "2026-11-30T17:18:15Z",
+   "chars": 6015,
+   "countriesOnPage": 2
+  },
+  "ki-1": {
+   "dest": "KI",
+   "url": "https://visitkiribati.travel/?p=6294",
+   "kind": "list",
+   "ok": false,
+   "checkedAt": "2026-11-30T17:18:16Z",
+   "error": "HTTP 526"
+  },
+  "il-1": {
+   "dest": "IL",
+   "url": "https://www.gov.il/en/departments/dynamiccollectors/ashrotzarim",
+   "kind": "list",
+   "ok": false,
+   "checkedAt": "2026-11-30T17:18:18Z",
+   "error": "HTTP 403"
+  },
+  "mh-1": {
+   "dest": "MH",
+   "url": "https://rmiimmigration.org/?p=658",
+   "kind": "rules",
+   "ok": true,
+   "checkedAt": "2026-11-30T17:18:18Z",
+   "chars": 9104,
+   "countriesOnPage": 6
+  },
+  "mx-1": {
+   "dest": "MX",
+   "url": "https://embamex.sre.gob.mx/canada/index.php/en/countriesvisa",
+   "kind": "list",
+   "ok": false,
+   "checkedAt": "2026-11-30T17:18:29Z",
+   "chars": 96,
+   "countriesOnPage": 0
+  },
+  "md-1": {
+   "dest": "MD",
+   "url": "https://www.mfa.gov.md/en/node/1289",
+   "kind": "list",
+   "ok": false,
+   "checkedAt": "2026-11-30T17:18:30Z",
+   "error": "request to https://www.mfa.gov.md/en/node/1289 failed, reason: Hostname/IP does not match certificate's altnames: Host: "
+  },
+  "mc-1": {
+   "dest": "MC",
+   "url": "https://monservicepublic.gouv.mc/en/thematiques/transports-et-mobilite/voyages/visiter-monaco/sejourner-a-monaco",
+   "kind": "rules",
+   "ok": true,
+   "checkedAt": "2026-11-30T17:18:31Z",
+   "chars": 4206,
+   "countriesOnPage": 34
+  },
+  "mn-1": {
+   "dest": "MN",
+   "url": "https://en.consul.mn/visa/c/83",
+   "kind": "list",
+   "ok": false,
+   "checkedAt": "2026-11-30T17:18:34Z",
+   "error": "HTTP 523"
+  },
+  "me-1": {
+   "dest": "ME",
+   "url": "https://www.gov.me/en/article/visas",
+   "kind": "list",
+   "ok": false,
+   "checkedAt": "2026-11-30T17:18:38Z",
+   "error": "network timeout at: https://www.gov.me/en/article/visas"
+  },
+  "mm-1": {
+   "dest": "MM",
+   "url": "https://tourism.gov.mm/en/e-visa",
+   "kind": "list",
+   "ok": true,
+   "checkedAt": "2026-11-30T17:19:09Z",
+   "chars": 7665,
+   "countriesOnPage": 100
+  },
+  "na-1": {
+   "dest": "NA",
+   "url": "https://mha.gov.na/countries-exempted",
+   "kind": "rules",
+   "ok": false,
+   "checkedAt": "2026-11-30T17:19:10Z",
+   "error": "request to https://mha.gov.na/countries-exempted failed, reason: unable to verify the first certificate"
+  },
+  "np-1": {
+   "dest": "NP",
+   "url": "https://ntb.gov.np/plan-your-trip/before-you-come/tourist-visa",
+   "kind": "rules",
+   "ok": true,
+   "checkedAt": "2026-11-30T17:19:12Z",
+   "chars": 8214,
+   "countriesOnPage": 14
+  },
+  "ng-1": {
+   "dest": "NG",
+   "url": "https://immigration.gov.ng/?p=557",
+   "kind": "rules",
+   "ok": false,
+   "checkedAt": "2026-11-30T17:19:14Z",
+   "error": "HTTP 404"
+  },
+  "om-1": {
+   "dest": "OM",
+   "url": "https://fm.gov.om/visitors/entry-visas",
+   "kind": "list",
+   "ok": true,
+   "checkedAt": "2026-11-30T17:19:17Z",
+   "chars": 8803,
+   "countriesOnPage": 106
+  },
+  "pk-1": {
+   "dest": "PK",
+   "url": "https://dgip.gov.pk/visa/categories.php",
+   "kind": "list",
+   "ok": false,
+   "checkedAt": "2026-11-30T17:19:26Z",
+   "error": "request to https://dgip.gov.pk/visa/categories.php failed, reason: "
+  },
+  "pw-1": {
+   "dest": "PW",
+   "url": "https://palauconsulate.org.uk/visa/",
+   "kind": "rules",
+   "ok": true,
+   "checkedAt": "2026-11-30T17:19:28Z",
+   "chars": 2938,
+   "countriesOnPage": 7
+  },
+  "py-1": {
+   "dest": "PY",
+   "url": "https://www2.mre.gov.py/la/index.php/tramites-y-servicios/visas",
+   "kind": "rules",
+   "ok": false,
+   "checkedAt": "2026-11-30T17:19:28Z",
+   "error": "HTTP 403"
+  },
+  "ph-1": {
+   "dest": "PH",
+   "url": "https://romepe.dfa.gov.ph/21-day-visa-free-entry",
+   "kind": "list",
+   "ok": false,
+   "checkedAt": "2026-11-30T17:19:29Z",
+   "error": "HTTP 403"
+  },
+  "qa-1": {
+   "dest": "QA",
+   "url": "https://visitqatar.com/intl-en/practical-info/visas",
+   "kind": "rules",
+   "ok": true,
+   "checkedAt": "2026-11-30T17:19:30Z",
+   "chars": 29253,
+   "countriesOnPage": 202
+  },
+  "ru-1": {
+   "dest": "RU",
+   "url": "https://washington.mid.ru/en/consular-services/citizens-usa/visa-to-russia/e_visas/",
+   "kind": "list",
+   "ok": true,
+   "checkedAt": "2026-11-30T17:19:33Z",
+   "chars": 7315,
+   "countriesOnPage": 63
+  },
+  "rw-1": {
+   "dest": "RW",
+   "url": "https://migration.gov.rw/visa-on-arrival",
+   "kind": "list",
+   "ok": false,
+   "checkedAt": "2026-11-30T17:19:35Z",
+   "error": "network timeout at: https://migration.gov.rw/visa-on-arrival"
+  },
+  "kn-1": {
+   "dest": "KN",
+   "url": "https://stkittsnevishcuk.gov.kn/?p=12026",
+   "kind": "list",
+   "ok": true,
+   "checkedAt": "2026-11-30T17:20:06Z",
+   "chars": 5244,
+   "countriesOnPage": 51
+  },
+  "vc-1": {
+   "dest": "VC",
+   "url": "https://foreign.gov.vc/foreign/index.php/33-foreign-policy-section/foreign-policy/54-visa-criteria",
+   "kind": "list",
+   "ok": false,
+   "checkedAt": "2026-11-30T17:20:10Z",
+   "error": "request to https://foreign.gov.vc/foreign/index.php/33-foreign-policy-section/foreign-policy/54-visa-criteria failed, re"
+  },
+  "sm-1": {
+   "dest": "SM",
+   "url": "https://esteri.sm/pub1/EsteriSM/en/Servizi-per-utenza/Permessi-di-Soggiorno-e-Residenze.html",
+   "kind": "rules",
+   "ok": true,
+   "checkedAt": "2026-11-30T17:20:11Z",
+   "chars": 12365,
+   "countriesOnPage": 1
+  },
+  "rs-1": {
+   "dest": "RS",
+   "url": "https://welcometoserbia.gov.rs/short-term-stay-based-on-visa-free-regime-or-visa-c",
+   "kind": "rules",
+   "ok": true,
+   "checkedAt": "2026-11-30T17:20:13Z",
+   "chars": 4943,
+   "countriesOnPage": 0
+  },
+  "xk-1": {
+   "dest": "XK",
+   "url": "https://arkivi.mfa-ks.net/en/sherbimet_konsullore/505/kategorit-e-veanta-t-liruara-nga-viza/505.html",
+   "kind": "rules",
+   "ok": true,
+   "checkedAt": "2026-11-30T17:20:15Z",
+   "chars": 4875,
+   "countriesOnPage": 21
+  },
+  "sc-1": {
+   "dest": "SC",
+   "url": "https://ics.gov.sc/visa-and-travel/visiting-seychelles",
+   "kind": "rules",
+   "ok": true,
+   "checkedAt": "2026-11-30T17:20:16Z",
+   "chars": 5722,
+   "countriesOnPage": 0
+  },
+  "sl-1": {
+   "dest": "SL",
+   "url": "https://slid.gov.sl/?p=218480",
+   "kind": "portal",
+   "ok": true,
+   "checkedAt": "2026-11-30T17:20:19Z",
+   "chars": 7170,
+   "countriesOnPage": 0
+  },
+  "sg-1": {
+   "dest": "SG",
+   "url": "https://www.ica.gov.sg/enter-transit-depart/entering-singapore/visa_requirements",
+   "kind": "list",
+   "ok": true,
+   "checkedAt": "2026-11-30T17:20:20Z",
+   "chars": 14933,
+   "countriesOnPage": 37
+  },
+  "za-1": {
+   "dest": "ZA",
+   "url": "https://dirco.gov.za/uk/?p=1541",
+   "kind": "list",
+   "ok": true,
+   "checkedAt": "2026-11-30T17:20:23Z",
+   "chars": 11293,
+   "countriesOnPage": 114
+  },
+  "ss-1": {
+   "dest": "SS",
+   "url": "https://evisa.gov.ss/eligibility",
+   "kind": "portal",
+   "ok": true,
+   "checkedAt": "2026-11-30T17:20:28Z",
+   "chars": 2071,
+   "countriesOnPage": 0
+  },
+  "lk-1": {
+   "dest": "LK",
+   "url": "https://eta.gov.lk/",
+   "kind": "list",
+   "ok": true,
+   "checkedAt": "2026-11-30T17:20:29Z",
+   "chars": 4614,
+   "countriesOnPage": 48
+  },
+  "sd-1": {
+   "dest": "SD",
+   "url": "https://sudanembassy.org/entry-visa/",
+   "kind": "rules",
+   "ok": true,
+   "checkedAt": "2026-11-30T17:20:34Z",
+   "chars": 4841,
+   "countriesOnPage": 1
+  },
+  "tw-1": {
+   "dest": "TW",
+   "url": "https://www.boca.gov.tw/cp-149-4486-7785a-2.html",
+   "kind": "list",
+   "ok": true,
+   "checkedAt": "2026-11-30T17:20:35Z",
+   "chars": 12691,
+   "countriesOnPage": 76
+  },
+  "tj-1": {
+   "dest": "TJ",
+   "url": "https://consular.tj/visaarchive/19-nizomi-beravodid.html",
+   "kind": "rules",
+   "ok": false,
+   "checkedAt": "2026-11-30T17:20:37Z",
+   "error": "HTTP 404"
+  },
+  "tz-1": {
+   "dest": "TZ",
+   "url": "https://www.us.tzembassy.go.tz/services/type-of-visa",
+   "kind": "list",
+   "ok": true,
+   "checkedAt": "2026-11-30T17:20:39Z",
+   "chars": 7625,
+   "countriesOnPage": 63
+  },
+  "ae-1": {
+   "dest": "AE",
+   "url": "https://www.mofa.gov.ae/en/visa-exemptions-for-non-citizen",
+   "kind": "list",
+   "ok": true,
+   "checkedAt": "2026-11-30T17:20:43Z",
+   "chars": 20115,
+   "countriesOnPage": 178
+  },
+  "hk-1": {
+   "dest": "HK",
+   "url": "https://www.immd.gov.hk/eng/services/visas/visit-transit/visit-visa-entry-permit.html",
+   "kind": "list",
+   "ok": true,
+   "checkedAt": "2026-11-30T17:20:48Z",
+   "chars": 20470,
+   "countriesOnPage": 189
+  },
+  "vn-1": {
+   "dest": "VN",
+   "url": "https://vnembassy-riyadh.mofa.gov.vn/en-us/Consular%20Services/Visa%20Exemption/Pages/default.aspx",
+   "kind": "list",
+   "ok": false,
+   "checkedAt": "2026-11-30T17:20:49Z",
+   "error": "HTTP 404"
+  },
+  "vn-2": {
+   "dest": "VN",
+   "url": "https://mofa.gov.vn/tin-chi-tiet/chi-tiet/viet-nam-39-s-visa-exemption-list-57163-596.html",
+   "kind": "list",
+   "ok": false,
+   "checkedAt": "2026-11-30T17:20:51Z",
+   "chars": 24,
+   "countriesOnPage": 0
+  },
+  "uz-1": {
+   "dest": "UZ",
+   "url": "https://gov.uz/en/mfa/pages/o-zbekiston-respublikasi-vizasi",
+   "kind": "list",
+   "ok": true,
+   "checkedAt": "2026-11-30T17:20:53Z",
+   "chars": 29383,
+   "countriesOnPage": 134
+  },
+  "sb-1": {
+   "dest": "SB",
+   "url": "https://immigration.gov.sb/visas/",
+   "kind": "rules",
+   "ok": true,
+   "checkedAt": "2026-11-30T17:20:56Z",
+   "chars": 11533,
+   "countriesOnPage": 4
+  },
+  "mo-1": {
+   "dest": "MO",
+   "url": "https://www.gov.mo/en/services/ps-1474/ps-1474b/",
+   "kind": "list",
+   "ok": true,
+   "checkedAt": "2026-11-30T17:21:01Z",
+   "chars": 29914,
+   "countriesOnPage": 95
+  },
+  "tl-1": {
+   "dest": "TL",
+   "url": "https://migracao.gov.tl/wp/visa-exemptions/",
+   "kind": "list",
+   "ok": true,
+   "checkedAt": "2026-11-30T17:21:03Z",
+   "chars": 4323,
+   "countriesOnPage": 35
+  },
+  "tg-1": {
+   "dest": "TG",
+   "url": "https://voyage.gouv.tg/about/procedures",
+   "kind": "portal",
+   "ok": false,
+   "checkedAt": "2026-11-30T17:21:05Z",
+   "chars": 0,
+   "countriesOnPage": 0
+  },
+  "tn-1": {
+   "dest": "TN",
+   "url": "https://at-paris.diplomatie.gov.tn/index.php?L=2&id=121",
+   "kind": "rules",
+   "ok": false,
+   "checkedAt": "2026-11-30T17:21:09Z",
+   "error": "request to https://at-paris.diplomatie.gov.tn/index.php?L=2&id=121 failed, reason: getaddrinfo ENOTFOUND at-paris.diplom"
+  },
+  "ua-1": {
+   "dest": "UA",
+   "url": "https://mfa.gov.ua/consul/foreigners/entry-and-stay/rezhim-vyizdu-inozemciv-do-ukrayini-za-derzhavami",
+   "kind": "list",
+   "ok": false,
+   "checkedAt": "2026-11-30T17:21:10Z",
+   "error": "HTTP 403"
+  },
+  "tv-1": {
+   "dest": "TV",
+   "url": "https://www.gov.tv/immigration-customs/",
+   "kind": "rules",
+   "ok": false,
+   "checkedAt": "2026-11-30T17:21:11Z",
+   "error": "request to https://www.gov.tv/immigration-customs/ failed, reason: getaddrinfo ENOTFOUND www.gov.tv"
+  },
+  "to-1": {
+   "dest": "TO",
+   "url": "https://www.tongaembassycn.gov.to/en/going-to-tonga-en/visas-en",
+   "kind": "list",
+   "ok": true,
+   "checkedAt": "2026-11-30T17:21:12Z",
+   "chars": 3998,
+   "countriesOnPage": 66
+  },
+  "tt-1": {
+   "dest": "TT",
+   "url": "https://tntairports.com/travel/before-you-fly/visa-requirements/",
+   "kind": "rules",
+   "ok": true,
+   "checkedAt": "2026-11-30T17:21:13Z",
+   "chars": 7717,
+   "countriesOnPage": 42
+  },
+  "tm-1": {
+   "dest": "TM",
+   "url": "https://istanbul.tmconsulate.gov.tm/en/consular-services/consular/visa-requirements",
+   "kind": "rules",
+   "ok": true,
+   "checkedAt": "2026-11-30T17:21:14Z",
+   "chars": 7940,
+   "countriesOnPage": 3
+  },
+  "ug-1": {
+   "dest": "UG",
+   "url": "https://www.immigration.go.ug/node/194",
+   "kind": "list",
+   "ok": false,
+   "checkedAt": "2026-11-30T17:21:17Z",
+   "error": "HTTP 403"
+  },
+  "vu-1": {
+   "dest": "VU",
+   "url": "https://immigration.gov.vu/visa-exempted-countries/",
+   "kind": "list",
+   "ok": false,
+   "checkedAt": "2026-11-30T17:21:18Z",
+   "error": "HTTP 403"
+  },
+  "uy-1": {
+   "dest": "UY",
+   "url": "https://www.gub.uy/ministerio-interior/comunicacion/publicaciones/regimen-visas-admision",
+   "kind": "list",
+   "ok": true,
+   "checkedAt": "2026-11-30T17:21:18Z",
+   "chars": 18359,
+   "countriesOnPage": 170
+  },
+  "ve-1": {
+   "dest": "VE",
+   "url": "https://consuladobarcelona.gob.ve/webalterna/paises-cuyos-ciudadanos-no-requieren-visado-de-turista-para-ingresar-en-venezuela/",
+   "kind": "list",
+   "ok": true,
+   "checkedAt": "2026-11-30T17:21:22Z",
+   "chars": 4677,
+   "countriesOnPage": 68
+  },
+  "ye-1": {
+   "dest": "YE",
+   "url": "https://www.yemenembassy.org/visa/",
+   "kind": "rules",
+   "ok": true,
+   "checkedAt": "2026-11-30T17:21:24Z",
+   "chars": 6112,
+   "countriesOnPage": 48
+  },
+  "zm-1": {
+   "dest": "ZM",
+   "url": "https://www.zambiaimmigration.gov.zm/nationals-who-dont-require-visa/",
+   "kind": "list",
+   "ok": true,
+   "checkedAt": "2026-11-30T17:21:29Z",
+   "chars": 5538,
+   "countriesOnPage": 119
+  },
+  "zm-2": {
+   "dest": "ZM",
+   "url": "https://www.zambiaimmigration.gov.zm/nationals-who-require-visa/",
+   "kind": "list",
+   "ok": true,
+   "checkedAt": "2026-11-30T17:21:33Z",
+   "chars": 3118,
+   "countriesOnPage": 29
+  },
+  "zw-1": {
+   "dest": "ZW",
+   "url": "https://www.zimimmigration.gov.zw/?p=7176",
+   "kind": "list",
+   "ok": true,
+   "checkedAt": "2026-11-30T17:21:35Z",
+   "chars": 1286,
+   "countriesOnPage": 37
+  },
+  "zw-2": {
+   "dest": "ZW",
+   "url": "https://www.zimimmigration.gov.zw/?p=7186",
+   "kind": "list",
+   "ok": true,
+   "checkedAt": "2026-11-30T17:21:39Z",
+   "chars": 2308,
+   "countriesOnPage": 101
+  },
+  "gl-1": {
+   "dest": "GL",
+   "url": "https://visitgreenland.com/plan-your-trip/visa/",
+   "kind": "list",
+   "ok": true,
+   "checkedAt": "2026-11-30T17:21:41Z",
+   "chars": 6710,
+   "countriesOnPage": 90
+  },
+  "gl-2": {
+   "dest": "GL",
+   "url": "https://nyidanmark.dk/en-GB/You-want-to-apply/Short-stay-visa/Visa-to-the-Faroe-Island-or-Greenland",
+   "kind": "rules",
+   "ok": true,
+   "checkedAt": "2026-11-30T17:21:42Z",
+   "chars": 7204,
+   "countriesOnPage": 5
+  },
+  "nc-1": {
+   "dest": "NC",
+   "url": "https://www.newcaledonia.travel/pro/promoting-the-archipelago/thematic-fact-sheets/visa-passport-and-entry-requirements/",
+   "kind": "rules",
+   "ok": true,
+   "checkedAt": "2026-11-30T17:21:44Z",
+   "chars": 8950,
+   "countriesOnPage": 19
+  },
+  "fk-1": {
+   "dest": "FK",
+   "url": "https://falklands.gov.fk/customs/useful-information/4-visa-exemptions",
+   "kind": "rules",
+   "ok": false,
+   "checkedAt": "2026-11-30T17:21:45Z",
+   "error": "HTTP 404"
+  },
+  "pr-1": {
+   "dest": "PR",
+   "url": "https://www.cbp.gov/travel/international-visitors/visa-waiver-program",
+   "kind": "rules",
+   "ok": true,
+   "checkedAt": "2026-11-30T17:21:48Z",
+   "chars": 9356,
+   "countriesOnPage": 3
+  },
+  "sy-1": {
+   "dest": "SY",
+   "url": "https://mofaex.gov.sy/brussels-embassy/en/pages906/Condition-of-visa",
+   "kind": "rules",
+   "ok": false,
+   "checkedAt": "2026-11-30T17:21:49Z",
+   "error": "HTTP 404"
+  }
+ }
+}
