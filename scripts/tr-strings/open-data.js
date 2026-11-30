@@ -1,5 +1,6 @@
 // Turkish text for /open-data/ — see scripts/tr-strings/index.js for the format.
 module.exports = {
+  "63631fad": `<code>confidence</code>: yanıtın nasıl doğrulandığı. <code>official</code>: bir hükümet listesi bu çifti kapsıyor ve aynı şeyi söylüyor. <code>agree</code>: varış ülkesinin başka editörlerce tutulan Wikipedia politika sayfası aynı türde bir giriş veriyor. <code>single</code>: yalnızca pasaportun sayfası bu konuda bilgi veriyor. <code>conflict</code>: başka bir kaynak farklı bir şey söylüyor; bunlar her gün resmî kaynakla kontrol edilir.`,
   "a85ecc0f": `yaklaşık 1,9 MB`,
   "b897bbb1": true,
   "4146b122": `İmzalanmış ama henüz yürürlüğe girmemiş vize muafiyeti anlaşmaları`,

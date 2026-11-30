@@ -174,6 +174,7 @@
     <li><code>status_since</code>: the date we recorded the current status, when the change happened after 21 May 2026. Empty for rows unchanged since then.</li>
     <li><code>effective_date</code>: the date the rule took effect, when an announcement gives it.</li>
     <li><code>pending_agreement_signed</code>: the signing date of a visa exemption agreement between the two countries that is not in force yet.</li>
+    <li><code>confidence</code>: how the answer was checked. <code>official</code>: a government list covers the pair and agrees. <code>agree</code>: the destination's own Wikipedia policy page, kept by other editors, gives the same kind of entry. <code>single</code>: only the passport's page speaks to it. <code>conflict</code>: another source says something else; these are checked against the official source every day.</li>
   </ul>
   <p><strong>visa-matrix.json</strong> holds <code>generated</code> (the data date), <code>source</code>, <code>license</code>,
   <code>statuses</code> (code to label) and <code>passports</code>. Under <code>passports</code>, each passport code maps to

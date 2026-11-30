@@ -31,6 +31,23 @@ pair that leaves Wikipedia's pending list is searched first for two weeks and re
 For Jordan ↔ Azerbaijan this means English, Russian, Arabic and Azerbaijani: the change would have
 shown up on 22 Nov.
 
+## Cross-check: more than one source per answer
+
+The base table comes from Wikipedia's passport pages. Every day it is compared with:
+- **the destination's own policy page** (`backend/fetch-destination-lists.js` → `data/destination-lists.json`):
+  "Visa policy of X" is kept by other editors and is usually edited first when X changes its rules;
+- **government lists we apply** (Schengen Annex II, UK, US, CA, AU, NZ, JP, TH lists, Turkish MFA list);
+- **government pages per destination** (`data/official-pages.json`, read by `backend/official-pages.js` into
+  `data/official-lists.json`). Every page in the registry is watched for text changes every two hours; a page
+  is read as a list only when its entry has `status`, `start` and `end` set after a person checked the list.
+
+`backend/cross-check.js` gives every pair a confidence (`official`, `agree`, `single`, `conflict`) and writes
+the disagreements to `data/cross-check.json`, strongest first, noting which page was edited last. The rule
+watch reports new strong conflicts in the issue ("Sources disagree"). For each: read the official source,
+fix the wrong side (override, or leave it if our answer is right and note it), never pick by majority alone.
+To make a government page a list source: open it, find text just before and just after the list, set
+`status`/`start`/`end` in the registry and run `node backend/official-pages.js --only <id> --dry-run`.
+
 ## Realistic latency
 
 - Change already edited into Wikipedia: 1-2 hours (hourly check; GitHub may delay a run).
