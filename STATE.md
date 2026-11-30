@@ -84,6 +84,12 @@ EN in those four (engine ready — just add dict entries).
   `tools/latency-report.js` + a line in the morning email. Alert emails now go out per detection time (`ALERTS_SINCE`).
   Gotchas: Google News answers 429 to fast series from runners (5 s spacing); Actions logs are unreadable from the cloud,
   so network code was tested with a temporary branch-only workflow that committed its output back.
+  Cross-check (second half of the round): `backend/fetch-destination-lists.js` (190 "Visa policy of X" lists),
+  `backend/official-pages.js` + `data/official-pages.json` (103 government pages, 67 readable from runners, 36 marked
+  `blocked`, 7 read as lists), `backend/cross-check.js` (confidence per pair; quality gate drops destination pages that
+  agree <85%: 92 of 190 on day one, nearly all misparses). Rule watch diffs every policy page against its last version.
+  First real fix from it: HK and Macao official lists (`DEST_ENTRY` in visa-overrides): 109/126 passports had no Wikipedia
+  row there and fell back to defaults; 31 pairs changed (e.g. PH, TH, ID → Macao/HK visa-free).
 
 - **Round 41 (2026-11-30: daily morning report):** `tools/daily-report.js` writes yesterday vs the 7-day average in
   Turkish (GA4 users/returning/engagement time/views, partner and waiting-list clicks, Firestore sign-ups, optional

@@ -72424,6 +72424,8 @@ window.resolveStatus = function(passportIso2, destIso2) {
   // One EU visa list for all 29 Schengen states (data/visa-overrides.js, Reg. 2018/1806).
   if (window.applySchengenCommonList) r = window.applySchengenCommonList(r, passportIso2, destIso2);
   if (window.applyThailandList) r = window.applyThailandList(r, passportIso2, destIso2);
+  // Hong Kong and Macao publish one complete list each (data/visa-overrides.js, DEST_ENTRY).
+  if (window.applyDestinationList) r = window.applyDestinationList(r, passportIso2, destIso2);
   if (window.applyEtaDisplay) r = window.applyEtaDisplay(r, destIso2, passportIso2);
   // ID-card travel (EEA / GCC / Mercosur / Western Balkans / TR bilaterals) — a
   // visa-free result becomes `idc` so "go on your ID card" gets its own colour.

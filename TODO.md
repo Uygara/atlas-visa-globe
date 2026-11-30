@@ -14,6 +14,10 @@
    diyor, tarih yok; bizde GH→ZM ev, GH→AG ev, GH→MV voa); **Belarus ↔ Maldivler** (24 Eylül imza); **Sri Lanka ↔ Tayland**
    (22 Kasım imza, 30 gün); **Özbekistan ↔ Umman** (17-19 Kasım, 30 gün). Özbekistan'ın Hindistan muafiyeti (31 Ağustos) yalnızca
    geçerli ABD/İngiltere/Schengen vizesi olanlara: IN→UZ ev doğru, koşul notu eklenebilir. Resmî metinle doğrulanırsa uygula.
+   **Çapraz kontrol:** `node backend/cross-check.js --print 20`. Resmî sayfa çelişkileri ilk sırada (BZ→UZ, BJ/HT/VU→MW, PS→ZA).
+   Resmî sayfa listesi büyütme: `data/official-pages.json`te `blocked` olmayan, çok ülke adı geçen sayfalara (AE, QA, OM, TW, IN,
+   MY tablo biçiminde) `status/start/end` ekle; HK tablosu gibi satır satır olanlar için `DEST_ENTRY` deseni (visa-overrides).
+   36 `blocked` sayfanın yeni adresini bul (404'ler taşınmış). Tarih ve kuralı: `docs/RULE-WATCH.md` "Cross-check".
 0. **Gelir testi (27 Kasım – 27 Aralık, yeni özellik yok):** `docs/revenue-test.md`. Her oturumda
    `node tools/analytics-report.js` "revenue test" satırı ve `node tools/usage-report.js` iki bekleme listesi satırı (randevu alarmı TR, Travel Pass global).
    27 Aralık'ta tablodaki ölçütlere göre karar ver. Tradedoubler bağlantısı gelince `_redirects` ve `go/axa-schengen*/index.html`'i değiştir.

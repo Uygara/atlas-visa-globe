@@ -85,6 +85,15 @@ function extractCountries(text, lang, dest) {
   return [...found].sort();
 }
 
+// A list slice, cleaned for counting: lines that limit an entry to diplomatic/official/service passports
+// are dropped, and bracketed remarks removed ("Hong Kong (Special Administrative Region of China)"
+// must not count China). "South Georgia" must not count Georgia.
+function listText(part) {
+  return String(part).split("\n")
+    .filter((l) => !(/diplomatic|official|service/i.test(l) && !/ordinary/i.test(l)))
+    .join("\n").replace(/\([^)]*\)/g, " ").replace(/south georgia/gi, " ");
+}
+
 function slice(text, start, end) {
   let t = text;
   if (start) { const i = t.indexOf(start); if (i < 0) return null; t = t.slice(i + start.length); }
@@ -121,9 +130,10 @@ async function main() {
       if (p.status) {
         const part = slice(text, p.start, p.end);
         if (part == null) rec.error = "list start marker not found (page changed?)";
-        else { rec.status = p.status; rec.countries = extractCountries(part, p.lang, p.dest); lists++; }
+        else { rec.status = p.status; rec.countries = extractCountries(listText(part), p.lang, p.dest); lists++; }
       }
       if (rec.ok) ok++;
+      if (rec.ok && p.blocked) console.log(`  ${p.id} is readable again: remove its "blocked" field in data/official-pages.json`);
     } catch (e) {
       rec.error = String(e.message || e).slice(0, 120);
       // Keep the last good list so one failed read does not drop a source for the day.
@@ -139,4 +149,4 @@ async function main() {
 }
 
 if (require.main === module) main().catch((e) => { console.error(e); process.exit(1); });
-module.exports = { extractCountries, pageText, slice, loadRegistry };
+module.exports = { extractCountries, listText, pageText, slice, loadRegistry };

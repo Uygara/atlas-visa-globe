@@ -52,7 +52,8 @@ const PAGES = [
 function registryPages() {
   try {
     return require("./official-pages.js").loadRegistry()
-      .filter((p) => p.url && !/\.pdf($|\?)/i.test(p.url))
+      // `blocked`: the GitHub runner could not read it (403, DNS, JS-only page); official-pages.js retries daily.
+      .filter((p) => p.url && !p.blocked && !/\.pdf($|\?)/i.test(p.url))
       .map((p) => ({ id: `gov-${p.id}`, name: `${p.dest}: ${p.note || p.kind || "official visa page"}`, url: p.url }));
   } catch (e) { return []; }
 }

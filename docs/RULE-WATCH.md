@@ -41,6 +41,18 @@ The base table comes from Wikipedia's passport pages. Every day it is compared w
   `data/official-lists.json`). Every page in the registry is watched for text changes every two hours; a page
   is read as a list only when its entry has `status`, `start` and `end` set after a person checked the list.
 
+Quality gate: a destination page counts only if its parsed lists match our published answer for at
+least 85% of the passports it names. On the first real run 93 of 190 pages fell below that, almost all
+because the page layout misleads the parser (transit-only lists, ETA-exempt lists, regional schemes),
+so they are set aside (`unreliableLists`) rather than reported as hundreds of false conflicts.
+
+**Destination-page diff (every 2 h, in the rule watch).** Independently of the gate, the rule watch
+re-reads all policy pages and compares each one with its own previous version. A passport that moves
+into or out of a list ("eVisa/ETA → visa-free on the destination page") goes to the issue under
+"Destination pages changed their lists", with the Wikipedia diff link and our current answer. This
+is the fastest Wikipedia signal for a destination's own decision (Azerbaijan's page listed Jordan
+before Jordan's passport page did). More than 15 moves on one page is reported as one "rewritten" line.
+
 `backend/cross-check.js` gives every pair a confidence (`official`, `agree`, `single`, `conflict`) and writes
 the disagreements to `data/cross-check.json`, strongest first, noting which page was edited last. The rule
 watch reports new strong conflicts in the issue ("Sources disagree"). For each: read the official source,

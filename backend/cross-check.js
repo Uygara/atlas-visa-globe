@@ -4,7 +4,7 @@
 //   published  what the site shows (data layer resolveStatus: scrape + curated official lists)
 //   passport   Wikipedia "Visa requirements for P citizens" (data/passports-snapshot.json)
 //   dest       Wikipedia "Visa policy of D", ordinary-passport lists (data/destination-lists.json)
-//   official   a government list we apply (Schengen Annex II, UK, US, CA, AU, NZ, JP, TH lists, the
+//   official   a government list we apply (Schengen Annex II, UK, US, CA, AU, NZ, JP, TH, HK, MO lists, the
 //              Turkish MFA list) or a government page in data/official-lists.json (backend/official-pages.js)
 //
 // Confidence per pair:
@@ -47,9 +47,12 @@ function loadLayer() {
 
 // Destinations and passports whose answers come from a government list we apply in visa-overrides.js.
 function officialCoverage(ctx) {
-  const dests = new Set([...(ctx.SCHENGEN_AREA || []), "GB", "US", "CA", "AU", "NZ", "JP", "TH"]);
+  const dests = new Set([...(ctx.SCHENGEN_AREA || []), "GB", "US", "CA", "AU", "NZ", "JP", "TH", "HK"]);
   const pairs = new Set(Object.keys(ctx.TR_MFA_ROWS || {}).map((d) => `TR>${d}`));
   for (const [p, m] of Object.entries(ctx.STATUS_OVERRIDES || {})) for (const d of Object.keys(m)) pairs.add(`${p}>${d}`);
+  // Macao's list covers only the exempt passports; the rest keep the scraped answer.
+  const mo = (ctx.DEST_ENTRY && ctx.DEST_ENTRY.MO && ctx.DEST_ENTRY.MO.map) || {};
+  for (const p of Object.keys(mo)) pairs.add(`${p}>MO`);
   return { has: (p, d) => dests.has(d) || pairs.has(`${p}>${d}`) };
 }
 
@@ -105,6 +108,8 @@ function run({ now = new Date() } = {}) {
       let opStatus = null;
       if (op) for (const k of ["vf", "voa", "ev", "vr"]) if (op[k] && op[k].has(p)) opStatus = k;
       let level, why = null;
+      // A government "visa required" list agrees with an eVisa: the visa is applied for online.
+      if (opStatus === "vr" && pubC === "ev") opStatus = "ev";
       if (opStatus && CLASS[opStatus] !== pubC) { level = "conflict"; why = `government page says ${opStatus}`; }
       else if (opStatus || cov.has(p, d)) level = "official";
       else if (de && CLASS[de.status] === pubC) level = "agree";
@@ -125,7 +130,8 @@ function run({ now = new Date() } = {}) {
     }
     confidence[p] = row;
   }
-  conflicts.sort((a, b) => (b.strong - a.strong) || ((b.destNewer === true) - (a.destNewer === true)) || `${a.p}${a.d}`.localeCompare(`${b.p}${b.d}`));
+  // Government page disagreements first, then strong ones, then those whose destination page is newer.
+  conflicts.sort((a, b) => (!!b.officialUrl - !!a.officialUrl) || (b.strong - a.strong) || ((b.destNewer === true) - (a.destNewer === true)) || `${a.p}${a.d}`.localeCompare(`${b.p}${b.d}`));
   return { generated: now.toISOString().replace(/\.\d+Z$/, "Z"), counts,
     unreliableLists,
     destinationsWithLists: Object.values(destLists).filter((x) => Object.keys(x.vf || {}).length + Object.keys(x.voa || {}).length + Object.keys(x.ev || {}).length > 0).length,
