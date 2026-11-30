@@ -1,0 +1,1824 @@
+{
+ "generated": "2026-11-30T16:44:53Z",
+ "source": "Wikipedia, 'Future changes' sections of the 'Visa policy of …' pages",
+ "pages": 55,
+ "pairs": [
+  {
+   "a": "EG",
+   "b": "IQ",
+   "passports": "ordinary",
+   "passportsText": "All",
+   "signed": "2026-11-23",
+   "refs": [
+    "https://forbesmiddleeast.com/industry/economy/iraq-and-egypt-agree-to-scrap-visa-requirements-and-deepen-economic-ties"
+   ],
+   "pages": [
+    "Visa_policy_of_Iraq",
+    "Visa_policy_of_Egypt"
+   ]
+  },
+  {
+   "a": "LK",
+   "b": "TH",
+   "passports": "ordinary",
+   "passportsText": "Ordinary",
+   "signed": "2026-11-22",
+   "refs": [
+    "https://adaderana.lk/news/252113"
+   ],
+   "pages": [
+    "Visa_policy_of_Sri_Lanka",
+    "Visa_policy_of_Thailand"
+   ]
+  },
+  {
+   "a": "SA",
+   "b": "UA",
+   "passports": "non-ordinary",
+   "passportsText": "Diplomatic, special, service",
+   "signed": "2026-11-10",
+   "refs": [
+    "https://arab.news/myagh",
+    "https://www.arabnews.com/node/2622074/saudi-arabia"
+   ],
+   "pages": [
+    "Visa_policy_of_Ukraine",
+    "Visa_policy_of_Saudi_Arabia"
+   ]
+  },
+  {
+   "a": "PK",
+   "b": "SD",
+   "passports": "non-ordinary",
+   "passportsText": "Diplomatic, official",
+   "signed": "2026-11-07",
+   "refs": [
+    "https://www.nation.com.pk/07-Nov-2026/pakistan-sudan-sign-visa-free-travel-agreement-diplomatic-official-passport-holders"
+   ],
+   "pages": [
+    "Visa_policy_of_Sudan",
+    "Visa_policy_of_Pakistan"
+   ]
+  },
+  {
+   "a": "JO",
+   "b": "ME",
+   "passports": "non-ordinary",
+   "passportsText": "Diplomatic, service",
+   "signed": "2026-10-28",
+   "refs": [
+    "https://www.jordannews.jo/Section-109/News/Jordan-and-Montenegro-Sign-Visa-Exemption-Agreement-58087"
+   ],
+   "pages": [
+    "Visa_policy_of_Montenegro"
+   ]
+  },
+  {
+   "a": "BD",
+   "b": "IQ",
+   "passports": "non-ordinary",
+   "passportsText": "Diplomatic, official",
+   "signed": "2026-10-17",
+   "refs": [
+    "https://businessinbangladesh.com.bd/bangladesh-and-iraq-sign-agreement-on-visa-exemption-for-holders-of-diplomatic-and-official-passports/"
+   ],
+   "pages": [
+    "Visa_policy_of_Iraq"
+   ]
+  },
+  {
+   "a": "OM",
+   "b": "PK",
+   "passports": "non-ordinary",
+   "passportsText": "Diplomatic, official, service, special",
+   "signed": "2026-10-14",
+   "refs": [
+    "https://gulfnews.com/world/gulf/oman/oman-pakistan-sign-visa-exemption-agreement-four-mous-to-strengthen-cooperation-1.500710862"
+   ],
+   "pages": [
+    "Visa_policy_of_Oman",
+    "Visa_policy_of_Pakistan"
+   ]
+  },
+  {
+   "a": "BY",
+   "b": "NP",
+   "passports": "non-ordinary",
+   "passportsText": "Diplomatic, official, service",
+   "signed": "2026-09-27",
+   "refs": [
+    "https://belta.by/politics/view/belarus-prorabotaet-s-nepalom-privlechenie-nepaltsev-na-rabotu-803039-2026/"
+   ],
+   "pages": [
+    "Visa_policy_of_Belarus"
+   ]
+  },
+  {
+   "a": "KW",
+   "b": "SV",
+   "passports": "non-ordinary",
+   "passportsText": "Diplomatic, official, special",
+   "signed": "2026-09-26",
+   "refs": [
+    "https://timeskuwait.com/kuwait-el-salvador-sign-mutual-visa-waiver-agreement-for-official-passports/"
+   ],
+   "pages": [
+    "Visa_policy_of_Kuwait",
+    "Visa_policy_of_El_Salvador"
+   ]
+  },
+  {
+   "a": "AM",
+   "b": "AO",
+   "passports": "non-ordinary",
+   "passportsText": "Diplomatic, service",
+   "signed": "2026-09-25",
+   "refs": [
+    "https://auroranews.am/en/news/2026-09-25-armenia-and-angola-sign-visa-agreement"
+   ],
+   "pages": [
+    "Visa_policy_of_Armenia",
+    "Visa_policy_of_Angola"
+   ]
+  },
+  {
+   "a": "AM",
+   "b": "RW",
+   "passports": "non-ordinary",
+   "passportsText": "Diplomatic, service, special",
+   "signed": "2026-09-25",
+   "refs": [
+    "https://armenpress.am/en/article/1261390/amp"
+   ],
+   "pages": [
+    "Visa_policy_of_Armenia"
+   ]
+  },
+  {
+   "a": "BF",
+   "b": "ID",
+   "passports": "non-ordinary",
+   "passportsText": "Diplomatic, service",
+   "signed": "2026-09-25",
+   "refs": [
+    "https://en.antaranews.com/news/432965/indonesia-signs-cooperation-visa-exemption-deal-with-burkina-faso"
+   ],
+   "pages": [
+    "Visa_policy_of_Indonesia"
+   ]
+  },
+  {
+   "a": "BJ",
+   "b": "KZ",
+   "passports": "non-ordinary",
+   "passportsText": "Diplomatic, service",
+   "signed": "2026-09-25",
+   "refs": [
+    "https://www.kt.kz/eng/politics/kazakhstan_establishes_diplomatic_ties_with_timor-leste_1378000594.html"
+   ],
+   "pages": [
+    "Visa_policy_of_Kazakhstan"
+   ]
+  },
+  {
+   "a": "KZ",
+   "b": "NP",
+   "passports": "non-ordinary",
+   "passportsText": "Diplomatic, official, service",
+   "signed": "2026-09-25",
+   "refs": [
+    "https://dknews.kz/en/articles-in-english/405877-kazakhstan-and-nepal-waive-visa-requirements-but-not"
+   ],
+   "pages": [
+    "Visa_policy_of_Kazakhstan"
+   ]
+  },
+  {
+   "a": "AG",
+   "b": "AZ",
+   "passports": "ordinary",
+   "passportsText": "All",
+   "signed": "2026-09-24",
+   "refs": [
+    "https://www.azernews.az/nation/264427.html"
+   ],
+   "pages": [
+    "Visa_policy_of_Azerbaijan"
+   ]
+  },
+  {
+   "a": "AM",
+   "b": "BJ",
+   "passports": "non-ordinary",
+   "passportsText": "Diplomatic, service",
+   "signed": "2026-09-24",
+   "refs": [
+    "https://armenpress.am/en/article/1261216/amp"
+   ],
+   "pages": [
+    "Visa_policy_of_Armenia"
+   ]
+  },
+  {
+   "a": "AZ",
+   "b": "BJ",
+   "passports": "non-ordinary",
+   "passportsText": "Diplomatic, service",
+   "signed": "2026-09-24",
+   "refs": [
+    "https://www.trend.az/azerbaijan/politics/4227626.html"
+   ],
+   "pages": [
+    "Visa_policy_of_Azerbaijan"
+   ]
+  },
+  {
+   "a": "AZ",
+   "b": "DO",
+   "passports": "ordinary",
+   "passportsText": "Ordinary",
+   "signed": "2026-09-24",
+   "refs": [
+    "https://news.az/news/azerbaijan-dominican-republic-agree-on-mutual-visa-free-travel"
+   ],
+   "pages": [
+    "Visa_policy_of_the_Dominican_Republic",
+    "Visa_policy_of_Azerbaijan"
+   ]
+  },
+  {
+   "a": "AZ",
+   "b": "KN",
+   "passports": "ordinary",
+   "passportsText": "Ordinary",
+   "signed": "2026-09-24",
+   "refs": [
+    "https://www.trend.az/azerbaijan/politics/4227620.html"
+   ],
+   "pages": [
+    "Visa_policy_of_Azerbaijan"
+   ]
+  },
+  {
+   "a": "BY",
+   "b": "MV",
+   "passports": "ordinary",
+   "passportsText": "All",
+   "signed": "2026-09-24",
+   "refs": [
+    "https://news.by/eng/news/politika/belarus-and-maldives-sign-visa-waiver-agreement"
+   ],
+   "pages": [
+    "Visa_policy_of_the_Maldives",
+    "Visa_policy_of_Belarus"
+   ]
+  },
+  {
+   "a": "AZ",
+   "b": "BD",
+   "passports": "non-ordinary",
+   "passportsText": "Diplomatic, official, service",
+   "signed": "2026-09-23",
+   "refs": [
+    "https://news.az/news/azerbaijan-bangladesh-sign-diplomatic-passport-visa-exemption-deal"
+   ],
+   "pages": [
+    "Visa_policy_of_Azerbaijan"
+   ]
+  },
+  {
+   "a": "AZ",
+   "b": "CO",
+   "passports": "ordinary",
+   "passportsText": "Ordinary",
+   "signed": "2026-09-23",
+   "refs": [
+    "https://report.az/en/amp/foreign-politics/azerbaijan-colombia-sign-visa-exemption-agreement"
+   ],
+   "pages": [
+    "Visa_policy_of_Azerbaijan"
+   ]
+  },
+  {
+   "a": "PY",
+   "b": "SA",
+   "passports": "non-ordinary",
+   "passportsText": "Diplomatic, special",
+   "signed": "2026-09-23",
+   "refs": [
+    "https://saudigazette.com.sa/article/664815/saudi-arabia/saudi-arabia-paraguay-sign-mutual-visa-exemption-agreement",
+    "https://www.mre.gov.py/paraguay-y-arabia-saudita-firman-acuerdo-de-exencion-de-visas-para-pasaportes-diplomaticos-y-especiales/"
+   ],
+   "pages": [
+    "Visa_policy_of_Paraguay",
+    "Visa_policy_of_Saudi_Arabia"
+   ]
+  },
+  {
+   "a": "PK",
+   "b": "SA",
+   "passports": "non-ordinary",
+   "passportsText": "Diplomatic, service",
+   "signed": "2026-09-21",
+   "refs": [
+    "https://saudigazette.com.sa/article/664751/saudi-arabia/saudi-arabia-pakistan-sign-visa-exemption-agreement-on-sidelines-of-un-general-assembly"
+   ],
+   "pages": [
+    "Visa_policy_of_Pakistan",
+    "Visa_policy_of_Saudi_Arabia"
+   ]
+  },
+  {
+   "a": "AO",
+   "b": "MO",
+   "passports": "ordinary",
+   "passportsText": "Ordinary",
+   "signed": "2026-09-04",
+   "refs": [
+    "https://www.capmad.com/post/luanda-and-macao-sign-visa-waiver-deal-for-30-day-stays"
+   ],
+   "pages": [
+    "Visa_policy_of_Macau",
+    "Visa_policy_of_Angola"
+   ]
+  },
+  {
+   "a": "RS",
+   "b": "SA",
+   "passports": "non-ordinary",
+   "passportsText": "Diplomatic, special, service",
+   "signed": "2026-09-02",
+   "refs": [
+    "https://saudigazette.com.sa/article/665059/SAUDI-ARABIA/Saudi-Arabia-Serbia-sign-mutual-visa-exemption-agreement-for-diplomatic-special-passports",
+    "https://mfa.gov.rs/mediji/saopstenja/djuric-sa-zamenikom-ministra-spoljnih-poslova-saudijske-arabije"
+   ],
+   "pages": [
+    "Visa_policy_of_Saudi_Arabia",
+    "Visa_policy_of_Serbia"
+   ]
+  },
+  {
+   "a": "SC",
+   "b": "TJ",
+   "passports": "ordinary",
+   "passportsText": "All",
+   "signed": "2026-09",
+   "refs": [
+    "https://www.seychellesnewsagency.com/public/articles/22449/seychelles-and-tajikistan-sign-visa-waiver-agreement-to-facilitate-travel"
+   ],
+   "pages": [
+    "Visa_policy_of_Tajikistan"
+   ]
+  },
+  {
+   "a": "TL",
+   "b": "VN",
+   "passports": "ordinary",
+   "passportsText": "Ordinary",
+   "signed": "2026-06-09",
+   "refs": [
+    "https://vietnamnet.vn/en/vietnam-timor-leste-agree-visa-free-travel-for-ordinary-passport-holders-2524449.html",
+    "https://english.vov.vn/en/politics/diplomacy/timor-leste-and-vietnam-to-increase-parliamentary-cooperation-post1341315.vov"
+   ],
+   "pages": [
+    "Visa_policy_of_Timor-Leste",
+    "Visa_policy_of_Vietnam"
+   ]
+  },
+  {
+   "a": "BY",
+   "b": "GH",
+   "passports": "non-ordinary",
+   "passportsText": "Diplomatic, service",
+   "signed": "2026-06-08",
+   "refs": [
+    "https://pravo.by/novosti/obshchestvenno-politicheskie-i-v-oblasti-prava/2026/june/93730/"
+   ],
+   "pages": [
+    "Visa_policy_of_Belarus"
+   ]
+  },
+  {
+   "a": "PH",
+   "b": "PY",
+   "passports": "ordinary",
+   "passportsText": "Ordinary",
+   "signed": "2026-05-11",
+   "refs": [
+    "https://globalnation.inquirer.net/322623/philippines-paraguay-ink-visa-free-deal-for-ordinary-passport-holders"
+   ],
+   "pages": [
+    "Visa_policy_of_Paraguay"
+   ]
+  },
+  {
+   "a": "KE",
+   "b": "MA",
+   "passports": "non-ordinary",
+   "passportsText": "Diplomatic, servive, official",
+   "signed": "2026-04",
+   "refs": [],
+   "pages": [
+    "Visa_policy_of_Morocco"
+   ]
+  },
+  {
+   "a": "KM",
+   "b": "MA",
+   "passports": "non-ordinary",
+   "passportsText": "Diplomatic, service",
+   "signed": "2026-03",
+   "refs": [],
+   "pages": [
+    "Visa_policy_of_Morocco"
+   ]
+  },
+  {
+   "a": "RW",
+   "b": "TG",
+   "passports": "ordinary",
+   "passportsText": "All",
+   "signed": "2026-01-17",
+   "refs": [
+    "https://www.togofirst.com/en/politics/1901-18006-togo-rwanda-sign-reciprocal-visa-waiver-agreement",
+    "https://www.newtimes.co.rw/article/32663/news/tourism/rwanda-togo-sign-visa-free-travel-deal-for-all-passport-holders"
+   ],
+   "pages": [
+    "Visa_policy_of_Togo"
+   ]
+  },
+  {
+   "a": "OM",
+   "b": "UZ",
+   "passports": "unknown",
+   "passportsText": "",
+   "signed": "2026",
+   "note": "30 days",
+   "refs": [
+    "https://www.uzdaily.uz/en/uzbekistan-and-oman-sign-visa-free-travel-agreement/}"
+   ],
+   "pages": [
+    "Visa_policy_of_Uzbekistan"
+   ]
+  },
+  {
+   "a": "ID",
+   "b": "LY",
+   "passports": "non-ordinary",
+   "passportsText": "Diplomatic, service",
+   "signed": "2025-12-15",
+   "refs": [
+    "https://lana.gov.ly/post.php?id=347036&lang=ar"
+   ],
+   "pages": [
+    "Visa_policy_of_Indonesia"
+   ]
+  },
+  {
+   "a": "AE",
+   "b": "TT",
+   "passports": "non-ordinary",
+   "passportsText": "Diplomatic",
+   "signed": "2025-09-29",
+   "refs": [],
+   "pages": [
+    "Visa_policy_of_the_United_Arab_Emirates"
+   ]
+  },
+  {
+   "a": "HN",
+   "b": "RS",
+   "passports": "ordinary",
+   "passportsText": "All",
+   "signed": "2025-09-26",
+   "refs": [
+    "https://mfa.gov.rs/lat/mediji/saopstenja/djuric-u-njujorku-sa-ministrom-spoljnih-poslova-i-medjunarodne-saradnje-hondurasa"
+   ],
+   "pages": [
+    "Visa_policy_of_Honduras",
+    "Visa_policy_of_Serbia"
+   ]
+  },
+  {
+   "a": "RS",
+   "b": "SB",
+   "passports": "ordinary",
+   "passportsText": "All",
+   "signed": "2025-09-26",
+   "refs": [
+    "https://mfa.gov.rs/mediji/saopstenja/djuric-sa-ministrom-inostranih-poslova-i-spoljne-trgovine-solomonovih-ostrva"
+   ],
+   "pages": [
+    "Visa_policy_of_Serbia"
+   ]
+  },
+  {
+   "a": "AL",
+   "b": "DO",
+   "passports": "non-ordinary",
+   "passportsText": "Diplomatic, official, special",
+   "signed": "2025-09",
+   "refs": [
+    "https://mirex.gob.do/republica-dominicana-consolida-sus-relaciones-bilaterales-con-socios-estrategicos-en-el-marco-de-la-80a-asamblea-general-de-la-onu/"
+   ],
+   "pages": [
+    "Visa_policy_of_Albania"
+   ]
+  },
+  {
+   "a": "ID",
+   "b": "SO",
+   "passports": "non-ordinary",
+   "passportsText": "Diplomatic, official",
+   "signed": "2025-07-31",
+   "refs": [
+    "https://rri.co.id/en/international/1738813/indonesia-somalia-strengthen-bilateral-ties-through-concrete-cooperation"
+   ],
+   "pages": [
+    "Visa_policy_of_Indonesia"
+   ]
+  },
+  {
+   "a": "AG",
+   "b": "RW",
+   "passports": "ordinary",
+   "passportsText": "All",
+   "signed": "2025-07-17",
+   "refs": [
+    "https://antiguanewsroom.com/antigua-and-barbuda-and-the-republic-of-rwanda-sign-historic-visa-waiver-agreement-and-cooperation-mous-in-health-and-tourism/#google_vignette"
+   ],
+   "pages": [
+    "Visa_policy_of_Antigua_and_Barbuda"
+   ]
+  },
+  {
+   "a": "OM",
+   "b": "PH",
+   "passports": "non-ordinary",
+   "passportsText": "Diplomatic, official",
+   "signed": "2025-07-14",
+   "refs": [
+    "https://www.fm.gov.om/oman-philippines-sign-visa-waiver-for-diplomatic-special-service-passports/"
+   ],
+   "pages": [
+    "Visa_policy_of_Oman"
+   ]
+  },
+  {
+   "a": "DM",
+   "b": "MV",
+   "passports": "ordinary",
+   "passportsText": "All",
+   "signed": "2025-07-09",
+   "refs": [],
+   "pages": [
+    "Visa_policy_of_the_Maldives"
+   ]
+  },
+  {
+   "a": "MA",
+   "b": "SZ",
+   "passports": "non-ordinary",
+   "passportsText": "Diplomatic, service",
+   "signed": "2025-06",
+   "refs": [],
+   "pages": [
+    "Visa_policy_of_Morocco"
+   ]
+  },
+  {
+   "a": "DZ",
+   "b": "GH",
+   "passports": "non-ordinary",
+   "passportsText": "Diplomatic and service",
+   "signed": "2025-05",
+   "note": "TBA",
+   "refs": [
+    "https://discover.passportindex.org/policy-and-regulations/ghana-algeria-visa-waiver/",
+    "https://www.graphic.com.gh/news/general-news/ghana-news-ghana-algeria-sign-mutual-visa-exemption-agreement.html",
+    "https://gna.org.gh/2025/05/algeria-ghana-deepen-bilateral-ties-sign-visa-exemption-agreement-for-diplomats/"
+   ],
+   "pages": [
+    "Visa_policy_of_Ghana"
+   ]
+  },
+  {
+   "a": "MA",
+   "b": "MD",
+   "passports": "non-ordinary",
+   "passportsText": "Diplomatic, service, special",
+   "signed": "2025-04",
+   "refs": [],
+   "pages": [
+    "Visa_policy_of_Morocco"
+   ]
+  },
+  {
+   "a": "IQ",
+   "b": "MA",
+   "passports": "non-ordinary",
+   "passportsText": "Diplomatic",
+   "signed": "2025-02",
+   "refs": [],
+   "pages": [
+    "Visa_policy_of_Morocco"
+   ]
+  },
+  {
+   "a": "MV",
+   "b": "OM",
+   "passports": "non-ordinary",
+   "passportsText": "Diplomatic, official, service, special",
+   "signed": "2024-12-11",
+   "refs": [
+    "https://foreign.gov.mv/index.php/en/media-center/news/minister-dr-khaleel-meets-with-the-foreign-minister-of-oman?__cf_chl_rt_tk=svzSoJCt8n3J0_rpVkZ2RalBJhVafGE5WupvVrS2mtY-1787307587-1.0.1.1-NgKeCGbkGLzHlH9Q7JDC_JfwFjM4k29LWTbA.j9wdKk"
+   ],
+   "pages": [
+    "Visa_policy_of_the_Maldives",
+    "Visa_policy_of_Oman"
+   ]
+  },
+  {
+   "a": "MV",
+   "b": "TJ",
+   "passports": "ordinary",
+   "passportsText": "All",
+   "signed": "2024-11-27",
+   "refs": [],
+   "pages": [
+    "Visa_policy_of_the_Maldives"
+   ]
+  },
+  {
+   "a": "LB",
+   "b": "SC",
+   "passports": "ordinary",
+   "passportsText": "All",
+   "signed": "2024-11-21",
+   "refs": [
+    "http://www.seychellesnewsagency.com/articles/21570/Seychelles+signs+visa+waiver+agreement+with+Lebanon"
+   ],
+   "pages": [
+    "Visa_policy_of_Lebanon"
+   ]
+  },
+  {
+   "a": "LC",
+   "b": "MA",
+   "passports": "non-ordinary",
+   "passportsText": "Diplomatic",
+   "signed": "2024-11",
+   "refs": [],
+   "pages": [
+    "Visa_policy_of_Morocco"
+   ]
+  },
+  {
+   "a": "ID",
+   "b": "SY",
+   "passports": "non-ordinary",
+   "passportsText": "Diplomatic, service",
+   "signed": "2024-09-29",
+   "refs": [
+    "https://www.sana.sy/en/?p=339233"
+   ],
+   "pages": [
+    "Visa_policy_of_Indonesia"
+   ]
+  },
+  {
+   "a": "JO",
+   "b": "VE",
+   "passports": "non-ordinary",
+   "passportsText": "Diplomatic, service",
+   "signed": "2024-09-28",
+   "refs": [
+    "https://ciudadccs.info/publicacion/22365-jordania-y-venezuela-firman-acuerdo-para-el-intercambio-cultural"
+   ],
+   "pages": [
+    "Visa_policy_of_Venezuela"
+   ]
+  },
+  {
+   "a": "NP",
+   "b": "RS",
+   "passports": "non-ordinary",
+   "passportsText": "Diplomatic, official",
+   "signed": "2024-09-26",
+   "refs": [
+    "https://x.com/Arzuranadeuba/status/1839092397914915035"
+   ],
+   "pages": [
+    "Visa_policy_of_Serbia"
+   ]
+  },
+  {
+   "a": "DO",
+   "b": "RW",
+   "passports": "ordinary",
+   "passportsText": "All",
+   "signed": "2024-09-25",
+   "refs": [
+    "https://www.ktpress.rw/2024/09/in-pictures-rwanda-us-relations-visa-waiver-deals-and-more-at-un-general-assembly/"
+   ],
+   "pages": [
+    "Visa_policy_of_the_Dominican_Republic"
+   ]
+  },
+  {
+   "a": "ID",
+   "b": "IQ",
+   "passports": "non-ordinary",
+   "passportsText": "Diplomatic, service",
+   "signed": "2024-09-23",
+   "refs": [
+    "https://mofa.gov.iq/2024/50018/"
+   ],
+   "pages": [
+    "Visa_policy_of_Indonesia"
+   ]
+  },
+  {
+   "a": "ID",
+   "b": "SZ",
+   "passports": "non-ordinary",
+   "passportsText": "Diplomatic, official",
+   "signed": "2024-09-02",
+   "refs": [
+    "https://en.tempo.co/read/1913648/indonesia-and-eswatini-ink-visa-free-agreement-at-the-iaf"
+   ],
+   "pages": [
+    "Visa_policy_of_Indonesia"
+   ]
+  },
+  {
+   "a": "OM",
+   "b": "SR",
+   "passports": "non-ordinary",
+   "passportsText": "Diplomatic, official",
+   "signed": "2024-09",
+   "refs": [],
+   "pages": [
+    "Visa_policy_of_Oman"
+   ]
+  },
+  {
+   "a": "AO",
+   "b": "BJ",
+   "passports": "non-ordinary",
+   "passportsText": "Diplomatic, service",
+   "signed": "2024-07-10",
+   "refs": [
+    "https://mobile.x.com/angola_Mirex/status/1811071282567434611",
+    "https://web.archive.org/web/20240727003904/https://mobile.x.com/angola_Mirex/status/1811071282567434611"
+   ],
+   "pages": [
+    "Visa_policy_of_Angola"
+   ]
+  },
+  {
+   "a": "AO",
+   "b": "TL",
+   "passports": "non-ordinary",
+   "passportsText": "Diplomatic, service",
+   "signed": "2024-07-10",
+   "refs": [
+    "https://en.tatoli.tl/2024/07/10/timor-leste-and-angola-sign-visa-free-agreement-for-diplomatic-service-passport/14/"
+   ],
+   "pages": [
+    "Visa_policy_of_Angola"
+   ]
+  },
+  {
+   "a": "IN",
+   "b": "TG",
+   "passports": "non-ordinary",
+   "passportsText": "Diplomatic, service and official",
+   "signed": "2024-07-03",
+   "refs": [
+    "https://www.togofirst.com/en/politics/0307-14383-togo-and-india-seal-visa-exemption-deal-for-diplomatic-passport-holders"
+   ],
+   "pages": [
+    "Visa_policy_of_Togo"
+   ]
+  },
+  {
+   "a": "CD",
+   "b": "TD",
+   "passports": "ordinary",
+   "passportsText": "All",
+   "signed": "2024-06-26",
+   "refs": [
+    "https://www.radiookapi.net/2024/06/26/actualite/politique/la-rdc-et-le-tchad-signent-un-accord-dexemption-de-visa-reciproque"
+   ],
+   "pages": [
+    "Visa_policy_of_the_Democratic_Republic_of_the_Congo"
+   ]
+  },
+  {
+   "a": "ST",
+   "b": "TG",
+   "passports": "ordinary",
+   "passportsText": "All",
+   "signed": "2024-06-23",
+   "refs": [
+    "https://pac9-lome2024.com/2024/06/18/visa-exemption-agreement-between-togo-and-sao-tome-and-principe/"
+   ],
+   "pages": [
+    "Visa_policy_of_Togo"
+   ]
+  },
+  {
+   "a": "MA",
+   "b": "MG",
+   "passports": "non-ordinary",
+   "passportsText": "Diplomatic, service",
+   "signed": "2024-06",
+   "refs": [],
+   "pages": [
+    "Visa_policy_of_Morocco"
+   ]
+  },
+  {
+   "a": "OM",
+   "b": "UZ",
+   "passports": "ordinary",
+   "passportsText": "Diplomatic, official/ Ordinary",
+   "signed": "2024-06",
+   "refs": [
+    "https://www.gazeta.uz/ru/2026/11/19/visa/"
+   ],
+   "pages": [
+    "Visa_policy_of_Oman"
+   ]
+  },
+  {
+   "a": "VE",
+   "b": "ZW",
+   "passports": "non-ordinary",
+   "passportsText": "Diplomatic, service",
+   "signed": "2024-06",
+   "refs": [
+    "https://x.com/MoFA_ZW/status/1806670583817494657"
+   ],
+   "pages": [
+    "Visa_policy_of_Venezuela"
+   ]
+  },
+  {
+   "a": "PH",
+   "b": "QA",
+   "passports": "non-ordinary",
+   "passportsText": "Diplomatic, service",
+   "signed": "2024-04-22",
+   "refs": [
+    "https://www.abs-cbn.com/news/2024/4/22/philippines-qatar-ink-9-bilateral-agreements-1352"
+   ],
+   "pages": [
+    "Visa_policy_of_Qatar"
+   ]
+  },
+  {
+   "a": "AO",
+   "b": "DJ",
+   "passports": "non-ordinary",
+   "passportsText": "Diplomatic, service",
+   "signed": "2024-02-21",
+   "refs": [
+    "https://djiboutipress.com/en/news/1909"
+   ],
+   "pages": [
+    "Visa_policy_of_Angola"
+   ]
+  },
+  {
+   "a": "KZ",
+   "b": "SR",
+   "passports": "non-ordinary",
+   "passportsText": "Diplomatic, official",
+   "signed": "2024-01-25",
+   "refs": [],
+   "pages": [
+    "Visa_policy_of_Kazakhstan"
+   ]
+  },
+  {
+   "a": "IL",
+   "b": "SC",
+   "passports": "ordinary",
+   "passportsText": "All",
+   "signed": "2024-01-11",
+   "refs": [
+    "http://www.seychellesnewsagency.com/articles/19916/Seychelles+and+Israel+sign+visa-free+accord,+islanders+now+have+one+of+strongest+passports+in+the+world"
+   ],
+   "pages": [
+    "Visa_policy_of_Israel"
+   ]
+  },
+  {
+   "a": "BE",
+   "b": "MN",
+   "passports": "non-ordinary",
+   "passportsText": "Diplomatic, official",
+   "signed": "2024-01-09",
+   "refs": [
+    "https://mfa.gov.mn/77301"
+   ],
+   "pages": [
+    "Visa_policy_of_Mongolia"
+   ]
+  },
+  {
+   "a": "LU",
+   "b": "MN",
+   "passports": "non-ordinary",
+   "passportsText": "Diplomatic, official",
+   "signed": "2024-01-09",
+   "refs": [],
+   "pages": [
+    "Visa_policy_of_Mongolia"
+   ]
+  },
+  {
+   "a": "MN",
+   "b": "NL",
+   "passports": "non-ordinary",
+   "passportsText": "Diplomatic, official",
+   "signed": "2024-01-09",
+   "refs": [],
+   "pages": [
+    "Visa_policy_of_Mongolia"
+   ]
+  },
+  {
+   "a": "AO",
+   "b": "KE",
+   "passports": "ordinary",
+   "passportsText": "All",
+   "signed": "2023-10-21",
+   "refs": [
+    "https://www.k24tv.co.ke/news/ruto-scraps-visa-requirements-for-angolan-citizens-119040/"
+   ],
+   "pages": [
+    "Visa_policy_of_Kenya"
+   ]
+  },
+  {
+   "a": "GT",
+   "b": "RS",
+   "passports": "ordinary",
+   "passportsText": "Ordinary",
+   "signed": "2023-09-22",
+   "refs": [
+    "https://mfa.gov.rs/en/press-service/news/kozarev-confers-deputy-foreign-minister-guatemala"
+   ],
+   "pages": [
+    "Visa_policy_of_Guatemala",
+    "Visa_policy_of_Serbia"
+   ]
+  },
+  {
+   "a": "AD",
+   "b": "MV",
+   "passports": "ordinary",
+   "passportsText": "All",
+   "signed": "2023-09-20",
+   "refs": [],
+   "pages": [
+    "Visa_policy_of_the_Maldives"
+   ]
+  },
+  {
+   "a": "HN",
+   "b": "MV",
+   "passports": "ordinary",
+   "passportsText": "All",
+   "signed": "2023-09-19",
+   "refs": [
+    "https://foreign.gov.mv/index.php/en/media-center/news/maldives-and-honduras-sign-a-visa-waiver-agreement"
+   ],
+   "pages": [
+    "Visa_policy_of_the_Maldives",
+    "Visa_policy_of_Honduras"
+   ]
+  },
+  {
+   "a": "MV",
+   "b": "TG",
+   "passports": "ordinary",
+   "passportsText": "All",
+   "signed": "2023-09-19",
+   "refs": [],
+   "pages": [
+    "Visa_policy_of_the_Maldives"
+   ]
+  },
+  {
+   "a": "CU",
+   "b": "RW",
+   "passports": "non-ordinary",
+   "passportsText": "Diplomatic, official and service",
+   "signed": "2023-09-16",
+   "refs": [
+    "https://taarifa.rw/rwanda-cuba-sign-visa-waiver-agreement/"
+   ],
+   "pages": [
+    "Visa_policy_of_Cuba"
+   ]
+  },
+  {
+   "a": "BI",
+   "b": "CU",
+   "passports": "non-ordinary",
+   "passportsText": "Diplomatic, official and service",
+   "signed": "2023-09-14",
+   "refs": [
+    "https://www.mae.gov.bi/en/the-consolidation-of-the-bilateral-cooperation-relations-between-cuba-and-burundi-materialized-through-the-reciprocal-visa-exemption/"
+   ],
+   "pages": [
+    "Visa_policy_of_Cuba"
+   ]
+  },
+  {
+   "a": "MV",
+   "b": "ST",
+   "passports": "ordinary",
+   "passportsText": "All",
+   "signed": "2023-09-01",
+   "refs": [],
+   "pages": [
+    "Visa_policy_of_the_Maldives"
+   ]
+  },
+  {
+   "a": "ID",
+   "b": "KE",
+   "passports": "ordinary",
+   "passportsText": "Ordinary",
+   "signed": "2023-08-21",
+   "refs": [
+    "https://kenyanwallstreet.com/kenya-extends-visa-free-entry-to-holders-of-indonesian-passport"
+   ],
+   "pages": [
+    "Visa_policy_of_Kenya"
+   ]
+  },
+  {
+   "a": "GM",
+   "b": "MV",
+   "passports": "ordinary",
+   "passportsText": "All",
+   "signed": "2023-06-11",
+   "refs": [],
+   "pages": [
+    "Visa_policy_of_the_Maldives"
+   ]
+  },
+  {
+   "a": "KR",
+   "b": "PG",
+   "passports": "non-ordinary",
+   "passportsText": "Diplomatic, official",
+   "signed": "2023-05-29",
+   "refs": [
+    "https://www.pmnec.gov.pg/pm-marape-signs-visa-waiver-agreement-with-republic-of-korea/",
+    "https://www.thenational.com.pg/overseas-trips-useful-not-a-misuse-of-funds-pm/"
+   ],
+   "pages": [
+    "Visa_policy_of_Papua_New_Guinea",
+    "Visa_policy_of_South_Korea"
+   ]
+  },
+  {
+   "a": "IN",
+   "b": "PG",
+   "passports": "non-ordinary",
+   "passportsText": "Diplomatic, official",
+   "signed": "2023-05-21",
+   "refs": [
+    "https://www.mea.gov.in/Portal/LegalTreatiesDoc/PN23B4197.pdf"
+   ],
+   "pages": [
+    "Visa_policy_of_Papua_New_Guinea"
+   ]
+  },
+  {
+   "a": "MV",
+   "b": "RS",
+   "passports": "non-ordinary",
+   "passportsText": "Diplomatic, official",
+   "signed": "2023-05-09",
+   "refs": [
+    "https://mfa.gov.rs/mediji/saopstenja/ppv-i-msp-dacic-sa-ministrom-spoljnih-poslova-maldiva"
+   ],
+   "pages": [
+    "Visa_policy_of_the_Maldives",
+    "Visa_policy_of_Serbia"
+   ]
+  },
+  {
+   "a": "MV",
+   "b": "RW",
+   "passports": "ordinary",
+   "passportsText": "All",
+   "signed": "2023-05-05",
+   "refs": [],
+   "pages": [
+    "Visa_policy_of_the_Maldives"
+   ]
+  },
+  {
+   "a": "BI",
+   "b": "MV",
+   "passports": "ordinary",
+   "passportsText": "All",
+   "signed": "2023-04-26",
+   "refs": [],
+   "pages": [
+    "Visa_policy_of_the_Maldives"
+   ]
+  },
+  {
+   "a": "GH",
+   "b": "MV",
+   "passports": "ordinary",
+   "passportsText": "All",
+   "signed": "2023-03-14",
+   "note": "30 days",
+   "refs": [
+    "https://foreign.gov.mv/index.php/en/media-center/news/maldives-and-ghana-sign-two-key-agreements-aimed-at-enhancing-bilateral-cooperation",
+    "https://foreign.gov.mv/index.php/en/consular/for-maldivian/visa-information/visa/ghana"
+   ],
+   "pages": [
+    "Visa_policy_of_Ghana",
+    "Visa_policy_of_the_Maldives"
+   ]
+  },
+  {
+   "a": "RS",
+   "b": "TG",
+   "passports": "non-ordinary",
+   "passportsText": "Diplomatic and service",
+   "signed": "2023-01-16",
+   "refs": [
+    "https://www.b92.net/info/vesti/index.php?yyyy=2023&mm=01&dd=16&nav_category=640&nav_id=2274199",
+    "https://mfa.gov.rs/mediji/vesti/togo-priznaje-samo-jednu-srbiju-sef-diplomatije-republike-togo-nakon-sastanka-sa-dacicem"
+   ],
+   "pages": [
+    "Visa_policy_of_Togo"
+   ]
+  },
+  {
+   "a": "TJ",
+   "b": "VE",
+   "passports": "non-ordinary",
+   "passportsText": "Diplomatic, service",
+   "signed": "2022-09",
+   "refs": [
+    "https://tajsohtmon.tj/en/agencynews/14334-tajikistan-signs-agreements-with-venezuela-serbia-and-morocco-on-mutual-abolition-of-visas-for-holders-of-diplomatic-and-service-passports.html"
+   ],
+   "pages": [
+    "Visa_policy_of_Venezuela",
+    "Visa_policy_of_Tajikistan"
+   ]
+  },
+  {
+   "a": "GH",
+   "b": "RS",
+   "passports": "non-ordinary",
+   "passportsText": "Diplomatic and official",
+   "signed": "2022-07-08",
+   "note": "TBA",
+   "refs": [
+    "https://mfa.gov.rs/mediji/saopstenja/visedecenijsko-iskreno-prijateljstvo-srbije-i-gane"
+   ],
+   "pages": [
+    "Visa_policy_of_Ghana"
+   ]
+  },
+  {
+   "a": "RS",
+   "b": "ST",
+   "passports": "non-ordinary",
+   "passportsText": "Diplomatic, service",
+   "signed": "2022-07-06",
+   "refs": [
+    "https://mfa.gov.rs/mediji/saopstenja/selakovic-srbija-opredeljena-da-jaca-ukupnu-saradnju-sa-sao-tome-i-prinsipeom"
+   ],
+   "pages": [
+    "Visa_policy_of_São_Tomé_and_Príncipe"
+   ]
+  },
+  {
+   "a": "ID",
+   "b": "UA",
+   "passports": "ordinary",
+   "passportsText": "Ordinary",
+   "signed": "2022-06-29",
+   "refs": [
+    "https://indonesiaexpat.id/news/indonesia-ukraine-visit-visa-free-agreement/"
+   ],
+   "pages": [
+    "Visa_policy_of_Indonesia"
+   ]
+  },
+  {
+   "a": "KN",
+   "b": "TV",
+   "passports": "ordinary",
+   "passportsText": "All",
+   "signed": "2022-03-04",
+   "refs": [
+    "https://twitter.com/markbrantley3/status/1511053006955024388"
+   ],
+   "pages": [
+    "Visa_policy_of_Tuvalu"
+   ]
+  },
+  {
+   "a": "GH",
+   "b": "QA",
+   "passports": "non-ordinary",
+   "passportsText": "Diplomatic, service",
+   "signed": "2022-03",
+   "refs": [
+    "https://www.dohanews.co/the-republic-of-ghana-signs-visa-waiver-agreement-with-qatar/"
+   ],
+   "pages": [
+    "Visa_policy_of_Qatar"
+   ]
+  },
+  {
+   "a": "KN",
+   "b": "SD",
+   "passports": "ordinary",
+   "passportsText": "All",
+   "signed": "2022-02-24",
+   "refs": [
+    "https://skncgtoronto.gov.kn/2022/03/08/saint-kitts-and-nevis-establishes-diplomaticand-visa-waiver-relations-with-the-republic-of-sudan/"
+   ],
+   "pages": [
+    "Visa_policy_of_Sudan",
+    "Visa_policy_of_Saint_Kitts_and_Nevis"
+   ]
+  },
+  {
+   "a": "MV",
+   "b": "TR",
+   "passports": "ordinary",
+   "passportsText": "Ordinary",
+   "signed": "2022-01-28",
+   "refs": [
+    "https://raajje.mv/113062",
+    "https://web.archive.org/web/20220131121713/https://raajje.mv/113062"
+   ],
+   "pages": [
+    "Visa_policy_of_Turkey"
+   ]
+  },
+  {
+   "a": "DO",
+   "b": "QA",
+   "passports": "non-ordinary",
+   "passportsText": "Diplomatic, official, service",
+   "signed": "2022-01",
+   "refs": [
+    "https://www.gulf-times.com/story/708753"
+   ],
+   "pages": [
+    "Visa_policy_of_Qatar"
+   ]
+  },
+  {
+   "a": "AG",
+   "b": "ID",
+   "passports": "ordinary",
+   "passportsText": "All",
+   "signed": "2021-08-27",
+   "refs": [
+    "https://antiguanewsroom.com/indonesias-ambassador-to-antigua-and-barbuda-says-farewell"
+   ],
+   "pages": [
+    "Visa_policy_of_Antigua_and_Barbuda"
+   ]
+  },
+  {
+   "a": "AE",
+   "b": "GH",
+   "passports": "ordinary",
+   "passportsText": "All",
+   "signed": "2021-08-06",
+   "refs": [
+    "https://www.parliament.gh/news?CO=140"
+   ],
+   "pages": [
+    "Visa_policy_of_the_United_Arab_Emirates"
+   ]
+  },
+  {
+   "a": "CN",
+   "b": "OM",
+   "passports": "ordinary",
+   "passportsText": "Ordinary",
+   "signed": "2021-03-29",
+   "refs": [
+    "https://www.muscatdaily.com/2021/03/29/mutual-visa-free-entry-for-citizens-of-oman-china/"
+   ],
+   "pages": [
+    "Visa_policy_of_Oman"
+   ]
+  },
+  {
+   "a": "CN",
+   "b": "OM",
+   "passports": "unknown",
+   "passportsText": "",
+   "signed": "2021-03-29",
+   "note": "TBA",
+   "refs": [
+    "https://english.alaraby.co.uk/english/news/2021/3/29/oman-and-china-sign-visa-waiver-agreement",
+    "https://www.omanobserver.om/article/1491/1/oman-china-to-offer-visa-free-entry-for-citizens",
+    "https://www.fm.gov.om/political-consultations-between-the-sultanate-and-the-peoples-republic-of-china/"
+   ],
+   "pages": [
+    "Visa_policy_of_mainland_China"
+   ]
+  },
+  {
+   "a": "CU",
+   "b": "FJ",
+   "passports": "non-ordinary",
+   "passportsText": "Diplomatic and official",
+   "signed": "2020-10-27",
+   "refs": [
+    "https://www.fiji.gov.fj/Media-Centre/News/FIJI-AND-CUBA-SIGN-VISA-EXEMPTION-AGREEMENT#:~:text=A%20landmark%20agreement%20on%20Visa,for%20a%20period%20of%2090"
+   ],
+   "pages": [
+    "Visa_policy_of_Cuba"
+   ]
+  },
+  {
+   "a": "PS",
+   "b": "RS",
+   "passports": "non-ordinary",
+   "passportsText": "Diplomatic, service",
+   "signed": "2020-01-09",
+   "refs": [
+    "https://mfa.gov.rs/mediji/saopstenja/tradicionalno-prijateljstvo-i-medjusobna-podrska-u-medjunarodnim-forumima-i"
+   ],
+   "pages": [
+    "Visa_policy_of_Serbia"
+   ]
+  },
+  {
+   "a": "MH",
+   "b": "UA",
+   "passports": "ordinary",
+   "passportsText": "All",
+   "signed": "2019-11-28",
+   "refs": [
+    "https://www.ukrinform.net/rubric-polytics/2827027-ukraine-and-marshall-islands-sign-visa-facilitation-agreement.html"
+   ],
+   "pages": [
+    "Visa_policy_of_the_Marshall_Islands"
+   ]
+  },
+  {
+   "a": "RS",
+   "b": "VU",
+   "passports": "ordinary",
+   "passportsText": "All",
+   "signed": "2019-11-21",
+   "refs": [
+    "https://www.dailypost.vu/news/vanuatu-signs-mou-and-visa-waiver-agreement-with-serbia/article_71b47672-0d7f-11ea-8eb0-5bce1ea1644a.html"
+   ],
+   "pages": [
+    "Visa_policy_of_Serbia"
+   ]
+  },
+  {
+   "a": "MN",
+   "b": "UA",
+   "passports": "ordinary",
+   "passportsText": "Ordinary",
+   "signed": "2019-11-08",
+   "refs": [
+    "https://www.ukrinform.net/rubric-polytics/2814589-ukraine-signs-visafree-regime-with-mongolia.html",
+    "https://www.kyivpost.com/ukraine-politics/ukrinform-ukraine-signs-visa-free-regime-with-mongolia.html"
+   ],
+   "pages": [
+    "Visa_policy_of_Ukraine",
+    "Visa_policy_of_Mongolia"
+   ]
+  },
+  {
+   "a": "CU",
+   "b": "PK",
+   "passports": "non-ordinary",
+   "passportsText": "Diplomatic, official and service",
+   "signed": "2019-10-30",
+   "refs": [
+    "https://www.khaleejtimes.com/article/pakistan-signs-visa-free-agreement-with-cuba"
+   ],
+   "pages": [
+    "Visa_policy_of_Cuba"
+   ]
+  },
+  {
+   "a": "KN",
+   "b": "MH",
+   "passports": "ordinary",
+   "passportsText": "All",
+   "signed": "2019-10-29",
+   "refs": [
+    "https://www.thestkittsnevisobserver.com/st-kitts-and-nevis-and-the-marshall-islands-sign-visa-waiver-agreement/"
+   ],
+   "pages": [
+    "Visa_policy_of_the_Marshall_Islands",
+    "Visa_policy_of_Saint_Kitts_and_Nevis"
+   ]
+  },
+  {
+   "a": "NG",
+   "b": "VN",
+   "passports": "non-ordinary",
+   "passportsText": "Diplomatic, official",
+   "signed": "2019-10",
+   "refs": [
+    "https://www.channelstv.com/2019/10/31/nigeria-vietnam-sign-visa-waiver-deal-for-diplomatic-official-passport-holders/",
+    "https://web.archive.org/web/20191031195126/https://www.channelstv.com/2019/10/31/nigeria-vietnam-sign-visa-waiver-deal-for-diplomatic-official-passport-holders/"
+   ],
+   "pages": [
+    "Visa_policy_of_Vietnam"
+   ]
+  },
+  {
+   "a": "AO",
+   "b": "GH",
+   "passports": "non-ordinary",
+   "passportsText": "Diplomatic and service",
+   "signed": "2019-08-09",
+   "note": "90 days",
+   "refs": [
+    "https://www.ghanaweb.com/GhanaHomePage/NewsArchive/Ghana-Angola-waive-Entry-Visa-Requirements-770783",
+    "https://www.ghanaweb.com/GhanaHomePage/NewsArchive/Ghana-Angola-waive-Entry-Visa-Requirements-770783#",
+    "https://web.archive.org/web/20190809190440/https://www.ghanaweb.com/GhanaHomePage/NewsArchive/Ghana-Angola-waive-Entry-Visa-Requirements-770783"
+   ],
+   "pages": [
+    "Visa_policy_of_Ghana",
+    "Visa_policy_of_Angola"
+   ]
+  },
+  {
+   "a": "BW",
+   "b": "VN",
+   "passports": "non-ordinary",
+   "passportsText": "Diplomatic, service",
+   "signed": "2019-08",
+   "refs": [],
+   "pages": [
+    "Visa_policy_of_Vietnam"
+   ]
+  },
+  {
+   "a": "AE",
+   "b": "SS",
+   "passports": "non-ordinary",
+   "passportsText": "Diplomatic",
+   "signed": "2019-04-23",
+   "refs": [
+    "http://wam.ae/en/details/1395302757683",
+    "https://web.archive.org/web/20220414124723/http://wam.ae/en/details/1395302757683"
+   ],
+   "pages": [
+    "Visa_policy_of_the_United_Arab_Emirates"
+   ]
+  },
+  {
+   "a": "KN",
+   "b": "TG",
+   "passports": "ordinary",
+   "passportsText": "All",
+   "signed": "2019-03-24",
+   "refs": [
+    "https://www.mofa.gov.kn/2019/05/13/st-kitts-and-nevis-signs-visa-waiver-agreement-togo/"
+   ],
+   "pages": [
+    "Visa_policy_of_Togo",
+    "Visa_policy_of_Saint_Kitts_and_Nevis"
+   ]
+  },
+  {
+   "a": "KN",
+   "b": "ST",
+   "passports": "ordinary",
+   "passportsText": "All",
+   "signed": "2019-03-22",
+   "refs": [
+    "https://www.mofa.gov.kn/2019/05/13/st-kitts-and-nevis-signs-visa-waiver-agreement-togo/"
+   ],
+   "pages": [
+    "Visa_policy_of_São_Tomé_and_Príncipe"
+   ]
+  },
+  {
+   "a": "LT",
+   "b": "VN",
+   "passports": "non-ordinary",
+   "passportsText": "Diplomatic",
+   "signed": "2019-01-23",
+   "refs": [
+    "https://en.nhandan.org.vn/politics/item/7087702-vietnam-signs-85th-visa-exemption-agreement.html",
+    "https://web.archive.org/web/20190617210939/https://en.nhandan.org.vn/politics/item/7087702-vietnam-signs-85th-visa-exemption-agreement.html"
+   ],
+   "pages": [
+    "Visa_policy_of_Vietnam"
+   ]
+  },
+  {
+   "a": "AE",
+   "b": "BI",
+   "passports": "ordinary",
+   "passportsText": "All",
+   "signed": "2019-01-04",
+   "refs": [
+    "https://www.mofa.gov.ae/en/mediahub/news/2019/2019/1/4/04-01-2019-uae-burundi-"
+   ],
+   "pages": [
+    "Visa_policy_of_Burundi",
+    "Visa_policy_of_the_United_Arab_Emirates"
+   ]
+  },
+  {
+   "a": "GH",
+   "b": "KN",
+   "passports": "non-ordinary",
+   "passportsText": "Diplomatic and service",
+   "signed": "2018-11",
+   "note": "TBA",
+   "refs": [
+    "https://mobile.twitter.com/GhanainUK/status/1064933460362608640"
+   ],
+   "pages": [
+    "Visa_policy_of_Ghana"
+   ]
+  },
+  {
+   "a": "NP",
+   "b": "QA",
+   "passports": "non-ordinary",
+   "passportsText": "Diplomatic, service",
+   "signed": "2018-10",
+   "refs": [
+    "https://www.gulf-times.com/story/611273/Qatar-Nepal-talks-focus-on-enhancing-ties"
+   ],
+   "pages": [
+    "Visa_policy_of_Qatar"
+   ]
+  },
+  {
+   "a": "ET",
+   "b": "VN",
+   "passports": "non-ordinary",
+   "passportsText": "Diplomatic, service",
+   "signed": "2018-08",
+   "refs": [
+    "https://www.plenglish.com/index.php?o=rn&id=32840&SEO=ethiopia-vietnam-confirm-interest-in-strengthening-relationship",
+    "https://web.archive.org/web/20180829175256/https://www.plenglish.com/index.php?o=rn&id=32840&SEO=ethiopia-vietnam-confirm-interest-in-strengthening-relationship"
+   ],
+   "pages": [
+    "Visa_policy_of_Vietnam"
+   ]
+  },
+  {
+   "a": "CF",
+   "b": "TG",
+   "passports": "ordinary",
+   "passportsText": "All",
+   "signed": "2018-07-29",
+   "refs": [
+    "http://www.republicoftogo.com/Toutes-les-rubriques/Diplomatie/Plus-besoin-de-visa-pour-se-rendre-a-Bangui"
+   ],
+   "pages": [
+    "Visa_policy_of_Togo"
+   ]
+  },
+  {
+   "a": "QA",
+   "b": "TG",
+   "passports": "non-ordinary",
+   "passportsText": "Diplomatic and service",
+   "signed": "2018-04-30",
+   "refs": [
+    "http://www.republicoftogo.com/Toutes-les-rubriques/In-English/New-axis-of-cooperation-between-Lome-and-Doha"
+   ],
+   "pages": [
+    "Visa_policy_of_Togo"
+   ]
+  },
+  {
+   "a": "CM",
+   "b": "VN",
+   "passports": "non-ordinary",
+   "passportsText": "Diplomatic, service",
+   "signed": "2017-12",
+   "refs": [
+    "https://web.archive.org/web/20201007215419/https://mobile.twitter.com/MOFAVietNam/status/946041771691196417"
+   ],
+   "pages": [
+    "Visa_policy_of_Vietnam"
+   ]
+  },
+  {
+   "a": "ET",
+   "b": "QA",
+   "passports": "non-ordinary",
+   "passportsText": "Diplomatic, service",
+   "signed": "2017-11",
+   "refs": [
+    "https://qatarvisacheck.org/",
+    "https://web.archive.org/web/20160403024732/https://idvisahub.com/qatar-visa-check/"
+   ],
+   "pages": [
+    "Visa_policy_of_Qatar"
+   ]
+  },
+  {
+   "a": "AO",
+   "b": "MA",
+   "passports": "non-ordinary",
+   "passportsText": "Diplomatic",
+   "signed": "2017-06-20",
+   "refs": [
+    "https://www.moroccoworldnews.com/2017/06/220536/morocco-and-angola-abolish-diplomatic-visa-requirements/",
+    "https://web.archive.org/web/20201025230514/https://www.moroccoworldnews.com/2017/06/220536/morocco-and-angola-abolish-diplomatic-visa-requirements/"
+   ],
+   "pages": [
+    "Visa_policy_of_Angola"
+   ]
+  },
+  {
+   "a": "AE",
+   "b": "KE",
+   "passports": "non-ordinary",
+   "passportsText": "Diplomatic",
+   "signed": "2017-02-25",
+   "refs": [
+    "http://www.nation.co.ke/news/1056-3827198-3bjcnqz/",
+    "https://web.archive.org/web/20170303050733/http://www.nation.co.ke/news/1056-3827198-3bjcnqz/"
+   ],
+   "pages": [
+    "Visa_policy_of_the_United_Arab_Emirates"
+   ]
+  },
+  {
+   "a": "KZ",
+   "b": "SL",
+   "passports": "non-ordinary",
+   "passportsText": "Diplomatic, service",
+   "signed": "2017-02",
+   "refs": [
+    "https://x.com/Kazembmar/status/1840066660301967750"
+   ],
+   "pages": [
+    "Visa_policy_of_Sierra_Leone"
+   ]
+  },
+  {
+   "a": "AO",
+   "b": "CG",
+   "passports": "non-ordinary",
+   "passportsText": "Diplomatic, service",
+   "signed": "2015-03",
+   "refs": [
+    "http://allafrica.com/stories/201706160533.html",
+    "https://web.archive.org/web/20190102172736/https://allafrica.com/stories/201706160533.html"
+   ],
+   "pages": [
+    "Visa_policy_of_the_Republic_of_the_Congo",
+    "Visa_policy_of_Angola"
+   ]
+  },
+  {
+   "a": "FM",
+   "b": "RU",
+   "passports": "ordinary",
+   "passportsText": "All",
+   "signed": null,
+   "note": "30 days",
+   "refs": [
+    "https://mid.ru/ru/foreign_policy/international_contracts/international_contracts/2_contract/52564/"
+   ],
+   "pages": [
+    "Visa_policy_of_Russia"
+   ]
+  },
+  {
+   "a": "HK",
+   "b": "UZ",
+   "passports": "unknown",
+   "passportsText": "",
+   "signed": null,
+   "note": "30 days; Yet to sign",
+   "refs": [
+    "https://www.gazeta.uz/en/2026/06/04/hong-kong/"
+   ],
+   "pages": [
+    "Visa_policy_of_Uzbekistan"
+   ]
+  },
+  {
+   "a": "IN",
+   "b": "UZ",
+   "passports": "unknown",
+   "passportsText": "",
+   "signed": null,
+   "note": "30 days; Yet to sign",
+   "refs": [
+    "https://visasnews.com/en/uzbekistan-announces-30-day-visa-exemption-for-indian-citizens/"
+   ],
+   "pages": [
+    "Visa_policy_of_Uzbekistan"
+   ]
+  },
+  {
+   "a": "MO",
+   "b": "UZ",
+   "passports": "unknown",
+   "passportsText": "",
+   "signed": null,
+   "note": "TBA; Yet to sign",
+   "refs": [
+    "https://www.uzdaily.uz/en/issue-of-introducing-a-visa-free-regime-between-uzbekistan-and-macau-is-under-discussion/"
+   ],
+   "pages": [
+    "Visa_policy_of_Uzbekistan"
+   ]
+  },
+  {
+   "a": "RU",
+   "b": "SM",
+   "passports": "ordinary",
+   "passportsText": "All",
+   "signed": null,
+   "note": "90 days within any 180-day period",
+   "refs": [
+    "https://tass.com/world/1370169"
+   ],
+   "pages": [
+    "Visa_policy_of_Russia"
+   ]
+  },
+  {
+   "a": "TH",
+   "b": "UZ",
+   "passports": "unknown",
+   "passportsText": "",
+   "signed": null,
+   "note": "TBA; Yet to sign",
+   "refs": [
+    "https://www.gazeta.uz/en/2026/10/28/thailand-visas/"
+   ],
+   "pages": [
+    "Visa_policy_of_Uzbekistan"
+   ]
+  },
+  {
+   "a": "UZ",
+   "b": "VN",
+   "passports": "unknown",
+   "passportsText": "",
+   "signed": null,
+   "note": "TBA; Yet to sign",
+   "refs": [
+    "https://www.gazeta.uz/en/2025/04/08/visa-free-stay/"
+   ],
+   "pages": [
+    "Visa_policy_of_Uzbekistan"
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "dest": "KZ",
+   "countries": [],
+   "date": "2018-12",
+   "text": "In December 2018, it was announced that Kazakhstan and Uzbekistan planned to mutually accept visas from February 2019, but this was delayed.",
+   "page": "Visa_policy_of_Kazakhstan"
+  },
+  {
+   "dest": "KZ",
+   "countries": [],
+   "date": "2019-03",
+   "text": "In March 2019, it was reported that Kazakhstan and Uzbekistan were \"ready to launch\" a joint visa program that could extend to neighboring countries. All approvals have already been obtained, all that remains is to work out the technical details and equipment.",
+   "page": "Visa_policy_of_Kazakhstan"
+  },
+  {
+   "dest": "VN",
+   "countries": [],
+   "date": "2023-11",
+   "text": "In November 2023, the authorities in Vietnam proposed to abolish visas for citizens of China and India. In July 2024 Prime Minister of Vietnam instructed relevant ministries to work on expanding the list of visa exemption eligible countries.",
+   "page": "Visa_policy_of_Vietnam"
+  }
+ ]
+}

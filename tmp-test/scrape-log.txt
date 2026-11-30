@@ -1,0 +1,7 @@
+[1/2] Azerbaijan… ✓ 199 rows
+[2/2] Jordan… ✓ 206 rows
+✓ override applied for XN (Northern Cyprus)
+
+Diff: 0 status changes since yesterday
+
+✓ Wrote 200 passports + 0 changelog entries.

@@ -1,0 +1,22 @@
+AZ-JO [en] 3 visa headlines; first: 2026-11-04 Azerbaijan, Jordan discuss new flights and simplified visa procedures to boost tourism - T | 2026-11-26 Lithuania seeks to launch process of easing visa requirements for Azerbaijani citizens - S | 2026-11-19 16 visa-free and visa-on-arrival countries for UAE residents this Eid Al Etihad - Time Out
+AZ-JO [ru] 4 visa headlines; first: 2026-11-06 Виза в Иорданию для россиян 2026. Цена, оформление документов, сроки получения иорданской  | 2026-11-21 Безвиз будет действовать между Узбекистаном и Оманом - ИА Чеченинфо | 2026-11-22 Безвизовый режим между Иорданией и Азербайджаном вступил в силу - شبكة تواصل الإخبارية
+AZ-JO [ar] 9 visa headlines; first: 2026-11-24 دخول اتفاق الإعفاء من التأشيرة بين الأردن وأذربيجان حيز التنفيذ - إذاعة حسنى | 2026-11-24 بدء العمل باتفاق الإعفاء المتبادل من التأشيرات بين الأردن وأذربيجان - جريدة الدستور | 2026-11-24 رسميا.. إلغاء التأشيرات بين الأردن وجمهورية أذربيجان - رؤيا الإخباري
+AZ-JO [az] FAIL HTTP 429
+pending pairs for ordinary passports: 58
+pair leads (3d window): 16
+- **EG–IQ** [en] 2026-11-29 Uzbekistan Introduces Temporary Visa Restrictions On Nigerians, No Official Explanation Issued - LEADERSHIP Newspapers  · our data: EG→IQ ev 30d, IQ→EG vf
+- **EG–IQ** [ar] 2026-11-29 ما العائد المنتظر من «إلغاء» تأشيرات الدخول بين مصر والعراق؟ - الشرق الأوسط  · our data: EG→IQ ev 30d, IQ→EG vf
+- **EG–IQ** [ar] 2026-11-30 لا تلغوا تأشيرات العراق - المصري اليوم  · our data: EG→IQ ev 30d, IQ→EG vf
+- **EG–IQ** [ar] 2026-11-30 وزير الاستثمار يبحث في العراق تنفيذ تيسير حركة الشاحنات وإجراءات تأشيرات الدخول - بوابة الأهرام  · our data: EG→IQ ev 30d, IQ→EG vf
+- **EG–IQ** [ar] 2026-11-27 مصطفى بكري يكشف تفاصيل اتفاق إلغاء تأشيرات الدخول بين مصر والعراق.. هل تعود العمالة المصرية إلى بغداد؟ - صدى البلد  · our data: EG→IQ ev 30d, IQ→EG vf
+- **EG–IQ** [ar] 2026-11-27 إلغاء التأشيرات بين مصر والعراق.. هل تعود العمالة المصرية إلى بغداد؟ - المصري اليوم  · our data: EG→IQ ev 30d, IQ→EG vf
+- **EG–IQ** [ar] 2026-11-28 أخبار التوك شو | تسليم دعم أسر ضحايا حادث الوراق الإثنين ..مواطن يروي مأساة فقدان 5 من عائلته .. إلغاء تأشيرات الدخول بين مصر والعراق - صدى البلد  · our data: EG→IQ ev 30d, IQ→EG vf
+- **EG–IQ** [ar] 2026-11-27 إلغاء التأشيرات بين مصر والعراق.. مصطفى بكري: هل تعود العمالة المصرية إلى بغداد؟ - موقع بصراحة الإخباري  · our data: EG→IQ ev 30d, IQ→EG vf
+- **EG–IQ** [ar] 2026-11-28 مصر والعراق من غير تأشيرة - موقع الموقع  · our data: EG→IQ ev 30d, IQ→EG vf
+- **EG–IQ** [ar] 2026-11-27 مصطفى بكري يكشف فرص عودة العمالة المصرية إلى العراق بعد إلغاء التأشيرات - الأسبوع  · our data: EG→IQ ev 30d, IQ→EG vf
+- **LK–TH** [en] 2026-11-28 ​Sri Lanka ​ - 7 cheapest golden visa programmes in Asia for Indians seeking long-term residency abroad - The Economic Times  · our data: LK→TH vr, TH→LK ev 30d
+- **AZ–DO** [es] 2026-11-29 Venezuela elimina el requisito de visa a panameños: ¿Qué otras nacionalidades la necesitan? - El Pitazo  · our data: AZ→DO vr, DO→AZ vr
+- **BY–MV** [en] 2026-11-27 Maldives Introduces Electronic Tourist Visas and Biometric Immigration Gates - Rus Tourism News  · our data: BY→MV voa 30d, MV→BY vr
+- **BY–MV** [ru] 2026-11-29 В связи с повышением рейтинга вьетнамских паспортов на 4 уровня, куда могут поехать граждане Вьетнама без предварительной визы? - Vietnam.vn  · our data: BY→MV voa 30d, MV→BY vr
+- **AZ–CO** [ru] 2026-11-29 «Трудности с рабочей визой при переходе Дурана в Англию – Азербайджанский чемпионат» - Sportnews.az  · our data: AZ→CO vf 90d, CO→AZ ev 30d
+- **SC–TJ** [en] 2026-11-27 By order of the State Department and DHS, tourist visa applicants from these countries will have to pay a bond of up to $20,000 to travel - El Cronista  · our data: SC→TJ ev 45d, TJ→SC voa 90d
