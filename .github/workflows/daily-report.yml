@@ -35,7 +35,7 @@ jobs:
           set -e
           node tools/daily-report.js --json > report.json
           node -e 'const j=require("./report.json"); console.log(j.text.split("\n").length + " lines for " + j.date)'
-          body="$(node -e 'const j=require("./report.json"); process.stdout.write(j.text + "\n\n<!-- report " + JSON.stringify({ date: j.date, made: j.made }) + " -->")')"
+          body="$(node -e 'const j=require("./report.json"); process.stdout.write(j.text + "\n\n<!-- report " + JSON.stringify({ date: j.date, made: j.made, days: j.data.ga && Object.fromEntries(Object.entries(j.data.ga.days).map(([d, x]) => [d, [x.users, x.views, x.sg, x.returning, Math.round(x.engageSec), x.ev]])) }) + " -->")')"
           id="$(gh api "repos/$GITHUB_REPOSITORY/releases?per_page=100" --jq '[.[] | select(.draft and .name == "daily-report")][0].id // empty')"
           if [ -n "$id" ]; then
             gh api -X PATCH "repos/$GITHUB_REPOSITORY/releases/$id" -f body="$body" > /dev/null
