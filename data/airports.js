@@ -324,7 +324,6 @@ window.AIRPORTS = {
  "BIS":["US","Bismarck"],
  "BJA":["DZ","Béjaïa"],
  "BJB":["IR","Bojnord"],
- "BJC":["US","Denver"],
  "BJF":["NO","Båtsfjord"],
  "BJL":["GM","Banjul (Yundum)"],
  "BJM":["BI","Bujumbura"],
@@ -2386,7 +2385,7 @@ window.AIRPORTS = {
  "NPT":["US","Newport"],
  "NQN":["AR","Neuquén"],
  "NQU":["CO","Nuquí"],
- "NQY":["GB","Newquay"],
+ "NQY":["GB","Newquay, Cornwall"],
  "NQZ":["KZ","Astana"],
  "NRA":["AU","Narrandera"],
  "NRD":["DE","Norderney"],
@@ -2497,6 +2496,7 @@ window.AIRPORTS = {
  "ONQ":["TR","Zonguldak"],
  "ONT":["US","Ontario"],
  "ONX":["PA","Colón"],
+ "OOD":["AU","Gudai Darri Mine"],
  "OOK":["US","Toksook Bay"],
  "OOL":["AU","Gold Coast"],
  "OOM":["AU","Cooma"],
@@ -4007,5 +4007,6 @@ window.AIRPORTS = {
  "ZUM":["CA","Churchill Falls"],
  "ZWL":["CA","Wollaston Lake"],
  "ZYI":["CN","Zunyi"],
- "ZYL":["BD","Sylhet"]
+ "ZYL":["BD","Sylhet"],
+ "ZZH":["CN","Zaozhuang"]
 };

@@ -6,6 +6,7 @@
 //                sourceUrl is just a domain homepage (no specific path).
 
 window.VISA_NEWS = [
+  {"id":"wiki:57bdbb47e2", "date":"2026-11-29", "source":"wiki", "sourceUrl":"https://en.wikipedia.org/wiki/Visa_policy_of_Turkey", "title":"Turkey: Türkiye suspends visa exemption for Montenegrin citizens", "summary":"", "affects":{"passports":[], "destinations":["TR"]}, "severity":"warning"},
   {"id":"fco:0a624cc8d6", "date":"2026-11-24", "source":"fco", "sourceUrl":"https://www.gov.uk/foreign-travel-advice/mexico", "title":"Mexico", "summary":"Updated information about travelling with children (‘Entry requirements’ page).", "affects":{"passports":[], "destinations":["MX"]}, "severity":"neutral"},
   {"id":"wiki:3f7b2d7beb", "date":"2026-11-22", "source":"wiki", "sourceUrl":"https://en.wikipedia.org/wiki/Visa_policy_of_the_Schengen_Area", "title":"the Schengen Area: Cyprus and Poland added to exceptions to the exemption list", "summary":"", "affects":{"passports":[], "destinations":["PL"]}, "severity":"positive"},
   {"id":"wiki:257750a90c", "date":"2026-11-01", "source":"wiki", "sourceUrl":"https://en.wikipedia.org/wiki/Visa_policy_of_Russia", "title":"Russia: Russia and India have decided not to continue working on an agreement on visa-free travel for tourist groups. ", "summary":"Russia and India have decided not to continue working on an agreement on visa-free travel for tourist groups. https://news.cgtn.com/news/2026-10-31/news-1RGzH9mBkm4/p.html", "affects":{"passports":[], "destinations":["RU"]}, "severity":"positive"},
