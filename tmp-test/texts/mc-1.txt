@@ -1,0 +1,111 @@
+{setMenuGroupsOffset()}"
+ class="bg-white">
+ Skip links navigation
+ Skip to navigation 
+ Skip to search 
+ Skip to main content 
+ Skip to footer 
+ The official website of the Principality of Monaco
+ {
+ pageScroll(value)
+ }); "
+ class=" z-[9999] relative" x-cloak>
+ The official website of the Principality of Monaco
+ All of the useful services and information for users in the Principality on the official websites of the Prince’s Government of Monaco
+ The Prince’s Government of Monaco website
+ The portal, where you can access online services
+ All services and information for businesses
+ See all linked websites 
+ pageScroll(value) )"
+ class="appbar focus:outline-none transition-all z-[550]" :class="{ 'absolute top-0 inset-0' : navOpen }">
+ MonServicePublic 
+ Go to MonGuichet.mc 
+ Français
+ English
+ MENU 
+ Homepage
+ News
+ Events in your life
+ Themes
+ moveElement($el) ) "
+ class="absolute left-0 z-10 w-screen max-w-3xl transform border-t-8 border-light">
+ Nationality and Residency
+ Housing
+ Transport and mobility
+ Employment
+ Security and prevention
+ Justice
+ Social, health and families
+ Education
+ Tax
+ Free time
+ You and the Government services
+ Associations and Foundations
+ Directory of Government Departments
+ Administrative Diary
+ About
+ Staying in Monaco
+ Printable version
+ Share the page
+ Homepage 
+ Themes 
+ Transport and mobility 
+ Travelling abroad 
+ Visit Monaco 
+ Staying in Monaco 
+ INFORMATION
+ TRANSPORT AND MOBILITY
+ Last updated: 03/03/2023 
+ Summary
+ Summary
+ Foreign nationals wishing to stay in the Principality for less than three months require a passport, and in some cases a visa &ndash; which are necessary to enter French territory.
+ Nationals of the European Economic Area
+ Nationals of the European Economic Area and associated States do not require a visa to enter Monegasque territory. They only need to carry a passport or a valid identity card.
+ The European Economic Area and associated States: Germany, Andorra, Austria, Belgium, Bulgaria, Cyprus, Denmark, Spain (including the Balearic and Canary Islands), Estonia, Vatican City, France (Guadeloupe, Martinique, French Guiana, R&eacute;union), Finland, Greece, Hungary, Ireland, Italy, Iceland, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Norway, the Netherlands, Poland, Portugal (including the archipelagos of Madeira and the Azores), Czech Republic, Romania, United Kingdom (England, Scotland, Wales, Northern Ireland, Gibraltar), San Marino, Slovakia, Slovenia, Sweden, Switzerland.
+ Nationals of countries outside the European Economic Area
+ Nationals of countries outside the European Economic Area wishing to visit the Principality of Monaco must be in possession of a valid passport and a visa for the Schengen area.
+ Consequently, requests for visas to enter Monegasque territory must be made to the Embassy of the country of the Schengen Area that will be the entry point for a stay in Europe. Once a Schengen visa has been obtained, a visit to the Principality can be made with no additional formalities.
+ For stays of less than 90 days, some nationalities are exempt from the requirement to have a visa to enter the Schengen area.
+ You can consult the list of nationalites that are exempt from the visa requirement on the French Public Service web site (Service-Public.fr) &ndash; a list of member countries of the Schengen Area can also be consulted at this address.
+ See also
+ MON SERVICE PUBLIC
+ How to apply for a certificate of accommodation for a stay as a tourist
+ See also
+ MON SERVICE PUBLIC
+ How to apply for a certificate of accommodation for a stay as a tourist
+ Administrative contact
+ Police Department
+ Phone :
+ (+377) 93 15 30 15 
+ Fax :
+ (+377) 93 50 65 47 
+ Contact us 
+ See the page of the entity 
+ Administrative contact
+ Police Department
+ Phone :
+ (+377) 93 15 30 15 
+ Fax :
+ (+377) 93 50 65 47 
+ Contact us 
+ See the page of the entity 
+ {
+ pageScroll(value)
+ fetchContent();
+ }); "
+ class=" z-[9999] relative" x-cloak>
+ Translation quality 
+ Rate this translation 
+ Follow us on social media
+ Legal notices and Terms of Use 
+ Données personnelles 
+ Contact 
+ Related sites 
+ Sitemap 
+ Rss feed 
+ All rights reserved - monaco 2026
+ × 
+ Français 
+ English 
+ Yes 
+ No
