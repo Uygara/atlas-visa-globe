@@ -74,6 +74,12 @@ EN in those four (engine ready — just add dict entries).
 
 ## What we did this arc, and how
 
+- **Round 41 (2026-11-30: daily morning report):** `tools/daily-report.js` writes yesterday vs the 7-day average in
+  Turkish (GA4 users/returning/engagement time/views, partner and waiting-list clicks, Firestore sign-ups, optional
+  Cloudflare). `.github/workflows/daily-report.yml` (04:23 UTC) stores it in one draft release "daily-report" (drafts are
+  private on a public repo; Actions artifacts can't be downloaded from Claude's cloud). A scheduled Claude task at 08:00
+  Istanbul reads the draft and emails it via Gmail. Gotchas: GA4 counts only consenting visitors, partner split is by page
+  until "partner" is a GA4 custom dimension, iVisa orders are invisible to us, Nov 27-28 spike (~125 users) inflates averages.
 - **Round 40 (2026-11-28: agency pilot):** Paid-product ranking (Claude Doc linked in `docs/revenue-test.md`) put a
   white-label visa checker for travel agencies first: B2B does not depend on our ~124 users/week. `/for-agencies/`
   (EN + TR twin, Turkish in "siz" because it addresses businesses) explains the agency version, planned prices

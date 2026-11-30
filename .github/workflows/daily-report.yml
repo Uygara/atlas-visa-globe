@@ -1,0 +1,43 @@
+name: Daily report
+
+# Every morning: yesterday's traffic, clicks and sign-ups in Turkish (tools/daily-report.js).
+# The result is kept in one draft release named "daily-report". Drafts are visible only to people with
+# write access, so the numbers stay out of the public repository. A scheduled Claude task reads the
+# draft at 08:00 Istanbul time and emails it to the owner.
+# Needs the FIREBASE_SERVICE_ACCOUNT secret (GA4 Viewer + Firestore); without it the job does nothing.
+
+on:
+  schedule:
+    - cron: "23 4 * * *"   # 07:23 Istanbul
+  workflow_dispatch: {}
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write   # create and edit the draft release
+    env:
+      FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+      CLOUDFLARE_ANALYTICS_TOKEN: ${{ secrets.CLOUDFLARE_ANALYTICS_TOKEN }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        if: env.FIREBASE_SERVICE_ACCOUNT != ''
+      - uses: actions/setup-node@v4
+        if: env.FIREBASE_SERVICE_ACCOUNT != ''
+        with:
+          node-version: "20"
+      - name: Build the report and store it in the draft release
+        if: env.FIREBASE_SERVICE_ACCOUNT != ''
+        run: |
+          set -e
+          node tools/daily-report.js --json > report.json
+          node -e 'const j=require("./report.json"); console.log(j.text.split("\n").length + " lines for " + j.date)'
+          body="$(node -e 'const j=require("./report.json"); process.stdout.write(j.text + "\n\n<!-- report " + JSON.stringify({ date: j.date, made: j.made, days: j.data.ga && Object.fromEntries(Object.entries(j.data.ga.days).map(([d, x]) => [d, [x.users, x.views, x.sg, x.returning, Math.round(x.engageSec), x.ev]])) }) + " -->")')"
+          id="$(gh api "repos/$GITHUB_REPOSITORY/releases?per_page=100" --jq '[.[] | select(.draft and .name == "daily-report")][0].id // empty')"
+          if [ -n "$id" ]; then
+            gh api -X PATCH "repos/$GITHUB_REPOSITORY/releases/$id" -f body="$body" > /dev/null
+          else
+            gh api -X POST "repos/$GITHUB_REPOSITORY/releases" -f tag_name=daily-report -f name=daily-report -F draft=true -f body="$body" > /dev/null
+          fi
+          echo "stored"
