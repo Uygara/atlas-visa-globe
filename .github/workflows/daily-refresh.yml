@@ -23,6 +23,11 @@ jobs:
       # Job-level so the push step's `if` can see whether the secret exists.
       FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
     steps:
+      # Alert emails go out for the entries detected after this moment (backend/dispatch-alerts.js),
+      # so this run, the other daily run and the hourly fast refresh never send the same change twice.
+      - name: Note start time
+        run: echo "RUN_STARTED=$(date -u +%Y-%m-%dT%H:%M:%SZ)" >> "$GITHUB_ENV"
+
       - uses: actions/checkout@v4
         with:
           # Full history: generate-seo.js dates static pages in sitemap.xml by their last commit
@@ -40,6 +45,13 @@ jobs:
       - name: Scrape Wikipedia
         working-directory: backend
         run: node scraper.js --all
+
+      - name: Pending agreements (signed, not yet in force)
+        # Wikipedia "Future changes" tables -> data/pending-changes.json. The rule watch searches
+        # the news for these pairs; the open dataset lists them. Keeps the old file on a thin parse.
+        working-directory: backend
+        continue-on-error: true
+        run: node fetch-pending.js
 
       - name: Fetch news feed (Wikipedia history + UK FCO)
         # Soft-fails: a flaky network on one source shouldn't fail the cron.
@@ -127,8 +139,7 @@ jobs:
           fi
 
       - name: Dispatch alert emails (if subscribers exist)
-        # Once a day: the 11:41 backup run must not send the same emails twice.
-        if: github.event.schedule != '41 11 * * *'
+        # Sends only entries detected by this run (ALERTS_SINCE), so both daily runs may send.
         # Soft-fails if Cloudflare/Resend secrets aren't configured yet —
         # the script just logs "skipping" and exits 0.
         run: node backend/dispatch-alerts.js
@@ -140,6 +151,7 @@ jobs:
           JWT_SECRET:                 ${{ secrets.JWT_SECRET }}
           SITE_URL:                   ${{ vars.SITE_URL }}
           FROM_EMAIL:                 ${{ vars.FROM_EMAIL }}
+          ALERTS_SINCE:               ${{ env.RUN_STARTED }}
 
       - name: Dispatch itinerary apply-by reminders (Pro tier)
         # Once a day: the 11:41 backup run must not send the same emails twice.
@@ -171,7 +183,7 @@ jobs:
         run: |
           git config user.name "atlas-bot"
           git config user.email "bot@users.noreply.github.com"
-          git add data/passports.js data/passports-snapshot.json data/changelog.js data/visa-news.js data/transit-visa-data.js data/passport-variants-data.js data/passport-variants-gb.js data/travel-advisories.js data/advisory-history/ data/advisory-changes.js data/airports.js passport/ tr/passport/ visa/ tr/visa/ reports/ tr/reports/ open-data/ sitemap.xml robots.txt
+          git add data/passports.js data/passports-snapshot.json data/changelog.js data/source-revisions.json data/pending-changes.json data/visa-news.js data/transit-visa-data.js data/passport-variants-data.js data/passport-variants-gb.js data/travel-advisories.js data/advisory-history/ data/advisory-changes.js data/airports.js passport/ tr/passport/ visa/ tr/visa/ reports/ tr/reports/ open-data/ sitemap.xml robots.txt
           if git diff --staged --quiet; then
             echo "No changes."
           else

@@ -1,0 +1,32 @@
+name: Probe (temporary, branch only)
+on:
+  push:
+    branches: [claude/project-thread-cis0ds]
+    paths: [tmp-test/go]
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "20" }
+      - run: npm ci
+        working-directory: backend
+      - name: Pending register
+        run: node backend/fetch-pending.js > tmp-test/pending-log.txt 2>&1 || true
+      - name: Scrape two passports (merge mode)
+        run: node backend/scraper.js --only "Jordan,Azerbaijan" > tmp-test/scrape-log.txt 2>&1 || true
+      - name: Wiki watch
+        run: node backend/wiki-watch.js > tmp-test/wiki-log.txt 2>&1 || true
+      - name: Probe news
+        run: timeout 600 node tmp-test/probe.js > tmp-test/probe-log.txt 2>&1 || true
+      - name: Save results to the branch
+        run: |
+          git config user.name "atlas-bot"; git config user.email "bot@users.noreply.github.com"
+          mkdir -p tmp-test/out
+          cp data/pending-changes.json data/source-revisions.json tmp-test/out/ || true
+          git diff --stat -- data/passports-snapshot.json data/changelog.js > tmp-test/out/data-diff.txt || true
+          git add tmp-test
+          git commit -m "probe results" && git push

@@ -69,6 +69,18 @@
       "name": "changes.csv",
       "encodingFormat": "text/csv",
       "contentUrl": "https://travelnow.info/open-data/changes.csv"
+    },
+    {
+      "@type": "DataDownload",
+      "name": "pending-agreements.csv",
+      "encodingFormat": "text/csv",
+      "contentUrl": "https://travelnow.info/open-data/pending-agreements.csv"
+    },
+    {
+      "@type": "DataDownload",
+      "name": "sources.csv",
+      "encodingFormat": "text/csv",
+      "contentUrl": "https://travelnow.info/open-data/sources.csv"
     }
   ],
   "inLanguage": "tr"
@@ -207,10 +219,12 @@
   <div class="table-scroll"><table>
     <thead><tr><th>Dosya</th><th>İçerik</th><th>Boyut</th></tr></thead>
     <tbody>
-      <tr><td><a href="/open-data/visa-matrix.csv" download="">visa-matrix.csv</a></td><td>Her pasaport ve varış noktası çifti için bir satır</td><td>yaklaşık 1,2 MB</td></tr>
+      <tr><td><a href="/open-data/visa-matrix.csv" download="">visa-matrix.csv</a></td><td>Her pasaport ve varış noktası çifti için bir satır</td><td>yaklaşık 1,9 MB</td></tr>
       <tr><td><a href="/open-data/visa-matrix.json" download="">visa-matrix.json</a></td><td>Aynı matris, pasaporta göre gruplanmış</td><td>yaklaşık 650 KB</td></tr>
       <tr><td><a href="/open-data/passport-ranking.csv" download="">passport-ranking.csv</a></td><td>Her pasaport için sıra ve durum başına sayılar</td><td>yaklaşık 8 KB</td></tr>
       <tr><td><a href="/open-data/changes.csv" download="">changes.csv</a></td><td>21 Mayıs 2026'dan bu yana tespit edilen politika değişiklikleri</td><td>yaklaşık 7 KB</td></tr>
+      <tr><td><a href="/open-data/pending-agreements.csv" download="">pending-agreements.csv</a></td><td>İmzalanmış ama henüz yürürlüğe girmemiş vize muafiyeti anlaşmaları</td><td>yaklaşık 10 KB</td></tr>
+      <tr><td><a href="/open-data/sources.csv" download="">sources.csv</a></td><td>Her pasaportun satırlarının okunduğu Wikipedia sürümü ve okunma zamanı</td><td>yaklaşık 40 KB</td></tr>
     </tbody>
   </table></div>
   <p>Boyutlar yaklaşıktır ve değişiklik kaydı büyüdükçe biraz artar. Dosyalar UTF-8'dir; CSV dosyaları başlık satırı kullanır ve alanları virgülle ayırır.</p>
@@ -224,10 +238,17 @@
     <li><code>destination_iso2</code>, <code>destination_name</code>: giriş yapılan ülke.</li>
     <li><code>status</code>: giriş kategorisi; aşağıdaki kodlardan biri.</li>
     <li><code>days</code>: kaynak belirtiyorsa izin verilen kalış süresi, gün olarak. Belirtmiyorsa boş kalır.</li>
+    <li><code>source</code>: satır Wikipedia tablosundan olduğu gibi alındıysa <code>wikipedia</code>, resmî bir kaynağa ya da sabit bir kurala (ortak Schengen vize listesi gibi) göre düzelttiysek <code>curated</code>.</li>
+    <li><code>source_passport</code>: satırın okunduğu Wikipedia sayfasının pasaportu. Yalnızca bir ülkenin tablosu başka bir ülke için de kullanıldığında <code>passport_iso2</code>'den farklıdır. Sürüm ve tarihler için <code>sources.csv</code> ile birleştir.</li>
+    <li><code>status_since</code>: değişiklik 21 Mayıs 2026'dan sonra olduysa, güncel durumu kaydettiğimiz tarih. O günden beri değişmeyen satırlarda boş.</li>
+    <li><code>effective_date</code>: duyuru belirtiyorsa kuralın yürürlüğe girdiği tarih.</li>
+    <li><code>pending_agreement_signed</code>: iki ülke arasında imzalanmış ama henüz yürürlükte olmayan bir vize muafiyeti anlaşmasının imza tarihi.</li>
   </ul>
   <p><strong>visa-matrix.json</strong> dosyası <code>generated</code> (veri tarihi), <code>source</code>, <code>license</code>, <code>statuses</code> (kod ve etiket eşleşmesi) ve <code>passports</code> alanlarını taşır. <code>passports</code> altında her pasaport kodu bir varış noktası nesnesine eşlenir ve her varış noktası <code>[status, days]</code> değerini tutar; örneğin <code>"TR": { "DE": ["vr", null] }</code>.</p>
   <p><strong>passport-ranking.csv</strong>: <code>rank</code>, pasaport kodu ve adı, <code>no_advance_visa_count</code> (öne çıkan sayı), <code>easy_access_count</code> (öne çıkan sayı artı e-Vize) ve ardından her durum kodu için bir sayı. İki sayıda da eşit olan pasaportlar aynı sırayı paylaşır.</p>
-  <p><strong>changes.csv</strong>: <code>date</code> (değişikliği tespit ettiğimiz tarih), pasaport ve varış noktası kodları ile durumun <code>from</code> ve <code>to</code> değerleri. Birkaç pasaportu etkileyen bir değişiklik için pasaport başına bir satır yazılır.</p>
+  <p><strong>changes.csv</strong>: <code>date</code> (değişikliği tespit ettiğimiz tarih), pasaport ve varış noktası kodları ile durumun <code>from</code> ve <code>to</code> değerleri. Birkaç pasaportu etkileyen bir değişiklik için pasaport başına bir satır yazılır. 30 Kasım 2026'dan beri bulunan değişikliklerde ayrıca <code>detected_at</code> (güncellememizin değişikliği okuduğu an), biliniyorsa <code>effective_date</code> ve <code>announced</code>, bir de <code>source_url</code> ile <code>source_edited_at</code> (Wikipedia sürümü ve düzenlenme zamanı) bulunur.</p>
+  <p><strong>pending-agreements.csv</strong>: iki ülke kodu, <code>passports</code> (<code>ordinary</code> tüm pasaportları kapsar, <code>non-ordinary</code> yalnızca diplomatik ya da hizmet pasaportlarını), kaynaktaki ifade, imza tarihi, bir kaynak bağlantısı ve anlaşmayı listeleyen Wikipedia sayfası. Wikipedia'daki vize politikası maddelerinin "Future changes" bölümlerinden okunur.</p>
+  <p><strong>sources.csv</strong>: her pasaport sayfası için bir satır: sayfa, okuduğumuz sürümün kalıcı bağlantısı, o sürümün yapıldığı zaman ve sayfayı en son okuduğumuz zaman. Sayfalar her saat yeni düzenlemeye karşı kontrol edilir, günde iki kez baştan okunur.</p>
 
   <h2>Durum kodları</h2>
   <div class="table-scroll"><table>

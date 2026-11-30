@@ -173,9 +173,14 @@ async function main() {
     console.log("[dispatch-alerts] no changes today, nothing to send");
     return;
   }
-  // Keep only today's entries to avoid resending old diffs.
+  // Keep only the entries this run found, so no diff is sent twice. With ALERTS_SINCE (the
+  // workflow's start time) that is every entry detected since then: the hourly fast refresh and
+  // both daily runs can all send without overlap. Without it, today's entries (old behaviour).
   const today = new Date().toISOString().slice(0, 10);
-  const todays = changes.filter(c => c.date === today);
+  const since = process.env.ALERTS_SINCE ? Date.parse(process.env.ALERTS_SINCE) : NaN;
+  const todays = Number.isFinite(since)
+    ? changes.filter(c => c.detectedAt && Date.parse(c.detectedAt) >= since)
+    : changes.filter(c => c.date === today);
   if (todays.length === 0) {
     console.log("[dispatch-alerts] no entries dated today");
     return;

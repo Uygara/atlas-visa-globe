@@ -171,6 +171,8 @@ function compose({ ga, gaErr, cf, cfErr, fs: F, fsErr }) {
     if (errs.length) L.push("Okunamadı: " + errs.join("; ").slice(0, 200));
   } else L.push(`Kayıtlar okunamadı: ${fsErr}`);
   L.push("");
+  // How fast rule changes reached the site (tools/latency-report.js); the owner wants this followed.
+  try { const lat = require("./latency-report.js"); L.push(lat.turkishLine(lat.measure(lat.load()))); L.push(""); } catch (e) { /* report still goes out */ }
   const notes = [];
   if (ga && ga.split === "page") notes.push("iVisa/AXA ayrımı sayfadan tahmin ediliyor (GA4'te \"partner\" boyutu kayıtlı değil).");
   notes.push("iVisa'da formu doldurup sipariş verenleri göremiyoruz; o sayı yalnızca iVisa panelinde.");

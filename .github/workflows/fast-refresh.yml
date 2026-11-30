@@ -1,0 +1,120 @@
+name: Fast visa refresh
+
+# Hourly: asks Wikipedia which "Visa requirements for … citizens" pages were edited since we
+# last read them (backend/wiki-watch.js, five API calls) and re-reads only those pages
+# (backend/scraper.js --only). A rule edited on Wikipedia reaches the site within about an hour
+# of the run instead of waiting for the next full refresh. GitHub starts scheduled runs late
+# and skips some under load; hourly runs leave enough chances.
+#
+# Nothing is committed when the re-read pages give the same table (a typo fix, a reference).
+
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch: {}
+
+# Own group: sharing the full refresh's group would let a queued hourly run cancel a pending
+# full run. A push that collides with the full refresh fails the job instead (no forced merge):
+# the watch state is then not saved, and the next hourly run tries again on fresh data.
+concurrency:
+  group: fast-refresh
+  cancel-in-progress: false
+
+jobs:
+  fast:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    env:
+      FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+    steps:
+      - name: Note start time
+        run: echo "RUN_STARTED=$(date -u +%Y-%m-%dT%H:%M:%SZ)" >> "$GITHUB_ENV"
+
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Install deps
+        working-directory: backend
+        run: npm ci
+
+      # Revisions already re-read by an earlier hourly run (an edit that changed nothing in the
+      # table is read once, not every hour until the full refresh).
+      - name: Restore watch state
+        uses: actions/cache@v4
+        with:
+          path: backend/watch
+          key: wiki-watch-${{ github.run_id }}
+          restore-keys: wiki-watch-
+
+      - name: Which pages changed
+        id: watch
+        working-directory: backend
+        run: node wiki-watch.js
+
+      - name: Re-read changed pages
+        if: steps.watch.outputs.names != ''
+        working-directory: backend
+        run: |
+          node scraper.js --only "${{ steps.watch.outputs.names }}"
+          node wiki-watch.js --mark-seen
+
+      - name: Anything new in the data?
+        id: diff
+        if: steps.watch.outputs.names != ''
+        run: |
+          if git diff --quiet -- data/passports-snapshot.json; then
+            echo "changed=no" >> "$GITHUB_OUTPUT"; echo "Tables unchanged; nothing to publish."
+          else
+            echo "changed=yes" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Regenerate pages and open data
+        if: steps.diff.outputs.changed == 'yes'
+        env:
+          SITE_URL: ${{ vars.SITE_URL }}
+        run: |
+          # generate-seo.js dates static pages by their last commit: it needs full history.
+          git fetch --unshallow --quiet || true
+          node scripts/export-data.js
+          node scripts/generate-seo.js
+          node tools/audit-data.js | grep -E '^(FAIL|WARN)' || true
+
+      - name: Alert emails for the changes found now
+        if: steps.diff.outputs.changed == 'yes'
+        run: node backend/dispatch-alerts.js
+        env:
+          CLOUDFLARE_API_TOKEN:       ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID:      ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_KV_NAMESPACE_ID: ${{ secrets.CLOUDFLARE_KV_NAMESPACE_ID }}
+          RESEND_API_KEY:             ${{ secrets.RESEND_API_KEY }}
+          JWT_SECRET:                 ${{ secrets.JWT_SECRET }}
+          SITE_URL:                   ${{ vars.SITE_URL }}
+          FROM_EMAIL:                 ${{ vars.FROM_EMAIL }}
+          ALERTS_SINCE:               ${{ env.RUN_STARTED }}
+
+      - name: App push notifications
+        if: steps.diff.outputs.changed == 'yes' && env.FIREBASE_SERVICE_ACCOUNT != ''
+        continue-on-error: true
+        working-directory: backend
+        run: |
+          npm install --no-save firebase-admin@13
+          node dispatch-push.js
+
+      - name: Commit + push
+        if: steps.diff.outputs.changed == 'yes'
+        run: |
+          git config user.name "atlas-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add data/passports.js data/passports-snapshot.json data/changelog.js data/source-revisions.json passport/ tr/passport/ visa/ tr/visa/ open-data/ sitemap.xml
+          if git diff --staged --quiet; then echo "No changes."; exit 0; fi
+          git commit -m "data: fast refresh $(date -u +%Y-%m-%dT%H:%MZ) (${{ steps.watch.outputs.names }})"
+          git stash push --include-untracked -q || true
+          for attempt in 1 2 3; do
+            git push && exit 0
+            git pull --rebase origin main || { git rebase --abort; exit 1; }
+          done
+          exit 1
