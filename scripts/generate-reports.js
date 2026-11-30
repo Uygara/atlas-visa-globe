@@ -260,7 +260,10 @@ function renderMonth(m, all, lang) {
   const destHtml = dests.map(({ d, name, xs }) => {
     const items = xs.slice().sort((a, b) => coll.compare(cn(a.passport, lang) || a.passport, cn(b.passport, lang) || b.passport))
       .map((x) => `<li><a href="${href(`/passport/${x.passport.toLowerCase()}/`)}"><span class="flag" aria-hidden="true">${FLAG[x.passport] || ""}</span> ${esc(cn(x.passport, lang) || x.passport)}</a>: ${esc(L.status[x.from] || x.from)} → ${esc(L.status[x.to] || x.to)}</li>`).join("");
-    return `<h3 class="rep-dest"><a href="${href(`/visa/${d.toLowerCase()}/`)}"><span class="flag" aria-hidden="true">${FLAG[d] || ""}</span> ${esc(name)}</a></h3><ul class="rep-list">${items}</ul>`;
+    const label = `<span class="flag" aria-hidden="true">${FLAG[d] || ""}</span> ${esc(name)}`;
+    // Some territories (VG) are on the map but have no /visa/ page.
+    const hasPage = fs.existsSync(path.join(ROOT, "visa", d.toLowerCase(), "index.html"));
+    return `<h3 class="rep-dest">${hasPage ? `<a href="${href(`/visa/${d.toLowerCase()}/`)}">${label}</a>` : label}</h3><ul class="rep-list">${items}</ul>`;
   }).join("\n");
 
   const date = dateLabel(m.lastDate, lang);

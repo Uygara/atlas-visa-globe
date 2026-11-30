@@ -83,6 +83,12 @@ async function gsc() {
   const t = (all.rows || [])[0] || {};
   const out = [`Search Console (${day(30)} to ${day(3)}; data lags ~3 days):`,
     `  clicks ${fmt(t.clicks || 0)} · impressions ${fmt(t.impressions || 0)} · CTR ${((t.ctr || 0) * 100).toFixed(1)}% · avg position ${t.position ? t.position.toFixed(1) : "–"}`];
+  // "<place> visa requirements" is rank-tracker traffic: since late October 2026 it is nearly all desktop,
+  // mostly from Brazil, Russia and Lithuania, with 0 clicks. Judge search work on the rest.
+  const vr = ((await call(`https://searchconsole.googleapis.com/webmasters/v3/sites/${site}/searchAnalytics/query`, token, { startDate: day(30), endDate: day(3),
+    dimensions: [], dimensionFilterGroups: [{ filters: [{ dimension: "query", operator: "contains", expression: "visa requirements" }] }] })).rows || [])[0] || { clicks: 0, impressions: 0, position: 0 };
+  const im = (t.impressions || 0) - vr.impressions, cl = (t.clicks || 0) - vr.clicks;
+  if (im > 0) out.push(`  without bot-like "visa requirements" queries: clicks ${fmt(cl)} · impressions ${fmt(im)} · CTR ${(cl / im * 100).toFixed(1)}% · avg position ${((t.position * t.impressions - vr.position * vr.impressions) / im).toFixed(1)}`);
   const qs = await q(["query"], 10);
   out.push("  queries: " + ((qs.rows || []).map((r) => `"${r.keys[0]}" ${r.clicks}/${r.impressions}`).join(" · ") || "none yet"));
   const ps = await q(["page"], 8);
