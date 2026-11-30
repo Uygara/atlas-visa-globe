@@ -70,10 +70,9 @@
          `.secrets/instagram-token.txt`. Sonra bana "Instagram bağlandı" yaz; `node scripts/ig-publish.js --check`
          ile denerim. Şifre paylaşmana gerek yok.
 - [ ] **P1 · Instagram gönderilerini onayla**: `social/queue/` (24, 26, 28 Kasım, 5 ve 7 Aralık); `post.json` içinde "approved": true.
-- [ ] **P2 · Sabah raporu için iki küçük ayar (ikisi de isteğe bağlı, 2 dk)**: 1) Cloudflare sayısı rapora girsin
-      (GA4 çerez izni vermeyenleri saymıyor): proje klasöründe `gh secret set CLOUDFLARE_ANALYTICS_TOKEN < .secrets/cloudflare-token.txt`.
-      2) iVisa ve AXA tıklamaları tam ayrılsın: GA4 → Yönetici → Özel tanımlar → Özel boyut oluştur: ad `partner`,
-      kapsam Etkinlik, parametre `partner`.
+- [ ] **P2 · Sabah raporuna Cloudflare sayısı (1 dk, isteğe bağlı)**: GA4 çerez izni vermeyenleri saymıyor.
+      github.com/Uygara/atlas-visa-globe/settings/secrets/actions → New repository secret → ad `CLOUDFLARE_ANALYTICS_TOKEN`,
+      değer: proje klasöründeki `.secrets/cloudflare-token.txt` dosyasının içeriği. (GA4 `partner` boyutu 30 Kasım'da açıldı.)
 - [ ] **P3 · GitHub'da 2 ve 3 numaralı issue'ları kapat (1 dk)**: 2 (Kanada, yeşil kart) d97298e58 ile karta eklendi; 3'teki göçebe vizesi
       uyarısı 3d0794b04 ile kalktı (evisa.gov.vn sertifika uyarısı sürebilir).
 - [ ] **P3 · GA4'te hatalı özel boyut (10 sn)**: Özel tanımlar listesinde "passport destination via method platform"
