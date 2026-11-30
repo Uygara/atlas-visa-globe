@@ -295,15 +295,16 @@ async function checkPairNews(st, out, pairs) {
   const cutoff = Date.now() - PAIR_MAX_AGE_H * 3600e3;
   let found = 0, failed = 0;
   for (const j of pri.concat(slice)) {
-    await new Promise((r) => setTimeout(r, 3000));
+    // Google News answers 429 to quick series (seen on GitHub runners): space them out.
+    await new Promise((r) => setTimeout(r, 5000));
     let xml;
     try { xml = await get(j.url, "application/rss+xml"); } catch (e) {
-      await new Promise((r) => setTimeout(r, 15000));
+      await new Promise((r) => setTimeout(r, 30000));
       try { xml = await get(j.url, "application/rss+xml"); } catch (e2) { failed++; continue; }
     }
     for (const it of rssItems(xml)) {
       if (it.date && it.date < cutoff) continue;
-      if (!pairNews.VISA_ANY.test(it.title)) continue;
+      if (!pairNews.VISA_ANY.test(it.title) || !pairNews.mentionsBoth(it.title, j.lang, j.a, j.b)) continue;
       const key = `news:${it.title.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim().slice(0, 120)}`;
       if (seen.has(key)) continue;
       seen.add(key); st.seen.push(key);

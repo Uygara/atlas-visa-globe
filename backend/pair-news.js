@@ -67,4 +67,16 @@ function pairQuery(a, b, lang, window = "3d") {
   return { lang, q, url: `https://news.google.com/rss/search?q=${encodeURIComponent(q)}&hl=${hl}&gl=${gl}&ceid=${gl}:${lang === "en" ? "en" : lang}` };
 }
 
-module.exports = { LANGS, BY_COUNTRY, VISA_WORD, VISA_ANY, langsFor, countryIn, pairQuery };
+// Does a headline name both countries? Stems absorb case endings (Иорданией, Azərbaycanla) and
+// the Arabic article (والعراق). Checked in the search language and in English.
+function stem(name) {
+  const n = name.replace(/^ال/, "");
+  return n.slice(0, Math.max(4, n.length - 2)).toLowerCase();
+}
+function mentionsBoth(title, lang, a, b) {
+  const t = String(title).toLowerCase();
+  const has = (cc) => [lang, "en"].some((l) => { const n = countryIn(l, cc); return n && t.includes(stem(n)); });
+  return has(a) && has(b);
+}
+
+module.exports = { mentionsBoth, LANGS, BY_COUNTRY, VISA_WORD, VISA_ANY, langsFor, countryIn, pairQuery };

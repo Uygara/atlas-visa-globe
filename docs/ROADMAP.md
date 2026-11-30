@@ -113,6 +113,11 @@ Durum: `açık` · `sürüyor` · `bekliyor: <neyi>` · `bitti <hash>`
   uyuşmayan çiftleri siliyor (322 → 310). Test: `node backend/test-changelog.js`. Bu sırada bulunan veri hatası:
   Hindistan, Ukrayna, Moldova, Arnavutluk, Sri Lanka ve Bangladeş Birleşik Krallık için "ETA" görünüyordu; resmî
   vize vatandaşı listesine göre vize gerekli (`UK_VISA_NATIONALS`, `data/visa-overrides.js`).
+- **D11 · Kural değişikliğini saatler içinde yakalamak** · bitti (2026-11-30, Round 42) · Ürdün ↔ Azerbaycan 7,8 gün geç
+  geldi. Saatlik Wikipedia revizyon kontrolü, imzalanmış/yürürlüğe girmemiş anlaşma kaydı (`data/pending-changes.json`),
+  bu çiftler için her iki ülkenin dilinde haber takibi, günde üç triage, satır bazında kaynak ve tarih, gecikme ölçümü
+  (`tools/latency-report.js`). Sıradaki: ülke içişleri/dışişleri RSS akışları (runner'dan okunabilenler), gecikme
+  ölçümünü /open-data/ sayfasında yayımlamak (satış için güven kanıtı).
 - **D10 · Resmî kaynaklarla doğruluk denetimi** · sürüyor (2026-11-21) · İlke: haritanın gösterdiği her kural ya resmî
   listeyle tutarlı ya da gösterilmiyor. Bitti: Schengen (AB Ek II, 29 ülke), Birleşik Krallık, ABD, Kanada, Avustralya,
   Yeni Zelanda, Türkiye, Japonya, Tayland (Dışişleri listeleri, 15 Eylül 2026), ETIAS, ESTA; Wikipedia'dan çıkarılan koşullar ve doğrulanmamış ücretler kaldırıldı;

@@ -1,36 +1,80 @@
 # Rule watch: catching visa rule changes the same day
 
-The daily Wikipedia scrape is slow to reflect new rules (Montenegro → Türkiye was suspended in the
-Official Gazette on 27 Nov 2026 and Wikipedia still said visa-free a day later). The rule watch closes
-that gap without letting a script write visa data.
+## Why it exists (two misses)
+
+- Montenegro → Türkiye was suspended in the Official Gazette on 27 Nov 2026; Wikipedia still said
+  visa-free a day later.
+- Jordan ↔ Azerbaijan (signed 8 Jul 2026, in force 22 Nov 2026) reached the site on 29 Nov 19:58 UTC,
+  7.8 days late. Timeline: Azerbaijani and Russian news on 22 Nov, seven Arabic sites on 24 Nov,
+  nothing in English Google News, the embassy posted only on social media, Wikipedia's Jordan page
+  was edited on 29 Nov 10:56 UTC, and our refresh (scheduled 11:41, started by GitHub at 19:33)
+  published it nine hours after that edit. The pair had been listed in Wikipedia's "Future changes"
+  table for five months.
+
+Lessons: Wikipedia lags by days; English news can miss a change entirely; official websites are not
+always updated; GitHub starts scheduled jobs hours late and skips some.
 
 ## What runs
 
-- `.github/workflows/rule-watch.yml`, every six hours, runs `backend/watch-sources.js`. It reads:
-  - official pages (Türkiye MFA lists in both directions, UK visa nationals and ETA pages;
-    EU sites refuse GitHub runners) and stores their visible text; a changed line is reported;
-  - Türkiye's Official Gazette of the day: new entries that mention visas or passports;
-  - Google News searches in Turkish and English: new headlines, as leads only.
-- Anything new goes into the one open GitHub issue labelled `rule-change` (new comment per run).
-  GitHub emails the owner. A page that fails three checks in a row is reported once.
-- A scheduled Claude task works through the open issue every morning, following this file.
+| Job | When | What it does |
+|---|---|---|
+| `fast-refresh.yml` → `backend/wiki-watch.js` | hourly | Asks Wikipedia for the newest revision of every passport page; re-reads only the edited ones (`scraper.js --only`) and publishes if the table changed. Wikipedia edit → site: about 1-2 h. |
+| `rule-watch.yml` → `backend/watch-sources.js` | every 2 h | Official pages (Türkiye MFA, UK lists), Türkiye's Official Gazette, general news searches in EN, RU, AR, FR, ES, PT, TR, and **pair searches** (below). New items go to the open `rule-change` issue. Never writes data. |
+| `daily-refresh.yml` | twice a day | Full scrape, `fetch-pending.js`, everything else. |
+| Scheduled Claude task "Visa rule watch triage" | 08:13, 13:13, 19:13 Istanbul | Works through the open issue with this file. |
+
+**Pair searches.** `backend/fetch-pending.js` reads the "Future changes" tables of all "Visa policy
+of …" pages into `data/pending-changes.json` (signed, not yet in force). For each pair that covers
+ordinary passports, `backend/pair-news.js` searches Google News in English and in the news languages of
+both countries, with the country names in that language. Every pair is searched about once a day; a
+pair that leaves Wikipedia's pending list is searched first for two weeks and reported in the issue.
+For Jordan ↔ Azerbaijan this means English, Russian, Arabic and Azerbaijani: the change would have
+shown up on 22 Nov.
+
+## Realistic latency
+
+- Change already edited into Wikipedia: 1-2 hours (hourly check; GitHub may delay a run).
+- Signed agreement entering into force: same day as the first news in either country's language,
+  plus the time until the next triage run (at most about 6 hours during the day).
+- A change nobody announced in advance and no news covers: when Wikipedia or a watched official page
+  shows it. There is no way to be real-time for every pair of 200 countries; we do not claim it.
+
+`node tools/latency-report.js` prints the measured delays; the morning email has one line from it.
 
 ## How to handle a `rule-change` issue
 
-1. For each item, find the **official** source: the Official Gazette act, the ministry page, the
-   government announcement. A news article is never enough on its own. If no official text can be
-   read, leave the data alone and say so in the issue.
-2. Decide what changes: passport, destination, new status (`vf`, `voa`, `ev`, `eta`, `vr`, `ban`),
-   days, start date, which passport types (ordinary only, or diplomatic too). A rule that starts in the
-   future is not applied before its date; note it in `TODO.md` with the date instead.
-3. Apply it in `data/visa-overrides.js` as a `STATUS_OVERRIDES` row with a comment that names the act,
-   its number and date, and a short `note`. Add the pair to "recent official rule changes" in
-   `tools/audit-data.js`, so the audit fails if a later scrape or edit undoes it.
-4. Run `node tools/audit-data.js`, the rebuild order from `CLAUDE.md`, commit with the source in the
-   message, `git pull --rebase`, push.
-5. Comment on the issue with what was applied and the commit hash, and close it. Close it too when
-   nothing in it was a real rule change (most news leads are not).
-6. When Wikipedia catches up and the scraped value matches, the override can stay; it is harmless.
+Order: "Signed agreements in the news" first, then "Pending-agreement list changed", then the rest.
 
-Noise: if one watched page changes on every run without a real edit (a date, a counter), tighten
-`htmlToLines` in `backend/watch-sources.js` for that page rather than ignoring the issue.
+1. For each item, find the source. Accepted:
+   - the official act, ministry page or government announcement (gazette, MFA, embassy page);
+   - for a pair listed in `data/pending-changes.json` (its signing is already documented with a
+     reference): a **state news agency** of either country (Petra, Azertac, Anadolu, WAM, SPA, KUNA,
+     TASS, Xinhua, Antara, and the like) or an official social-media post quoted by two independent
+     national outlets, stating that the agreement **is in force** and from which date.
+   A general news article alone is never enough. If neither can be read, leave the data alone and
+   say so in the issue.
+2. Decide what changes: passports, destination, new status (`vf`, `voa`, `ev`, `eta`, `vr`, `ban`),
+   days, start date, which passport types. A rule that starts in the future is not applied before its
+   date; note it in `TODO.md` with the date.
+3. If the scraped data already shows the new status, only add timing (step 5). Otherwise apply it in
+   `data/visa-overrides.js` as a `STATUS_OVERRIDES` row with a comment naming the source and date and a
+   short `note`, and add the pair to "recent official rule changes" in `tools/audit-data.js`.
+4. Run `node tools/audit-data.js` and the rebuild order from `CLAUDE.md`.
+5. Timing: on the pair's changelog entry in `data/changelog.js` add `effective` (date in force),
+   `announced` (first public report), `leadAt` (time of the issue comment that reported it) and a short
+   `ref`. For an override that has no changelog entry yet, add one with `detectedAt` set to now.
+   These feed the latency report and the open dataset.
+6. Commit with the source in the message, `git pull --rebase`, push. Comment on the issue with what was
+   applied (commit hash) and what was dismissed and why, then close it. Close it too when nothing in it
+   was a real rule change.
+7. When Wikipedia catches up and the scraped value matches, the override can stay; it is harmless.
+
+Noise: if one watched page changes on every run without a real edit, add the pattern to
+`CHROME_LINES` or tighten `htmlToLines` in `backend/watch-sources.js` rather than ignoring the issue.
+A pair that keeps producing irrelevant headlines can be skipped by adding it to the triage notes in
+`TODO.md`; do not drop the language.
+
+## Tests
+
+`node backend/test-pending.js` (Future-changes parser) · `node backend/test-watch-sources.js` ·
+`node backend/test-changelog.js`.
