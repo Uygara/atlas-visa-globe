@@ -58,7 +58,7 @@ module.exports = {
   },
   "/digital-nomad-visa/": {
     title: "Dijital göçebe vizeleri: 34 ülke karşılaştırması (2026) · travelnow.info",
-    description: "2026'daki tüm dijital göçebe vizeleri: gelir şartları, harçlar, süre, vergi avantajları ve aile uygunluğu. Sıralanabilir, resmî kaynaklı.",
+    description: "34 ülkenin dijital göçebe vizesi: gelir şartı, harç, süre, vergi ve aile kuralları. Rakamlar resmî sayfalardan, kaynak bağlantısı her satırda.",
     ogTitle: "Dijital göçebe vizeleri: 34 ülke karşılaştırması (2026)",
     ogDescription: "Gelir şartları, harçlar, süre, vergi avantajları. Tüm tablo tek yerde.",
   },
