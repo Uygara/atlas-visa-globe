@@ -1,6 +1,6 @@
 # travelnow.info: açık işler
 
-> Güncelleme: 2026-11-28 · **Yalnızca açık işler.** Biten iş silinir; ne yapıldığı `STATE.md`'de. Öncelik: **P1**
+> Güncelleme: 2026-11-30 · **Yalnızca açık işler.** Biten iş silinir; ne yapıldığı `STATE.md`'de. Öncelik: **P1**
 > sıradaki, **P2** yakında, **P3** sonra. Kurallar ve oturum rutini `CLAUDE.md`'de. Mobil: `MOBILE-SETUP.md`.
 > Oturum başında: `node tools/analytics-report.js` (GA4 + Search Console, ~40 satır).
 
@@ -12,14 +12,14 @@
 0. **Gelir testi (27 Kasım – 27 Aralık, yeni özellik yok):** `docs/revenue-test.md`. Her oturumda
    `node tools/analytics-report.js` "revenue test" satırı ve `node tools/usage-report.js` iki bekleme listesi satırı (randevu alarmı TR, Travel Pass global).
    27 Aralık'ta tablodaki ölçütlere göre karar ver. Tradedoubler bağlantısı gelince `_redirects` ve `go/axa-schengen*/index.html`'i değiştir.
-0b. **Özellik işleri `docs/ROADMAP.md`den** (Aşama 0 → 3). Sıradaki: **D10 doğruluk denetimi devamı** (ROADMAP): dijital göçebe vizelerinin kalan 31 programı (resmî sayfalar bot engelliyor, tarayıcı panelinden oku;
-   denetim uyarısı bunu bekliyor);
+0b. **Özellik işleri `docs/ROADMAP.md`den** (Aşama 0 → 3). Sıradaki: **D10 doğruluk denetimi devamı** (ROADMAP): dijital göçebe vizelerinin okunamayan 12 programı (GR HU IS AL CY NA PA BR EC CO CV JP; sayfada rakamsız duruyor,
+   tarayıcı panelinden oku) ve Malezya SSS v11, Kore'nin güncel F-1-D sayfası, İspanya tutarı (2.442 € / 2.849 € çelişkisi);
    resmî başvuru bilgilerini (`data/official-sources.js`, şu an 18 kayıt + Schengen) sıradaki ülkelere genişlet (liste ROADMAP D10);
    yatırımla vatandaşlıkta "Source (report)" satırlarını resmî sayfayla doğrula (GD, PT, GR, TR, EG, JO, KH, NR); BAE, Güney Kore ve Çin listeleri, Nauru. 31 Aralık 2026'da İrlanda'nın İngiltere vizesi programı ve Kuzey Makedonya'nın vize/oturum muafiyeti de bitiyor (denetim uyarır). Günlük denetim `node tools/audit-data.js`; sorun çıkarsa GitHub'da "data-audit" issue açılır.
    31 Aralık 2026: Kore K-ETA muafiyeti ve Çin vizesiz uygulaması bitiyor, uzatılmış mı bak. D6 İpek'te. Bildirimler canlı (27 Kasım): `node tools/usage-report.js` ile push cihaz sayısını izle;
    ROADMAP R6'nın kalanı (rehberlerde "bildirim al"), A3 ölçümü (GA4 `share_answer`), R5 deneyimleri (`node tools/experiences-review.js`). iVisa canlı (19 Kasım): GA4'te
    `affiliate_click` olayını izle, 19 Aralık'ta tıklama ve sipariş sayısını yaz. 17 Aralık'ta `/visa/` sayfalarının etkisini ölç
-   (`docs/autopilot-log.md` en üst kayıt).
+   ("visa requirements" aramaları bota benziyor, onlarsız bak: raporun "without bot-like" satırı).
    Transit haritası (27 Kasım): Schengen ATV listeleri ülke bazında; Annex 7B yeni sürüm çıkınca (udiregelverk.no annex-07)
    `SCHENGEN_NATIONAL_ATV`'yi güncelle. Takip edilmeyen hub'lar (AU, NZ, MX, IE, KR…) gri; resmî kaynakla eklenebilir.
 1. **Android test APK'sını telefonda dene**: GitHub → Actions → "Android build" → son çalışma → `travelnow-debug-apk`.
@@ -70,7 +70,9 @@
       4) Çıkan uzun anahtarı iki yere koy: GitHub → Settings → Secrets → Actions → `IG_TOKEN`, ve bilgisayarda
          `.secrets/instagram-token.txt`. Sonra bana "Instagram bağlandı" yaz; `node scripts/ig-publish.js --check`
          ile denerim. Şifre paylaşmana gerek yok.
-- [ ] **P1 · Yeni stildeki 4 Instagram gönderisini onayla**: `social/queue/` (24, 26, 28 Kasım, 5 Aralık); görseller yenilendiği için onay sıfırlandı.
+- [ ] **P1 · Instagram gönderilerini onayla**: `social/queue/` (24, 26, 28 Kasım, 5 ve 7 Aralık); `post.json` içinde "approved": true.
+- [ ] **P3 · GitHub'da 2 ve 3 numaralı issue'ları kapat (1 dk)**: 2 (Kanada, yeşil kart) d97298e58 ile karta eklendi; 3'teki göçebe vizesi
+      uyarısı 3d0794b04 ile kalktı (evisa.gov.vn sertifika uyarısı sürebilir).
 - [ ] **P3 · GA4'te hatalı özel boyut (10 sn)**: Özel tanımlar listesinde "passport destination via method platform"
       adlı, `campaign` parametresine bağlı bir boyut var (beş doğru boyut ayrıca kuruldu). Arşivlemek geri alınamadığı için
       bıraktım; satırdaki üç nokta → Archive. Zararı yok, yalnızca listede kafa karıştırır.
@@ -117,11 +119,10 @@
 - [ ] **P2 · Kütüphaneleri kendi sunucuna al**: d3, react, topojson `unpkg`'den, bayrak yazı tipi jsDelivr'den geliyor.
       Uygulama paketi bunları zaten yerel kopyalıyor (`app/build-www.js`); sitede de aynısı hız, kesintiye dayanıklılık
       ve ziyaretçi IP'sinin üçüncü tarafa gitmemesi için iyi olur. Babel/SRI kullanımına dikkat.
-- [ ] **P2 · og:image eksik sayfalar**: hakkında, iletişim, pasaport dizini, gizlilik, koşullar (+ TR ikizleri), `404.html` açıklaması.
 - [ ] **P2 · Search Console'da site haritası "hiç okunmadı"**: günlük raporda `read never`. Birkaç gün sonra hâlâ öyleyse
       yeniden gönder ve kapsam raporuna bak.
-- [ ] **P2 · Trafik düşüşü**: son 7 günde kullanıcı -%43 (99), etkileşim %28. Tek kaynak ABD ve doğrudan trafik; rehber
-      yazıları ve pasaport sayfaları ana kaldıraç (yukarıdaki "Rehber yazıları" maddesi).
+- [ ] **P2 · Trafik**: GA4'te 413 kullanıcı ama %10 etkileşim (ABD + Singapur doğrudan, büyük olasılıkla bot). Cloudflare'de bot hariç 350 ziyaret,
+      241'i Türkiye. Gerçek kitle Türkiye: `/tr/visa/` sayfalarında "... vize istiyor mu" aramaları 7-9. sırada.
 - [ ] **P3 · Uygulama cilası (cihazda test sonrası)**: dokunma alanı ≥44 px taraması, klavye açılınca alan örtülmesi,
       boş ekran metinleri (izleme listesi, planlanan gezi), hata ve çevrimdışı durumlar, hafif titreşim (haptics).
 

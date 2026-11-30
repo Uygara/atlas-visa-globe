@@ -9,6 +9,18 @@ Newest run first. Each entry 10 lines or fewer. Playbook: `docs/AUTOPILOT.md`.
 
 ## Runs
 
+### 2026-11-30 · weekly run 4 (revenue test on: accuracy and bug fixes only)
+- Numbers (7 days to 11-29): GA users 413 (124 on 11-23), engaged 10% (was 23%): 391 sessions are direct, US 220 and SG 87, so much looks
+  automated. Cloudflare without bots: 350 visits, TR 241; referrers include eksisozluk 8. SC 28 days: 68 clicks (49), 44.1k impr, pos 13.3.
+- Finding: "<place> visa requirements" impressions look like rank trackers: 33.1k of 44.1k impr, 0 clicks, desktop, mostly BR, RU, US.
+  Without them: 11.0k impr, CTR 0.6%, pos 25.5. The report now prints this line. Read the 17 Dec /visa/ measure without these queries.
+- Shipped: 692cf4204 VG link in reports + report line (broken links 2 to 0); 3d0794b04 nomad table from official pages, 22 of 34 read,
+  12 show no figures (D10); d97298e58 Canada green card note (issue 2) + English card notes in es/de/fr/ar; 45a15c9de Instagram 12-07.
+- Walk after push: 32 visits, 0 errors. 4 subagent calls (2 nomad checks, 2 page reads; ux-walker not run). Local preview not run
+  (server start declined); table checked in Node. Turkish copy not seen in a browser.
+- Left: 12 nomad programmes (GR HU IS AL CY NA PA BR EC CO CV JP); ES consulate says EUR 2,442, the 14-payment reading of the SMI gives 2,849;
+  MY FAQ v11 and a newer KR page unread. Issues 2 and 3 not commented on or closed. R5: 0 experiences.
+
 ### 2026-11-26 · mid-week light run
 - Walk: 48 visits, 0 errors (third-party `appendChild` of null on /alerts/, /etias/, /passport-validity/, /about/). Shipped 07ddb04a9: default og:image on about/contact/privacy/terms/passport dir (EN + TR); audit-pages warnings 10 → 1 (404 description).
 - Worktree fix: `tools/node_modules` was a broken symlink; now a junction to the main checkout's (walk and build-tr need it).

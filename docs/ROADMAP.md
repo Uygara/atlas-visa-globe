@@ -126,6 +126,8 @@ Durum: `açık` · `sürüyor` · `bekliyor: <neyi>` · `bitti <hash>`
   yapılandırılmış verisi. İlk set: İngiltere, ABD (ESTA), Kanada, Avustralya, Güney Kore, Hindistan, Mısır, Kenya, Vietnam,
   29 Schengen ülkesi. Eklendi (2-3. tur): Türkiye, Japonya, Tayland, Suudi Arabistan, Gürcistan, Endonezya, Sri Lanka, Brezilya. Sıradaki: BAE (u.ae metin vermiyor), Katar, Azerbaycan ve Kamboçya (bot doğrulaması),
   Yeni Zelanda (sayfa hata veriyor), Meksika; ABD B1/B2 ücreti (travel.state.gov bot doğrulaması istiyor).
+  2026-11-30: dijital göçebe tablosu resmî sayfalardan yeniden yazıldı (3d0794b04), 22/34 program okundu, okunamayan 12'si rakamsız;
+  Kanada için yeşil kart muafiyeti ülke kartında (d97298e58).
   Kalite süreci önerisi: her kuralda kaynak bağlantısı + son kontrol tarihi (detay kartında görünür), kullanıcı
   "bu yanlış" bildirimi, denetim testinde bilinen cevaplar listesi büyür.
 
