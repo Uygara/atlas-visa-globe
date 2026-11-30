@@ -1541,7 +1541,7 @@ function ConditionsBox(_ref17) {
     }
   }, window.t("cond.subtitle")), useful.map(function (row, i) {
     var labels = window.conditionHoldsLabels && window.conditionHoldsLabels(row.ifHolds) || row.ifHolds;
-    var note = lang === "en" ? row.noteEn || row.note : row.note || row.noteEn;
+    var note = lang === "tr" ? row.note || row.noteEn : row.noteEn || row.note;
     return React.createElement("div", {
       key: i,
       style: {

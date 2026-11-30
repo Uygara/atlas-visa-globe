@@ -1090,7 +1090,8 @@ function ConditionsBox({ passport, destIso2, baseStatus }) {
       <div className="note-s" style={{ marginBottom: 6 }}>{window.t("cond.subtitle")}</div>
       {useful.map((row, i) => {
         const labels = (window.conditionHoldsLabels && window.conditionHoldsLabels(row.ifHolds)) || row.ifHolds;
-        const note = lang === "en" ? (row.noteEn || row.note) : (row.note || row.noteEn);
+        // Notes exist in English and Turkish only; other languages read the English one.
+        const note = lang === "tr" ? (row.note || row.noteEn) : (row.noteEn || row.note);
         return (
           <div key={i} style={{ paddingTop: i ? 8 : 2, marginTop: i ? 8 : 0, borderTop: i ? "1px solid var(--rule)" : "none" }}>
             <div className="chips" style={{ marginBottom: 6 }}>

@@ -59,7 +59,7 @@ const OFFICIAL_LISTS = [
   { what: "Thailand exemption and VoA lists (MFA, 15 Sep 2026)", checked: "2026-11-21", url: "https://image.mfa.go.th/mfa/0/zE6021nSnu/0303/%E0%B8%9C.30.pdf" },
   // Hand-curated datasets: update `checked` here (and the date shown on the page) after each review.
   { what: "Citizenship by investment (data/citizenship-by-investment.js, /citizenship-by-investment/)", checked: "2026-11-21", url: "data/citizenship-by-investment.js" },
-  { what: "Digital nomad visas (data/digital-nomad-visas.js, /digital-nomad-visa/)", checked: "2026-05-22", url: "data/digital-nomad-visas.js" },
+  { what: "Digital nomad visas (data/digital-nomad-visas.js, /digital-nomad-visa/)", checked: "2026-11-30", url: "data/digital-nomad-visas.js" },
   { what: "Passport validity rules (data/passport-validity-rules.js, /passport-validity/)", checked: "2026-11-21", url: "data/passport-validity-rules.js" },
   { what: "Turkish Schengen visa checklist (data/visa-checklists.js)", checked: "2026-11-21", url: "/visa-checklist/tr-schengen/" },
   { what: "Transit hubs other than Schengen/UK (data/transit-visa-rules.js)", checked: "2026-11-21", url: "data/transit-visa-rules.js" },
@@ -169,6 +169,11 @@ const EU = new Set(["AT","BE","BG","HR","CY","CZ","DK","EE","FI","FR","DE","GR",
   ];
   const bad = CASES.filter(([p, d, h, want]) => withPermit(p, d, h) !== want)
     .map(([p, d, h, want, why]) => `${p}>${d}+${h.join("/") || "none"}=${withPermit(p, d, h)} (want ${want}: ${why})`);
+  // Canada + green card: the card shows the exemption, the map is not repainted (the bloc also covers US visas).
+  const gc = (p) => (ctx.visaCondition(p, "CA") || []).some((r) => r.cardOnly && r.then === "vf");
+  for (const [p, want] of [["IN", true], ["TR", true], ["DE", true], ["BR", true], ["US", false], ["CA", false]])
+    if (gc(p) !== want) bad.push(`${p}>CA green card note=${gc(p)}`);
+  if (withPermit("IN", "CA", ["US"]) !== "vr") bad.push("IN>CA+US repainted");
   check("residence-permit answers", bad, "wrong");
   const STATUSES = new Set(["vf", "eta", "ev", "voa"]), badRows = [];
   for (const [bloc, m] of Object.entries(ctx._PERMIT_GLOBAL_UPGRADES || {}))

@@ -289,11 +289,22 @@ window.VISA_CONDITIONS = {
   });
 })();
 
+// Canada: US lawful permanent residents need neither a visa nor an eTA, whatever their nationality.
+// Card-only, because the picker's "US Green Card / visa" bloc also covers visa holders, who are not exempt.
+// Source: IRCC, page dated 2026-11-23 (read 2026-11-30); IRCC also asks for passport + green card.
+const _CA_GREEN_CARD = {
+  ifHolds: ["US"], then: "vf", cardOnly: true,
+  note: "ABD'de daimi oturumun (yeşil kart) varsa Kanada için vize de eTA da gerekmez. Geçerli pasaportunu ve geçerli yeşil kartını yanında taşı. ABD vizesi bu muafiyeti sağlamaz.",
+  noteEn: "US lawful permanent residents (green card holders) need neither a visa nor an eTA for Canada. Carry a valid passport and a valid green card. A US visa does not give this exemption.",
+  source: "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/entry-requirements-country.html",
+};
+
 window.visaCondition = function (passportIso2, destIso2) {
   if (!passportIso2 || !destIso2) return null;
   const aliased = (window.TERRITORY_ALIAS && window.TERRITORY_ALIAS[destIso2]) || destIso2;
   const manualTable = window.VISA_CONDITIONS[passportIso2] || {};
-  const manual = manualTable[aliased] || manualTable[destIso2] || null;
+  let manual = manualTable[aliased] || manualTable[destIso2] || null;
+  if (aliased === "CA" && passportIso2 !== "CA" && passportIso2 !== "US") manual = (manual || []).concat(_CA_GREEN_CARD);
   // Scraped rows (PASSPORTS[p].cond, parsed from Wikipedia notes) are NOT shown: an audit on
   // 2026-11-21 found claims such as Morocco → Canada "visa-free for 3650 days with a US visa"
   // (really an eTA) and raw wiki CSS in notes. Only hand-checked, sourced rows reach the card.
