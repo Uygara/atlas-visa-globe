@@ -92,9 +92,13 @@ function provenance(p, d, r) {
     status_since: ch && ch.statusTo === (SAME[r.status] || r.status) ? ch.date : "",
     effective_date: ch && ch.effective ? ch.effective : "",
     pending_agreement_signed: pendingFor[`${p}>${d}`] || "",
+    confidence: CONF_NAME[(CONF[p] || {})[d]] || "",
   };
 }
-const PROV_COLS = ["source", "source_passport", "status_since", "effective_date", "pending_agreement_signed"];
+// Cross-check of independent sources (backend/cross-check.js): official / agree / single / conflict.
+const CONF = (() => { try { return require(path.join(ROOT, "backend", "cross-check.js")).run().confidence; } catch (e) { console.log(`cross-check skipped: ${e.message}`); return {}; } })();
+const CONF_NAME = { o: "official", a: "agree", s: "single", c: "conflict" };
+const PROV_COLS = ["source", "source_passport", "status_since", "effective_date", "pending_agreement_signed", "confidence"];
 const sourceLines = [csvLine(["passport_iso2", "wikipedia_page", "revision_url", "page_edited_at", "last_checked"])];
 for (const [p, x] of Object.entries(SOURCES).sort()) {
   sourceLines.push(csvLine([p, x.page ? `https://en.wikipedia.org/wiki/${x.page}` : "",

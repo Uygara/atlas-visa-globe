@@ -47,6 +47,16 @@ const PAGES = [
     url: "https://www.gov.uk/guidance/apply-for-an-electronic-travel-authorisation-eta" },
 ];
 
+// Government pages per destination (data/official-pages.json, backend/official-pages.js): every
+// one is watched here for text changes, on top of the hand-picked pages above.
+function registryPages() {
+  try {
+    return require("./official-pages.js").loadRegistry()
+      .filter((p) => p.url && !/\.pdf($|\?)/i.test(p.url))
+      .map((p) => ({ id: `gov-${p.id}`, name: `${p.dest}: ${p.note || p.kind || "official visa page"}`, url: p.url }));
+  } catch (e) { return []; }
+}
+
 const KEYWORDS = /vize|pasaport|seyahat belgesi|vatandaşlarına|muafiyet/i;
 
 const NEWS = [
@@ -324,13 +334,31 @@ function rssItems(xml) {
   return out;
 }
 
+// Strong disagreements between sources (backend/cross-check.js, run by the daily refresh). Each one
+// is reported once; the triage checks the official source and fixes whichever side is wrong.
+function checkConflicts(st, out) {
+  let cc;
+  try { cc = JSON.parse(fs.readFileSync(path.join(ROOT, "data", "cross-check.json"), "utf8")); } catch (e) { return; }
+  const seen = new Set(st.conflictsSeen || []);
+  const fresh = (cc.conflicts || []).filter((c) => c.strong && !seen.has(`${c.p}>${c.d}>${c.other}`));
+  for (const c of fresh.slice(0, 20)) {
+    seen.add(`${c.p}>${c.d}>${c.other}`);
+    const where = c.officialUrl ? c.officialUrl : c.destPage ? `https://en.wikipedia.org/wiki/${c.destPage}` : "";
+    out.conflicts.push(`- **${c.p}→${c.d}**: we show ${c.published}${c.days ? " " + c.days + "d" : ""} (passport page ${c.passportPage}); ${c.why}${c.destNewer ? ", and that page was edited more recently" : ""}. ${where}`);
+  }
+  st.conflictsSeen = [...seen].slice(-5000);
+  if (fresh.length > 20) out.conflicts.push(`- … ${fresh.length - 20} more in data/cross-check.json (next runs report them)`);
+}
+
 // ── main ───────────────────────────────────────────────────────────────────
 async function main() {
   if (!DRY) fs.mkdirSync(DIR, { recursive: true });
   const st = loadState();
   const first = !Object.keys(st.pages).length;
-  const out = { pages: [], gazette: [], news: [], broken: [], pending: [], pairs: [] };
-  for (const p of PAGES) await checkPage(p, st, out);
+  const out = { pages: [], gazette: [], news: [], broken: [], pending: [], pairs: [], conflicts: [] };
+  checkConflicts(st, out);
+  const seenIds = new Set(PAGES.map((p) => p.url));
+  for (const p of PAGES.concat(registryPages().filter((p) => !seenIds.has(p.url)))) await checkPage(p, st, out);
   await checkGazette(st, out);
   await checkNews(st, out);
   if (!process.argv.includes("--no-pairs")) await checkPairNews(st, out, await checkPending(st, out));
@@ -341,6 +369,7 @@ async function main() {
   if (first) { console.log("first run: baseline stored, no report"); return; }
   const parts = [];
   if (out.pairs.length) parts.push(`## Signed agreements in the news (highest priority: these pairs are known to be coming)\n\n${out.pairs.slice(0, 30).join("\n")}`);
+  if (out.conflicts.length) parts.push(`## Sources disagree (cross-check: confirm on the official source, fix the wrong side)\n\n${out.conflicts.join("\n")}`);
   if (out.pending.length) parts.push(`## Pending-agreement list changed (Wikipedia "Future changes")\n\n${out.pending.join("\n")}`);
   if (out.pages.length) parts.push(`## Official pages that changed\n\n${out.pages.join("\n\n")}`);
   if (out.gazette.length) parts.push(`## Official Gazette (Türkiye): new visa or passport entries\n\n${out.gazette.join("\n")}`);
@@ -352,7 +381,7 @@ async function main() {
     `with the source and a check in tools/audit-data.js. Close this issue when done or when nothing applies.\n\n` +
     parts.join("\n\n") + "\n";
   if (DRY) console.log(body); else fs.writeFileSync(REPORT, body);
-  console.log(`report: ${out.pairs.length} pair leads, ${out.pending.length} pending changes, ${out.pages.length} pages, ${out.gazette.length} gazette, ${out.news.length} news, ${out.broken.length} broken`);
+  console.log(`report: ${out.conflicts.length} conflicts, ${out.pairs.length} pair leads, ${out.pending.length} pending changes, ${out.pages.length} pages, ${out.gazette.length} gazette, ${out.news.length} news, ${out.broken.length} broken`);
 }
 
 if (require.main === module) main().catch((e) => { console.error(e); process.exit(1); });

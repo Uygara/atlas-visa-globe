@@ -1,0 +1,29 @@
+name: Probe (temporary, branch only)
+on:
+  push:
+    branches: [claude/project-thread-cis0ds]
+    paths: [tmp-test/go]
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "20" }
+      - run: npm ci
+        working-directory: backend
+      - name: Destination lists
+        run: node backend/fetch-destination-lists.js > tmp-test/dest-log.txt 2>&1 || true
+      - name: Official pages
+        run: node backend/official-pages.js > tmp-test/official-log.txt 2>&1 || true
+      - name: Cross-check
+        run: node backend/cross-check.js --print 60 > tmp-test/cross-log.txt 2>&1 || true
+      - name: Save results to the branch
+        run: |
+          git config user.name "atlas-bot"; git config user.email "bot@users.noreply.github.com"
+          mkdir -p tmp-test/out
+          cp data/destination-lists.json data/official-lists.json data/cross-check.json tmp-test/out/ || true
+          git add tmp-test
+          git commit -m "probe results" && git push
