@@ -77,6 +77,9 @@ const CHROME_LINES = [
   /^Is this page useful\?/i,
   /^Report a problem with this page$/i,
   /^Help us improve GOV\.UK/i,
+  // GOV.UK "Updated: <date> - See all updates" moves on republishes with no content change
+  // (2026-11-30 bump on the visa nationals page had no change note); a real edit changes other lines.
+  /See all updates$/i,
   /^Thank you for your feedback$/i,
   /^There is something wrong with this page$/i,
 ];
