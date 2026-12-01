@@ -74,6 +74,14 @@ EN in those four (engine ready — just add dict entries).
 
 ## What we did this arc, and how
 
+- **Round 44 (2026-12-01: traffic plan, pair pages batch 1):** `docs/TRAFFIC-PLAN.md` holds the measured baseline,
+  weekly targets and two decision gates. Search Console report now runs daily and stores its summary (weekly
+  clicks/impressions + an indexing sample from `tools/index-check.js`) in a draft release "search-report" that cloud
+  sessions read with gh api. New `scripts/pair-pages.js` (called from generate-seo.js) writes 606 English pages
+  `/visa/<dest>/<passport>/` for IN, PH, NG. Gates: no page for pairs in conflict or "no entry"; each page states how
+  many sources agree; the official portal is linked only when its mechanism (eTA/eVisa/visa) matches the answer.
+  Gotcha: `.facts` is a global grid class (do not reuse it for lists). Next batch only if the indexing rate >= 40%.
+
 - **Round 43 (2026-12-01: AdSense rejection, more original content):** AdSense rejected the first application with no
   listed reason (console shows only "account wasn't approved" + Resubmit). ads.txt, the loader, privacy, about/contact
   were all fine, so the cause is content judgement (templated pages, young site). Added 6 sourced guides (Schengen
