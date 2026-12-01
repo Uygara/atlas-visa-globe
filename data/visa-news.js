@@ -6,6 +6,8 @@
 //                sourceUrl is just a domain homepage (no specific path).
 
 window.VISA_NEWS = [
+  {"id":"fco:1926022452", "date":"2026-11-30", "source":"fco", "sourceUrl":"https://www.gov.uk/foreign-travel-advice/russia", "title":"Russia", "summary":"Updated information about land border crossings ('Safety and security' page).", "affects":{"passports":[], "destinations":["RU"]}, "severity":"neutral"},
+  {"id":"fco:aad5856838", "date":"2026-11-30", "source":"fco", "sourceUrl":"https://www.gov.uk/foreign-travel-advice/japan", "title":"Japan", "summary":"Updated information about pre-registering for immigration clearance and customs declaration (see ‘Visa requirements’ on 'Entry requirements’ page).", "affects":{"passports":[], "destinations":["JP"]}, "severity":"neutral"},
   {"id":"wiki:57bdbb47e2", "date":"2026-11-29", "source":"wiki", "sourceUrl":"https://en.wikipedia.org/wiki/Visa_policy_of_Turkey", "title":"Turkey: Türkiye suspends visa exemption for Montenegrin citizens", "summary":"", "affects":{"passports":[], "destinations":["TR"]}, "severity":"warning"},
   {"id":"fco:0a624cc8d6", "date":"2026-11-24", "source":"fco", "sourceUrl":"https://www.gov.uk/foreign-travel-advice/mexico", "title":"Mexico", "summary":"Updated information about travelling with children (‘Entry requirements’ page).", "affects":{"passports":[], "destinations":["MX"]}, "severity":"neutral"},
   {"id":"wiki:3f7b2d7beb", "date":"2026-11-22", "source":"wiki", "sourceUrl":"https://en.wikipedia.org/wiki/Visa_policy_of_the_Schengen_Area", "title":"the Schengen Area: Cyprus and Poland added to exceptions to the exemption list", "summary":"", "affects":{"passports":[], "destinations":["PL"]}, "severity":"positive"},
