@@ -3,12 +3,16 @@ name: Daily report
 # Every morning: yesterday's traffic, clicks and sign-ups in Turkish (tools/daily-report.js).
 # The result is kept in one draft release named "daily-report". Drafts are visible only to people with
 # write access, so the numbers stay out of the public repository. A scheduled Claude task reads the
-# draft at 08:00 Istanbul time and emails it to the owner.
+# draft at 07:42 Istanbul time and emails it to the owner.
 # Needs the FIREBASE_SERVICE_ACCOUNT secret (GA4 Viewer + Firestore); without it the job does nothing.
 
 on:
   schedule:
-    - cron: "23 4 * * *"   # 07:23 Istanbul
+    # GitHub starts scheduled runs late, sometimes by more than an hour (on 2026-12-01 the 04:23 UTC run had
+    # not started by 04:42, when the email task read the draft). Two runs well ahead of the email; the second
+    # simply overwrites the draft with fresher numbers.
+    - cron: "37 2 * * *"   # 05:37 Istanbul
+    - cron: "47 3 * * *"   # 06:47 Istanbul (backup)
   workflow_dispatch: {}
 
 jobs:
