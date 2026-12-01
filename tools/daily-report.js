@@ -126,7 +126,19 @@ function trend(now, base) {
 }
 const secs = (s) => { s = Math.round(s); return s >= 60 ? `${Math.floor(s / 60)} dk ${s % 60} sn` : `${s} sn`; };
 
-function compose({ ga, gaErr, cf, cfErr, fs: F, fsErr }) {
+// Failed GitHub Actions runs in the last 24 hours. GitHub's own failure emails are switched off
+// (the owner wants one morning email), so failures are listed here instead.
+function ciFailures() {
+  const repo = process.env.GITHUB_REPOSITORY || "Uygara/atlas-visa-globe";
+  const since = new Date(Date.now() - 864e5).toISOString().slice(0, 19);
+  const out = execFileSync("gh", ["api", `repos/${repo}/actions/runs?status=failure&per_page=100&created=>${since}`,
+    "--jq", ".workflow_runs[].name"], { encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+  const n = {};
+  for (const name of out.split("\n").filter(Boolean)) n[name] = (n[name] || 0) + 1;
+  return n;
+}
+
+function compose({ ga, gaErr, cf, cfErr, fs: F, fsErr, ci, ciErr }) {
   const L = [];
   let date = null;
   if (ga) {
@@ -171,6 +183,11 @@ function compose({ ga, gaErr, cf, cfErr, fs: F, fsErr }) {
     if (errs.length) L.push("Okunamadı: " + errs.join("; ").slice(0, 200));
   } else L.push(`Kayıtlar okunamadı: ${fsErr}`);
   L.push("");
+  if (ci) {
+    const names = Object.keys(ci);
+    L.push(names.length ? "Başarısız otomatik iş (son 24 saat): " + names.map((k) => `${k} (${ci[k]} kez)`).join(", ") + "." : "Otomatik işler: son 24 saatte başarısız çalışma yok.");
+    L.push("");
+  } else if (ciErr) { L.push(`Otomatik işlerin durumu okunamadı: ${ciErr}`); L.push(""); }
   // How fast rule changes reached the site (tools/latency-report.js); the owner wants this followed.
   try { const lat = require("./latency-report.js"); L.push(lat.turkishLine(lat.measure(lat.load()))); L.push(""); } catch (e) { /* report still goes out */ }
   const notes = [];
@@ -187,6 +204,7 @@ if (require.main === module) (async () => {
   const st = {};
   try { st.ga = await ga4(); } catch (e) { st.gaErr = e.message; }
   try { st.cf = await cloudflare(); } catch (e) { st.cfErr = e.message; }
+  try { st.ci = ciFailures(); } catch (e) { st.ciErr = String(e.message).split("\n")[0].slice(0, 160); }
   try { st.fs = firestore(); } catch (e) { st.fsErr = String(e.message).split("\n")[0].slice(0, 200); }
   const { date, text } = compose(st);
   if (process.argv.includes("--json")) console.log(JSON.stringify({ date, made: new Date().toISOString(), text, data: { ga: st.ga || null, cf: st.cf || null } }));
