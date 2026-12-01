@@ -1,24 +1,27 @@
 name: Search Console report
 
-# Weekly Search Console deep dive (tools/gsc-deep.js), so search work is based on real queries without the
-# owner's laptop. Summary in the job log; full rows as a 90-day artifact (not committed: the repo is public).
+# Daily Search Console deep dive (tools/gsc-deep.js), so search work is based on real queries without the
+# owner's laptop. The summary goes into one draft release named "search-report" (drafts are visible only to
+# repo writers, and cloud Claude sessions can read it with gh api; they cannot read job logs or artifacts).
+# Full rows stay a 90-day artifact (not committed: the repo is public). Targets: docs/TRAFFIC-PLAN.md.
 # Needs the FIREBASE_SERVICE_ACCOUNT secret (the service account has Search Console read access).
 on:
   schedule:
-    - cron: "30 7 * * 1"   # Mondays 07:30 UTC
+    - cron: "10 3 * * *"   # daily 03:10 UTC
   workflow_dispatch:
     inputs:
       days:
         description: "Days to look back"
-        default: "28"
+        default: "90"
 
 jobs:
   report:
     runs-on: ubuntu-latest
     permissions:
-      contents: read
+      contents: write   # create and edit the draft release
     env:
       FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+      GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v4
         if: env.FIREBASE_SERVICE_ACCOUNT != ''
@@ -31,8 +34,21 @@ jobs:
         run: |
           mkdir -p .secrets
           printf '%s' "$FIREBASE_SERVICE_ACCOUNT" > .secrets/firebase-admin.json
-          node tools/gsc-deep.js --days "${{ inputs.days || '28' }}"
+          set -e
+          node tools/gsc-deep.js --days "${{ inputs.days || '90' }}" | tee gsc.txt
           rm -f .secrets/firebase-admin.json
+      - name: Store the summary in the draft release
+        if: env.FIREBASE_SERVICE_ACCOUNT != ''
+        run: |
+          set -e
+          body="$(printf 'Made %s\n\n' "$(date -u +%FT%TZ)"; cat gsc.txt)"
+          id="$(gh api "repos/$GITHUB_REPOSITORY/releases?per_page=100" --jq '[.[] | select(.draft and .name == "search-report")][0].id // empty')"
+          if [ -n "$id" ]; then
+            gh api -X PATCH "repos/$GITHUB_REPOSITORY/releases/$id" -f body="$body" > /dev/null
+          else
+            gh api -X POST "repos/$GITHUB_REPOSITORY/releases" -f tag_name=search-report -f name=search-report -F draft=true -f body="$body" > /dev/null
+          fi
+          echo "stored"
       - uses: actions/upload-artifact@v4
         if: env.FIREBASE_SERVICE_ACCOUNT != ''
         with:

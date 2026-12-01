@@ -54,11 +54,20 @@ function template(q) {
   const [pages, queries, pq, countries, devices] = await Promise.all([
     query(tok, ["page"], 500), query(tok, ["query"], 5000), query(tok, ["page", "query"], 5000),
     query(tok, ["country"], 30), query(tok, ["device"], 5)]);
+  const dates = await query(tok, ["date"], 400);
   fs.mkdirSync(path.join(ROOT, ".autopilot"), { recursive: true });
   fs.writeFileSync(path.join(ROOT, ".autopilot", "gsc-deep.json"), JSON.stringify({ at: new Date().toISOString(), days: DAYS, pages, queries, pq, countries, devices }));
 
   const sum = (rows, k) => rows.reduce((a, r) => a + r[k], 0);
   console.log(`GSC ${DAYS}d: ${sum(queries, "clicks")} clicks / ${sum(queries, "impressions")} impr in ${queries.length} queries, ${pages.length} pages`);
+  // Weekly totals (Mon-Sun, oldest first) so docs/TRAFFIC-PLAN.md targets can be checked week by week.
+  const weeks = {};
+  for (const r of dates) {
+    const d = new Date(r.keys[0] + "T00:00:00Z"); d.setUTCDate(d.getUTCDate() - ((d.getUTCDay() + 6) % 7));
+    const k = d.toISOString().slice(0, 10); weeks[k] = weeks[k] || { c: 0, i: 0, n: 0 };
+    weeks[k].c += r.clicks; weeks[k].i += r.impressions; weeks[k].n++;
+  }
+  console.log("weeks (week of, clicks, impr, days): " + Object.keys(weeks).sort().map((k) => `${k} ${weeks[k].c}/${weeks[k].i}${weeks[k].n < 7 ? " (" + weeks[k].n + "d)" : ""}`).join(" · "));
   const bands = [[1, 3], [3, 5], [5, 10], [10, 20], [20, 50], [50, 999]];
   console.log("by position: " + bands.map(([a, b]) => {
     const rs = queries.filter((r) => r.position >= a && r.position < b);
