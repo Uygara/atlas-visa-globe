@@ -14,7 +14,7 @@
    işle; "Signed agreements in the news" bölümü önce. Zamanlanmış triage günde üç kez (08:13/13:13/19:13) çalışıyor.
    İlk günlerde çift haberleri gürültülü olursa `backend/pair-news.js` filtresini sıkılaştır. Gecikme: `node tools/latency-report.js`.
    Açık doğrulamalar (geriye dönük tarama, 30 Kasım): **Mısır ↔ Irak** vize kaldırma anlaşması (23 Kasım imza, yürürlük tarihi
-   belirsiz); **Gana → Zambiya, Maldivler, Antigua ve Barbuda** vizesiz (Gana Dışişleri 8 Eylül duyurusu, "yürürlüğe girince"
+   belirsiz; 1 Aralık: Mısır e-Vize portalı Irak'ı hâlâ e-Vize listesinde tutuyor, IQ→EG override `ev`; yürürlüğe girince kaldır); **Gana → Zambiya, Maldivler, Antigua ve Barbuda** vizesiz (Gana Dışişleri 8 Eylül duyurusu, "yürürlüğe girince"
    diyor, tarih yok; bizde GH→ZM ev, GH→AG ev, GH→MV voa); **Belarus ↔ Maldivler** (24 Eylül imza); **Sri Lanka ↔ Tayland**
    (22 Kasım imza, 30 gün); **Özbekistan ↔ Umman** (17-19 Kasım, 30 gün). Özbekistan'ın Hindistan muafiyeti (31 Ağustos) yalnızca
    geçerli ABD/İngiltere/Schengen vizesi olanlara: IN→UZ ev doğru, koşul notu eklenebilir. Resmî metinle doğrulanırsa uygula.
