@@ -408,6 +408,51 @@ window.applyThailandList = function (r, passportIso2, destIso2) {
   if (e) return { ...r, status: e.status, days: e.days };
   return r.status === "ev" || r.status === "vr" ? r : { ...r, status: "vr", days: null };
 };
+// ───────────────────────────────────────────────────────────────────────────
+// Destination-published lists (Hong Kong, Macao). Wikipedia's passport pages often have no row for
+// these two (109 of 200 passports lack Macao, 126 lack Hong Kong), so the map fell back to the
+// passport's default answer. Both governments publish one complete list; it is applied here.
+// Found by the cross-check of 30 Nov 2026 (backend/cross-check.js); both pages are watched every two
+// hours by the rule watch, so a change to either list shows up in the rule-change issue.
+//   HK: Immigration Department, "Visit Visa / Entry Permit Requirements", table "updated in August 2026",
+//       https://www.immd.gov.hk/eng/services/visas/visit-transit/visit-visa-entry-permit.html
+//       Nationals not in the table: visa-free 7 days. India: pre-arrival registration (PAR) online.
+//       Albania: biometric passports only (non-biometric need a visa). Kosovo and Northern Cyprus
+//       passports are not recognised by China, so the 7-day rule is not applied to them.
+//   MO: Public Security Police, "Visa and Entry Permit Exemption" (88 countries) and "Limit of Stay",
+//       https://www.gov.mo/en/services/ps-1474/ps-1474b/ . Passports not on the list keep their scraped
+//       answer: Macao issues visas on arrival to many of them, which the page does not list.
+const _DEST_LISTS = {
+  HK: { others: { status: "vf", days: 7 }, keep: ["CN", "MO", "TW", "HK", "XK", "XN"], lists: [
+    ["vr", null, "AF AO AZ BD BI CD CF CG CI CM CU ER ET GH GM GW IQ IR KG KH KP LA LB LK LR LY MD MM NG NP PK PS RW SD SL SN SO SS SY SZ TG TJ TM UZ VN YE"],
+    ["vf", 14, "AL BA BF BJ BT DJ DZ FM GA GN GQ HT KM KZ LS ME MG MH MK ML MN MR MZ NE PH PW RU SR ST TD UA VA"],
+    ["vf", 30, "AE AM BH BO BY CR CV DO GE GT HN ID JO KW MA NI OM PA PE PY QA SB SV TH TN UG WS ZA"],
+    ["vf", 90, "AD AG AR AT AU BB BE BG BN BR BS BW BZ CA CH CL CO CY CZ DE DK DM EC EE EG ES FI FJ FK FR GD GL GR GY HR HU IE IL IS IT JM JP KE KI KN KR LC LI LT LU LV MC MT MU MV MW MX MY NA NL NO NR NZ PG PL PT RO SA SC SE SG SI SK SM TO TR TT TV TZ US UY VC VE VG VU ZM ZW"],
+    ["vf", 180, "GB"],
+    ["eta", 14, "IN"],
+  ] },
+  MO: { others: null, lists: [
+    ["vf", 14, "BN KZ"],
+    ["vf", 90, "AT BE BG HR CZ DK EE FI FR DE GR HU IS IE IT LV LI LT LU MT NL NO PL PT RO SK SI ES SE CH " +
+               "AL AD BA BR CV DM EG GD JP MA KR MK ML MU MX MD MN ME AM RS TZ UY MC CY IL LB NZ"],
+    ["vf", 180, "GB"],
+    ["vf", 30, "ID PH AU AR BY EC KI CA RU WS SM CL SC SG MY ZA NA TH TR AE US IN SA QA KW BH OM FJ"],
+  ] },
+};
+window.DEST_ENTRY = {};
+for (const [d, cfg] of Object.entries(_DEST_LISTS)) {
+  const m = window.DEST_ENTRY[d] = { others: cfg.others, keep: new Set(cfg.keep || []), map: {} };
+  for (const [status, days, list] of cfg.lists) for (const p of list.split(" ")) m.map[p] = { status, days };
+}
+window.applyDestinationList = function (r, passportIso2, destIso2) {
+  const m = window.DEST_ENTRY[destIso2];
+  if (!m || !r || !passportIso2 || r.status === "self" || r.status === "ban" || r.status === "na" || m.keep.has(passportIso2)) return r;
+  const e = m.map[passportIso2] || m.others;
+  if (!e) return r;
+  // "Visa required" keeps a scraped eVisa: Hong Kong issues its visas as e-Visas through an online application.
+  if (e.status === "vr" && (r.status === "ev" || r.status === "vr")) return r;
+  return { ...r, status: e.status, days: e.days };
+};
 // European microstates de-facto inside the Schengen travel zone: not formal
 // members, but they have no border controls of their own — Andorra is only
 // reachable through France/Spain (and re-entering Schengen needs the very

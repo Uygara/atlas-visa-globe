@@ -29,6 +29,19 @@ function readChangelog(file = CHANGELOG_PATH) {
 const pairKey = (c) => `${(c.affects.passports || [])[0]}>${c.affects.dest}`;
 const dayMs = (d) => new Date(d + "T00:00:00Z").getTime();
 
+// Provenance and timing kept on an entry (see serializeEntry):
+//   detectedAt  when our scrape first saw the new status (ISO time, UTC)
+//   source      { page, revid, editedAt }: the Wikipedia revision that carried it
+//   effective   date the rule took effect, when an official or news source says so
+//   announced   date it was first announced
+//   leadAt      when the rule watch first reported a news lead for it
+const META_KEYS = ["detectedAt", "source", "effective", "announced", "leadAt", "ref"];
+function meta(c) {
+  const out = {};
+  for (const k of META_KEYS) if (c[k] != null) out[k] = c[k];
+  return out;
+}
+
 function collapseFlipFlops(entries, windowDays = FLIP_WINDOW_DAYS) {
   const groups = new Map();
   for (const c of entries) {
@@ -48,7 +61,8 @@ function collapseFlipFlops(entries, windowDays = FLIP_WINDOW_DAYS) {
         && c.statusFrom === run.statusTo
         && dayMs(c.date) - dayMs(run.date) <= windowDays * DAY_MS;
       if (chained) {
-        run = { ...run, date: c.date, statusTo: c.statusTo };
+        // The net change was seen when its last step was seen.
+        run = { ...run, ...meta(c), date: c.date, statusTo: c.statusTo };
       } else {
         flush();
         run = { ...c };
@@ -116,7 +130,8 @@ function loadResolver(dataDir = path.join(__dirname, "..", "data")) {
 
 function serializeEntry(c) {
   const passport = (c.affects.passports || [])[0];
-  return `  {\n    date: "${c.date}",\n    title: "${c.title}",\n    affects: { dest: "${c.affects.dest}", passports: ["${passport}"] },\n    statusFrom: "${c.statusFrom}", statusTo: "${c.statusTo}",\n  },`;
+  const extra = Object.entries(meta(c)).map(([k, v]) => `\n    ${k}: ${JSON.stringify(v)},`).join("");
+  return `  {\n    date: "${c.date}",\n    title: "${c.title}",\n    affects: { dest: "${c.affects.dest}", passports: ["${passport}"] },\n    statusFrom: "${c.statusFrom}", statusTo: "${c.statusTo}",${extra}\n  },`;
 }
 
 function writeChangelog(header, entries, file = CHANGELOG_PATH) {
@@ -124,7 +139,7 @@ function writeChangelog(header, entries, file = CHANGELOG_PATH) {
   fs.writeFileSync(file, `${header}window.CHANGELOG = [\n${body}\n];\n`);
 }
 
-module.exports = { readChangelog, collapseFlipFlops, reconcile, rawStatus, loadResolver, writeChangelog, FLIP_WINDOW_DAYS };
+module.exports = { META_KEYS, readChangelog, collapseFlipFlops, reconcile, rawStatus, loadResolver, writeChangelog, FLIP_WINDOW_DAYS };
 
 if (require.main === module && process.argv.includes("--clean")) {
   const { header, entries } = readChangelog();

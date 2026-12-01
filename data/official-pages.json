@@ -1,0 +1,886 @@
+{
+ "about": "Government pages per destination that state visa rules. Watched every two hours by backend/watch-sources.js; entries with status/start/end are also read as lists by backend/official-pages.js. Found 2026-11-30, reachability from GitHub runners checked the same day.",
+ "pages": [
+  {
+   "id": "al-1",
+   "dest": "AL",
+   "url": "https://punetejashtme.gov.al/en/?p=553",
+   "kind": "rules",
+   "lang": "en",
+   "note": "MFA page; names Saudi Arabia, Qatar, Iran, UAE, US, UK only; no full list"
+  },
+  {
+   "id": "dz-1",
+   "dest": "DZ",
+   "url": "https://cglondon.mfa.gov.dz/services-for-foreigners/entry-visa-to-algeria",
+   "kind": "list",
+   "lang": "en",
+   "note": "Algerian consulate London (MFA); 9 visa-exempt countries listed"
+  },
+  {
+   "id": "ao-1",
+   "dest": "AO",
+   "url": "https://angolaembassy.hu/en/isencao_de_vistos_conheca_a_lista_dos_98_paises_isentos_do_visto_de_turismo_89",
+   "kind": "list",
+   "lang": "en",
+   "note": "Embassy of Angola in Hungary; may be dated 2023 announcement"
+  },
+  {
+   "id": "ag-1",
+   "dest": "AG",
+   "url": "https://www.abconsulate.nyc/applying-for-a-visa",
+   "kind": "rules",
+   "lang": "en",
+   "note": "Consulate page; names 9 visa-required countries, exempt list is on a linked page"
+  },
+  {
+   "id": "am-1",
+   "dest": "AM",
+   "url": "https://mfa.am/en/whoneedvisa",
+   "kind": "list",
+   "lang": "en",
+   "note": "HTML table of 67 countries with passport types"
+  },
+  {
+   "id": "az-1",
+   "dest": "AZ",
+   "url": "https://migration.gov.az/en/page/49",
+   "kind": "list",
+   "lang": "en",
+   "note": "State Migration Service; 18 visa-free countries named, e-visa eligibility on evisa.gov.az"
+  },
+  {
+   "id": "bs-1",
+   "dest": "BS",
+   "url": "https://mofa.gov.bs/consular-services/needs-visas-enter-bahamas/",
+   "kind": "list",
+   "lang": "en",
+   "note": "MFA; lists 73 visa-required countries only (others exempt)"
+  },
+  {
+   "id": "bd-1",
+   "dest": "BD",
+   "url": "https://voa.specialbranch.gov.bd/public/voa-info.html",
+   "kind": "rules",
+   "lang": "en",
+   "note": "Special Branch VoA info; about 20 countries eligible only when no Bangladesh mission in departure country"
+  },
+  {
+   "id": "bb-1",
+   "dest": "BB",
+   "url": "https://www.foreign.gov.bb/visa-information",
+   "kind": "rules",
+   "lang": "en",
+   "note": "Page has no list; PDF https://www.foreign.gov.bb/wp-content/uploads/2022/08/Updated-visa-list-August-2022.pdf (2022, not fetched)"
+  },
+  {
+   "id": "bz-1",
+   "dest": "BZ",
+   "url": "https://immigration.gov.bz/visa/visa-who-qualify/",
+   "kind": "list",
+   "lang": "en",
+   "note": "Belize Immigration table of about 234 countries"
+  },
+  {
+   "id": "bt-1",
+   "dest": "BT",
+   "url": "https://www.doi.gov.bt/?p=566",
+   "kind": "rules",
+   "lang": "en",
+   "note": "Department of Immigration; all others need e-visa",
+   "blocked": "network timeout at: https://www.doi.gov.bt/?p=566 (GitHub runner, 2026-11-30)"
+  },
+  {
+   "id": "bh-1",
+   "dest": "BH",
+   "url": "https://www.evisa.gov.bh/list-of-onarrival-visa-country.html",
+   "kind": "list",
+   "lang": "en",
+   "note": "official eVisa portal, seen in search results; fetch failed",
+   "blocked": "HTTP 403 (GitHub runner, 2026-11-30)"
+  },
+  {
+   "id": "bh-2",
+   "dest": "BH",
+   "url": "https://evisa.gov.bh/list-of-online-visa-country.html",
+   "kind": "list",
+   "lang": "en",
+   "note": "official eVisa portal, seen in search results; fetch failed",
+   "blocked": "HTTP 403 (GitHub runner, 2026-11-30)"
+  },
+  {
+   "id": "br-1",
+   "dest": "BR",
+   "url": "https://www.gov.br/mre/pt-br/assuntos/portal-consular/vistos/informacoes-sobre-vistos-para-estrangeiros-viajarem-ao-brasil",
+   "kind": "rules",
+   "lang": "pt",
+   "note": "seen in search; fetch blocked by captcha"
+  },
+  {
+   "id": "cn-1",
+   "dest": "CN",
+   "url": "https://en.nia.gov.cn/n147418/n147463/c181350/content.html",
+   "kind": "list",
+   "lang": "en",
+   "note": "NIA page dated 14 Apr 2025, likely outdated (search showed 75 countries by Jul 2025)",
+   "blocked": "HTTP 404 (GitHub runner, 2026-11-30)"
+  },
+  {
+   "id": "co-1",
+   "dest": "CO",
+   "url": "https://cancilleria.gov.co/node/26926",
+   "kind": "list",
+   "lang": "es",
+   "note": "Ministerio de Relaciones Exteriores",
+   "blocked": "HTTP 403 (GitHub runner, 2026-11-30)"
+  },
+  {
+   "id": "cu-1",
+   "dest": "CU",
+   "url": "https://cubaminrex.cu/es/listado-de-acuerdos-exencion-de-visado",
+   "kind": "list",
+   "lang": "es",
+   "note": "MINREX page seen in search; fetch failed",
+   "blocked": "Parse Error: Invalid header t (GitHub runner, 2026-11-30)"
+  },
+  {
+   "id": "cy-1",
+   "dest": "CY",
+   "url": "https://mfa.gov.cy/visa-information.html",
+   "kind": "rules",
+   "lang": "en",
+   "note": "MFA page; headings only in fetched text, names not extracted",
+   "blocked": "HTTP 403 (GitHub runner, 2026-11-30)"
+  },
+  {
+   "id": "dm-1",
+   "dest": "DM",
+   "url": "https://www.dominica.gov.dm/services/passports-and-travel-documents-non-nationals/do-i-need-a-visa-to-enter-into-dominica",
+   "kind": "list",
+   "lang": "en",
+   "note": "government page; Commonwealth and CARICOM via links"
+  },
+  {
+   "id": "ec-1",
+   "dest": "EC",
+   "url": "https://www.cancilleria.gob.ec/2020/06/30/lista-de-paises-que-deben-presentar-visa-al-ingresar-al-ecuador/",
+   "kind": "list",
+   "lang": "es",
+   "note": "Cancilleria page dated 2020 seen in search; fetch failed, may be outdated",
+   "blocked": "request to https://www.cancilleria.gob.ec/2020/06/30/lista-d (GitHub runner, 2026-11-30)"
+  },
+  {
+   "id": "sz-1",
+   "dest": "SZ",
+   "url": "https://evisa.gov.sz/VisaApplicationGuidelines",
+   "kind": "rules",
+   "lang": "en",
+   "note": "official eVisa portal guidelines; names no countries in fetched text, says unlisted countries need no visa"
+  },
+  {
+   "id": "fj-1",
+   "dest": "FJ",
+   "url": "https://www.foreignaffairs.gov.fj/?p=37132",
+   "kind": "list",
+   "lang": "en",
+   "note": "Ministry of Foreign Affairs, about 110 visa-exempt countries | list checked 2026-11-30: 105 countries, Antigua & Barbuda … ?",
+   "status": "vf",
+   "start": "are NOT required to obtain a visitors visa before entering Fiji:",
+   "end": "Visa exempted travellers must have on their person:"
+  },
+  {
+   "id": "gm-1",
+   "dest": "GM",
+   "url": "https://gambia.gov.gm/?p=8640",
+   "kind": "rules",
+   "lang": "en",
+   "note": "official government portal; exempts UK, EU, Commonwealth, ECOWAS by group, no country names",
+   "blocked": "certificate has expired (GitHub runner, 2026-11-30)"
+  },
+  {
+   "id": "gy-1",
+   "dest": "GY",
+   "url": "https://minfor.gov.gy/node/173",
+   "kind": "list",
+   "lang": "en",
+   "note": "Ministry of Foreign Affairs, about 71 visa-free countries"
+  },
+  {
+   "id": "gd-1",
+   "dest": "GD",
+   "url": "https://grenadaembassyusa.org/consulate/consular-visitors/",
+   "kind": "rules",
+   "lang": "en",
+   "note": "embassy page, no list; links to PDF Complete Country Visa Requirements for Grenada"
+  },
+  {
+   "id": "in-1",
+   "dest": "IN",
+   "url": "https://indianvisaonline.gov.in/evisa/",
+   "kind": "list",
+   "lang": "en",
+   "note": "official eVisa portal lists about 174 eligible countries"
+  },
+  {
+   "id": "id-1",
+   "dest": "ID",
+   "url": "https://www.imigrasi.go.id/wna/daftar-visa-indonesia/A1?lang=en-US",
+   "kind": "rules",
+   "lang": "en",
+   "note": "Directorate General of Immigration; country list not in fetched text",
+   "blocked": "HTTP 403 (GitHub runner, 2026-11-30)"
+  },
+  {
+   "id": "ie-1",
+   "dest": "IE",
+   "url": "https://www.dfa.ie/irish-embassy/uganda/our-services/visas/visas-for-ireland/who-needs-a-visa",
+   "kind": "list",
+   "lang": "en",
+   "note": "Dept of Foreign Affairs, Schedule 1 about 87 visa-exempt countries"
+  },
+  {
+   "id": "iq-1",
+   "dest": "IQ",
+   "url": "https://mofa.gov.iq/losangeles/en/obtaining-a-visa-on-arrival/",
+   "kind": "list",
+   "lang": "en",
+   "note": "Iraqi MFA mission page, about 10 countries plus EU; may be outdated (VOA ended for many)",
+   "blocked": "HTTP 403 (GitHub runner, 2026-11-30)"
+  },
+  {
+   "id": "et-1",
+   "dest": "ET",
+   "url": "https://ethioembassy.org.uk/?p=444",
+   "kind": "portal",
+   "lang": "en",
+   "note": "embassy page on online e-visa; not fetched, no country list confirmed"
+  },
+  {
+   "id": "kz-1",
+   "dest": "KZ",
+   "url": "https://www.gov.kz/memleket/entities/mfa-kiev/press/article/details/427?lang=en",
+   "kind": "list",
+   "lang": "en",
+   "note": "gov.kz embassy page seen in search, not fetched | list checked 2026-11-30: 44 countries, Australia … ?",
+   "status": "vf",
+   "start": "Citizens of following countries may enter and exit Kazakhstan without issuing visas",
+   "end": "We also inform that the internal affairs bodies"
+  },
+  {
+   "id": "kr-1",
+   "dest": "KR",
+   "url": "https://www.mofa.go.kr/il-en/brd/m_11417/view.do?seq=759921",
+   "kind": "list",
+   "lang": "en",
+   "note": "MOFA mission notice, not fetched (robots blocked)"
+  },
+  {
+   "id": "kg-1",
+   "dest": "KG",
+   "url": "https://invest.gov.kg/investors-guide/visa",
+   "kind": "list",
+   "lang": "en",
+   "note": "government investment agency; scraped text names only 4 countries, lists appear dynamic",
+   "blocked": "HTTP 404 (GitHub runner, 2026-11-30)"
+  },
+  {
+   "id": "la-1",
+   "dest": "LA",
+   "url": "https://immigration.gov.la/?p=633",
+   "kind": "rules",
+   "lang": "en",
+   "note": "official immigration site, fetched text had no list",
+   "blocked": "(0 names) (GitHub runner, 2026-11-30)"
+  },
+  {
+   "id": "ls-1",
+   "dest": "LS",
+   "url": "https://www.homeaffairs.gov.ls/do-i-need-a-visa/",
+   "kind": "rules",
+   "lang": "en",
+   "note": "Home Affairs; no country names, only reciprocal agreements and some Commonwealth"
+  },
+  {
+   "id": "mw-1",
+   "dest": "MW",
+   "url": "https://visitmalawi.mw/?p=2119",
+   "kind": "list",
+   "lang": "en",
+   "note": "tourism site; says SADC and COMESA exempt, no country names | list checked 2026-11-30: 21 countries, Antigua and Barbuda … ?",
+   "status": "vf",
+   "start": "Visa-Exempt Countries",
+   "end": "COMESA Laissez-Passer"
+  },
+  {
+   "id": "my-1",
+   "dest": "MY",
+   "url": "https://www.imi.gov.my/index.php/en/main-services/visa/visa-requirement-by-country/",
+   "kind": "list",
+   "lang": "en",
+   "note": "Immigration Dept; about 51 visa-free and 30 visa-required"
+  },
+  {
+   "id": "mv-1",
+   "dest": "MV",
+   "url": "https://mdvmission.gov.mv/un",
+   "kind": "rules",
+   "lang": "en",
+   "note": "mission page redirect seen, not fetched; rule is visa on arrival for all"
+  },
+  {
+   "id": "ki-1",
+   "dest": "KI",
+   "url": "https://visitkiribati.travel/?p=6294",
+   "kind": "list",
+   "lang": "en",
+   "note": "tourism authority page, about 69 entries",
+   "blocked": "HTTP 526 (GitHub runner, 2026-11-30)"
+  },
+  {
+   "id": "il-1",
+   "dest": "IL",
+   "url": "https://www.gov.il/en/departments/dynamiccollectors/ashrotzarim",
+   "kind": "list",
+   "lang": "en",
+   "note": "official gov.il collector page seen in search; fetch failed, dynamic page",
+   "blocked": "HTTP 403 (GitHub runner, 2026-11-30)"
+  },
+  {
+   "id": "mh-1",
+   "dest": "MH",
+   "url": "https://rmiimmigration.org/?p=658",
+   "kind": "rules",
+   "lang": "en",
+   "note": "Official RMI immigration page; names groups only, full VOA list is a separate PDF"
+  },
+  {
+   "id": "mx-1",
+   "dest": "MX",
+   "url": "https://embamex.sre.gob.mx/canada/index.php/en/countriesvisa",
+   "kind": "list",
+   "lang": "en",
+   "note": "Mexican embassy page listing about 135 visa-required countries; inverse list, links to INM page",
+   "blocked": "(0 names) (GitHub runner, 2026-11-30)"
+  },
+  {
+   "id": "md-1",
+   "dest": "MD",
+   "url": "https://www.mfa.gov.md/en/node/1289",
+   "kind": "list",
+   "lang": "en",
+   "note": "MFA Moldova, about 100 visa-free countries",
+   "blocked": "Hostname/IP does not match certificate's altnames: Host: (GitHub runner, 2026-11-30)"
+  },
+  {
+   "id": "mc-1",
+   "dest": "MC",
+   "url": "https://monservicepublic.gouv.mc/en/thematiques/transports-et-mobilite/voyages/visiter-monaco/sejourner-a-monaco",
+   "kind": "rules",
+   "lang": "en",
+   "note": "Official Monaco public service portal; Schengen rules, EEA list only"
+  },
+  {
+   "id": "mn-1",
+   "dest": "MN",
+   "url": "https://en.consul.mn/visa/c/83",
+   "kind": "list",
+   "lang": "en",
+   "note": "Mongolia consular portal",
+   "blocked": "HTTP 523 (GitHub runner, 2026-11-30)"
+  },
+  {
+   "id": "me-1",
+   "dest": "ME",
+   "url": "https://www.gov.me/en/article/visas",
+   "kind": "list",
+   "lang": "en",
+   "note": "Government of Montenegro, about 100 countries, 90 days",
+   "blocked": "network timeout at: https://www.gov.me/en/article/visas (GitHub runner, 2026-11-30)"
+  },
+  {
+   "id": "mm-1",
+   "dest": "MM",
+   "url": "https://tourism.gov.mm/en/e-visa",
+   "kind": "list",
+   "lang": "en",
+   "note": "Ministry of Hotels and Tourism; table of 100 countries plus 3 territories (item 12 of the page)"
+  },
+  {
+   "id": "na-1",
+   "dest": "NA",
+   "url": "https://mha.gov.na/countries-exempted",
+   "kind": "rules",
+   "lang": "en",
+   "note": "Ministry of Home Affairs; says ordinary passports of listed jurisdictions exempt up to 3 months but list missing from text (maybe image)",
+   "blocked": "unable to verify the first certificate (GitHub runner, 2026-11-30)"
+  },
+  {
+   "id": "np-1",
+   "dest": "NP",
+   "url": "https://ntb.gov.np/plan-your-trip/before-you-come/tourist-visa",
+   "kind": "rules",
+   "lang": "en",
+   "note": "Nepal Tourism Board (government body); names countries that cannot get visa on arrival"
+  },
+  {
+   "id": "ng-1",
+   "dest": "NG",
+   "url": "https://immigration.gov.ng/?p=557",
+   "kind": "rules",
+   "lang": "en",
+   "note": "Nigeria Immigration Service; no country list in page text; reciprocity waiver page also empty",
+   "blocked": "HTTP 404 (GitHub runner, 2026-11-30)"
+  },
+  {
+   "id": "om-1",
+   "dest": "OM",
+   "url": "https://fm.gov.om/visitors/entry-visas",
+   "kind": "list",
+   "lang": "en",
+   "note": "Oman MFA; about 78 plus 24 conditional countries; e-visa eligibility is on the ROP site"
+  },
+  {
+   "id": "pk-1",
+   "dest": "PK",
+   "url": "https://dgip.gov.pk/visa/categories.php",
+   "kind": "list",
+   "lang": "en",
+   "note": "Directorate General of Immigration and Passports; about 50 VOA and about 50 exempt",
+   "blocked": "request to https://dgip.gov.pk/visa/categories.php failed, r (GitHub runner, 2026-11-30)"
+  },
+  {
+   "id": "pw-1",
+   "dest": "PW",
+   "url": "https://palauconsulate.org.uk/visa/",
+   "kind": "rules",
+   "lang": "en",
+   "note": "Palau consulate page; no country list"
+  },
+  {
+   "id": "py-1",
+   "dest": "PY",
+   "url": "https://www2.mre.gov.py/la/index.php/tramites-y-servicios/visas",
+   "kind": "rules",
+   "lang": "es",
+   "note": "Paraguay MRE; no full list on page",
+   "blocked": "HTTP 403 (GitHub runner, 2026-11-30)"
+  },
+  {
+   "id": "ph-1",
+   "dest": "PH",
+   "url": "https://romepe.dfa.gov.ph/21-day-visa-free-entry",
+   "kind": "list",
+   "lang": "en",
+   "note": "Philippine Embassy Rome (DFA); numbered list of about 150 countries. Other DFA posts carry the same list; embassy page may lag",
+   "blocked": "HTTP 403 (GitHub runner, 2026-11-30)"
+  },
+  {
+   "id": "qa-1",
+   "dest": "QA",
+   "url": "https://visitqatar.com/intl-en/practical-info/visas",
+   "kind": "rules",
+   "lang": "en",
+   "note": "Qatar tourism authority; names 37 joint-visa countries, visa-free countries not named in fetched text"
+  },
+  {
+   "id": "ru-1",
+   "dest": "RU",
+   "url": "https://washington.mid.ru/en/consular-services/citizens-usa/visa-to-russia/e_visas/",
+   "kind": "list",
+   "lang": "en",
+   "note": "Russian embassy in USA; e-visa list per decree of 5 Dec 2024"
+  },
+  {
+   "id": "rw-1",
+   "dest": "RW",
+   "url": "https://migration.gov.rw/visa-on-arrival",
+   "kind": "list",
+   "lang": "en",
+   "note": "Rwanda Directorate General of Immigration",
+   "blocked": "network timeout at: https://migration.gov.rw/visa-on-arrival (GitHub runner, 2026-11-30)"
+  },
+  {
+   "id": "kn-1",
+   "dest": "KN",
+   "url": "https://stkittsnevishcuk.gov.kn/?p=12026",
+   "kind": "list",
+   "lang": "en",
+   "note": "St Kitts and Nevis High Commission UK; list looks outdated (1985/86 order, tables inconsistent), low reliability"
+  },
+  {
+   "id": "vc-1",
+   "dest": "VC",
+   "url": "https://foreign.gov.vc/foreign/index.php/33-foreign-policy-section/foreign-policy/54-visa-criteria",
+   "kind": "list",
+   "lang": "en",
+   "note": "SVG Ministry of Foreign Affairs; restricted countries only. Older PDF: foreign.gov.vc/foreign/images/stories/Foreign_Affairs/Updated_Visa_Re",
+   "blocked": "request to https://foreign.gov.vc/foreign/index.php/33-forei (GitHub runner, 2026-11-30)"
+  },
+  {
+   "id": "sm-1",
+   "dest": "SM",
+   "url": "https://esteri.sm/pub1/EsteriSM/en/Servizi-per-utenza/Permessi-di-Soggiorno-e-Residenze.html",
+   "kind": "rules",
+   "lang": "en",
+   "note": "Official San Marino foreign ministry page seen in search; not fetched, no visa list confirmed (travel info page has no visa content)"
+  },
+  {
+   "id": "rs-1",
+   "dest": "RS",
+   "url": "https://welcometoserbia.gov.rs/short-term-stay-based-on-visa-free-regime-or-visa-c",
+   "kind": "rules",
+   "lang": "en",
+   "note": "Official Serbian portal; no list, refers to mfa.gov.rs per-country visa regime pages"
+  },
+  {
+   "id": "xk-1",
+   "dest": "XK",
+   "url": "https://arkivi.mfa-ks.net/en/sherbimet_konsullore/505/kategorit-e-veanta-t-liruara-nga-viza/505.html",
+   "kind": "rules",
+   "lang": "en",
+   "note": "Kosovo MFA archive; no full list, names about 20 jurisdictions for special exemptions"
+  },
+  {
+   "id": "sc-1",
+   "dest": "SC",
+   "url": "https://ics.gov.sc/visa-and-travel/visiting-seychelles",
+   "kind": "rules",
+   "lang": "en",
+   "note": "Seychelles Immigration and Civil Status; general rule only"
+  },
+  {
+   "id": "sl-1",
+   "dest": "SL",
+   "url": "https://slid.gov.sl/?p=218480",
+   "kind": "portal",
+   "lang": "en",
+   "note": "Sierra Leone Immigration Dept page; no nationality list, only links to eVisa portal and fees"
+  },
+  {
+   "id": "sg-1",
+   "dest": "SG",
+   "url": "https://www.ica.gov.sg/enter-transit-depart/entering-singapore/visa_requirements",
+   "kind": "list",
+   "lang": "en",
+   "note": "ICA table of 34 visa-required countries and places; exempt list is the complement | list checked 2026-11-30: 33 countries, Afghanistan … Yemen",
+   "status": "vr",
+   "start": "Click on individual countries/places to find out more.",
+   "end": "Other Travel Documents that Require a Visa"
+  },
+  {
+   "id": "za-1",
+   "dest": "ZA",
+   "url": "https://dirco.gov.za/uk/?p=1541",
+   "kind": "list",
+   "lang": "en",
+   "note": "DIRCO (via High Commission UK) page, ~150 entries by category/stay length | list checked 2026-11-30: 83 countries, ? … Turkey",
+   "status": "vf",
+   "start": "Australian Diplomatic passport holders who are due for accreditation in South Africa are required to apply for a port of entry visa prior to travel.",
+   "end": "Agreements have also been concluded with the following countries"
+  },
+  {
+   "id": "ss-1",
+   "dest": "SS",
+   "url": "https://evisa.gov.ss/eligibility",
+   "kind": "portal",
+   "lang": "en",
+   "note": "official eVisa portal; no country list in page text"
+  },
+  {
+   "id": "lk-1",
+   "dest": "LK",
+   "url": "https://eta.gov.lk/",
+   "kind": "list",
+   "lang": "en",
+   "note": "official ETA portal; also immigration.gov.lk PDF 'Free Tourist Visas for Nationals of 40 Selected Countries' seen in search"
+  },
+  {
+   "id": "sd-1",
+   "dest": "SD",
+   "url": "https://sudanembassy.org/entry-visa/",
+   "kind": "rules",
+   "lang": "en",
+   "note": "Embassy of Sudan (US) page; fee and process, no nationality list"
+  },
+  {
+   "id": "tw-1",
+   "dest": "TW",
+   "url": "https://www.boca.gov.tw/cp-149-4486-7785a-2.html",
+   "kind": "list",
+   "lang": "en",
+   "note": "Bureau of Consular Affairs; ~63 countries with 90/30/14 day stays"
+  },
+  {
+   "id": "tj-1",
+   "dest": "TJ",
+   "url": "https://consular.tj/visaarchive/19-nizomi-beravodid.html",
+   "kind": "rules",
+   "lang": "en",
+   "note": "MFA consular dept; names no countries",
+   "blocked": "HTTP 404 (GitHub runner, 2026-11-30)"
+  },
+  {
+   "id": "tz-1",
+   "dest": "TZ",
+   "url": "https://www.us.tzembassy.go.tz/services/type-of-visa",
+   "kind": "list",
+   "lang": "en",
+   "note": "Tanzania Embassy US page; visa-exempt list ~66 entries"
+  },
+  {
+   "id": "ae-1",
+   "dest": "AE",
+   "url": "https://www.mofa.gov.ae/en/visa-exemptions-for-non-citizen",
+   "kind": "list",
+   "lang": "en",
+   "note": "UAE MOFA; ~195 countries each marked visa free or required"
+  },
+  {
+   "id": "hk-1",
+   "dest": "HK",
+   "url": "https://www.immd.gov.hk/eng/services/visas/visit-transit/visit-visa-entry-permit.html",
+   "kind": "list",
+   "lang": "en",
+   "note": "Immigration Dept table, ~225 rows, ~160 visa-free"
+  },
+  {
+   "id": "vn-1",
+   "dest": "VN",
+   "url": "https://vnembassy-riyadh.mofa.gov.vn/en-us/Consular%20Services/Visa%20Exemption/Pages/default.aspx",
+   "kind": "list",
+   "lang": "en",
+   "note": "MOFA embassy page; ~78 countries plus 45-day exemption resolutions",
+   "blocked": "HTTP 404 (GitHub runner, 2026-11-30)"
+  },
+  {
+   "id": "vn-2",
+   "dest": "VN",
+   "url": "https://mofa.gov.vn/tin-chi-tiet/chi-tiet/viet-nam-39-s-visa-exemption-list-57163-596.html",
+   "kind": "list",
+   "lang": "en",
+   "note": "MOFA central page; fetch returned only metadata, table seen in search snippet"
+  },
+  {
+   "id": "uz-1",
+   "dest": "UZ",
+   "url": "https://gov.uz/en/mfa/pages/o-zbekiston-respublikasi-vizasi",
+   "kind": "list",
+   "lang": "en",
+   "note": "MFA page, three numbered lists | list checked 2026-11-30: 77 countries, Azerbaijan … United States",
+   "status": "vf",
+   "start": "List of countries whose citizens enjoy visa-free entry to the Republic of Uzbekistan.",
+   "end": "Up to 10 days:"
+  },
+  {
+   "id": "sb-1",
+   "dest": "SB",
+   "url": "https://immigration.gov.sb/visas/",
+   "kind": "rules",
+   "lang": "en",
+   "note": "Immigration Division page; no exempt-country list found anywhere official"
+  },
+  {
+   "id": "mo-1",
+   "dest": "MO",
+   "url": "https://www.gov.mo/en/services/ps-1474/ps-1474b/",
+   "kind": "list",
+   "lang": "en",
+   "note": "Macao SAR immigration service page, table of exempt nationalities and limits of stay | list checked 2026-11-30: 86 countries, Albania … Fiji",
+   "status": "vf",
+   "start": "exempted in accordance with the written instruction of the Chief Executive:",
+   "end": "-(a total of 88 countries)-"
+  },
+  {
+   "id": "tl-1",
+   "dest": "TL",
+   "url": "https://migracao.gov.tl/wp/visa-exemptions/",
+   "kind": "list",
+   "lang": "en",
+   "note": "Timor-Leste Migration Service; short list, other agreements not yet in force"
+  },
+  {
+   "id": "tg-1",
+   "dest": "TG",
+   "url": "https://voyage.gouv.tg/about/procedures",
+   "kind": "portal",
+   "lang": "fr",
+   "note": "official gouv.tg travel portal seen in search; fetch blocked by robots.txt, content unverified",
+   "blocked": "(0 names) (GitHub runner, 2026-11-30)"
+  },
+  {
+   "id": "tn-1",
+   "dest": "TN",
+   "url": "https://at-paris.diplomatie.gov.tn/index.php?L=2&id=121",
+   "kind": "rules",
+   "lang": "fr",
+   "note": "MFA embassy page seen in search; fetch blocked, content unverified",
+   "blocked": "getaddrinfo ENOTFOUND at-paris.diplom (GitHub runner, 2026-11-30)"
+  },
+  {
+   "id": "ua-1",
+   "dest": "UA",
+   "url": "https://mfa.gov.ua/consul/foreigners/entry-and-stay/rezhim-vyizdu-inozemciv-do-ukrayini-za-derzhavami",
+   "kind": "list",
+   "lang": "uk",
+   "note": "MFA Ukraine page, title suggests per-country regime; fetch failed, unverified",
+   "blocked": "HTTP 403 (GitHub runner, 2026-11-30)"
+  },
+  {
+   "id": "tv-1",
+   "dest": "TV",
+   "url": "https://www.gov.tv/immigration-customs/",
+   "kind": "rules",
+   "lang": "en",
+   "note": "Government of Tuvalu page seen in search; fetch blocked, unverified",
+   "blocked": "getaddrinfo ENOTFOUND www.gov.tv (GitHub runner, 2026-11-30)"
+  },
+  {
+   "id": "to-1",
+   "dest": "TO",
+   "url": "https://www.tongaembassycn.gov.to/en/going-to-tonga-en/visas-en",
+   "kind": "list",
+   "lang": "en",
+   "note": "Tonga Embassy page, numbered waiver list plus Schengen list"
+  },
+  {
+   "id": "tt-1",
+   "dest": "TT",
+   "url": "https://tntairports.com/travel/before-you-fly/visa-requirements/",
+   "kind": "rules",
+   "lang": "en",
+   "note": "Airports Authority of T&T (state body); partial, groups not enumerated"
+  },
+  {
+   "id": "tm-1",
+   "dest": "TM",
+   "url": "https://istanbul.tmconsulate.gov.tm/en/consular-services/consular/visa-requirements",
+   "kind": "rules",
+   "lang": "en",
+   "note": "Consulate page; no country list"
+  },
+  {
+   "id": "ug-1",
+   "dest": "UG",
+   "url": "https://www.immigration.go.ug/node/194",
+   "kind": "list",
+   "lang": "en",
+   "note": "Uganda Immigration; ~40 ordinary plus ~12 diplomatic",
+   "blocked": "HTTP 403 (GitHub runner, 2026-11-30)"
+  },
+  {
+   "id": "vu-1",
+   "dest": "VU",
+   "url": "https://immigration.gov.vu/visa-exempted-countries/",
+   "kind": "list",
+   "lang": "en",
+   "note": "Vanuatu Immigration; some countries appear on both lists",
+   "blocked": "HTTP 403 (GitHub runner, 2026-11-30)"
+  },
+  {
+   "id": "uy-1",
+   "dest": "UY",
+   "url": "https://www.gub.uy/ministerio-interior/comunicacion/publicaciones/regimen-visas-admision",
+   "kind": "list",
+   "lang": "es",
+   "note": "Ministry of Interior table; countries not listed need consular visa"
+  },
+  {
+   "id": "ve-1",
+   "dest": "VE",
+   "url": "https://consuladobarcelona.gob.ve/webalterna/paises-cuyos-ciudadanos-no-requieren-visado-de-turista-para-ingresar-en-venezuela/",
+   "kind": "list",
+   "lang": "es",
+   "note": "Venezuelan consulate page, title matches; fetch blocked, unverified"
+  },
+  {
+   "id": "ye-1",
+   "dest": "YE",
+   "url": "https://www.yemenembassy.org/visa/",
+   "kind": "rules",
+   "lang": "en",
+   "note": "Yemen embassy Washington; says embassy not issuing tourist visas; weak"
+  },
+  {
+   "id": "zm-1",
+   "dest": "ZM",
+   "url": "https://www.zambiaimmigration.gov.zm/nationals-who-dont-require-visa/",
+   "kind": "list",
+   "lang": "en",
+   "note": "Zambia Dept of Immigration, numbered table; also /nationals-who-require-visa/ seen in search"
+  },
+  {
+   "id": "zm-2",
+   "dest": "ZM",
+   "url": "https://www.zambiaimmigration.gov.zm/nationals-who-require-visa/",
+   "kind": "list",
+   "lang": "en",
+   "note": "seen in search, not fetched"
+  },
+  {
+   "id": "zw-1",
+   "dest": "ZW",
+   "url": "https://www.zimimmigration.gov.zw/?p=7176",
+   "kind": "list",
+   "lang": "en",
+   "note": "Zimbabwe Dept of Immigration; Category B and C pages are separate"
+  },
+  {
+   "id": "zw-2",
+   "dest": "ZW",
+   "url": "https://www.zimimmigration.gov.zw/?p=7186",
+   "kind": "list",
+   "lang": "en",
+   "note": "seen in search, not fetched; Category C is ?p=7196"
+  },
+  {
+   "id": "gl-1",
+   "dest": "GL",
+   "url": "https://visitgreenland.com/plan-your-trip/visa/",
+   "kind": "list",
+   "lang": "en",
+   "note": "Visit Greenland, 100% government-owned; official list is at nyidanmark.dk"
+  },
+  {
+   "id": "gl-2",
+   "dest": "GL",
+   "url": "https://nyidanmark.dk/en-GB/You-want-to-apply/Short-stay-visa/Visa-to-the-Faroe-Island-or-Greenland",
+   "kind": "rules",
+   "lang": "en",
+   "note": "Danish immigration service"
+  },
+  {
+   "id": "nc-1",
+   "dest": "NC",
+   "url": "https://www.newcaledonia.travel/pro/promoting-the-archipelago/thematic-fact-sheets/visa-passport-and-entry-requirements/",
+   "kind": "rules",
+   "lang": "en",
+   "note": "New Caledonia Tourism (official tourism body); links to waiver list"
+  },
+  {
+   "id": "fk-1",
+   "dest": "FK",
+   "url": "https://falklands.gov.fk/customs/useful-information/4-visa-exemptions",
+   "kind": "rules",
+   "lang": "en",
+   "note": "Customs & Immigration; visa national list page exists but could not be fetched",
+   "blocked": "HTTP 404 (GitHub runner, 2026-11-30)"
+  },
+  {
+   "id": "pr-1",
+   "dest": "PR",
+   "url": "https://www.cbp.gov/travel/international-visitors/visa-waiver-program",
+   "kind": "rules",
+   "lang": "en",
+   "note": "US rules apply to Puerto Rico"
+  },
+  {
+   "id": "sy-1",
+   "dest": "SY",
+   "url": "https://mofaex.gov.sy/brussels-embassy/en/pages906/Condition-of-visa",
+   "kind": "rules",
+   "lang": "en",
+   "note": "Syrian MFA embassy page (Brussels); no nationality list; page dated 2024",
+   "blocked": "HTTP 404 (GitHub runner, 2026-11-30)"
+  }
+ ]
+}

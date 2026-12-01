@@ -154,17 +154,18 @@ const MANUAL_OVERRIDES = {
 
 // ───────────────────────────────────────────────────────────────────────────
 // Fetch + parse a single passport's Wikipedia page
-async function scrapePassport(name, slug, titleOverride) {
+// titleOverride (when given) is the full underscored Wikipedia article title —
+// used for non-"…citizens" pages such as the British nationality-class lists
+// ("Visa_requirements_for_British_Overseas_citizens"). Otherwise build the
+// standard "…_citizens" path (or use the slug verbatim if it already has it).
+function pageTitle(name, slug, titleOverride) {
+  if (titleOverride) return titleOverride;
   if (!slug) slug = name.replace(/\s+/g, "_").replace(/'/g, "%27");
-  // titleOverride (when given) is the full underscored Wikipedia article title —
-  // used for non-"…citizens" pages such as the British nationality-class lists
-  // ("Visa_requirements_for_British_Overseas_citizens"). Otherwise build the
-  // standard "…_citizens" path (or use the slug verbatim if it already has it).
-  const path = titleOverride
-    ? titleOverride
-    : (slug.includes("citizens")
-        ? `Visa_requirements_for_${slug}`
-        : `Visa_requirements_for_${slug}_citizens`);
+  return slug.includes("citizens") ? `Visa_requirements_for_${slug}` : `Visa_requirements_for_${slug}_citizens`;
+}
+
+async function scrapePassport(name, slug, titleOverride) {
+  const path = pageTitle(name, slug, titleOverride);
   const url = `https://en.wikipedia.org/wiki/${path}`;
   const res = await fetch(url, {
     headers: {
@@ -180,7 +181,9 @@ async function scrapePassport(name, slug, titleOverride) {
   // Wikipedia visa pages use a standard table with columns:
   // Country | Visa requirement | Allowed stay | Notes
   // Identified by class "wikitable" with the header text "Visa requirement".
-  const result = { name, iso2: ISO_MAP[name], rows: [] };
+  // The revision we read, so every row can say which version of the page it came from.
+  const revm = html.match(/"wgRevisionId":(\d+)/) || html.match(/"wgCurRevisionId":(\d+)/);
+  const result = { name, iso2: ISO_MAP[name], rows: [], page: path, revid: revm ? +revm[1] : null };
 
   // Most pages head the status column "Visa requirement", but some use "Entry
   // requirement" (Canada) and the special-territory tables (Hong Kong / Macau /
@@ -596,14 +599,22 @@ async function main() {
   const dryRun = args.includes("--dry-run");
   const all = args.includes("--all");
   const single = args.indexOf("--passport");
+  // --only "Jordan,Azerbaijan": re-read just these pages and merge them into the existing
+  // snapshot (the hourly Wikipedia watch uses this; --passport alone would drop the rest).
+  const onlyAt = args.indexOf("--only");
+  const only = onlyAt >= 0 ? String(args[onlyAt + 1] || "").split(",").map(s => s.trim()).filter(Boolean) : null;
   let targets;
   if (all) targets = PASSPORT_TARGETS;
+  else if (only) {
+    targets = PASSPORT_TARGETS.filter(t => only.includes(t[0]));
+    if (!targets.length) { console.log("--only: no known passport names"); return; }
+  }
   else if (single >= 0) {
     const name = args[single + 1];
     const found = PASSPORT_TARGETS.find(t => t[0] === name);
     targets = [found || [name, null]];
   } else {
-    console.log("Usage: node scraper.js --all | --passport <name> [--dry-run]");
+    console.log("Usage: node scraper.js --all | --only <name,name> | --passport <name> [--dry-run]");
     process.exit(1);
   }
 
@@ -614,7 +625,8 @@ async function main() {
   let prev = {};
   try { prev = JSON.parse(fs.readFileSync(prevPath, "utf8")); } catch (e) {}
 
-  const collected = {};
+  const collected = only ? { ...prev } : {};
+  const sources = {};
   for (let i = 0; i < targets.length; i++) {
     const [name, slug] = targets[i];
     process.stdout.write(`[${i + 1}/${targets.length}] ${name}… `);
@@ -638,6 +650,7 @@ async function main() {
         continue;
       }
       collected[iso2] = entry;
+      sources[iso2] = { page: scrape.page, revid: scrape.revid };
       console.log(`✓ ${scrape.rows.length} rows`);
     } catch (err) {
       console.log(`✗ ${err.message}`);
@@ -660,10 +673,38 @@ async function main() {
 
   // Diff against previous snapshot for changelog (loaded up-front above)
   const changelog = computeChangelog(prev, collected);
+
+  // Which page revision each passport row came from, when it was edited and when we read it:
+  // data/source-revisions.json. It feeds the open dataset's provenance columns and the
+  // detection-latency report (tools/latency-report.js).
+  const detectedAt = new Date().toISOString().replace(/\.\d+Z$/, "Z");
+  const srcPath = path.join(SOURCE_DIR, "source-revisions.json");
+  let srcAll = {};
+  try { srcAll = JSON.parse(fs.readFileSync(srcPath, "utf8")); } catch (e) {}
+  try {
+    const { latestRevisions } = require("./wiki-revisions.js");
+    const revs = await latestRevisions(Object.values(sources).map(s => s.page));
+    for (const [iso, s] of Object.entries(sources)) {
+      const r = revs[s.page] || {};
+      // The API answers with the newest revision; it is the one we read unless an edit
+      // landed in the seconds between the two requests.
+      srcAll[iso] = { page: s.page, revid: s.revid || r.revid || null,
+        editedAt: (r.revid === s.revid || !s.revid) ? (r.editedAt || null) : null, checkedAt: detectedAt };
+    }
+  } catch (e) {
+    console.log(`⚠ revision lookup failed (${e.message}); rows keep their revision id only`);
+    for (const [iso, s] of Object.entries(sources)) srcAll[iso] = { ...(srcAll[iso] || {}), page: s.page, revid: s.revid, checkedAt: detectedAt };
+  }
+  for (const c of changelog) {
+    c.detectedAt = detectedAt;
+    const s = srcAll[c.passport];
+    if (s) c.source = { page: s.page, revid: s.revid, editedAt: s.editedAt || null };
+  }
   console.log(`\nDiff: ${changelog.length} status changes since yesterday`);
 
   // Write the new snapshot JSON
   fs.writeFileSync(prevPath, JSON.stringify(collected, null, 2));
+  fs.writeFileSync(srcPath, JSON.stringify(Object.fromEntries(Object.keys(srcAll).sort().map(k => [k, srcAll[k]])), null, 1) + "\n");
 
   // Write the JS file the frontend expects
   const today = new Date().toISOString().slice(0, 10);
@@ -686,6 +727,7 @@ async function main() {
       title: `${c.passport} → ${c.dest}: ${c.from} → ${c.to}`,
       affects: { dest: c.dest, passports: [c.passport] },
       statusFrom: c.from, statusTo: c.to,
+      detectedAt: c.detectedAt, source: c.source,
     }));
     writeChangelog(header, reconcile(collapseFlipFlops([...fresh, ...entries]), collected, loadResolver(SOURCE_DIR)), path.join(SOURCE_DIR, "changelog.js"));
   }
@@ -701,6 +743,6 @@ if (require.main === module) {
 }
 
 module.exports = {
-  scrapePassport, buildPassportEntry, classifyVisaText, parseDays,
+  scrapePassport, pageTitle, buildPassportEntry, classifyVisaText, parseDays,
   computeChangelog, PASSPORT_TARGETS, MANUAL_OVERRIDES, SOURCE_DIR,
 };

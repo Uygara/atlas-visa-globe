@@ -24,6 +24,11 @@ window.CHANGELOG = [
     title: "JO → AZ: ev → vf",
     affects: { dest: "AZ", passports: ["JO"] },
     statusFrom: "ev", statusTo: "vf",
+    detectedAt: "2026-11-29T19:58:35Z",
+    source: {"page":"Visa_requirements_for_Jordanian_citizens","revid":1388676983,"editedAt":"2026-11-29T10:56:56Z"},
+    effective: "2026-11-22",
+    announced: "2026-11-22",
+    ref: "Agreement signed 8 Jul 2026 (amman.mfa.gov.az); in force 22 Nov 2026 per Day.Az (22 Nov) and the Azerbaijani Embassy in Amman (24 Nov)",
   },
   {
     date: "2026-11-29",

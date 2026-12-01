@@ -6,9 +6,18 @@
 
 ## ▶ Yeni oturumda buradan başla
 
-00. **Kural takibi (28 Kasım):** GitHub'da açık `rule-change` issue varsa önce onu `docs/RULE-WATCH.md`'ye göre işle
-   (resmî kaynakla doğrula, override + denetim satırı, kapat). Her sabah zamanlanmış bir Claude görevi de bunu yapıyor.
-   İlk günlerde gürültülü sayfa olursa `backend/watch-sources.js`'de o sayfayı sıkılaştır.
+00. **Kural takibi (30 Kasım'da genişledi):** GitHub'da açık `rule-change` issue varsa önce onu `docs/RULE-WATCH.md`'ye göre
+   işle; "Signed agreements in the news" bölümü önce. Zamanlanmış triage günde üç kez (08:13/13:13/19:13) çalışıyor.
+   İlk günlerde çift haberleri gürültülü olursa `backend/pair-news.js` filtresini sıkılaştır. Gecikme: `node tools/latency-report.js`.
+   Açık doğrulamalar (geriye dönük tarama, 30 Kasım): **Mısır ↔ Irak** vize kaldırma anlaşması (23 Kasım imza, yürürlük tarihi
+   belirsiz); **Gana → Zambiya, Maldivler, Antigua ve Barbuda** vizesiz (Gana Dışişleri 8 Eylül duyurusu, "yürürlüğe girince"
+   diyor, tarih yok; bizde GH→ZM ev, GH→AG ev, GH→MV voa); **Belarus ↔ Maldivler** (24 Eylül imza); **Sri Lanka ↔ Tayland**
+   (22 Kasım imza, 30 gün); **Özbekistan ↔ Umman** (17-19 Kasım, 30 gün). Özbekistan'ın Hindistan muafiyeti (31 Ağustos) yalnızca
+   geçerli ABD/İngiltere/Schengen vizesi olanlara: IN→UZ ev doğru, koşul notu eklenebilir. Resmî metinle doğrulanırsa uygula.
+   **Çapraz kontrol:** `node backend/cross-check.js --print 20`. Resmî sayfa çelişkileri ilk sırada (BZ→UZ, BJ/HT/VU→MW, PS→ZA).
+   Resmî sayfa listesi büyütme: `data/official-pages.json`te `blocked` olmayan, çok ülke adı geçen sayfalara (AE, QA, OM, TW, IN,
+   MY tablo biçiminde) `status/start/end` ekle; HK tablosu gibi satır satır olanlar için `DEST_ENTRY` deseni (visa-overrides).
+   36 `blocked` sayfanın yeni adresini bul (404'ler taşınmış). Tarih ve kuralı: `docs/RULE-WATCH.md` "Cross-check".
 0. **Gelir testi (27 Kasım – 27 Aralık, yeni özellik yok):** `docs/revenue-test.md`. Her oturumda
    `node tools/analytics-report.js` "revenue test" satırı ve `node tools/usage-report.js` iki bekleme listesi satırı (randevu alarmı TR, Travel Pass global).
    27 Aralık'ta tablodaki ölçütlere göre karar ver. Tradedoubler bağlantısı gelince `_redirects` ve `go/axa-schengen*/index.html`'i değiştir.

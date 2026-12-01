@@ -1,13 +1,15 @@
 name: Rule watch
 
-# Reads official visa pages, Türkiye's Official Gazette and news searches every six hours
-# (backend/watch-sources.js). Anything new goes into one open "rule-change" issue, which emails
-# the repository owner. Visa data is never changed here: a person or Claude confirms the change
+# Reads official visa pages, Türkiye's Official Gazette, news searches and, for every agreement
+# that is signed but not yet in force, news searches in the languages of both countries
+# (backend/watch-sources.js, backend/pair-news.js). Every two hours: GitHub skips some scheduled
+# runs under load (two of four six-hourly runs never started on 29 Nov 2026). Anything new goes
+# into one open "rule-change" issue, which emails the repository owner. Visa data is never changed here: a person or Claude confirms the change
 # on the official page first (docs/RULE-WATCH.md).
 
 on:
   schedule:
-    - cron: "7 1,7,13,19 * * *"   # 04:07, 10:07, 16:07, 22:07 Türkiye time
+    - cron: "7 */2 * * *"   # every two hours at :07
   workflow_dispatch: {}
 
 concurrency:

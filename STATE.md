@@ -74,6 +74,23 @@ EN in those four (engine ready — just add dict entries).
 
 ## What we did this arc, and how
 
+- **Round 42 (2026-11-30: rule changes in hours, not days):** Jordan ↔ Azerbaijan (in force 22 Nov) reached the site
+  29 Nov 19:58 UTC, 7.8 days late: Wikipedia was edited on 29 Nov, news was only in AZ/RU/AR, GitHub ran the 11:41 job at
+  19:33. Now: hourly `fast-refresh.yml` (`backend/wiki-watch.js` → `scraper.js --only`), Wikipedia edit → site ~1-2 h;
+  `backend/fetch-pending.js` reads "Future changes" tables into `data/pending-changes.json` (55 pages, 136 agreements);
+  `rule-watch.yml` every 2 h searches news for every pending pair in both countries' languages (`backend/pair-news.js`)
+  and more general queries in 8 languages; triage task runs 08:13/13:13/19:13. Provenance: `data/source-revisions.json`
+  (revision read per passport), changelog timing fields, open-data `sources.csv` / `pending-agreements.csv` + row columns.
+  `tools/latency-report.js` + a line in the morning email. Alert emails now go out per detection time (`ALERTS_SINCE`).
+  Gotchas: Google News answers 429 to fast series from runners (5 s spacing); Actions logs are unreadable from the cloud,
+  so network code was tested with a temporary branch-only workflow that committed its output back.
+  Cross-check (second half of the round): `backend/fetch-destination-lists.js` (190 "Visa policy of X" lists),
+  `backend/official-pages.js` + `data/official-pages.json` (103 government pages, 67 readable from runners, 36 marked
+  `blocked`, 7 read as lists), `backend/cross-check.js` (confidence per pair; quality gate drops destination pages that
+  agree <85%: 92 of 190 on day one, nearly all misparses). Rule watch diffs every policy page against its last version.
+  First real fix from it: HK and Macao official lists (`DEST_ENTRY` in visa-overrides): 109/126 passports had no Wikipedia
+  row there and fell back to defaults; 31 pairs changed (e.g. PH, TH, ID → Macao/HK visa-free).
+
 - **Round 41 (2026-11-30: daily morning report):** `tools/daily-report.js` writes yesterday vs the 7-day average in
   Turkish (GA4 users/returning/engagement time/views, partner and waiting-list clicks, Firestore sign-ups, optional
   Cloudflare). `.github/workflows/daily-report.yml` (04:23 UTC) stores it in one draft release "daily-report" (drafts are
