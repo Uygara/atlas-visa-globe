@@ -5,8 +5,15 @@
   <link>https://travelnow.info/tr/passport/co/</link>
   <description>Kolombiya pasaportuyla giriş kuralı değişen ülkeler. Kamuya açık vize politikası kaynaklarının (çoğunlukla Wikipedia) günlük karşılaştırmasından. Yola çıkmadan önce resmî kaynağa bak.</description>
   <language>tr</language>
-  <lastBuildDate>Tue, 01 Sep 2026 00:00:00 GMT</lastBuildDate>
+  <lastBuildDate>Tue, 01 Dec 2026 00:00:00 GMT</lastBuildDate>
   <atom:link href="https://travelnow.info/tr/passport/co/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Tayland: Vizesiz → e-Vize</title>
+    <link>https://travelnow.info/tr/visa/th/</link>
+    <guid isPermaLink="false">travelnow-CO-TH-2026-12-01-ev</guid>
+    <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+    <description>Kolombiya pasaportu için Tayland: önce vizesiz, şimdi e-Vize. 1 Aralık 2026 tarihli günlük veri kontrolünde görüldü.</description>
+  </item>
   <item>
     <title>İsrail: Vize gerekli → e-Vize</title>
     <link>https://travelnow.info/tr/visa/il/</link>
