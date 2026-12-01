@@ -88,6 +88,15 @@ Object.assign((window.STATUS_OVERRIDES["TR"] = window.STATUS_OVERRIDES["TR"] || 
   note: "Visa required since 27 Nov 2026: Türkiye suspended visa-free entry for Montenegrin ordinary passports (Presidential Decision 12026).",
 };
 
+// Belize → Uzbekistan: the Uzbek MFA list "List of countries for whose citizens visa-free regime has
+// been introduced in the Republic of Uzbekistan" puts Belize under "Up to 30 days" (no. 68).
+// https://gov.uz/en/mfa/pages/o-zbekiston-respublikasi-vizasi (latest update 2026-06-01), read 2026-12-01
+// after the rule watch cross-check (issue #48). Wikipedia's Belizean page still said eVisa.
+(window.STATUS_OVERRIDES["BZ"] = window.STATUS_OVERRIDES["BZ"] || {})["UZ"] = {
+  status: "vf", days: 30,
+  note: "Visa-free for up to 30 days (Uzbek Ministry of Foreign Affairs list).",
+};
+
 // Israeli passport — states with no diplomatic relations with Israel that refuse
 // Israeli passport holders entry outright. Wikipedia's "Visa requirements for
 // Israeli citizens" marks these "Travel illegal under Israeli law" — origin-side
