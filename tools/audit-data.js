@@ -237,6 +237,7 @@ const EU = new Set(["AT","BE","BG","HR","CY","CZ","DK","EE","FI","FR","DE","GR",
     ["MD", "HK", "vr", "Hong Kong Immigration table: Moldova needs a visa"],
     ["IN", "HK", "eta", "Hong Kong: Indian nationals register online (PAR) first"],
     ["BZ", "UZ", "vf", "Uzbek MFA visa-free list (up to 30 days), read 1 Dec 2026"],
+    ["IQ", "EG", "ev", "Egypt e-Visa portal lists Iraq as e-Visa eligible, read 1 Dec 2026"],
   ];
   const recentBad = RECENT.filter(([p, d, want]) => (ctx.resolveStatus(p, d) || {}).status !== want)
     .map(([p, d, want, why]) => `${p}>${d}=${(ctx.resolveStatus(p, d) || {}).status} (want ${want}: ${why})`);

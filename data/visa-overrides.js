@@ -97,6 +97,16 @@ Object.assign((window.STATUS_OVERRIDES["TR"] = window.STATUS_OVERRIDES["TR"] || 
   note: "Visa-free for up to 30 days (Uzbek Ministry of Foreign Affairs list).",
 };
 
+// Iraq → Egypt: Egypt's e-Visa portal (Ministry of Interior) lists Iraq among the nationalities that
+// "may be issued with an e-Visa" and says a foreign citizen "generally must first obtain an e-Visa".
+// https://www.visa2egypt.gov.eg/eVisa/FAQ ("Who requires a visa"), read 2026-12-01. Wikipedia's Iraqi
+// page said visa-free, probably from the Egypt-Iraq exemption agreement reported signed on 23 Nov 2026 (rule watch, not read in an official text); its entry
+// into force has not been announced. Re-check when it is (TODO rule watch).
+(window.STATUS_OVERRIDES["IQ"] = window.STATUS_OVERRIDES["IQ"] || {})["EG"] = {
+  status: "ev", days: null,
+  note: "e-Visa required: Egypt's official e-Visa portal lists Iraq among eligible nationalities.",
+};
+
 // Israeli passport — states with no diplomatic relations with Israel that refuse
 // Israeli passport holders entry outright. Wikipedia's "Visa requirements for
 // Israeli citizens" marks these "Travel illegal under Israeli law" — origin-side
