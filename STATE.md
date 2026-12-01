@@ -74,6 +74,14 @@ EN in those four (engine ready — just add dict entries).
 
 ## What we did this arc, and how
 
+- **Round 43 (2026-12-01: AdSense rejection, more original content):** AdSense rejected the first application with no
+  listed reason (console shows only "account wasn't approved" + Resubmit). ads.txt, the loader, privacy, about/contact
+  were all fine, so the cause is content judgement (templated pages, young site). Added 6 sourced guides (Schengen
+  application, Schengen refusal, EES, UK ETA, UK Standard Visitor visa, Canada eTA; EN + TR) and hand-written,
+  sourced "What visitors should know" notes on /visa/gb|ca|au|kr|th|cy|ie/ from `data/destination-notes.js`.
+  Gotchas: travel.state.gov and irishimmigration.ie sit behind a bot check, so no US/IE visa facts were read; the NZ
+  immigration site moved its NZeTA pages. Resubmit planned for 18 Dec 2026 (scheduled check-in).
+
 - **Round 42 (2026-11-30: rule changes in hours, not days):** Jordan ↔ Azerbaijan (in force 22 Nov) reached the site
   29 Nov 19:58 UTC, 7.8 days late: Wikipedia was edited on 29 Nov, news was only in AZ/RU/AR, GitHub ran the 11:41 job at
   19:33. Now: hourly `fast-refresh.yml` (`backend/wiki-watch.js` → `scraper.js --only`), Wikipedia edit → site ~1-2 h;

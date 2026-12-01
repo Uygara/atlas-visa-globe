@@ -56,7 +56,9 @@
     "/digital-nomad-visa/", "/esta-rules/", "/etias/", "/guides/", "/privacy/",
     "/guides/etias-2026-explained/", "/guides/how-we-count/", "/guides/passport-validity-six-month-rule/",
     "/guides/schengen-90-180-rule/", "/guides/transit-visa-guide/",
-    "/guides/visa-types-explained/", "/passport-validity/",
+    "/guides/visa-types-explained/", "/guides/schengen-visa-application/", "/guides/schengen-visa-refused/",
+    "/guides/ees-entry-exit-system/", "/guides/uk-eta/", "/guides/uk-standard-visitor-visa/", "/guides/canada-eta/",
+    "/passport-validity/",
     "/schengen-calculator/", "/visa-checklist/tr-schengen/", "/appointment-alert/", "/for-agencies/",
     "/visa-shortcuts/", "/passport/", "/visa/", "/reports/", "/open-data/"
   ];

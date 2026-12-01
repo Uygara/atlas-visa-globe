@@ -92,6 +92,42 @@ module.exports = {
     ogTitle: "2026'da ETIAS: kimler için gerekli ve vizeden farkı ne",
     ogDescription: "AB'nin yeni seyahat izni: kimi kapsıyor, ne kadar tutuyor ve ne olmadığı.",
   },
+  "/guides/schengen-visa-application/": {
+    title: "Schengen vizesine nasıl başvurulur: nereye, ne zaman, hangi belgeler, ne kadar",
+    description: "Schengen vize başvurusu hangi konsolosluğa yapılır, 15 gün ve 6 ay kuralı, istenen belgeler, 90 euroluk ücret ve kararın ne kadar sürdüğü.",
+    ogTitle: "Schengen vizesine nasıl başvurulur",
+    ogDescription: "Hangi konsolosluk, ne zaman başvurulur, neler götürülür, ne kadar tutar ve ne kadar sürer.",
+  },
+  "/guides/schengen-visa-refused/": {
+    title: "Schengen vizesi reddedildi: resmî ret gerekçeleri ve itiraz",
+    description: "Konsoloslukların Schengen vizesini reddedebileceği gerekçeler, ret formunun söyledikleri, itiraz hakkın ve yeniden başvurmadan önce neyi değiştirmen gerektiği.",
+    ogTitle: "Schengen vizesi reddi: gerekçeler ve itiraz",
+    ogDescription: "Vize Kodu'ndaki gerekçeler, ret formu, itiraz hakkı ve yeni başvurunun nasıl hazırlanacağı.",
+  },
+  "/guides/ees-entry-exit-system/": {
+    title: "AB Giriş/Çıkış Sistemi (EES): sınırda neler değişti",
+    description: "EES neyi kaydeder, hangi 29 ülke kullanır, Kıbrıs ve İrlanda neden hâlâ damga basar, ilk geçişte ne olur ve 90 günü nasıl sayar.",
+    ogTitle: "AB Giriş/Çıkış Sistemi (EES) açıklamalı",
+    ogDescription: "Pasaport damgası yok: EES neyi kaydeder, kimleri kapsar ve ilk geçişte ne olur.",
+  },
+  "/guides/uk-eta/": {
+    title: "İngiltere ETA: kimler için gerekli, ne kadar tutar, nasıl başvurulur",
+    description: "Birleşik Krallık elektronik seyahat izni: 20 GBP ücret, kimlerin alması gerektiği, 2 yıllık geçerlilik, uygulama ya da internetten başvuru ve kararın süresi.",
+    ogTitle: "İngiltere ETA: kimler için gerekli ve nasıl başvurulur",
+    ogDescription: "20 GBP, 2 yıl geçerli, karar genellikle bir gün içinde: Birleşik Krallık'ın seyahat izni.",
+  },
+  "/guides/uk-standard-visitor-visa/": {
+    title: "İngiltere Standart Ziyaretçi vizesi: ücretler, belgeler ve karar süresi",
+    description: "Birleşik Krallık Standart Ziyaretçi vizesi neye izin verir, 135 GBP ücret ve uzun dönem seçenekleri, internet formunun soruları, biyometri randevusu ve genellikle 3 haftalık karar süresi.",
+    ogTitle: "İngiltere Standart Ziyaretçi vizesi adım adım",
+    ogDescription: "Neler yapılabilir, ne kadar tutar, neler gerekir ve karar ne kadar sürer.",
+  },
+  "/guides/canada-eta/": {
+    title: "Kanada eTA: kimler için gerekli, ücret, geçerlilik ve pasaport numarası hatası",
+    description: "Kanada'nın 7 CAD'lik elektronik seyahat izni: uçarken kimlerin alması gerektiği, kimlerin muaf olduğu, 5 yıllık geçerlilik, onay süresi ve uçağa binmeyi engelleyen hata.",
+    ogTitle: "Kanada eTA sade anlatımla",
+    ogDescription: "7 CAD, 5 yıla kadar geçerli, yalnızca uçarken gerekli: Kanada eTA'sı kimler için ve nasıl doğru alınır.",
+  },
   "/guides/passport-validity-six-month-rule/": {
     title: "Altı aylık pasaport geçerlilik kuralı, açıklamalı",
     description: "Geçerli bir pasaport neden yine de girişin reddedilmesine yol açabilir: altı ay kuralı, nasıl hesaplanır, hangi ülkeler üç ay ya da sıfır uygular ve ne zaman yenilemek gerekir.",
