@@ -36,6 +36,8 @@ jobs:
           printf '%s' "$FIREBASE_SERVICE_ACCOUNT" > .secrets/firebase-admin.json
           set -e
           node tools/gsc-deep.js --days "${{ inputs.days || '90' }}" | tee gsc.txt
+          # Indexing sample for docs/TRAFFIC-PLAN.md; a failure here must not lose the report above.
+          { echo; node tools/index-check.js 2>&1 || echo "index check failed"; } | tee -a gsc.txt
           rm -f .secrets/firebase-admin.json
       - name: Store the summary in the draft release
         if: env.FIREBASE_SERVICE_ACCOUNT != ''

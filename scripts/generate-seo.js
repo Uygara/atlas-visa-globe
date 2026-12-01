@@ -41,7 +41,7 @@ const DATA = (() => {
   // The rule files below feed the "Before you go" block of the destination pages (/visa/<cc>/).
   for (const f of ["countries.js", "country-names.js", "passports.js", "visa-overrides.js", "mrz.js",
                    "passport-validity-rules.js", "travel-advisories.js", "visa-fees.js", "etias-rules.js",
-                   "esta-rules.js", "transit-visa-data.js", "transit-visa-rules.js", "affiliates.js", "changelog.js", "official-sources.js", "destination-notes.js"]) {
+                   "esta-rules.js", "transit-visa-data.js", "transit-visa-rules.js", "affiliates.js", "changelog.js", "official-sources.js", "destination-notes.js", "visa-conditions.js"]) {
     vm.runInContext(fs.readFileSync(path.join(ROOT, "data", f), "utf8"), ctx, { filename: f });
   }
   return ctx;
@@ -1231,13 +1231,14 @@ function lastmodResolver() {
     let m;
     if ((m = /^\/passport\/([a-z]{2})\/$/.exec(p))) return max(tpl, byPassport[m[1].toUpperCase()]);
     if ((m = /^\/visa\/([a-z]{2})\/$/.exec(p))) return max(tpl, byDest[m[1].toUpperCase()]);
+    if ((m = /^\/visa\/([a-z]{2})\/[a-z]{2}\/$/.exec(p))) return max("2026-12-01", byDest[m[1].toUpperCase()]);
     if (p === "/passport/" || p === "/visa/") return max(tpl, newest);
     if (!(p in cache)) cache[p] = gitDate(p.replace(/^\//, "") + "index.html") || today;
     return cache[p] > today ? today : cache[p];
   };
 }
 
-function renderSitemap(allPassports, destinations) {
+function renderSitemap(allPassports, destinations, pairs = []) {
   const lastmodOf = lastmodResolver();
   const guides = [
     "visa-types-explained", "schengen-90-180-rule", "etias-2026-explained",
@@ -1257,6 +1258,7 @@ function renderSitemap(allPassports, destinations) {
     ...allPassports.map(iso => [`/passport/${iso.toLowerCase()}/`, 0.6]),
     ["/visa/", 0.8],
     ...destinations.map(c => [`/visa/${c.iso2.toLowerCase()}/`, 0.7]),
+    ...pairs.map(x => [x.path, 0.6]),
     ["/reports/", 0.7], ["/open-data/", 0.7],
     ...require("./generate-reports").reportUrls()
       .filter(u => !u.includes("/tr/") && /\/reports\/\d{4}-\d{2}\/$/.test(u))
@@ -1372,7 +1374,11 @@ function main() {
     fs.writeFileSync(path.join(visaDir, "index.html"), renderDestIndex(destinations, lang));
   }
 
-  const sitemapXml = renderSitemap(allPassports, destinations);
+  // Passport + destination pages (/visa/<dest>/<passport>/), English only, in batches: scripts/pair-pages.js.
+  const pairs = require("./pair-pages").writePairPages({ ROOT, DATA, SNAPSHOT, COUNTRIES, SITE_URL, resolveStatus, escapeHtml, fmtDate, fmtMonth,
+    theEn, cn, passportName, nearest, VLOC, LOC, ads, headAssets, masthead, footer });
+  console.log(`✓ wrote ${pairs.length} passport + destination pages`);
+  const sitemapXml = renderSitemap(allPassports, destinations, pairs);
   fs.writeFileSync(path.join(ROOT, "sitemap.xml"), sitemapXml);
   // The same file under a second name. Search Console marked /sitemap.xml "couldn't fetch" in September and
   // kept that status although the URL serves fine (its live test passes); a fresh URL gets a fresh fetch.
