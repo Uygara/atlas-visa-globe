@@ -41,7 +41,7 @@ const DATA = (() => {
   // The rule files below feed the "Before you go" block of the destination pages (/visa/<cc>/).
   for (const f of ["countries.js", "country-names.js", "passports.js", "visa-overrides.js", "mrz.js",
                    "passport-validity-rules.js", "travel-advisories.js", "visa-fees.js", "etias-rules.js",
-                   "esta-rules.js", "transit-visa-data.js", "transit-visa-rules.js", "affiliates.js", "changelog.js", "official-sources.js"]) {
+                   "esta-rules.js", "transit-visa-data.js", "transit-visa-rules.js", "affiliates.js", "changelog.js", "official-sources.js", "destination-notes.js"]) {
     vm.runInContext(fs.readFileSync(path.join(ROOT, "data", f), "utf8"), ctx, { filename: f });
   }
   return ctx;
@@ -649,6 +649,8 @@ const VLOC = {
     advisoryMore: (date) => `Levels as of ${date}.`,
     safetyLink: "Open the safety map",
     officialHead: "Official application details",
+    notesHead: "What visitors should know",
+    notesChecked: (date) => `Written from the official pages below, read on ${date}.`,
     officialApply: (name) => `Apply on the official site: ${name}`,
     officialLabels: { fee: "Fee", processing: "Processing", stay: "Stay", validity: "Validity", note: "Note" },
     officialChecked: (date) => `Read from the government page on ${date}. Fees and rules change, so confirm on the official page before you pay.`,
@@ -738,6 +740,8 @@ const VLOC = {
     advisoryMore: (date) => `Seviyeler ${date} tarihli.`,
     safetyLink: "Güvenlik haritasını aç",
     officialHead: "Resmî başvuru bilgileri",
+    notesHead: "Ziyaretçilerin bilmesi gerekenler",
+    notesChecked: (date) => `Aşağıdaki resmî sayfalardan ${date} tarihinde okunarak yazıldı.`,
     officialApply: (name) => `Resmî sitede başvur: ${name}`,
     officialLabels: { fee: "Ücret", processing: "İşlem süresi", stay: "Kalış", validity: "Geçerlilik", note: "Not" },
     officialChecked: (date) => `Bilgiler ${date} tarihinde devletin kendi sayfasından okundu. Ücretler ve kurallar değişir, ödemeden önce resmî sayfadan doğrula.`,
@@ -903,6 +907,10 @@ function renderDestPage(destCountry, allPassports, lang, ads) {
     }
     if (names) before.push(`${escapeHtml(V.transit(areaName, names))} <a href="${P("/transit-map/")}">${escapeHtml(V.transitLink)}</a>.`);
   }
+  // Hand-written notes (data/destination-notes.js): sourced prose beyond the status table.
+  const note = DATA.destinationNotes && DATA.destinationNotes(dest);
+  const notesHtml = note ? `<section class="dest-notes"><h2>${escapeHtml(V.notesHead)}</h2>${(note[lang] || note.en).map(p => `<p>${p}</p>`).join("")}` +
+    `<p class="fine">${escapeHtml(V.notesChecked(fmtDate(note.checked, lang)))} ${note.sources.map(s => `<a href="${escapeHtml(s.url)}" rel="nofollow noopener">${escapeHtml(s.name)}</a>`).join(" · ")}</p></section>` : "";
   const off = DATA.officialSource && DATA.officialSource(dest);
   const officialHtml = off ? (() => {
     const li = off.rows.map(r => `<li><strong>${escapeHtml(V.officialLabels[r.k])}:</strong> ${escapeHtml(r[lang] || r.en)}</li>`).join("");
@@ -1026,7 +1034,7 @@ ${trRow ? `  <p class="tr-answer"><strong>${escapeHtml(V.trAnswerHead)}</strong>
     <p class="chk-follow"><a id="chk-follow" href="${P("/alerts/")}?watch=${dest.toLowerCase()}">${escapeHtml(V.follow(lang === "tr" ? label : the))} →</a></p>
   </section>
   <script type="application/json" id="chk-data">${chkJson}</script>
-  <script src="/assets/share-card.js?v=20261130b" defer></script>
+  <script src="/assets/share-card.js?v=20261201a" defer></script>
   <script>(function(){var d=JSON.parse(document.getElementById("chk-data").textContent),sel=document.getElementById("chk-sel"),out=document.getElementById("chk-out"),map=document.getElementById("chk-map");
 sel.addEventListener("change",function(){var v=sel.value;if(!v||!d.p[v]){out.hidden=true;out.textContent="";map.href=d.mapBase;var ab0=document.getElementById("aff-box");if(ab0)ab0.hidden=false;return}
 var e=d.p[v],nm=sel.options[sel.selectedIndex].text,t=d.who.replace("{name}",nm)+": "+d.ph[e[0]]+(e[1]?d.days.replace("{n}",e[1]):"")+". ";
@@ -1044,6 +1052,8 @@ openHash();window.addEventListener("hashchange",openHash);
 Array.prototype.forEach.call(document.querySelectorAll(".lg-row"),function(a){a.addEventListener("click",function(){var el=document.getElementById(a.getAttribute("href").slice(1));if(el)el.open=true})})})();</script>
 
   <p class="lead">${escapeHtml(lang === "tr" ? V.lead(label, n, partsAll) : V.lead(the, n, partsAll))}</p>
+
+  ${notesHtml}
 
   ${tally}
 
@@ -1232,6 +1242,8 @@ function renderSitemap(allPassports, destinations) {
   const guides = [
     "visa-types-explained", "schengen-90-180-rule", "etias-2026-explained",
     "transit-visa-guide", "passport-validity-six-month-rule", "how-we-count",
+    "schengen-visa-application", "schengen-visa-refused", "ees-entry-exit-system",
+    "uk-eta", "uk-standard-visitor-visa", "canada-eta",
   ];
   // [english path, priority]
   const pages = [
