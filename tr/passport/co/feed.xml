@@ -8,6 +8,20 @@
   <lastBuildDate>Tue, 01 Dec 2026 00:00:00 GMT</lastBuildDate>
   <atom:link href="https://travelnow.info/tr/passport/co/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Güney Kore: e-Vize → Vizesiz</title>
+    <link>https://travelnow.info/tr/visa/kr/</link>
+    <guid isPermaLink="false">travelnow-CO-KR-2026-12-01-vf</guid>
+    <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+    <description>Kolombiya pasaportu için Güney Kore: önce e-Vize, şimdi vizesiz. 1 Aralık 2026 tarihli günlük veri kontrolünde görüldü.</description>
+  </item>
+  <item>
+    <title>Güney Afrika: Vize gerekli → e-Vize</title>
+    <link>https://travelnow.info/tr/visa/za/</link>
+    <guid isPermaLink="false">travelnow-CO-ZA-2026-12-01-ev</guid>
+    <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+    <description>Kolombiya pasaportu için Güney Afrika: önce vize gerekli, şimdi e-Vize. 1 Aralık 2026 tarihli günlük veri kontrolünde görüldü.</description>
+  </item>
+  <item>
     <title>Tayland: Vizesiz → e-Vize</title>
     <link>https://travelnow.info/tr/visa/th/</link>
     <guid isPermaLink="false">travelnow-CO-TH-2026-12-01-ev</guid>

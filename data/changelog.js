@@ -9,6 +9,46 @@
 window.CHANGELOG = [
   {
     date: "2026-12-01",
+    title: "AL → CF: vr → ev",
+    affects: { dest: "CF", passports: ["AL"] },
+    statusFrom: "vr", statusTo: "ev",
+    detectedAt: "2026-12-01T16:24:53Z",
+    source: {"page":"Visa_requirements_for_Albanian_citizens","revid":1388978943,"editedAt":"2026-12-01T05:05:26Z"},
+  },
+  {
+    date: "2026-12-01",
+    title: "AL → CG: vr → ev",
+    affects: { dest: "CG", passports: ["AL"] },
+    statusFrom: "vr", statusTo: "ev",
+    detectedAt: "2026-12-01T16:24:53Z",
+    source: {"page":"Visa_requirements_for_Albanian_citizens","revid":1388978943,"editedAt":"2026-12-01T05:05:26Z"},
+  },
+  {
+    date: "2026-12-01",
+    title: "AL → TM: vr → ev",
+    affects: { dest: "TM", passports: ["AL"] },
+    statusFrom: "vr", statusTo: "ev",
+    detectedAt: "2026-12-01T16:24:53Z",
+    source: {"page":"Visa_requirements_for_Albanian_citizens","revid":1388978943,"editedAt":"2026-12-01T05:05:26Z"},
+  },
+  {
+    date: "2026-12-01",
+    title: "CO → KR: ev → vf",
+    affects: { dest: "KR", passports: ["CO"] },
+    statusFrom: "ev", statusTo: "vf",
+    detectedAt: "2026-12-01T16:24:53Z",
+    source: {"page":"Visa_requirements_for_Colombian_citizens","revid":1388996360,"editedAt":"2026-12-01T07:19:27Z"},
+  },
+  {
+    date: "2026-12-01",
+    title: "CO → ZA: vr → ev",
+    affects: { dest: "ZA", passports: ["CO"] },
+    statusFrom: "vr", statusTo: "ev",
+    detectedAt: "2026-12-01T16:24:53Z",
+    source: {"page":"Visa_requirements_for_Colombian_citizens","revid":1388996360,"editedAt":"2026-12-01T07:19:27Z"},
+  },
+  {
+    date: "2026-12-01",
     title: "CO → TH: vf → ev",
     affects: { dest: "TH", passports: ["CO"] },
     statusFrom: "vf", statusTo: "ev",
@@ -29,12 +69,6 @@ window.CHANGELOG = [
     effective: "2026-11-22",
     announced: "2026-11-22",
     ref: "Agreement signed 8 Jul 2026 (amman.mfa.gov.az); in force 22 Nov 2026 per Day.Az (22 Nov) and the Azerbaijani Embassy in Amman (24 Nov)",
-  },
-  {
-    date: "2026-11-29",
-    title: "ME → TO: vr → vf",
-    affects: { dest: "TO", passports: ["ME"] },
-    statusFrom: "vr", statusTo: "vf",
   },
   {
     date: "2026-11-29",
@@ -113,12 +147,6 @@ window.CHANGELOG = [
     title: "RU → KW: vr → ev",
     affects: { dest: "KW", passports: ["RU"] },
     statusFrom: "vr", statusTo: "ev",
-  },
-  {
-    date: "2026-11-24",
-    title: "IQ → EG: ev → vf",
-    affects: { dest: "EG", passports: ["IQ"] },
-    statusFrom: "ev", statusTo: "vf",
   },
   {
     date: "2026-11-23",

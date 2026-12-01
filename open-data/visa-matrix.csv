@@ -103,7 +103,7 @@ AD,Andorra,LU,Luxembourg,vf,90,wikipedia,AD,,,,official
 AD,Andorra,MG,Madagascar,ev,90,wikipedia,AD,,,,single
 AD,Andorra,MW,Malawi,ev,90,wikipedia,AD,,,,single
 AD,Andorra,MY,Malaysia,vf,30,wikipedia,AD,,,,agree
-AD,Andorra,MV,Maldives,voa,30,wikipedia,AD,,,,single
+AD,Andorra,MV,Maldives,voa,30,wikipedia,AD,,,2023-09-20,single
 AD,Andorra,ML,Mali,vf,90,wikipedia,AD,,,,single
 AD,Andorra,MT,Malta,vf,90,wikipedia,AD,,,,official
 AD,Andorra,MH,Marshall Islands,voa,90,wikipedia,AD,,,,agree
@@ -231,7 +231,7 @@ AE,United Arab Emirates,BR,Brazil,vf,90,wikipedia,AE,,,,agree
 AE,United Arab Emirates,BN,Brunei,vf,30,wikipedia,AE,,,,single
 AE,United Arab Emirates,BG,Bulgaria,vf,90,wikipedia,AE,,,,official
 AE,United Arab Emirates,BF,Burkina Faso,vf,30,wikipedia,AE,,,,agree
-AE,United Arab Emirates,BI,Burundi,ev,30,wikipedia,AE,,,,single
+AE,United Arab Emirates,BI,Burundi,ev,30,wikipedia,AE,,,2019-01-04,single
 AE,United Arab Emirates,CV,Cabo Verde,voa,30,wikipedia,AE,,,,agree
 AE,United Arab Emirates,KH,Cambodia,ev,30,wikipedia,AE,,,,single
 AE,United Arab Emirates,CM,Cameroon,ev,,wikipedia,AE,,,,single
@@ -269,7 +269,7 @@ AE,United Arab Emirates,GA,Gabon,ev,90,wikipedia,AE,,,,single
 AE,United Arab Emirates,GM,Gambia,vf,90,wikipedia,AE,,,,single
 AE,United Arab Emirates,GE,Georgia,vf,360,wikipedia,AE,,,,agree
 AE,United Arab Emirates,DE,Germany,vf,90,wikipedia,AE,,,,official
-AE,United Arab Emirates,GH,Ghana,ev,30,wikipedia,AE,2026-10-05,,,single
+AE,United Arab Emirates,GH,Ghana,ev,30,wikipedia,AE,2026-10-05,,2021-08-06,single
 AE,United Arab Emirates,GR,Greece,vf,90,wikipedia,AE,,,,official
 AE,United Arab Emirates,GD,Grenada,vf,90,wikipedia,AE,,,,agree
 AE,United Arab Emirates,GT,Guatemala,vf,90,wikipedia,AE,,,,single
@@ -623,7 +623,7 @@ AG,Antigua and Barbuda,AR,Argentina,vr,,wikipedia,AG,,,,single
 AG,Antigua and Barbuda,AM,Armenia,ev,120,wikipedia,AG,,,,single
 AG,Antigua and Barbuda,AU,Australia,vr,,wikipedia,AG,,,,official
 AG,Antigua and Barbuda,AT,Austria,vf,90,wikipedia,AG,,,,official
-AG,Antigua and Barbuda,AZ,Azerbaijan,vr,,wikipedia,AG,,,,single
+AG,Antigua and Barbuda,AZ,Azerbaijan,vr,,wikipedia,AG,,,2026-09-24,single
 AG,Antigua and Barbuda,BS,Bahamas,vf,240,wikipedia,AG,,,,agree
 AG,Antigua and Barbuda,BH,Bahrain,ev,14,wikipedia,AG,,,,single
 AG,Antigua and Barbuda,BD,Bangladesh,voa,,wikipedia,AG,,,,single
@@ -690,7 +690,7 @@ AG,Antigua and Barbuda,HN,Honduras,vf,90,wikipedia,AG,,,,single
 AG,Antigua and Barbuda,HU,Hungary,vf,90,wikipedia,AG,,,,official
 AG,Antigua and Barbuda,IS,Iceland,vf,90,wikipedia,AG,,,,official
 AG,Antigua and Barbuda,IN,India,ev,60,wikipedia,AG,,,,single
-AG,Antigua and Barbuda,ID,Indonesia,vr,,wikipedia,AG,,,,single
+AG,Antigua and Barbuda,ID,Indonesia,vr,,wikipedia,AG,,,2021-08-27,single
 AG,Antigua and Barbuda,IR,Iran,ev,30,wikipedia,AG,,,,single
 AG,Antigua and Barbuda,IQ,Iraq,ev,,wikipedia,AG,,,,single
 AG,Antigua and Barbuda,IE,Ireland,vf,90,wikipedia,AG,,,,single
@@ -757,7 +757,7 @@ AG,Antigua and Barbuda,PT,Portugal,vf,90,wikipedia,AG,,,,official
 AG,Antigua and Barbuda,QA,Qatar,vf,90,wikipedia,AG,,,,single
 AG,Antigua and Barbuda,RO,Romania,vf,90,wikipedia,AG,,,,official
 AG,Antigua and Barbuda,RU,Russia,vf,90,wikipedia,AG,,,,agree
-AG,Antigua and Barbuda,RW,Rwanda,ev,30,wikipedia,AG,,,,single
+AG,Antigua and Barbuda,RW,Rwanda,ev,30,wikipedia,AG,,,2025-07-17,single
 AG,Antigua and Barbuda,KN,Saint Kitts and Nevis,vf,90,wikipedia,AG,,,,single
 AG,Antigua and Barbuda,LC,Saint Lucia,vf,90,wikipedia,AG,,,,agree
 AG,Antigua and Barbuda,VC,Saint Vincent and the Grenadines,vf,90,wikipedia,AG,,,,agree
@@ -850,13 +850,13 @@ AL,Albania,CV,Cabo Verde,voa,30,wikipedia,AL,,,,agree
 AL,Albania,KH,Cambodia,ev,30,wikipedia,AL,,,,single
 AL,Albania,CM,Cameroon,ev,,wikipedia,AL,,,,single
 AL,Albania,CA,Canada,vr,,curated,AL,,,,official
-AL,Albania,CF,Central African Republic,vr,,wikipedia,AL,,,,single
+AL,Albania,CF,Central African Republic,ev,,wikipedia,AL,2026-12-01,,,single
 AL,Albania,TD,Chad,ev,,wikipedia,AL,,,,single
 AL,Albania,CL,Chile,vf,90,wikipedia,AL,,,,agree
 AL,Albania,CN,China,vf,90,wikipedia,AL,,,,agree
 AL,Albania,CO,Colombia,vf,90,wikipedia,AL,,,,agree
 AL,Albania,KM,Comoros,voa,45,wikipedia,AL,,,,single
-AL,Albania,CG,Republic of the Congo,vr,,wikipedia,AL,,,,single
+AL,Albania,CG,Republic of the Congo,ev,,wikipedia,AL,2026-12-01,,,single
 AL,Albania,CD,Democratic Republic of the Congo,ev,7,wikipedia,AL,,,,single
 AL,Albania,CR,Costa Rica,vr,,wikipedia,AL,,,,single
 AL,Albania,CI,Côte d'Ivoire,ev,90,wikipedia,AL,,,,single
@@ -1000,7 +1000,7 @@ AL,Albania,TO,Tonga,vr,,wikipedia,AL,,,,single
 AL,Albania,TT,Trinidad and Tobago,vf,90,wikipedia,AL,,,,single
 AL,Albania,TN,Tunisia,vr,,wikipedia,AL,,,,single
 AL,Albania,TR,Turkey,vf,90,wikipedia,AL,,,,agree
-AL,Albania,TM,Turkmenistan,vr,,wikipedia,AL,,,,single
+AL,Albania,TM,Turkmenistan,ev,,wikipedia,AL,2026-12-01,,,single
 AL,Albania,TV,Tuvalu,voa,30,wikipedia,AL,,,,single
 AL,Albania,UG,Uganda,ev,90,wikipedia,AL,,,,single
 AL,Albania,UA,Ukraine,vf,90,wikipedia,AL,,,,agree
@@ -1315,7 +1315,7 @@ AO,Angola,JM,Jamaica,vr,,wikipedia,AO,,,,single
 AO,Angola,JP,Japan,vr,,wikipedia,AO,,,,official
 AO,Angola,JO,Jordan,ev,,wikipedia,AO,,,,single
 AO,Angola,KZ,Kazakhstan,ev,,wikipedia,AO,,,,single
-AO,Angola,KE,Kenya,vf,60,wikipedia,AO,,,,single
+AO,Angola,KE,Kenya,vf,60,wikipedia,AO,,,2023-10-21,single
 AO,Angola,KI,Kiribati,vr,,wikipedia,AO,,,,single
 AO,Angola,KP,North Korea,vr,,wikipedia,AO,,,,single
 AO,Angola,KR,South Korea,vr,,wikipedia,AO,,,,single
@@ -1427,7 +1427,7 @@ AO,Angola,YE,Yemen,vr,,wikipedia,AO,,,,single
 AO,Angola,ZM,Zambia,vf,30,wikipedia,AO,,,,single
 AO,Angola,ZW,Zimbabwe,vf,90,wikipedia,AO,,,,single
 AO,Angola,HK,Hong Kong,ev,,wikipedia,AO,,,,official
-AO,Angola,MO,Macao,voa,,wikipedia,AO,,,,single
+AO,Angola,MO,Macao,voa,,wikipedia,AO,,,2026-09-04,single
 AO,Angola,EH,Western Sahara,vr,,wikipedia,AO,,,,single
 AO,Angola,GL,Greenland,vr,,wikipedia,AO,,,,single
 AO,Angola,NC,New Caledonia,vr,,wikipedia,AO,,,,single
@@ -2054,7 +2054,7 @@ AZ,Azerbaijan,AL,Albania,vf,90,wikipedia,AZ,,,,agree
 AZ,Azerbaijan,DZ,Algeria,vr,,wikipedia,AZ,,,,single
 AZ,Azerbaijan,AD,Andorra,vr,,wikipedia,AZ,,,,single
 AZ,Azerbaijan,AO,Angola,ev,30,wikipedia,AZ,,,,single
-AZ,Azerbaijan,AG,Antigua and Barbuda,vf,180,wikipedia,AZ,,,,agree
+AZ,Azerbaijan,AG,Antigua and Barbuda,vf,180,wikipedia,AZ,,,2026-09-24,agree
 AZ,Azerbaijan,AR,Argentina,vr,,wikipedia,AZ,,,,single
 AZ,Azerbaijan,AM,Armenia,vr,,wikipedia,AZ,,,,single
 AZ,Azerbaijan,AU,Australia,ev,,wikipedia,AZ,,,,official
@@ -2084,7 +2084,7 @@ AZ,Azerbaijan,CF,Central African Republic,vr,,wikipedia,AZ,,,,single
 AZ,Azerbaijan,TD,Chad,ev,,wikipedia,AZ,,,,single
 AZ,Azerbaijan,CL,Chile,vr,,wikipedia,AZ,,,,single
 AZ,Azerbaijan,CN,China,vf,30,wikipedia,AZ,,,,agree
-AZ,Azerbaijan,CO,Colombia,vf,90,wikipedia,AZ,,,,agree
+AZ,Azerbaijan,CO,Colombia,vf,90,wikipedia,AZ,,,2026-09-23,agree
 AZ,Azerbaijan,KM,Comoros,voa,45,wikipedia,AZ,,,,single
 AZ,Azerbaijan,CG,Republic of the Congo,vr,,wikipedia,AZ,,,,single
 AZ,Azerbaijan,CD,Democratic Republic of the Congo,ev,7,wikipedia,AZ,,,,single
@@ -2097,7 +2097,7 @@ AZ,Azerbaijan,CZ,Czech Republic,vr,,wikipedia,AZ,,,,official
 AZ,Azerbaijan,DK,Denmark,vr,,wikipedia,AZ,,,,official
 AZ,Azerbaijan,DJ,Djibouti,ev,90,wikipedia,AZ,,,,single
 AZ,Azerbaijan,DM,Dominica,vf,21,wikipedia,AZ,,,,single
-AZ,Azerbaijan,DO,Dominican Republic,vr,,wikipedia,AZ,,,,single
+AZ,Azerbaijan,DO,Dominican Republic,vr,,wikipedia,AZ,,,2026-09-24,single
 AZ,Azerbaijan,EC,Ecuador,vf,90,wikipedia,AZ,,,,single
 AZ,Azerbaijan,EG,Egypt,ev,30,wikipedia,AZ,,,,single
 AZ,Azerbaijan,SV,El Salvador,vr,,wikipedia,AZ,,,,single
@@ -2193,7 +2193,7 @@ AZ,Azerbaijan,QA,Qatar,vf,30,wikipedia,AZ,,,,single
 AZ,Azerbaijan,RO,Romania,vr,,wikipedia,AZ,,,,official
 AZ,Azerbaijan,RU,Russia,vf,90,wikipedia,AZ,,,,agree
 AZ,Azerbaijan,RW,Rwanda,ev,30,wikipedia,AZ,,,,single
-AZ,Azerbaijan,KN,Saint Kitts and Nevis,vf,30,wikipedia,AZ,2026-10-03,,,single
+AZ,Azerbaijan,KN,Saint Kitts and Nevis,vf,30,wikipedia,AZ,2026-10-03,,2026-09-24,single
 AZ,Azerbaijan,LC,Saint Lucia,vr,,wikipedia,AZ,,,,single
 AZ,Azerbaijan,VC,Saint Vincent and the Grenadines,vf,90,wikipedia,AZ,,,,single
 AZ,Azerbaijan,WS,Samoa,voa,90,wikipedia,AZ,,,,single
@@ -3793,7 +3793,7 @@ BI,Burundi,LU,Luxembourg,vr,,wikipedia,BI,,,,official
 BI,Burundi,MG,Madagascar,vr,,wikipedia,BI,,,,single
 BI,Burundi,MW,Malawi,ev,90,wikipedia,BI,,,,single
 BI,Burundi,MY,Malaysia,ev,14,wikipedia,BI,,,,single
-BI,Burundi,MV,Maldives,voa,30,wikipedia,BI,,,,single
+BI,Burundi,MV,Maldives,voa,30,wikipedia,BI,,,2023-04-26,single
 BI,Burundi,ML,Mali,vr,,wikipedia,BI,,,,single
 BI,Burundi,MT,Malta,vr,,wikipedia,BI,,,,official
 BI,Burundi,MH,Marshall Islands,vr,,wikipedia,BI,,,,single
@@ -3874,7 +3874,7 @@ BI,Burundi,TM,Turkmenistan,ev,,wikipedia,BI,2026-10-17,,,single
 BI,Burundi,TV,Tuvalu,voa,30,wikipedia,BI,,,,single
 BI,Burundi,UG,Uganda,vf,90,wikipedia,BI,,,,agree
 BI,Burundi,UA,Ukraine,vr,,wikipedia,BI,,,,single
-BI,Burundi,AE,United Arab Emirates,ev,,wikipedia,BI,,,,single
+BI,Burundi,AE,United Arab Emirates,ev,,wikipedia,BI,,,2019-01-04,single
 BI,Burundi,GB,United Kingdom,vr,,wikipedia,BI,,,,official
 BI,Burundi,US,United States,vr,,wikipedia,BI,,,,official
 BI,Burundi,UY,Uruguay,vr,,wikipedia,BI,,,,single
@@ -5433,7 +5433,7 @@ BY,Belarus,LU,Luxembourg,vr,,wikipedia,BY,,,,official
 BY,Belarus,MG,Madagascar,ev,90,wikipedia,BY,,,,single
 BY,Belarus,MW,Malawi,ev,30,wikipedia,BY,,,,single
 BY,Belarus,MY,Malaysia,vf,30,wikipedia,BY,,,,agree
-BY,Belarus,MV,Maldives,voa,30,wikipedia,BY,,,,single
+BY,Belarus,MV,Maldives,voa,30,wikipedia,BY,,,2026-09-24,single
 BY,Belarus,ML,Mali,vr,,wikipedia,BY,,,,single
 BY,Belarus,MT,Malta,vr,,wikipedia,BY,,,,official
 BY,Belarus,MH,Marshall Islands,vr,,wikipedia,BY,,,,single
@@ -5723,7 +5723,7 @@ BZ,Belize,AE,United Arab Emirates,ev,,wikipedia,BZ,,,,single
 BZ,Belize,GB,United Kingdom,eta,180,wikipedia,BZ,,,,official
 BZ,Belize,US,United States,vr,,wikipedia,BZ,,,,official
 BZ,Belize,UY,Uruguay,vf,90,wikipedia,BZ,,,,agree
-BZ,Belize,UZ,Uzbekistan,ev,30,wikipedia,BZ,,,,conflict
+BZ,Belize,UZ,Uzbekistan,vf,30,curated,BZ,,,,official
 BZ,Belize,VU,Vanuatu,vf,30,wikipedia,BZ,,,,agree
 BZ,Belize,VA,Vatican City,vr,,wikipedia,BZ,,,,single
 BZ,Belize,VE,Venezuela,vf,90,wikipedia,BZ,,,,agree
@@ -5977,7 +5977,7 @@ CD,Democratic Republic of the Congo,KH,Cambodia,ev,30,wikipedia,CD,,,,single
 CD,Democratic Republic of the Congo,CM,Cameroon,ev,,wikipedia,CD,,,,single
 CD,Democratic Republic of the Congo,CA,Canada,vr,,wikipedia,CD,,,,official
 CD,Democratic Republic of the Congo,CF,Central African Republic,vr,,wikipedia,CD,,,,single
-CD,Democratic Republic of the Congo,TD,Chad,ev,,wikipedia,CD,,,,single
+CD,Democratic Republic of the Congo,TD,Chad,ev,,wikipedia,CD,,,2024-06-26,single
 CD,Democratic Republic of the Congo,CL,Chile,vr,,wikipedia,CD,,,,single
 CD,Democratic Republic of the Congo,CN,China,vr,,wikipedia,CD,,,,single
 CD,Democratic Republic of the Congo,CO,Colombia,ev,,wikipedia,CD,,,,single
@@ -6325,7 +6325,7 @@ CF,Central African Republic,TJ,Tajikistan,ev,,wikipedia,CF,,,,single
 CF,Central African Republic,TZ,Tanzania,ev,90,wikipedia,CF,,,,single
 CF,Central African Republic,TH,Thailand,ev,,wikipedia,CF,,,,official
 CF,Central African Republic,TL,Timor-Leste,voa,30,wikipedia,CF,,,,single
-CF,Central African Republic,TG,Togo,ev,15,wikipedia,CF,,,,single
+CF,Central African Republic,TG,Togo,ev,15,wikipedia,CF,,,2018-07-29,single
 CF,Central African Republic,TO,Tonga,vr,,wikipedia,CF,,,,single
 CF,Central African Republic,TT,Trinidad and Tobago,vr,,wikipedia,CF,,,,single
 CF,Central African Republic,TN,Tunisia,vr,,wikipedia,CF,,,,single
@@ -7508,7 +7508,7 @@ CN,China,NE,Niger,vr,,wikipedia,CN,,,,single
 CN,China,NG,Nigeria,ev,90,wikipedia,CN,,,,single
 CN,China,MK,North Macedonia,vr,,wikipedia,CN,,,,single
 CN,China,NO,Norway,vr,,wikipedia,CN,,,,official
-CN,China,OM,Oman,ev,14,wikipedia,CN,,,,single
+CN,China,OM,Oman,ev,14,wikipedia,CN,,,2021-03-29,single
 CN,China,PK,Pakistan,ev,90,wikipedia,CN,,,,single
 CN,China,PW,Palau,voa,30,wikipedia,CN,,,,single
 CN,China,PS,Palestine,vf,,wikipedia,CN,,,,single
@@ -7594,7 +7594,7 @@ CO,Colombia,AR,Argentina,idc,90,wikipedia,CO,,,,single
 CO,Colombia,AM,Armenia,ev,120,wikipedia,CO,,,,single
 CO,Colombia,AU,Australia,vr,,wikipedia,CO,,,,official
 CO,Colombia,AT,Austria,vf,90,wikipedia,CO,,,,official
-CO,Colombia,AZ,Azerbaijan,ev,30,wikipedia,CO,,,,agree
+CO,Colombia,AZ,Azerbaijan,ev,30,wikipedia,CO,,,2026-09-23,agree
 CO,Colombia,BS,Bahamas,vf,90,wikipedia,CO,,,,agree
 CO,Colombia,BH,Bahrain,ev,14,wikipedia,CO,,,,single
 CO,Colombia,BD,Bangladesh,voa,30,wikipedia,CO,,,,single
@@ -7673,7 +7673,7 @@ CO,Colombia,KZ,Kazakhstan,vf,30,wikipedia,CO,,,,agree
 CO,Colombia,KE,Kenya,ev,90,wikipedia,CO,,,,single
 CO,Colombia,KI,Kiribati,vf,90,wikipedia,CO,,,,agree
 CO,Colombia,KP,North Korea,vr,,wikipedia,CO,,,,single
-CO,Colombia,KR,South Korea,ev,90,wikipedia,CO,,,,single
+CO,Colombia,KR,South Korea,vf,90,wikipedia,CO,2026-12-01,,,single
 CO,Colombia,KW,Kuwait,vr,,wikipedia,CO,,,,single
 CO,Colombia,KG,Kyrgyzstan,ev,30,wikipedia,CO,,,,single
 CO,Colombia,LA,Laos,ev,30,wikipedia,CO,,,,single
@@ -7746,7 +7746,7 @@ CO,Colombia,SK,Slovakia,vf,90,wikipedia,CO,,,,official
 CO,Colombia,SI,Slovenia,vf,90,wikipedia,CO,,,,official
 CO,Colombia,SB,Solomon Islands,vr,,wikipedia,CO,,,,single
 CO,Colombia,SO,Somalia,ev,30,wikipedia,CO,,,,single
-CO,Colombia,ZA,South Africa,vr,,wikipedia,CO,,,,conflict
+CO,Colombia,ZA,South Africa,ev,90,wikipedia,CO,2026-12-01,,,agree
 CO,Colombia,SS,South Sudan,ev,,wikipedia,CO,,,,single
 CO,Colombia,ES,Spain,vf,90,wikipedia,CO,,,,official
 CO,Colombia,LK,Sri Lanka,ev,30,wikipedia,CO,,,,single
@@ -9533,7 +9533,7 @@ DM,Dominica,LU,Luxembourg,vf,90,wikipedia,DM,,,,official
 DM,Dominica,MG,Madagascar,ev,90,wikipedia,DM,,,,single
 DM,Dominica,MW,Malawi,vf,90,wikipedia,DM,,,,official
 DM,Dominica,MY,Malaysia,vf,30,wikipedia,DM,,,,agree
-DM,Dominica,MV,Maldives,voa,30,wikipedia,DM,,,,single
+DM,Dominica,MV,Maldives,voa,30,wikipedia,DM,,,2025-07-09,single
 DM,Dominica,ML,Mali,vr,,wikipedia,DM,,,,single
 DM,Dominica,MT,Malta,vf,90,wikipedia,DM,,,,official
 DM,Dominica,MH,Marshall Islands,vr,,wikipedia,DM,,,,single
@@ -9644,7 +9644,7 @@ DO,Dominican Republic,AR,Argentina,vr,,wikipedia,DO,,,,single
 DO,Dominican Republic,AM,Armenia,ev,120,wikipedia,DO,,,,single
 DO,Dominican Republic,AU,Australia,vr,,wikipedia,DO,,,,official
 DO,Dominican Republic,AT,Austria,vr,,wikipedia,DO,,,,official
-DO,Dominican Republic,AZ,Azerbaijan,vr,,wikipedia,DO,,,,single
+DO,Dominican Republic,AZ,Azerbaijan,vr,,wikipedia,DO,,,2026-09-24,single
 DO,Dominican Republic,BS,Bahamas,ev,,wikipedia,DO,,,,single
 DO,Dominican Republic,BH,Bahrain,ev,,wikipedia,DO,,,,single
 DO,Dominican Republic,BD,Bangladesh,voa,30,wikipedia,DO,,,,single
@@ -9777,7 +9777,7 @@ DO,Dominican Republic,PT,Portugal,vr,,wikipedia,DO,,,,official
 DO,Dominican Republic,QA,Qatar,vf,90,wikipedia,DO,,,,single
 DO,Dominican Republic,RO,Romania,vr,,wikipedia,DO,,,,official
 DO,Dominican Republic,RU,Russia,vf,60,wikipedia,DO,,,,agree
-DO,Dominican Republic,RW,Rwanda,ev,30,wikipedia,DO,,,,single
+DO,Dominican Republic,RW,Rwanda,ev,30,wikipedia,DO,,,2024-09-25,single
 DO,Dominican Republic,KN,Saint Kitts and Nevis,ev,,wikipedia,DO,,,,single
 DO,Dominican Republic,LC,Saint Lucia,vr,,wikipedia,DO,,,,single
 DO,Dominican Republic,VC,Saint Vincent and the Grenadines,vr,,wikipedia,DO,,,,single
@@ -10532,7 +10532,7 @@ EG,Egypt,IS,Iceland,vr,,wikipedia,EG,,,,official
 EG,Egypt,IN,India,vr,,wikipedia,EG,,,,single
 EG,Egypt,ID,Indonesia,voa,30,wikipedia,EG,,,,agree
 EG,Egypt,IR,Iran,vf,20,wikipedia,EG,,,,agree
-EG,Egypt,IQ,Iraq,ev,30,wikipedia,EG,,,,single
+EG,Egypt,IQ,Iraq,ev,30,wikipedia,EG,,,2026-11-23,single
 EG,Egypt,IE,Ireland,vr,,wikipedia,EG,,,,single
 EG,Egypt,IL,Israel,vr,,wikipedia,EG,,,,single
 EG,Egypt,IT,Italy,vr,,wikipedia,EG,,,,official
@@ -11826,7 +11826,7 @@ FM,Micronesia,PL,Poland,vf,90,wikipedia,FM,,,,official
 FM,Micronesia,PT,Portugal,vf,90,wikipedia,FM,,,,official
 FM,Micronesia,QA,Qatar,ev,,wikipedia,FM,,,,single
 FM,Micronesia,RO,Romania,vf,90,wikipedia,FM,,,,official
-FM,Micronesia,RU,Russia,vr,,wikipedia,FM,,,,single
+FM,Micronesia,RU,Russia,vr,,wikipedia,FM,,,yes,single
 FM,Micronesia,RW,Rwanda,ev,30,wikipedia,FM,,,,single
 FM,Micronesia,KN,Saint Kitts and Nevis,ev,30,wikipedia,FM,,,,single
 FM,Micronesia,LC,Saint Lucia,vf,90,wikipedia,FM,,,,agree
@@ -13018,7 +13018,7 @@ GH,Ghana,LU,Luxembourg,vr,,wikipedia,GH,,,,official
 GH,Ghana,MG,Madagascar,ev,90,wikipedia,GH,,,,single
 GH,Ghana,MW,Malawi,vf,90,wikipedia,GH,,,,official
 GH,Ghana,MY,Malaysia,ev,14,wikipedia,GH,,,,single
-GH,Ghana,MV,Maldives,voa,30,wikipedia,GH,,,,single
+GH,Ghana,MV,Maldives,voa,30,wikipedia,GH,,,2023-03-14,single
 GH,Ghana,ML,Mali,vf,,wikipedia,GH,,,,single
 GH,Ghana,MT,Malta,vr,,wikipedia,GH,,,,official
 GH,Ghana,MH,Marshall Islands,vr,,wikipedia,GH,,,,single
@@ -13099,7 +13099,7 @@ GH,Ghana,TM,Turkmenistan,ev,,wikipedia,GH,2026-10-17,,,single
 GH,Ghana,TV,Tuvalu,voa,30,wikipedia,GH,,,,single
 GH,Ghana,UG,Uganda,vf,90,wikipedia,GH,,,,agree
 GH,Ghana,UA,Ukraine,vr,,wikipedia,GH,,,,single
-GH,Ghana,AE,United Arab Emirates,ev,,wikipedia,GH,,,,single
+GH,Ghana,AE,United Arab Emirates,ev,,wikipedia,GH,,,2021-08-06,single
 GH,Ghana,GB,United Kingdom,vr,,wikipedia,GH,,,,official
 GH,Ghana,US,United States,vr,,wikipedia,GH,,,,official
 GH,Ghana,UY,Uruguay,vr,,wikipedia,GH,,,,single
@@ -13223,7 +13223,7 @@ GM,Gambia,LU,Luxembourg,vr,,wikipedia,GM,,,,official
 GM,Gambia,MG,Madagascar,ev,90,wikipedia,GM,,,,single
 GM,Gambia,MW,Malawi,vf,90,wikipedia,GM,,,,official
 GM,Gambia,MY,Malaysia,vf,30,wikipedia,GM,,,,agree
-GM,Gambia,MV,Maldives,voa,30,wikipedia,GM,,,,single
+GM,Gambia,MV,Maldives,voa,30,wikipedia,GM,,,2023-06-11,single
 GM,Gambia,ML,Mali,vf,,wikipedia,GM,,,,single
 GM,Gambia,MT,Malta,vr,,wikipedia,GM,,,,official
 GM,Gambia,MH,Marshall Islands,vr,,wikipedia,GM,,,,single
@@ -14091,7 +14091,7 @@ GT,Guatemala,SM,San Marino,vf,90,wikipedia,GT,,,,single
 GT,Guatemala,ST,São Tomé and Príncipe,ev,,wikipedia,GT,,,,single
 GT,Guatemala,SA,Saudi Arabia,vr,,wikipedia,GT,,,,single
 GT,Guatemala,SN,Senegal,voa,90,wikipedia,GT,,,,agree
-GT,Guatemala,RS,Serbia,vr,,wikipedia,GT,,,,single
+GT,Guatemala,RS,Serbia,vr,,wikipedia,GT,,,2023-09-22,single
 GT,Guatemala,XK,Kosovo,vf,90,wikipedia,GT,,,,agree
 GT,Guatemala,XN,Northern Cyprus,vf,90,wikipedia,GT,,,,single
 GT,Guatemala,SC,Seychelles,ev,90,wikipedia,GT,,,,single
@@ -14744,7 +14744,7 @@ HK,Hong Kong,AE,United Arab Emirates,vf,30,wikipedia,HK,,,,agree
 HK,Hong Kong,GB,United Kingdom,vf,180,wikipedia,HK,,,,official
 HK,Hong Kong,US,United States,vr,180,wikipedia,HK,,,,official
 HK,Hong Kong,UY,Uruguay,vf,90,wikipedia,HK,,,,agree
-HK,Hong Kong,UZ,Uzbekistan,vf,10,wikipedia,HK,,,,agree
+HK,Hong Kong,UZ,Uzbekistan,vf,10,wikipedia,HK,,,yes,agree
 HK,Hong Kong,VU,Vanuatu,vf,30,wikipedia,HK,,,,agree
 HK,Hong Kong,VA,Vatican City,vf,90,wikipedia,HK,,,,single
 HK,Hong Kong,VE,Venezuela,vf,90,wikipedia,HK,,,,agree
@@ -14863,7 +14863,7 @@ HN,Honduras,LU,Luxembourg,vf,90,wikipedia,HN,,,,official
 HN,Honduras,MG,Madagascar,ev,90,wikipedia,HN,,,,single
 HN,Honduras,MW,Malawi,voa,30,wikipedia,HN,,,,single
 HN,Honduras,MY,Malaysia,vf,30,wikipedia,HN,,,,agree
-HN,Honduras,MV,Maldives,voa,30,wikipedia,HN,,,,single
+HN,Honduras,MV,Maldives,voa,30,wikipedia,HN,,,2023-09-19,single
 HN,Honduras,ML,Mali,vr,,wikipedia,HN,,,,single
 HN,Honduras,MT,Malta,vf,90,wikipedia,HN,,,,official
 HN,Honduras,MH,Marshall Islands,voa,90,wikipedia,HN,,,,agree
@@ -14911,7 +14911,7 @@ HN,Honduras,SM,San Marino,vf,90,wikipedia,HN,,,,single
 HN,Honduras,ST,São Tomé and Príncipe,ev,,wikipedia,HN,,,,single
 HN,Honduras,SA,Saudi Arabia,vr,,wikipedia,HN,,,,single
 HN,Honduras,SN,Senegal,voa,90,wikipedia,HN,,,,agree
-HN,Honduras,RS,Serbia,vr,,wikipedia,HN,,,,single
+HN,Honduras,RS,Serbia,vr,,wikipedia,HN,,,2025-09-26,single
 HN,Honduras,XK,Kosovo,vf,90,wikipedia,HN,,,,agree
 HN,Honduras,XN,Northern Cyprus,vf,90,wikipedia,HN,,,,single
 HN,Honduras,SC,Seychelles,ev,90,wikipedia,HN,,,,single
@@ -15584,7 +15584,7 @@ ID,Indonesia,AL,Albania,ev,90,wikipedia,ID,,,,single
 ID,Indonesia,DZ,Algeria,vr,,wikipedia,ID,,,,single
 ID,Indonesia,AD,Andorra,vr,,wikipedia,ID,,,,single
 ID,Indonesia,AO,Angola,vf,30,wikipedia,ID,,,,agree
-ID,Indonesia,AG,Antigua and Barbuda,vf,30,wikipedia,ID,,,,single
+ID,Indonesia,AG,Antigua and Barbuda,vf,30,wikipedia,ID,,,2021-08-27,single
 ID,Indonesia,AR,Argentina,vr,,wikipedia,ID,,,,single
 ID,Indonesia,AM,Armenia,ev,120,wikipedia,ID,,,,single
 ID,Indonesia,AU,Australia,vr,,wikipedia,ID,,,,official
@@ -15665,7 +15665,7 @@ ID,Indonesia,JM,Jamaica,vr,,wikipedia,ID,,,,single
 ID,Indonesia,JP,Japan,vf,15,wikipedia,ID,,,,official
 ID,Indonesia,JO,Jordan,ev,30,wikipedia,ID,,,,single
 ID,Indonesia,KZ,Kazakhstan,vf,30,wikipedia,ID,,,,agree
-ID,Indonesia,KE,Kenya,ev,90,wikipedia,ID,,,,single
+ID,Indonesia,KE,Kenya,ev,90,wikipedia,ID,,,2023-08-21,single
 ID,Indonesia,KI,Kiribati,vf,90,wikipedia,ID,,,,agree
 ID,Indonesia,KP,North Korea,vr,,wikipedia,ID,,,,single
 ID,Indonesia,KR,South Korea,vr,,wikipedia,ID,,,,single
@@ -15763,7 +15763,7 @@ ID,Indonesia,TR,Turkey,vf,30,wikipedia,ID,,,,agree
 ID,Indonesia,TM,Turkmenistan,vr,,wikipedia,ID,,,,single
 ID,Indonesia,TV,Tuvalu,voa,30,wikipedia,ID,,,,single
 ID,Indonesia,UG,Uganda,ev,90,wikipedia,ID,,,,single
-ID,Indonesia,UA,Ukraine,ev,30,wikipedia,ID,,,,single
+ID,Indonesia,UA,Ukraine,ev,30,wikipedia,ID,,,2022-06-29,single
 ID,Indonesia,AE,United Arab Emirates,vr,,wikipedia,ID,,,,conflict
 ID,Indonesia,GB,United Kingdom,vr,,wikipedia,ID,,,,official
 ID,Indonesia,US,United States,vr,,wikipedia,ID,,,,official
@@ -16144,7 +16144,7 @@ IL,Israel,SN,Senegal,voa,30,wikipedia,IL,,,,agree
 IL,Israel,RS,Serbia,vf,90,wikipedia,IL,,,,agree
 IL,Israel,XK,Kosovo,vf,90,wikipedia,IL,,,,agree
 IL,Israel,XN,Northern Cyprus,vf,90,wikipedia,IL,,,,single
-IL,Israel,SC,Seychelles,ev,90,wikipedia,IL,,,,single
+IL,Israel,SC,Seychelles,ev,90,wikipedia,IL,,,2024-01-11,single
 IL,Israel,SL,Sierra Leone,ev,90,wikipedia,IL,,,,single
 IL,Israel,SG,Singapore,vf,30,wikipedia,IL,,,,single
 IL,Israel,SK,Slovakia,vf,90,wikipedia,IL,,,,official
@@ -16383,7 +16383,7 @@ IN,India,AE,United Arab Emirates,vr,,wikipedia,IN,,,,conflict
 IN,India,GB,United Kingdom,vr,,curated,IN,,,,official
 IN,India,US,United States,vr,,wikipedia,IN,,,,official
 IN,India,UY,Uruguay,vr,,wikipedia,IN,,,,single
-IN,India,UZ,Uzbekistan,ev,30,wikipedia,IN,,,,conflict
+IN,India,UZ,Uzbekistan,ev,30,wikipedia,IN,,,yes,conflict
 IN,India,VU,Vanuatu,vf,120,wikipedia,IN,,,,agree
 IN,India,VA,Vatican City,vr,,wikipedia,IN,,,,single
 IN,India,VE,Venezuela,ev,,wikipedia,IN,,,,single
@@ -16450,7 +16450,7 @@ IQ,Iraq,DJ,Djibouti,ev,90,wikipedia,IQ,,,,single
 IQ,Iraq,DM,Dominica,vf,21,wikipedia,IQ,,,,single
 IQ,Iraq,DO,Dominican Republic,vr,,wikipedia,IQ,,,,single
 IQ,Iraq,EC,Ecuador,vr,,wikipedia,IQ,,,,single
-IQ,Iraq,EG,Egypt,vf,,wikipedia,IQ,2026-11-24,,,single
+IQ,Iraq,EG,Egypt,ev,,curated,IQ,,,2026-11-23,official
 IQ,Iraq,SV,El Salvador,vr,,wikipedia,IQ,,,,single
 IQ,Iraq,GQ,Equatorial Guinea,ev,,wikipedia,IQ,,,,single
 IQ,Iraq,ER,Eritrea,vr,,wikipedia,IQ,,,,single
@@ -17838,7 +17838,7 @@ KE,Kenya,AF,Afghanistan,ev,30,wikipedia,KE,,,,single
 KE,Kenya,AL,Albania,ev,,wikipedia,KE,,,,single
 KE,Kenya,DZ,Algeria,vr,,wikipedia,KE,,,,single
 KE,Kenya,AD,Andorra,vr,,wikipedia,KE,,,,single
-KE,Kenya,AO,Angola,vr,,wikipedia,KE,,,,single
+KE,Kenya,AO,Angola,vr,,wikipedia,KE,,,2023-10-21,single
 KE,Kenya,AG,Antigua and Barbuda,vf,180,wikipedia,KE,,,,agree
 KE,Kenya,AR,Argentina,vr,,wikipedia,KE,,,,single
 KE,Kenya,AM,Armenia,vr,,wikipedia,KE,,,,single
@@ -17911,7 +17911,7 @@ KE,Kenya,HN,Honduras,vr,,wikipedia,KE,,,,single
 KE,Kenya,HU,Hungary,vr,,wikipedia,KE,,,,official
 KE,Kenya,IS,Iceland,vr,,wikipedia,KE,,,,official
 KE,Kenya,IN,India,ev,60,wikipedia,KE,,,,single
-KE,Kenya,ID,Indonesia,voa,30,wikipedia,KE,,,,agree
+KE,Kenya,ID,Indonesia,voa,30,wikipedia,KE,,,2023-08-21,agree
 KE,Kenya,IR,Iran,ev,30,wikipedia,KE,,,,single
 KE,Kenya,IQ,Iraq,ev,,wikipedia,KE,,,,single
 KE,Kenya,IE,Ireland,vr,,wikipedia,KE,,,,single
@@ -18869,7 +18869,7 @@ KN,Saint Kitts and Nevis,AR,Argentina,vf,90,wikipedia,KN,,,,single
 KN,Saint Kitts and Nevis,AM,Armenia,ev,120,wikipedia,KN,,,,single
 KN,Saint Kitts and Nevis,AU,Australia,vr,,wikipedia,KN,,,,official
 KN,Saint Kitts and Nevis,AT,Austria,vf,90,wikipedia,KN,,,,official
-KN,Saint Kitts and Nevis,AZ,Azerbaijan,vr,,wikipedia,KN,,,,single
+KN,Saint Kitts and Nevis,AZ,Azerbaijan,vr,,wikipedia,KN,,,2026-09-24,single
 KN,Saint Kitts and Nevis,BS,Bahamas,vf,90,wikipedia,KN,,,,agree
 KN,Saint Kitts and Nevis,BH,Bahrain,ev,,wikipedia,KN,,,,single
 KN,Saint Kitts and Nevis,BD,Bangladesh,vf,90,wikipedia,KN,,,,agree
@@ -18967,7 +18967,7 @@ KN,Saint Kitts and Nevis,MY,Malaysia,vf,30,wikipedia,KN,,,,agree
 KN,Saint Kitts and Nevis,MV,Maldives,voa,30,wikipedia,KN,,,,single
 KN,Saint Kitts and Nevis,ML,Mali,vr,,wikipedia,KN,,,,single
 KN,Saint Kitts and Nevis,MT,Malta,vf,90,wikipedia,KN,,,,official
-KN,Saint Kitts and Nevis,MH,Marshall Islands,voa,90,wikipedia,KN,,,,agree
+KN,Saint Kitts and Nevis,MH,Marshall Islands,voa,90,wikipedia,KN,,,2019-10-29,agree
 KN,Saint Kitts and Nevis,MR,Mauritania,ev,,wikipedia,KN,,,,single
 KN,Saint Kitts and Nevis,MU,Mauritius,vf,90,wikipedia,KN,,,,agree
 KN,Saint Kitts and Nevis,MX,Mexico,vr,,wikipedia,KN,,,,single
@@ -19008,7 +19008,7 @@ KN,Saint Kitts and Nevis,LC,Saint Lucia,vf,90,wikipedia,KN,,,,agree
 KN,Saint Kitts and Nevis,VC,Saint Vincent and the Grenadines,vf,90,wikipedia,KN,,,,agree
 KN,Saint Kitts and Nevis,WS,Samoa,voa,60,wikipedia,KN,,,,single
 KN,Saint Kitts and Nevis,SM,San Marino,vf,90,wikipedia,KN,,,,single
-KN,Saint Kitts and Nevis,ST,São Tomé and Príncipe,vf,90,wikipedia,KN,,,,single
+KN,Saint Kitts and Nevis,ST,São Tomé and Príncipe,vf,90,wikipedia,KN,,,2019-03-22,single
 KN,Saint Kitts and Nevis,SA,Saudi Arabia,ev,,wikipedia,KN,,,,single
 KN,Saint Kitts and Nevis,SN,Senegal,voa,90,wikipedia,KN,,,,agree
 KN,Saint Kitts and Nevis,RS,Serbia,vf,90,wikipedia,KN,,,,agree
@@ -19025,7 +19025,7 @@ KN,Saint Kitts and Nevis,ZA,South Africa,vr,,wikipedia,KN,,,,single
 KN,Saint Kitts and Nevis,SS,South Sudan,ev,,wikipedia,KN,,,,single
 KN,Saint Kitts and Nevis,ES,Spain,vf,90,wikipedia,KN,,,,official
 KN,Saint Kitts and Nevis,LK,Sri Lanka,ev,30,wikipedia,KN,,,,single
-KN,Saint Kitts and Nevis,SD,Sudan,vr,,wikipedia,KN,,,,single
+KN,Saint Kitts and Nevis,SD,Sudan,vr,,wikipedia,KN,,,2022-02-24,single
 KN,Saint Kitts and Nevis,SR,Suriname,vf,180,wikipedia,KN,,,,agree
 KN,Saint Kitts and Nevis,SE,Sweden,vf,90,wikipedia,KN,,,,official
 KN,Saint Kitts and Nevis,CH,Switzerland,vf,90,wikipedia,KN,,,,official
@@ -19035,13 +19035,13 @@ KN,Saint Kitts and Nevis,TJ,Tajikistan,vf,30,wikipedia,KN,,,,single
 KN,Saint Kitts and Nevis,TZ,Tanzania,vf,90,wikipedia,KN,,,,agree
 KN,Saint Kitts and Nevis,TH,Thailand,ev,,wikipedia,KN,,,,official
 KN,Saint Kitts and Nevis,TL,Timor-Leste,voa,30,wikipedia,KN,,,,single
-KN,Saint Kitts and Nevis,TG,Togo,ev,7,wikipedia,KN,,,,single
+KN,Saint Kitts and Nevis,TG,Togo,ev,7,wikipedia,KN,,,2019-03-24,single
 KN,Saint Kitts and Nevis,TO,Tonga,voa,31,wikipedia,KN,,,,agree
 KN,Saint Kitts and Nevis,TT,Trinidad and Tobago,vf,180,wikipedia,KN,,,,single
 KN,Saint Kitts and Nevis,TN,Tunisia,vf,90,wikipedia,KN,,,,agree
 KN,Saint Kitts and Nevis,TR,Turkey,vr,,wikipedia,KN,,,,single
 KN,Saint Kitts and Nevis,TM,Turkmenistan,vr,,wikipedia,KN,,,,single
-KN,Saint Kitts and Nevis,TV,Tuvalu,vf,90,wikipedia,KN,,,,conflict
+KN,Saint Kitts and Nevis,TV,Tuvalu,vf,90,wikipedia,KN,,,2022-03-04,conflict
 KN,Saint Kitts and Nevis,UG,Uganda,ev,,wikipedia,KN,,,,single
 KN,Saint Kitts and Nevis,UA,Ukraine,vf,90,wikipedia,KN,,,,agree
 KN,Saint Kitts and Nevis,AE,United Arab Emirates,ev,,wikipedia,KN,,,,single
@@ -20244,7 +20244,7 @@ LB,Lebanon,SN,Senegal,vr,,wikipedia,LB,,,,single
 LB,Lebanon,RS,Serbia,ev,90,wikipedia,LB,,,,single
 LB,Lebanon,XK,Kosovo,vr,,wikipedia,LB,,,,single
 LB,Lebanon,XN,Northern Cyprus,vf,,wikipedia,LB,,,,single
-LB,Lebanon,SC,Seychelles,ev,90,wikipedia,LB,,,,single
+LB,Lebanon,SC,Seychelles,ev,90,wikipedia,LB,,,2024-11-21,single
 LB,Lebanon,SL,Sierra Leone,ev,90,wikipedia,LB,,,,single
 LB,Lebanon,SG,Singapore,ev,30,wikipedia,LB,2026-06-01,,,official
 LB,Lebanon,SK,Slovakia,vr,,wikipedia,LB,,,,official
@@ -20878,7 +20878,7 @@ LK,Sri Lanka,SY,Syria,ev,,wikipedia,LK,,,,single
 LK,Sri Lanka,TW,Taiwan,vr,,wikipedia,LK,,,,single
 LK,Sri Lanka,TJ,Tajikistan,vf,30,wikipedia,LK,,,,single
 LK,Sri Lanka,TZ,Tanzania,ev,90,wikipedia,LK,,,,single
-LK,Sri Lanka,TH,Thailand,vr,,curated,LK,,,,official
+LK,Sri Lanka,TH,Thailand,vr,,curated,LK,,,2026-11-22,official
 LK,Sri Lanka,TL,Timor-Leste,voa,30,wikipedia,LK,,,,single
 LK,Sri Lanka,TG,Togo,ev,15,wikipedia,LK,,,,single
 LK,Sri Lanka,TO,Tonga,vr,,wikipedia,LK,,,,single
@@ -22931,7 +22931,7 @@ ME,Montenegro,TZ,Tanzania,ev,90,wikipedia,ME,,,,single
 ME,Montenegro,TH,Thailand,ev,60,wikipedia,ME,,,,official
 ME,Montenegro,TL,Timor-Leste,voa,30,wikipedia,ME,,,,single
 ME,Montenegro,TG,Togo,ev,15,wikipedia,ME,,,,single
-ME,Montenegro,TO,Tonga,vf,90,wikipedia,ME,2026-11-29,,,single
+ME,Montenegro,TO,Tonga,vr,,wikipedia,ME,,,,single
 ME,Montenegro,TT,Trinidad and Tobago,vf,30,wikipedia,ME,,,,single
 ME,Montenegro,TN,Tunisia,vf,90,wikipedia,ME,,,,agree
 ME,Montenegro,TR,Turkey,vr,,curated,ME,2026-11-29,,,official
@@ -23308,7 +23308,7 @@ MH,Marshall Islands,QA,Qatar,ev,,wikipedia,MH,,,,single
 MH,Marshall Islands,RO,Romania,vf,90,wikipedia,MH,,,,official
 MH,Marshall Islands,RU,Russia,vr,,wikipedia,MH,,,,single
 MH,Marshall Islands,RW,Rwanda,ev,30,wikipedia,MH,,,,single
-MH,Marshall Islands,KN,Saint Kitts and Nevis,ev,90,wikipedia,MH,,,,single
+MH,Marshall Islands,KN,Saint Kitts and Nevis,ev,90,wikipedia,MH,,,2019-10-29,single
 MH,Marshall Islands,LC,Saint Lucia,vf,90,wikipedia,MH,,,,agree
 MH,Marshall Islands,VC,Saint Vincent and the Grenadines,vf,90,wikipedia,MH,,,,single
 MH,Marshall Islands,WS,Samoa,vf,60,wikipedia,MH,,,,single
@@ -23348,7 +23348,7 @@ MH,Marshall Islands,TR,Turkey,vr,,wikipedia,MH,,,,single
 MH,Marshall Islands,TM,Turkmenistan,vr,,wikipedia,MH,,,,single
 MH,Marshall Islands,TV,Tuvalu,voa,30,wikipedia,MH,,,,single
 MH,Marshall Islands,UG,Uganda,ev,90,wikipedia,MH,,,,single
-MH,Marshall Islands,UA,Ukraine,ev,,wikipedia,MH,,,,conflict
+MH,Marshall Islands,UA,Ukraine,ev,,wikipedia,MH,,,2019-11-28,conflict
 MH,Marshall Islands,AE,United Arab Emirates,ev,,wikipedia,MH,,,,single
 MH,Marshall Islands,GB,United Kingdom,eta,180,wikipedia,MH,,,,official
 MH,Marshall Islands,US,United States,vf,90,wikipedia,MH,,,,official
@@ -24168,7 +24168,7 @@ MN,Mongolia,TR,Turkey,vf,30,wikipedia,MN,,,,agree
 MN,Mongolia,TM,Turkmenistan,ev,,wikipedia,MN,2026-10-16,,,single
 MN,Mongolia,TV,Tuvalu,voa,30,wikipedia,MN,,,,single
 MN,Mongolia,UG,Uganda,ev,90,wikipedia,MN,,,,single
-MN,Mongolia,UA,Ukraine,vf,90,wikipedia,MN,,,,agree
+MN,Mongolia,UA,Ukraine,vf,90,wikipedia,MN,,,2019-11-08,agree
 MN,Mongolia,AE,United Arab Emirates,vf,30,wikipedia,MN,,,,agree
 MN,Mongolia,GB,United Kingdom,vr,,wikipedia,MN,,,,official
 MN,Mongolia,US,United States,vr,,wikipedia,MN,,,,official
@@ -24193,7 +24193,7 @@ MO,Macao,AF,Afghanistan,vr,,wikipedia,MO,,,,single
 MO,Macao,AL,Albania,vf,90,wikipedia,MO,,,,agree
 MO,Macao,DZ,Algeria,vr,,wikipedia,MO,,,,single
 MO,Macao,AD,Andorra,vf,90,wikipedia,MO,,,,single
-MO,Macao,AO,Angola,vf,30,wikipedia,MO,2026-09-21,,,single
+MO,Macao,AO,Angola,vf,30,wikipedia,MO,2026-09-21,,2026-09-04,single
 MO,Macao,AG,Antigua and Barbuda,vf,30,wikipedia,MO,,,,agree
 MO,Macao,AR,Argentina,vf,30,wikipedia,MO,,,,single
 MO,Macao,AM,Armenia,vf,180,wikipedia,MO,,,,single
@@ -24379,7 +24379,7 @@ MO,Macao,AE,United Arab Emirates,vf,30,wikipedia,MO,,,,agree
 MO,Macao,GB,United Kingdom,vf,180,wikipedia,MO,,,,official
 MO,Macao,US,United States,vr,,wikipedia,MO,,,,official
 MO,Macao,UY,Uruguay,vf,90,wikipedia,MO,,,,agree
-MO,Macao,UZ,Uzbekistan,vf,10,wikipedia,MO,,,,agree
+MO,Macao,UZ,Uzbekistan,vf,10,wikipedia,MO,,,yes,agree
 MO,Macao,VU,Vanuatu,vf,30,wikipedia,MO,,,,agree
 MO,Macao,VA,Vatican City,vf,90,wikipedia,MO,,,,single
 MO,Macao,VE,Venezuela,vr,,wikipedia,MO,,,,single
@@ -25012,7 +25012,7 @@ MU,Mauritius,PR,Puerto Rico,vr,,wikipedia,MU,,,,single
 MV,Maldives,AF,Afghanistan,ev,30,wikipedia,MV,,,,single
 MV,Maldives,AL,Albania,ev,90,wikipedia,MV,,,,single
 MV,Maldives,DZ,Algeria,vr,,wikipedia,MV,,,,single
-MV,Maldives,AD,Andorra,vr,,wikipedia,MV,,,,single
+MV,Maldives,AD,Andorra,vr,,wikipedia,MV,,,2023-09-20,single
 MV,Maldives,AO,Angola,ev,30,wikipedia,MV,,,,single
 MV,Maldives,AG,Antigua and Barbuda,vf,180,wikipedia,MV,,,,agree
 MV,Maldives,AR,Argentina,vr,,wikipedia,MV,,,,single
@@ -25024,7 +25024,7 @@ MV,Maldives,BS,Bahamas,vf,90,wikipedia,MV,,,,agree
 MV,Maldives,BH,Bahrain,ev,14,wikipedia,MV,,,,single
 MV,Maldives,BD,Bangladesh,vf,90,wikipedia,MV,,,,agree
 MV,Maldives,BB,Barbados,vf,180,wikipedia,MV,,,,agree
-MV,Maldives,BY,Belarus,vr,,wikipedia,MV,,,,single
+MV,Maldives,BY,Belarus,vr,,wikipedia,MV,,,2026-09-24,single
 MV,Maldives,BE,Belgium,vr,,wikipedia,MV,,,,official
 MV,Maldives,BZ,Belize,vf,,wikipedia,MV,,,,agree
 MV,Maldives,BJ,Benin,ev,30,wikipedia,MV,,,,single
@@ -25036,7 +25036,7 @@ MV,Maldives,BR,Brazil,vr,,wikipedia,MV,2026-09-02,,,single
 MV,Maldives,BN,Brunei,vf,14,wikipedia,MV,,,,single
 MV,Maldives,BG,Bulgaria,vr,,wikipedia,MV,,,,official
 MV,Maldives,BF,Burkina Faso,ev,,wikipedia,MV,,,,single
-MV,Maldives,BI,Burundi,ev,30,wikipedia,MV,,,,single
+MV,Maldives,BI,Burundi,ev,30,wikipedia,MV,,,2023-04-26,single
 MV,Maldives,CV,Cabo Verde,voa,30,wikipedia,MV,,,,agree
 MV,Maldives,KH,Cambodia,vf,30,wikipedia,MV,,,,agree
 MV,Maldives,CM,Cameroon,ev,,wikipedia,MV,,,,single
@@ -25057,7 +25057,7 @@ MV,Maldives,CY,Cyprus,vr,,wikipedia,MV,,,,single
 MV,Maldives,CZ,Czech Republic,vr,,wikipedia,MV,,,,official
 MV,Maldives,DK,Denmark,vr,,wikipedia,MV,,,,official
 MV,Maldives,DJ,Djibouti,ev,90,wikipedia,MV,,,,single
-MV,Maldives,DM,Dominica,vf,180,wikipedia,MV,,,,agree
+MV,Maldives,DM,Dominica,vf,180,wikipedia,MV,,,2025-07-09,agree
 MV,Maldives,DO,Dominican Republic,vr,,wikipedia,MV,,,,single
 MV,Maldives,EC,Ecuador,vf,90,wikipedia,MV,,,,single
 MV,Maldives,EG,Egypt,voa,30,wikipedia,MV,,,,single
@@ -25071,10 +25071,10 @@ MV,Maldives,FJ,Fiji,vf,120,wikipedia,MV,,,,official
 MV,Maldives,FI,Finland,vr,,wikipedia,MV,,,,official
 MV,Maldives,FR,France,vr,,wikipedia,MV,,,,official
 MV,Maldives,GA,Gabon,ev,90,wikipedia,MV,,,,single
-MV,Maldives,GM,Gambia,vf,90,wikipedia,MV,,,,single
+MV,Maldives,GM,Gambia,vf,90,wikipedia,MV,,,2023-06-11,single
 MV,Maldives,GE,Georgia,ev,30,wikipedia,MV,,,,agree
 MV,Maldives,DE,Germany,vr,,wikipedia,MV,,,,official
-MV,Maldives,GH,Ghana,vf,30,wikipedia,MV,,,,single
+MV,Maldives,GH,Ghana,vf,30,wikipedia,MV,,,2023-03-14,single
 MV,Maldives,GR,Greece,vr,,wikipedia,MV,,,,official
 MV,Maldives,GD,Grenada,vf,90,wikipedia,MV,,,,agree
 MV,Maldives,GT,Guatemala,vr,,wikipedia,MV,,,,single
@@ -25082,7 +25082,7 @@ MV,Maldives,GN,Guinea,ev,90,wikipedia,MV,,,,single
 MV,Maldives,GW,Guinea-Bissau,voa,90,wikipedia,MV,,,,single
 MV,Maldives,GY,Guyana,vf,,wikipedia,MV,,,,agree
 MV,Maldives,HT,Haiti,vf,90,wikipedia,MV,,,,single
-MV,Maldives,HN,Honduras,vr,,wikipedia,MV,,,,single
+MV,Maldives,HN,Honduras,vr,,wikipedia,MV,,,2023-09-19,single
 MV,Maldives,HU,Hungary,vr,,wikipedia,MV,,,,official
 MV,Maldives,IS,Iceland,vr,,wikipedia,MV,,,,official
 MV,Maldives,IN,India,vf,90,wikipedia,MV,,,,single
@@ -25152,13 +25152,13 @@ MV,Maldives,PT,Portugal,vr,,wikipedia,MV,,,,official
 MV,Maldives,QA,Qatar,vf,30,wikipedia,MV,,,,single
 MV,Maldives,RO,Romania,vr,,wikipedia,MV,,,,official
 MV,Maldives,RU,Russia,vf,90,wikipedia,MV,,,,agree
-MV,Maldives,RW,Rwanda,vf,30,wikipedia,MV,,,,single
+MV,Maldives,RW,Rwanda,vf,30,wikipedia,MV,,,2023-05-05,single
 MV,Maldives,KN,Saint Kitts and Nevis,ev,,wikipedia,MV,,,,single
 MV,Maldives,LC,Saint Lucia,vf,180,wikipedia,MV,,,,agree
 MV,Maldives,VC,Saint Vincent and the Grenadines,vf,90,wikipedia,MV,,,,single
 MV,Maldives,WS,Samoa,voa,90,wikipedia,MV,,,,single
 MV,Maldives,SM,San Marino,vr,,wikipedia,MV,,,,single
-MV,Maldives,ST,São Tomé and Príncipe,ev,,wikipedia,MV,,,,single
+MV,Maldives,ST,São Tomé and Príncipe,ev,,wikipedia,MV,,,2023-09-01,single
 MV,Maldives,SA,Saudi Arabia,ev,90,wikipedia,MV,,,,single
 MV,Maldives,SN,Senegal,vr,,wikipedia,MV,,,,single
 MV,Maldives,RS,Serbia,ev,90,wikipedia,MV,,,,single
@@ -25181,15 +25181,15 @@ MV,Maldives,SE,Sweden,vr,,wikipedia,MV,,,,official
 MV,Maldives,CH,Switzerland,vr,,wikipedia,MV,,,,official
 MV,Maldives,SY,Syria,ev,,wikipedia,MV,,,,single
 MV,Maldives,TW,Taiwan,vr,,wikipedia,MV,,,,single
-MV,Maldives,TJ,Tajikistan,ev,30,wikipedia,MV,,,,single
+MV,Maldives,TJ,Tajikistan,ev,30,wikipedia,MV,,,2024-11-27,single
 MV,Maldives,TZ,Tanzania,ev,90,wikipedia,MV,,,,single
 MV,Maldives,TH,Thailand,vf,30,wikipedia,MV,,,,official
 MV,Maldives,TL,Timor-Leste,voa,30,wikipedia,MV,,,,single
-MV,Maldives,TG,Togo,ev,15,wikipedia,MV,,,,single
+MV,Maldives,TG,Togo,ev,15,wikipedia,MV,,,2023-09-19,single
 MV,Maldives,TO,Tonga,vr,,wikipedia,MV,,,,single
 MV,Maldives,TT,Trinidad and Tobago,vf,,wikipedia,MV,,,,single
 MV,Maldives,TN,Tunisia,vf,90,wikipedia,MV,,,,agree
-MV,Maldives,TR,Turkey,ev,90,wikipedia,MV,,,,agree
+MV,Maldives,TR,Turkey,ev,90,wikipedia,MV,,,2022-01-28,agree
 MV,Maldives,TM,Turkmenistan,vr,,wikipedia,MV,,,,single
 MV,Maldives,TV,Tuvalu,voa,30,wikipedia,MV,,,,agree
 MV,Maldives,UG,Uganda,ev,90,wikipedia,MV,,,,single
@@ -27914,7 +27914,7 @@ OM,Oman,CA,Canada,vr,,wikipedia,OM,,,,official
 OM,Oman,CF,Central African Republic,vr,,wikipedia,OM,,,,single
 OM,Oman,TD,Chad,ev,,wikipedia,OM,,,,single
 OM,Oman,CL,Chile,vr,,wikipedia,OM,,,,single
-OM,Oman,CN,China,vf,30,wikipedia,OM,,,,agree
+OM,Oman,CN,China,vf,30,wikipedia,OM,,,2021-03-29,agree
 OM,Oman,CO,Colombia,vf,90,wikipedia,OM,,,,single
 OM,Oman,KM,Comoros,voa,45,wikipedia,OM,,,,single
 OM,Oman,CG,Republic of the Congo,vr,,wikipedia,OM,,,,single
@@ -28068,7 +28068,7 @@ OM,Oman,AE,United Arab Emirates,idc,,wikipedia,OM,,,,agree
 OM,Oman,GB,United Kingdom,eta,180,wikipedia,OM,,,,official
 OM,Oman,US,United States,vr,,wikipedia,OM,,,,official
 OM,Oman,UY,Uruguay,vr,,wikipedia,OM,,,,single
-OM,Oman,UZ,Uzbekistan,vf,30,wikipedia,OM,,,,agree
+OM,Oman,UZ,Uzbekistan,vf,30,wikipedia,OM,,,2024-06,agree
 OM,Oman,VU,Vanuatu,vf,120,wikipedia,OM,,,,agree
 OM,Oman,VA,Vatican City,vr,,wikipedia,OM,,,,single
 OM,Oman,VE,Venezuela,vf,90,wikipedia,OM,,,,agree
@@ -28835,7 +28835,7 @@ PH,Philippines,PW,Palau,voa,30,wikipedia,PH,,,,single
 PH,Philippines,PS,Palestine,vr,,wikipedia,PH,,,,single
 PH,Philippines,PA,Panama,vr,,wikipedia,PH,,,,single
 PH,Philippines,PG,Papua New Guinea,ev,60,wikipedia,PH,,,,single
-PH,Philippines,PY,Paraguay,vf,30,wikipedia,PH,,,,agree
+PH,Philippines,PY,Paraguay,vf,30,wikipedia,PH,,,2026-05-11,agree
 PH,Philippines,PE,Peru,vf,90,wikipedia,PH,,,,agree
 PH,Philippines,PL,Poland,vr,,wikipedia,PH,,,,official
 PH,Philippines,PT,Portugal,vr,,wikipedia,PH,,,,official
@@ -30066,7 +30066,7 @@ PY,Paraguay,PS,Palestine,vf,90,wikipedia,PY,,,,single
 PY,Paraguay,PA,Panama,vf,180,wikipedia,PY,,,,agree
 PY,Paraguay,PG,Papua New Guinea,ev,60,wikipedia,PY,,,,single
 PY,Paraguay,PE,Peru,idc,90,wikipedia,PY,,,,agree
-PY,Paraguay,PH,Philippines,vf,30,wikipedia,PY,,,,single
+PY,Paraguay,PH,Philippines,vf,30,wikipedia,PY,,,2026-05-11,single
 PY,Paraguay,PL,Poland,vf,90,wikipedia,PY,,,,official
 PY,Paraguay,PT,Portugal,vf,90,wikipedia,PY,,,,official
 PY,Paraguay,QA,Qatar,vf,30,wikipedia,PY,,,,single
@@ -30612,12 +30612,12 @@ RS,Serbia,DE,Germany,vf,90,wikipedia,RS,,,,official
 RS,Serbia,GH,Ghana,vr,,wikipedia,RS,,,,single
 RS,Serbia,GR,Greece,vf,90,wikipedia,RS,,,,official
 RS,Serbia,GD,Grenada,vf,90,wikipedia,RS,,,,agree
-RS,Serbia,GT,Guatemala,vr,,wikipedia,RS,,,,single
+RS,Serbia,GT,Guatemala,vr,,wikipedia,RS,,,2023-09-22,single
 RS,Serbia,GN,Guinea,ev,90,wikipedia,RS,,,,single
 RS,Serbia,GW,Guinea-Bissau,voa,90,wikipedia,RS,,,,single
 RS,Serbia,GY,Guyana,ev,,wikipedia,RS,,,,single
 RS,Serbia,HT,Haiti,vf,90,wikipedia,RS,,,,single
-RS,Serbia,HN,Honduras,vr,,wikipedia,RS,,,,single
+RS,Serbia,HN,Honduras,vr,,wikipedia,RS,,,2025-09-26,single
 RS,Serbia,HU,Hungary,vf,90,wikipedia,RS,,,,official
 RS,Serbia,IS,Iceland,vf,90,wikipedia,RS,,,,official
 RS,Serbia,IN,India,ev,30,wikipedia,RS,,,,single
@@ -30704,7 +30704,7 @@ RS,Serbia,SL,Sierra Leone,ev,90,wikipedia,RS,,,,single
 RS,Serbia,SG,Singapore,vf,30,wikipedia,RS,,,,single
 RS,Serbia,SK,Slovakia,vf,90,wikipedia,RS,,,,official
 RS,Serbia,SI,Slovenia,vf,90,wikipedia,RS,,,,official
-RS,Serbia,SB,Solomon Islands,vr,,wikipedia,RS,,,,single
+RS,Serbia,SB,Solomon Islands,vr,,wikipedia,RS,,,2025-09-26,single
 RS,Serbia,SO,Somalia,ev,30,wikipedia,RS,,,,single
 RS,Serbia,ZA,South Africa,ev,90,wikipedia,RS,2026-11-26,,,agree
 RS,Serbia,SS,South Sudan,ev,,wikipedia,RS,,,,single
@@ -30734,7 +30734,7 @@ RS,Serbia,GB,United Kingdom,vr,,wikipedia,RS,,,,official
 RS,Serbia,US,United States,vr,,wikipedia,RS,,,,official
 RS,Serbia,UY,Uruguay,vf,90,wikipedia,RS,,,,agree
 RS,Serbia,UZ,Uzbekistan,vf,30,wikipedia,RS,,,,official
-RS,Serbia,VU,Vanuatu,vf,120,wikipedia,RS,,,,agree
+RS,Serbia,VU,Vanuatu,vf,120,wikipedia,RS,,,2019-11-21,agree
 RS,Serbia,VA,Vatican City,vf,90,wikipedia,RS,,,,single
 RS,Serbia,VE,Venezuela,vf,90,wikipedia,RS,,,,agree
 RS,Serbia,VN,Vietnam,ev,90,wikipedia,RS,,,,single
@@ -30861,7 +30861,7 @@ RU,Russia,MH,Marshall Islands,voa,90,wikipedia,RU,,,,agree
 RU,Russia,MR,Mauritania,ev,30,wikipedia,RU,,,,single
 RU,Russia,MU,Mauritius,vf,90,wikipedia,RU,,,,agree
 RU,Russia,MX,Mexico,ev,180,wikipedia,RU,,,,agree
-RU,Russia,FM,Micronesia,vf,30,wikipedia,RU,,,,single
+RU,Russia,FM,Micronesia,vf,30,wikipedia,RU,,,yes,single
 RU,Russia,MD,Moldova,vf,90,wikipedia,RU,,,,single
 RU,Russia,MC,Monaco,vr,,wikipedia,RU,,,,single
 RU,Russia,MN,Mongolia,vf,30,wikipedia,RU,,,,agree
@@ -30897,7 +30897,7 @@ RU,Russia,KN,Saint Kitts and Nevis,ev,90,wikipedia,RU,,,,single
 RU,Russia,LC,Saint Lucia,vf,90,wikipedia,RU,,,,agree
 RU,Russia,VC,Saint Vincent and the Grenadines,vf,90,wikipedia,RU,,,,single
 RU,Russia,WS,Samoa,vf,60,wikipedia,RU,,,,single
-RU,Russia,SM,San Marino,vr,,wikipedia,RU,,,,single
+RU,Russia,SM,San Marino,vr,,wikipedia,RU,,,yes,single
 RU,Russia,ST,São Tomé and Príncipe,vf,15,wikipedia,RU,,,,agree
 RU,Russia,SA,Saudi Arabia,vf,90,wikipedia,RU,,,,single
 RU,Russia,SN,Senegal,voa,30,wikipedia,RU,,,,agree
@@ -30959,7 +30959,7 @@ RW,Rwanda,AL,Albania,ev,,wikipedia,RW,,,,single
 RW,Rwanda,DZ,Algeria,vr,,wikipedia,RW,,,,single
 RW,Rwanda,AD,Andorra,vr,,wikipedia,RW,,,,single
 RW,Rwanda,AO,Angola,vf,90,wikipedia,RW,,,,agree
-RW,Rwanda,AG,Antigua and Barbuda,ev,,wikipedia,RW,,,,single
+RW,Rwanda,AG,Antigua and Barbuda,ev,,wikipedia,RW,,,2025-07-17,single
 RW,Rwanda,AR,Argentina,vr,,wikipedia,RW,,,,single
 RW,Rwanda,AM,Armenia,vr,,wikipedia,RW,,,,single
 RW,Rwanda,AU,Australia,vr,,wikipedia,RW,,,,official
@@ -31003,7 +31003,7 @@ RW,Rwanda,CZ,Czech Republic,vr,,wikipedia,RW,,,,official
 RW,Rwanda,DK,Denmark,vr,,wikipedia,RW,,,,official
 RW,Rwanda,DJ,Djibouti,ev,31,wikipedia,RW,,,,single
 RW,Rwanda,DM,Dominica,vf,180,wikipedia,RW,,,,agree
-RW,Rwanda,DO,Dominican Republic,vr,,wikipedia,RW,,,,single
+RW,Rwanda,DO,Dominican Republic,vr,,wikipedia,RW,,,2024-09-25,single
 RW,Rwanda,EC,Ecuador,vf,90,wikipedia,RW,,,,single
 RW,Rwanda,EG,Egypt,vr,,wikipedia,RW,,,,single
 RW,Rwanda,SV,El Salvador,ev,,wikipedia,RW,,,,single
@@ -31059,7 +31059,7 @@ RW,Rwanda,LU,Luxembourg,vr,,wikipedia,RW,,,,official
 RW,Rwanda,MG,Madagascar,ev,90,wikipedia,RW,,,,single
 RW,Rwanda,MW,Malawi,ev,30,wikipedia,RW,,,,single
 RW,Rwanda,MY,Malaysia,ev,14,wikipedia,RW,,,,single
-RW,Rwanda,MV,Maldives,voa,30,wikipedia,RW,,,,single
+RW,Rwanda,MV,Maldives,voa,30,wikipedia,RW,,,2023-05-05,single
 RW,Rwanda,ML,Mali,voa,90,wikipedia,RW,,,,single
 RW,Rwanda,MT,Malta,vr,,wikipedia,RW,,,,official
 RW,Rwanda,MH,Marshall Islands,vr,,wikipedia,RW,,,,single
@@ -31130,7 +31130,7 @@ RW,Rwanda,TJ,Tajikistan,vr,,wikipedia,RW,,,,single
 RW,Rwanda,TZ,Tanzania,vf,90,wikipedia,RW,,,,agree
 RW,Rwanda,TH,Thailand,ev,,wikipedia,RW,,,,official
 RW,Rwanda,TL,Timor-Leste,voa,30,wikipedia,RW,,,,single
-RW,Rwanda,TG,Togo,ev,15,wikipedia,RW,,,,single
+RW,Rwanda,TG,Togo,ev,15,wikipedia,RW,,,2026-01-17,single
 RW,Rwanda,TO,Tonga,vr,,wikipedia,RW,,,,single
 RW,Rwanda,TT,Trinidad and Tobago,ev,,wikipedia,RW,,,,single
 RW,Rwanda,TN,Tunisia,vr,,wikipedia,RW,,,,single
@@ -31517,7 +31517,7 @@ SB,Solomon Islands,SM,San Marino,vf,90,wikipedia,SB,,,,single
 SB,Solomon Islands,ST,São Tomé and Príncipe,ev,,wikipedia,SB,,,,single
 SB,Solomon Islands,SA,Saudi Arabia,vr,,wikipedia,SB,,,,single
 SB,Solomon Islands,SN,Senegal,voa,30,wikipedia,SB,,,,agree
-SB,Solomon Islands,RS,Serbia,vr,,wikipedia,SB,,,,single
+SB,Solomon Islands,RS,Serbia,vr,,wikipedia,SB,,,2025-09-26,single
 SB,Solomon Islands,XK,Kosovo,vf,90,wikipedia,SB,,,,agree
 SB,Solomon Islands,XN,Northern Cyprus,vf,90,wikipedia,SB,,,,single
 SB,Solomon Islands,SC,Seychelles,voa,90,wikipedia,SB,,,,single
@@ -31650,7 +31650,7 @@ SC,Seychelles,ID,Indonesia,voa,30,wikipedia,SC,,,,agree
 SC,Seychelles,IR,Iran,vf,15,wikipedia,SC,,,,agree
 SC,Seychelles,IQ,Iraq,vr,,wikipedia,SC,,,,single
 SC,Seychelles,IE,Ireland,vf,90,wikipedia,SC,,,,single
-SC,Seychelles,IL,Israel,vr,,wikipedia,SC,,,,single
+SC,Seychelles,IL,Israel,vr,,wikipedia,SC,,,2024-01-11,single
 SC,Seychelles,IT,Italy,vf,90,wikipedia,SC,,,,official
 SC,Seychelles,JM,Jamaica,vf,90,wikipedia,SC,,,,agree
 SC,Seychelles,JP,Japan,vr,,wikipedia,SC,,,,official
@@ -31664,7 +31664,7 @@ SC,Seychelles,KW,Kuwait,vr,,wikipedia,SC,,,,single
 SC,Seychelles,KG,Kyrgyzstan,ev,,wikipedia,SC,,,,single
 SC,Seychelles,LA,Laos,ev,30,wikipedia,SC,,,,single
 SC,Seychelles,LV,Latvia,vf,90,wikipedia,SC,,,,official
-SC,Seychelles,LB,Lebanon,vr,,wikipedia,SC,,,,single
+SC,Seychelles,LB,Lebanon,vr,,wikipedia,SC,,,2024-11-21,single
 SC,Seychelles,LS,Lesotho,vf,90,wikipedia,SC,,,,single
 SC,Seychelles,LR,Liberia,vr,,wikipedia,SC,,,,single
 SC,Seychelles,LY,Libya,ev,30,wikipedia,SC,,,,single
@@ -31741,7 +31741,7 @@ SC,Seychelles,SE,Sweden,vf,90,wikipedia,SC,,,,official
 SC,Seychelles,CH,Switzerland,vf,90,wikipedia,SC,,,,official
 SC,Seychelles,SY,Syria,vr,,wikipedia,SC,,,,single
 SC,Seychelles,TW,Taiwan,vr,,wikipedia,SC,,,,single
-SC,Seychelles,TJ,Tajikistan,ev,45,wikipedia,SC,,,,single
+SC,Seychelles,TJ,Tajikistan,ev,45,wikipedia,SC,,,2026-09,single
 SC,Seychelles,TZ,Tanzania,vf,90,wikipedia,SC,,,,agree
 SC,Seychelles,TH,Thailand,vf,15,curated,SC,,,,official
 SC,Seychelles,TL,Timor-Leste,voa,30,wikipedia,SC,,,,single
@@ -31919,7 +31919,7 @@ SD,Sudan,QA,Qatar,ev,30,wikipedia,SD,,,,single
 SD,Sudan,RO,Romania,vr,,wikipedia,SD,,,,official
 SD,Sudan,RU,Russia,vr,,wikipedia,SD,,,,single
 SD,Sudan,RW,Rwanda,vf,30,wikipedia,SD,,,,single
-SD,Sudan,KN,Saint Kitts and Nevis,ev,,wikipedia,SD,,,,single
+SD,Sudan,KN,Saint Kitts and Nevis,ev,,wikipedia,SD,,,2022-02-24,single
 SD,Sudan,LC,Saint Lucia,voa,,wikipedia,SD,,,,agree
 SD,Sudan,VC,Saint Vincent and the Grenadines,vf,30,wikipedia,SD,,,,single
 SD,Sudan,WS,Samoa,vf,60,wikipedia,SD,,,,single
@@ -33147,7 +33147,7 @@ SM,San Marino,PL,Poland,vf,90,wikipedia,SM,,,,official
 SM,San Marino,PT,Portugal,vf,90,wikipedia,SM,,,,official
 SM,San Marino,QA,Qatar,vf,30,wikipedia,SM,,,,single
 SM,San Marino,RO,Romania,vf,90,wikipedia,SM,,,,official
-SM,San Marino,RU,Russia,ev,30,wikipedia,SM,,,,single
+SM,San Marino,RU,Russia,ev,30,wikipedia,SM,,,yes,single
 SM,San Marino,RW,Rwanda,ev,30,wikipedia,SM,,,,single
 SM,San Marino,KN,Saint Kitts and Nevis,ev,,wikipedia,SM,,,,single
 SM,San Marino,LC,Saint Lucia,vf,90,wikipedia,SM,,,,agree
@@ -34134,7 +34134,7 @@ ST,São Tomé and Príncipe,LU,Luxembourg,vr,,wikipedia,ST,,,,official
 ST,São Tomé and Príncipe,MG,Madagascar,ev,90,wikipedia,ST,,,,single
 ST,São Tomé and Príncipe,MW,Malawi,voa,30,wikipedia,ST,,,,single
 ST,São Tomé and Príncipe,MY,Malaysia,vf,30,wikipedia,ST,,,,agree
-ST,São Tomé and Príncipe,MV,Maldives,voa,30,wikipedia,ST,,,,single
+ST,São Tomé and Príncipe,MV,Maldives,voa,30,wikipedia,ST,,,2023-09-01,single
 ST,São Tomé and Príncipe,ML,Mali,vr,,wikipedia,ST,,,,single
 ST,São Tomé and Príncipe,MT,Malta,vr,,wikipedia,ST,,,,official
 ST,São Tomé and Príncipe,MH,Marshall Islands,vr,,wikipedia,ST,,,,single
@@ -34174,7 +34174,7 @@ ST,São Tomé and Príncipe,QA,Qatar,ev,30,wikipedia,ST,,,,single
 ST,São Tomé and Príncipe,RO,Romania,vr,,wikipedia,ST,,,,official
 ST,São Tomé and Príncipe,RU,Russia,vr,,wikipedia,ST,,,,single
 ST,São Tomé and Príncipe,RW,Rwanda,vf,90,wikipedia,ST,,,,single
-ST,São Tomé and Príncipe,KN,Saint Kitts and Nevis,ev,,wikipedia,ST,,,,single
+ST,São Tomé and Príncipe,KN,Saint Kitts and Nevis,ev,,wikipedia,ST,,,2019-03-22,single
 ST,São Tomé and Príncipe,LC,Saint Lucia,voa,,wikipedia,ST,,,,agree
 ST,São Tomé and Príncipe,VC,Saint Vincent and the Grenadines,vf,30,wikipedia,ST,,,,single
 ST,São Tomé and Príncipe,WS,Samoa,vf,60,wikipedia,ST,,,,single
@@ -34205,7 +34205,7 @@ ST,São Tomé and Príncipe,TJ,Tajikistan,vr,,wikipedia,ST,,,,single
 ST,São Tomé and Príncipe,TZ,Tanzania,ev,,wikipedia,ST,,,,single
 ST,São Tomé and Príncipe,TH,Thailand,ev,,wikipedia,ST,,,,official
 ST,São Tomé and Príncipe,TL,Timor-Leste,voa,30,wikipedia,ST,,,,single
-ST,São Tomé and Príncipe,TG,Togo,ev,15,wikipedia,ST,,,,single
+ST,São Tomé and Príncipe,TG,Togo,ev,15,wikipedia,ST,,,2024-06-23,single
 ST,São Tomé and Príncipe,TO,Tonga,vr,,wikipedia,ST,,,,single
 ST,São Tomé and Príncipe,TT,Trinidad and Tobago,ev,,wikipedia,ST,,,,single
 ST,São Tomé and Príncipe,TN,Tunisia,vr,,wikipedia,ST,,,,single
@@ -34887,7 +34887,7 @@ TD,Chad,CN,China,vr,,wikipedia,TD,,,,single
 TD,Chad,CO,Colombia,ev,,wikipedia,TD,,,,single
 TD,Chad,KM,Comoros,voa,,wikipedia,TD,,,,single
 TD,Chad,CG,Republic of the Congo,vf,90,wikipedia,TD,,,,single
-TD,Chad,CD,Democratic Republic of the Congo,ev,90,wikipedia,TD,,,,single
+TD,Chad,CD,Democratic Republic of the Congo,ev,90,wikipedia,TD,,,2024-06-26,single
 TD,Chad,CR,Costa Rica,vr,,wikipedia,TD,,,,single
 TD,Chad,CI,Côte d'Ivoire,vf,90,wikipedia,TD,,,,agree
 TD,Chad,HR,Croatia,vr,,wikipedia,TD,,,,official
@@ -35086,7 +35086,7 @@ TG,Togo,CV,Cabo Verde,vf,,wikipedia,TG,,,,single
 TG,Togo,KH,Cambodia,ev,30,wikipedia,TG,,,,single
 TG,Togo,CM,Cameroon,ev,,wikipedia,TG,,,,single
 TG,Togo,CA,Canada,vr,,wikipedia,TG,,,,official
-TG,Togo,CF,Central African Republic,vr,,wikipedia,TG,,,,single
+TG,Togo,CF,Central African Republic,vr,,wikipedia,TG,,,2018-07-29,single
 TG,Togo,TD,Chad,vf,90,wikipedia,TG,,,,single
 TG,Togo,CL,Chile,vr,,wikipedia,TG,,,,single
 TG,Togo,CN,China,vr,,wikipedia,TG,,,,single
@@ -35159,7 +35159,7 @@ TG,Togo,LU,Luxembourg,vr,,wikipedia,TG,,,,official
 TG,Togo,MG,Madagascar,ev,90,wikipedia,TG,,,,single
 TG,Togo,MW,Malawi,ev,90,wikipedia,TG,,,,single
 TG,Togo,MY,Malaysia,vf,30,wikipedia,TG,,,,agree
-TG,Togo,MV,Maldives,voa,30,wikipedia,TG,,,,single
+TG,Togo,MV,Maldives,voa,30,wikipedia,TG,,,2023-09-19,single
 TG,Togo,ML,Mali,vf,,wikipedia,TG,,,,single
 TG,Togo,MT,Malta,vr,,wikipedia,TG,,,,official
 TG,Togo,MH,Marshall Islands,vr,,wikipedia,TG,,,,single
@@ -35198,13 +35198,13 @@ TG,Togo,PT,Portugal,vr,,wikipedia,TG,,,,official
 TG,Togo,QA,Qatar,ev,,wikipedia,TG,,,,single
 TG,Togo,RO,Romania,vr,,wikipedia,TG,,,,official
 TG,Togo,RU,Russia,vr,,wikipedia,TG,,,,single
-TG,Togo,RW,Rwanda,vf,30,wikipedia,TG,,,,single
-TG,Togo,KN,Saint Kitts and Nevis,ev,,wikipedia,TG,,,,single
+TG,Togo,RW,Rwanda,vf,30,wikipedia,TG,,,2026-01-17,single
+TG,Togo,KN,Saint Kitts and Nevis,ev,,wikipedia,TG,,,2019-03-24,single
 TG,Togo,LC,Saint Lucia,voa,,wikipedia,TG,,,,agree
 TG,Togo,VC,Saint Vincent and the Grenadines,vf,30,wikipedia,TG,,,,single
 TG,Togo,WS,Samoa,vf,60,wikipedia,TG,,,,single
 TG,Togo,SM,San Marino,vr,,wikipedia,TG,,,,single
-TG,Togo,ST,São Tomé and Príncipe,vf,90,wikipedia,TG,,,,agree
+TG,Togo,ST,São Tomé and Príncipe,vf,90,wikipedia,TG,,,2024-06-23,agree
 TG,Togo,SA,Saudi Arabia,vr,,wikipedia,TG,,,,single
 TG,Togo,SN,Senegal,vf,90,wikipedia,TG,,,,single
 TG,Togo,RS,Serbia,vr,,wikipedia,TG,,,,single
@@ -35425,7 +35425,7 @@ TH,Thailand,SO,Somalia,ev,30,wikipedia,TH,,,,single
 TH,Thailand,ZA,South Africa,vf,30,wikipedia,TH,,,,official
 TH,Thailand,SS,South Sudan,ev,,wikipedia,TH,,,,single
 TH,Thailand,ES,Spain,vr,,wikipedia,TH,,,,official
-TH,Thailand,LK,Sri Lanka,ev,30,wikipedia,TH,,,,single
+TH,Thailand,LK,Sri Lanka,ev,30,wikipedia,TH,,,2026-11-22,single
 TH,Thailand,SD,Sudan,vr,,wikipedia,TH,,,,single
 TH,Thailand,SR,Suriname,vf,90,wikipedia,TH,,,,single
 TH,Thailand,SE,Sweden,vr,,wikipedia,TH,,,,official
@@ -35448,7 +35448,7 @@ TH,Thailand,AE,United Arab Emirates,vr,,wikipedia,TH,,,,conflict
 TH,Thailand,GB,United Kingdom,vr,,wikipedia,TH,,,,official
 TH,Thailand,US,United States,vr,,wikipedia,TH,,,,official
 TH,Thailand,UY,Uruguay,vr,,wikipedia,TH,,,,single
-TH,Thailand,UZ,Uzbekistan,ev,30,wikipedia,TH,,,,agree
+TH,Thailand,UZ,Uzbekistan,ev,30,wikipedia,TH,,,yes,agree
 TH,Thailand,VU,Vanuatu,vf,120,wikipedia,TH,,,,agree
 TH,Thailand,VA,Vatican City,vr,,wikipedia,TH,,,,single
 TH,Thailand,VE,Venezuela,ev,,wikipedia,TH,,,,single
@@ -35569,7 +35569,7 @@ TJ,Tajikistan,LU,Luxembourg,vr,,wikipedia,TJ,,,,official
 TJ,Tajikistan,MG,Madagascar,ev,90,wikipedia,TJ,,,,single
 TJ,Tajikistan,MW,Malawi,ev,90,wikipedia,TJ,,,,single
 TJ,Tajikistan,MY,Malaysia,vf,30,wikipedia,TJ,,,,agree
-TJ,Tajikistan,MV,Maldives,voa,30,wikipedia,TJ,,,,single
+TJ,Tajikistan,MV,Maldives,voa,30,wikipedia,TJ,,,2024-11-27,single
 TJ,Tajikistan,ML,Mali,vr,,wikipedia,TJ,,,,single
 TJ,Tajikistan,MT,Malta,vr,,wikipedia,TJ,,,,official
 TJ,Tajikistan,MH,Marshall Islands,voa,90,wikipedia,TJ,,,,agree
@@ -35620,7 +35620,7 @@ TJ,Tajikistan,SN,Senegal,voa,,wikipedia,TJ,,,,single
 TJ,Tajikistan,RS,Serbia,vr,,wikipedia,TJ,,,,single
 TJ,Tajikistan,XK,Kosovo,vr,,wikipedia,TJ,,,,single
 TJ,Tajikistan,XN,Northern Cyprus,vr,,wikipedia,TJ,,,,single
-TJ,Tajikistan,SC,Seychelles,voa,90,wikipedia,TJ,,,,single
+TJ,Tajikistan,SC,Seychelles,voa,90,wikipedia,TJ,,,2026-09,single
 TJ,Tajikistan,SL,Sierra Leone,ev,,wikipedia,TJ,,,,single
 TJ,Tajikistan,SG,Singapore,ev,,wikipedia,TJ,,,,official
 TJ,Tajikistan,SK,Slovakia,vr,,wikipedia,TJ,,,,official
@@ -35862,7 +35862,7 @@ TL,Timor-Leste,UZ,Uzbekistan,vr,,wikipedia,TL,,,,single
 TL,Timor-Leste,VU,Vanuatu,vr,,wikipedia,TL,,,,single
 TL,Timor-Leste,VA,Vatican City,vf,,wikipedia,TL,,,,single
 TL,Timor-Leste,VE,Venezuela,ev,,wikipedia,TL,,,,single
-TL,Timor-Leste,VN,Vietnam,ev,,wikipedia,TL,,,,single
+TL,Timor-Leste,VN,Vietnam,ev,,wikipedia,TL,,,2026-06-09,single
 TL,Timor-Leste,YE,Yemen,vr,,wikipedia,TL,,,,single
 TL,Timor-Leste,ZM,Zambia,ev,,wikipedia,TL,,,,single
 TL,Timor-Leste,ZW,Zimbabwe,ev,,wikipedia,TL,,,,single
@@ -36594,7 +36594,7 @@ TR,Turkey,LU,Luxembourg,vr,,wikipedia,TR,,,,official
 TR,Turkey,MG,Madagascar,ev,90,wikipedia,TR,,,,single
 TR,Turkey,MW,Malawi,ev,30,wikipedia,TR,,,,single
 TR,Turkey,MY,Malaysia,vf,90,wikipedia,TR,,,,agree
-TR,Turkey,MV,Maldives,voa,30,wikipedia,TR,,,,single
+TR,Turkey,MV,Maldives,voa,30,wikipedia,TR,,,2022-01-28,single
 TR,Turkey,ML,Mali,vr,,wikipedia,TR,,,,single
 TR,Turkey,MT,Malta,vr,,wikipedia,TR,,,,official
 TR,Turkey,MH,Marshall Islands,voa,90,wikipedia,TR,,,,agree
@@ -37044,7 +37044,7 @@ TV,Tuvalu,QA,Qatar,ev,,wikipedia,TV,,,,single
 TV,Tuvalu,RO,Romania,vf,90,wikipedia,TV,,,,official
 TV,Tuvalu,RU,Russia,vr,,wikipedia,TV,,,,single
 TV,Tuvalu,RW,Rwanda,ev,30,wikipedia,TV,,,,single
-TV,Tuvalu,KN,Saint Kitts and Nevis,ev,90,wikipedia,TV,,,,single
+TV,Tuvalu,KN,Saint Kitts and Nevis,ev,90,wikipedia,TV,,,2022-03-04,single
 TV,Tuvalu,LC,Saint Lucia,vf,90,wikipedia,TV,,,,agree
 TV,Tuvalu,VC,Saint Vincent and the Grenadines,vf,30,wikipedia,TV,,,,single
 TV,Tuvalu,WS,Samoa,vf,60,wikipedia,TV,,,,single
@@ -37591,7 +37591,7 @@ UA,Ukraine,HN,Honduras,vf,90,wikipedia,UA,,,,single
 UA,Ukraine,HU,Hungary,vf,90,wikipedia,UA,,,,official
 UA,Ukraine,IS,Iceland,vf,90,wikipedia,UA,,,,official
 UA,Ukraine,IN,India,ev,30,wikipedia,UA,,,,single
-UA,Ukraine,ID,Indonesia,voa,30,wikipedia,UA,,,,agree
+UA,Ukraine,ID,Indonesia,voa,30,wikipedia,UA,,,2022-06-29,agree
 UA,Ukraine,IR,Iran,ev,30,wikipedia,UA,,,,single
 UA,Ukraine,IQ,Iraq,ev,30,wikipedia,UA,,,,single
 UA,Ukraine,IE,Ireland,vf,90,wikipedia,UA,,,,single
@@ -37622,14 +37622,14 @@ UA,Ukraine,MY,Malaysia,vf,30,wikipedia,UA,,,,agree
 UA,Ukraine,MV,Maldives,voa,30,wikipedia,UA,,,,single
 UA,Ukraine,ML,Mali,vr,,wikipedia,UA,,,,single
 UA,Ukraine,MT,Malta,vf,90,wikipedia,UA,,,,official
-UA,Ukraine,MH,Marshall Islands,voa,90,wikipedia,UA,,,,agree
+UA,Ukraine,MH,Marshall Islands,voa,90,wikipedia,UA,,,2019-11-28,agree
 UA,Ukraine,MR,Mauritania,ev,30,wikipedia,UA,,,,single
 UA,Ukraine,MU,Mauritius,vf,180,wikipedia,UA,,,,agree
 UA,Ukraine,MX,Mexico,ev,180,wikipedia,UA,,,,agree
 UA,Ukraine,FM,Micronesia,vf,30,wikipedia,UA,,,,single
 UA,Ukraine,MD,Moldova,vf,90,wikipedia,UA,,,,single
 UA,Ukraine,MC,Monaco,vf,90,wikipedia,UA,,,,single
-UA,Ukraine,MN,Mongolia,vr,,wikipedia,UA,,,,conflict
+UA,Ukraine,MN,Mongolia,vr,,wikipedia,UA,,,2019-11-08,conflict
 UA,Ukraine,ME,Montenegro,vf,90,wikipedia,UA,,,,agree
 UA,Ukraine,MA,Morocco,vr,,wikipedia,UA,,,,single
 UA,Ukraine,MZ,Mozambique,ev,30,wikipedia,UA,,,,single
@@ -38410,7 +38410,7 @@ UZ,Uzbekistan,HT,Haiti,vf,90,wikipedia,UZ,,,,single
 UZ,Uzbekistan,HN,Honduras,vr,,wikipedia,UZ,,,,single
 UZ,Uzbekistan,HU,Hungary,vr,,wikipedia,UZ,,,,official
 UZ,Uzbekistan,IS,Iceland,vr,,wikipedia,UZ,,,,official
-UZ,Uzbekistan,IN,India,ev,,wikipedia,UZ,,,,single
+UZ,Uzbekistan,IN,India,ev,,wikipedia,UZ,,,yes,single
 UZ,Uzbekistan,ID,Indonesia,voa,30,wikipedia,UZ,,,,agree
 UZ,Uzbekistan,IR,Iran,vf,15,wikipedia,UZ,,,,agree
 UZ,Uzbekistan,IQ,Iraq,ev,,wikipedia,UZ,,,,single
@@ -38464,7 +38464,7 @@ UZ,Uzbekistan,NE,Niger,vr,,wikipedia,UZ,,,,single
 UZ,Uzbekistan,NG,Nigeria,ev,,wikipedia,UZ,,,,single
 UZ,Uzbekistan,MK,North Macedonia,vr,,wikipedia,UZ,,,,single
 UZ,Uzbekistan,NO,Norway,vr,,wikipedia,UZ,,,,official
-UZ,Uzbekistan,OM,Oman,vf,14,wikipedia,UZ,,,,single
+UZ,Uzbekistan,OM,Oman,vf,14,wikipedia,UZ,,,2024-06,single
 UZ,Uzbekistan,PK,Pakistan,ev,,wikipedia,UZ,,,,single
 UZ,Uzbekistan,PW,Palau,voa,30,wikipedia,UZ,,,,single
 UZ,Uzbekistan,PS,Palestine,vr,,wikipedia,UZ,,,,single
@@ -38509,7 +38509,7 @@ UZ,Uzbekistan,SY,Syria,ev,,wikipedia,UZ,,,,single
 UZ,Uzbekistan,TW,Taiwan,vr,,wikipedia,UZ,,,,single
 UZ,Uzbekistan,TJ,Tajikistan,vf,30,wikipedia,UZ,,,,single
 UZ,Uzbekistan,TZ,Tanzania,ev,,wikipedia,UZ,,,,single
-UZ,Uzbekistan,TH,Thailand,vr,,wikipedia,UZ,2026-09-28,,,official
+UZ,Uzbekistan,TH,Thailand,vr,,wikipedia,UZ,2026-09-28,,yes,official
 UZ,Uzbekistan,TL,Timor-Leste,voa,30,wikipedia,UZ,,,,single
 UZ,Uzbekistan,TG,Togo,ev,15,wikipedia,UZ,,,,single
 UZ,Uzbekistan,TO,Tonga,vr,,wikipedia,UZ,,,,single
@@ -38527,12 +38527,12 @@ UZ,Uzbekistan,UY,Uruguay,vr,,wikipedia,UZ,,,,single
 UZ,Uzbekistan,VU,Vanuatu,ev,,wikipedia,UZ,,,,single
 UZ,Uzbekistan,VA,Vatican City,vr,,wikipedia,UZ,,,,single
 UZ,Uzbekistan,VE,Venezuela,ev,,wikipedia,UZ,,,,single
-UZ,Uzbekistan,VN,Vietnam,ev,90,wikipedia,UZ,,,,single
+UZ,Uzbekistan,VN,Vietnam,ev,90,wikipedia,UZ,,,yes,single
 UZ,Uzbekistan,YE,Yemen,vr,,wikipedia,UZ,,,,single
 UZ,Uzbekistan,ZM,Zambia,ev,30,wikipedia,UZ,,,,single
 UZ,Uzbekistan,ZW,Zimbabwe,ev,30,wikipedia,UZ,,,,single
-UZ,Uzbekistan,HK,Hong Kong,vr,,wikipedia,UZ,2026-07-03,,,official
-UZ,Uzbekistan,MO,Macao,voa,,wikipedia,UZ,2026-06-05,,,single
+UZ,Uzbekistan,HK,Hong Kong,vr,,wikipedia,UZ,2026-07-03,,yes,official
+UZ,Uzbekistan,MO,Macao,voa,,wikipedia,UZ,2026-06-05,,yes,single
 UZ,Uzbekistan,EH,Western Sahara,vr,,wikipedia,UZ,,,,single
 UZ,Uzbekistan,GL,Greenland,vr,,wikipedia,UZ,,,,single
 UZ,Uzbekistan,NC,New Caledonia,vr,,wikipedia,UZ,,,,single
@@ -39330,7 +39330,7 @@ VN,Vietnam,TW,Taiwan,vr,,wikipedia,VN,,,,single
 VN,Vietnam,TJ,Tajikistan,ev,14,wikipedia,VN,,,,single
 VN,Vietnam,TZ,Tanzania,ev,90,wikipedia,VN,,,,single
 VN,Vietnam,TH,Thailand,vf,30,wikipedia,VN,,,,official
-VN,Vietnam,TL,Timor-Leste,vf,30,wikipedia,VN,2026-10-21,,,single
+VN,Vietnam,TL,Timor-Leste,vf,30,wikipedia,VN,2026-10-21,,2026-06-09,single
 VN,Vietnam,TG,Togo,ev,15,wikipedia,VN,,,,single
 VN,Vietnam,TO,Tonga,vr,,wikipedia,VN,,,,single
 VN,Vietnam,TT,Trinidad and Tobago,ev,90,wikipedia,VN,,,,single
@@ -39344,7 +39344,7 @@ VN,Vietnam,AE,United Arab Emirates,vr,,wikipedia,VN,,,,conflict
 VN,Vietnam,GB,United Kingdom,vr,,wikipedia,VN,,,,official
 VN,Vietnam,US,United States,vr,,wikipedia,VN,,,,official
 VN,Vietnam,UY,Uruguay,vr,,wikipedia,VN,,,,single
-VN,Vietnam,UZ,Uzbekistan,ev,30,wikipedia,VN,,,,agree
+VN,Vietnam,UZ,Uzbekistan,ev,30,wikipedia,VN,,,yes,agree
 VN,Vietnam,VU,Vanuatu,vr,,wikipedia,VN,,,,single
 VN,Vietnam,VA,Vatican City,vr,,wikipedia,VN,,,,single
 VN,Vietnam,VE,Venezuela,ev,,wikipedia,VN,,,,single
@@ -39512,7 +39512,7 @@ VU,Vanuatu,SM,San Marino,vr,,wikipedia,VU,,,,single
 VU,Vanuatu,ST,São Tomé and Príncipe,ev,,wikipedia,VU,,,,single
 VU,Vanuatu,SA,Saudi Arabia,vr,,wikipedia,VU,,,,single
 VU,Vanuatu,SN,Senegal,voa,30,wikipedia,VU,,,,agree
-VU,Vanuatu,RS,Serbia,vr,,wikipedia,VU,,,,single
+VU,Vanuatu,RS,Serbia,vr,,wikipedia,VU,,,2019-11-21,single
 VU,Vanuatu,XK,Kosovo,vf,,wikipedia,VU,,,,agree
 VU,Vanuatu,XN,Northern Cyprus,vf,,wikipedia,VU,,,,single
 VU,Vanuatu,SC,Seychelles,voa,90,wikipedia,VU,,,,single
