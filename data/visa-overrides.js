@@ -83,9 +83,13 @@ Object.assign((window.STATUS_OVERRIDES["TR"] = window.STATUS_OVERRIDES["TR"] || 
 // publication in the Official Gazette 33443 of 27 Nov 2026 (reply to Montenegro's visa requirement
 // for Turkish citizens from 1 Nov 2026). Diplomatic, service and special passports are not covered.
 // Wikipedia still listed 90 days visa-free when this was added (2026-11-28).
+// Date corrected 2026-12-03 (rule watch issue #56): the Turkish MFA pages now say ordinary passport holders
+// need a visa "as of 7 December 2026" (https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa,
+// https://www.mfa.gov.tr/yabancilarin-tabi-oldugu-vize-rejimi.tr.mfa). The row stays "vr" (the scraped
+// table already says vr); the note gives the start date for anyone arriving before it.
 (window.STATUS_OVERRIDES["ME"] = window.STATUS_OVERRIDES["ME"] || {})["TR"] = {
   status: "vr", days: null,
-  note: "Visa required since 27 Nov 2026: Türkiye suspended visa-free entry for Montenegrin ordinary passports (Presidential Decision 12026).",
+  note: "Visa required from 7 Dec 2026: Türkiye suspended visa-free entry for Montenegrin ordinary passports (Presidential Decision 12026). Official passports stay visa-free for 90 days in 180.",
 };
 
 // Belize → Uzbekistan: the Uzbek MFA list "List of countries for whose citizens visa-free regime has
@@ -548,6 +552,11 @@ const _ACCESS_BETTER = { idc: 0, vf: 1, eta: 2, ev: 3, voa: 4, vr: 5, ban: 6 };
 //   JP, NZ, UAE, UK, US. Not open to IR, XK, PS, SY, TW, TV. The UAE row is left out because the
 //   picker has one Gulf bloc.
 //
+// Uzbekistan (MFA visa page, Section 5 item 10, read 2026-12-03): since 1 Sep 2026 Indian citizens
+//   holding a valid multiple-entry business or tourist visa of AU, US, UK, CA, KR, a Schengen state,
+//   NZ or JP, with an onward or return air ticket, get up to 30 days visa-free (visa only, not permits).
+//   https://gov.uz/en/mfa/pages/o-zbekiston-respublikasi-vizasi
+//
 // Shape: bloc → destIso2 → { status, days, only? }
 const _CO_ONLY = ["KH", "CN", "IN", "MM", "NI", "TW", "TH", "VN"];
 window._PERMIT_GLOBAL_UPGRADES = {
@@ -565,6 +574,7 @@ window._PERMIT_GLOBAL_UPGRADES = {
     GE: { status: "vf", days: 90 },
     CO: { status: "vf", days: 90, only: _CO_ONLY },
     MA: { status: "ev", days: null },
+    UZ: { status: "vf", days: 30, only: ["IN"] }, // Uzbekistan: Indian citizens with a multiple-entry visa.
   },
   US: {
     MX: { status: "vf", days: 180 },   // Mexico: multiple-entry visa or permanent residence.
@@ -585,6 +595,7 @@ window._PERMIT_GLOBAL_UPGRADES = {
     GE: { status: "vf", days: 90 },
     CO: { status: "vf", days: 90, only: _CO_ONLY },
     MA: { status: "ev", days: null },
+    UZ: { status: "vf", days: 30, only: ["IN"] }, // Uzbekistan: Indian citizens with a multiple-entry visa.
   },
   GB: {
     PA: { status: "vf", days: 30 },
@@ -597,6 +608,7 @@ window._PERMIT_GLOBAL_UPGRADES = {
     QA: { status: "eta", days: null },
     GE: { status: "vf", days: 90 },
     MA: { status: "ev", days: null },
+    UZ: { status: "vf", days: 30, only: ["IN"] }, // Uzbekistan: Indian citizens with a multiple-entry visa.
   },
   CA: {
     MX: { status: "vf", days: 180 },
@@ -609,6 +621,7 @@ window._PERMIT_GLOBAL_UPGRADES = {
     QA: { status: "eta", days: null },
     GE: { status: "vf", days: 90 },
     MA: { status: "ev", days: null },
+    UZ: { status: "vf", days: 30, only: ["IN"] }, // Uzbekistan: Indian citizens with a multiple-entry visa.
   },
   AU: {
     PA: { status: "vf", days: 30 },
@@ -616,6 +629,7 @@ window._PERMIT_GLOBAL_UPGRADES = {
     QA: { status: "eta", days: null },
     GE: { status: "vf", days: 90 },
     MA: { status: "ev", days: null },
+    UZ: { status: "vf", days: 30, only: ["IN"] }, // Uzbekistan: Indian citizens with a multiple-entry visa.
   },
   // GCC residence: Egypt gives a visa on arrival to holders of a GCC residence permit, except
   // nationals of AF, ET, IR, IL, ML, NE, PS, SD, SY (see _PERMIT_EXCLUDED below).

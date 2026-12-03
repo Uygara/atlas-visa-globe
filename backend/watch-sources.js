@@ -118,6 +118,13 @@ const CHROME_LINES = [
   /See all updates$/i,
   /^Thank you for your feedback$/i,
   /^There is something wrong with this page$/i,
+  // Counters and "updated" stamps that move on every load (issue #56): gov.kz, boca.gov.tw, imi.gov.my,
+  // welcometoserbia.gov.rs, visitmalawi bot check.
+  /^Number of views\s*:/i,
+  /^Counter[：:]/i,
+  /^(Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday)\s*:\s*\w+ \d{1,2}, \d{4}/i,
+  /^Last updated:\s*[\d.]+\.?$/i,
+  /^imunify-bot-check$/i,
 ];
 
 // Visible text, one block per line. Dates, counters and tokens that change on every load are

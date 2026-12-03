@@ -154,6 +154,9 @@ const EU = new Set(["AT","BE","BG","HR","CY","CZ","DK","EE","FI","FR","DE","GR",
     ["TR", "MX", ["SCHENGEN"], "ev", "Mexico takes only PERMANENT Schengen permits: caveat, no repaint"],
     ["IN", "XK", ["US"], "vr", "Kosovo accepts only Schengen documents"],
     ["IN", "XK", ["SCHENGEN"], "vf", "Kosovo accepts Schengen documents"],
+    ["IN", "UZ", ["US"], "vf", "Uzbekistan: Indians with a US/UK/Schengen/CA/AU visa, 30 days (MFA, from 1 Sep 2026)"],
+    ["IN", "UZ", [], "ev", "Uzbekistan: other Indian citizens use the eVisa"],
+    ["TR", "UZ", ["US"], ctx.resolveStatus("TR", "UZ").status, "Uzbekistan visa rule is for Indian citizens only"],
     ["IN", "AL", ["CA"], "ev", "Albania does not list Canada"],
     ["TR", "AE", ["GCC-AE"], "vf", "UAE permit: home state"],
     ["TR", "OM", ["GCC-AE"], ctx.resolveStatus("TR", "OM").status, "Oman: no general GCC-resident rule"],
@@ -230,7 +233,7 @@ const EU = new Set(["AT","BE","BG","HR","CY","CZ","DK","EE","FI","FR","DE","GR",
   check("turkish passport answers (MFA list)", trBad, "wrong");
   // Recent rule changes taken from official decisions (newer than the scraped tables).
   const RECENT = [
-    ["ME", "TR", "vr", "Türkiye suspended visa-free entry for Montenegrin ordinary passports, 27 Nov 2026"],
+    ["ME", "TR", "vr", "Türkiye: Montenegrin ordinary passports need a visa from 7 Dec 2026 (MFA)"],
     ["TR", "ME", "vr", "Montenegro requires visas from Turkish ordinary passports since 1 Nov 2026"],
     ["PH", "MO", "vf", "Macao exemption list (gov.mo), checked 30 Nov 2026"],
     ["TH", "HK", "vf", "Hong Kong Immigration table, updated Aug 2026"],
