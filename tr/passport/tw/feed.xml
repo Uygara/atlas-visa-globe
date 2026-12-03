@@ -5,8 +5,22 @@
   <link>https://travelnow.info/tr/passport/tw/</link>
   <description>Tayvan pasaportuyla giriş kuralı değişen ülkeler. Kamuya açık vize politikası kaynaklarının (çoğunlukla Wikipedia) günlük karşılaştırmasından. Yola çıkmadan önce resmî kaynağa bak.</description>
   <language>tr</language>
-  <lastBuildDate>Thu, 19 Nov 2026 00:00:00 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 03 Dec 2026 00:00:00 GMT</lastBuildDate>
   <atom:link href="https://travelnow.info/tr/passport/tw/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Kiribati: Girişe kapalı → Vize gerekli</title>
+    <link>https://travelnow.info/tr/visa/ki/</link>
+    <guid isPermaLink="false">travelnow-TW-KI-2026-12-03-vr</guid>
+    <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+    <description>Tayvan pasaportu için Kiribati: önce girişe kapalı, şimdi vize gerekli. 3 Aralık 2026 tarihli günlük veri kontrolünde görüldü.</description>
+  </item>
+  <item>
+    <title>Venezuela: Girişe kapalı → Vize gerekli</title>
+    <link>https://travelnow.info/tr/visa/ve/</link>
+    <guid isPermaLink="false">travelnow-TW-VE-2026-12-03-vr</guid>
+    <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+    <description>Tayvan pasaportu için Venezuela: önce girişe kapalı, şimdi vize gerekli. 3 Aralık 2026 tarihli günlük veri kontrolünde görüldü.</description>
+  </item>
   <item>
     <title>Maldivler: Vize gerekli → Varışta vize</title>
     <link>https://travelnow.info/tr/visa/mv/</link>
@@ -20,20 +34,6 @@
     <guid isPermaLink="false">travelnow-TW-CV-2026-11-15-voa</guid>
     <pubDate>Sun, 15 Nov 2026 00:00:00 GMT</pubDate>
     <description>Tayvan pasaportu için Cabo Verde: önce vize gerekli, şimdi varışta vize. 15 Kasım 2026 tarihli günlük veri kontrolünde görüldü.</description>
-  </item>
-  <item>
-    <title>Kiribati: Vize gerekli → Girişe kapalı</title>
-    <link>https://travelnow.info/tr/visa/ki/</link>
-    <guid isPermaLink="false">travelnow-TW-KI-2026-08-31-ban</guid>
-    <pubDate>Mon, 31 Aug 2026 00:00:00 GMT</pubDate>
-    <description>Tayvan pasaportu için Kiribati: önce vize gerekli, şimdi girişe kapalı. 31 Ağustos 2026 tarihli günlük veri kontrolünde görüldü.</description>
-  </item>
-  <item>
-    <title>Venezuela: Vize gerekli → Girişe kapalı</title>
-    <link>https://travelnow.info/tr/visa/ve/</link>
-    <guid isPermaLink="false">travelnow-TW-VE-2026-08-31-ban</guid>
-    <pubDate>Mon, 31 Aug 2026 00:00:00 GMT</pubDate>
-    <description>Tayvan pasaportu için Venezuela: önce vize gerekli, şimdi girişe kapalı. 31 Ağustos 2026 tarihli günlük veri kontrolünde görüldü.</description>
   </item>
   <item>
     <title>Nauru: Varışta vize → Vize gerekli</title>
