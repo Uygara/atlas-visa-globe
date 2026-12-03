@@ -5277,7 +5277,7 @@ BW,Botswana,ST,São Tomé and Príncipe,ev,,wikipedia,BW,,,,single
 BW,Botswana,SA,Saudi Arabia,vr,,wikipedia,BW,,,,single
 BW,Botswana,SN,Senegal,voa,90,wikipedia,BW,,,,single
 BW,Botswana,RS,Serbia,vr,,wikipedia,BW,,,,single
-BW,Botswana,XK,Kosovo,vr,,wikipedia,BW,2026-10-29,,,conflict
+BW,Botswana,XK,Kosovo,vr,,wikipedia,BW,2026-10-29,,,single
 BW,Botswana,XN,Northern Cyprus,vf,,wikipedia,BW,,,,single
 BW,Botswana,SC,Seychelles,vf,90,wikipedia,BW,2026-10-29,,,single
 BW,Botswana,SL,Sierra Leone,voa,,wikipedia,BW,,,,single
@@ -5687,7 +5687,7 @@ BZ,Belize,ST,São Tomé and Príncipe,ev,,wikipedia,BZ,,,,single
 BZ,Belize,SA,Saudi Arabia,vr,,wikipedia,BZ,,,,single
 BZ,Belize,SN,Senegal,voa,,wikipedia,BZ,,,,single
 BZ,Belize,RS,Serbia,vr,,wikipedia,BZ,,,,single
-BZ,Belize,XK,Kosovo,vr,,wikipedia,BZ,,,,conflict
+BZ,Belize,XK,Kosovo,vr,,wikipedia,BZ,,,,single
 BZ,Belize,XN,Northern Cyprus,vr,,wikipedia,BZ,,,,single
 BZ,Belize,SC,Seychelles,voa,90,wikipedia,BZ,,,,single
 BZ,Belize,SL,Sierra Leone,voa,,wikipedia,BZ,,,,single
@@ -11632,7 +11632,7 @@ FJ,Fiji,ST,São Tomé and Príncipe,ev,,wikipedia,FJ,,,,single
 FJ,Fiji,SA,Saudi Arabia,vr,,wikipedia,FJ,,,,single
 FJ,Fiji,SN,Senegal,voa,30,wikipedia,FJ,,,,agree
 FJ,Fiji,RS,Serbia,vr,,wikipedia,FJ,,,,single
-FJ,Fiji,XK,Kosovo,vf,90,wikipedia,FJ,,,,agree
+FJ,Fiji,XK,Kosovo,vf,90,wikipedia,FJ,,,,single
 FJ,Fiji,XN,Northern Cyprus,vf,,wikipedia,FJ,,,,single
 FJ,Fiji,SC,Seychelles,voa,90,wikipedia,FJ,,,,single
 FJ,Fiji,SL,Sierra Leone,ev,30,wikipedia,FJ,,,,single
@@ -18833,7 +18833,7 @@ KM,Comoros,TL,Timor-Leste,voa,30,wikipedia,KM,,,,single
 KM,Comoros,TG,Togo,ev,15,wikipedia,KM,,,,single
 KM,Comoros,TO,Tonga,vr,,wikipedia,KM,,,,single
 KM,Comoros,TT,Trinidad and Tobago,vr,,wikipedia,KM,,,,single
-KM,Comoros,TN,Tunisia,vf,90,wikipedia,KM,,,,agree
+KM,Comoros,TN,Tunisia,vf,90,wikipedia,KM,,,,single
 KM,Comoros,TR,Turkey,vr,,wikipedia,KM,,,,single
 KM,Comoros,TM,Turkmenistan,vr,,wikipedia,KM,,,,single
 KM,Comoros,TV,Tuvalu,voa,30,wikipedia,KM,,,,single
@@ -26187,7 +26187,7 @@ NA,Namibia,ST,São Tomé and Príncipe,ev,,wikipedia,NA,,,,single
 NA,Namibia,SA,Saudi Arabia,vr,,wikipedia,NA,,,,single
 NA,Namibia,SN,Senegal,voa,90,wikipedia,NA,,,,single
 NA,Namibia,RS,Serbia,vr,,wikipedia,NA,,,,single
-NA,Namibia,XK,Kosovo,vf,,wikipedia,NA,,,,agree
+NA,Namibia,XK,Kosovo,vf,,wikipedia,NA,,,,single
 NA,Namibia,XN,Northern Cyprus,vf,,wikipedia,NA,,,,single
 NA,Namibia,SC,Seychelles,ev,90,wikipedia,NA,,,,single
 NA,Namibia,SL,Sierra Leone,ev,90,wikipedia,NA,,,,single
@@ -40538,7 +40538,7 @@ ZA,South Africa,ST,São Tomé and Príncipe,ev,,wikipedia,ZA,,,,single
 ZA,South Africa,SA,Saudi Arabia,ev,90,wikipedia,ZA,,,,single
 ZA,South Africa,SN,Senegal,voa,30,wikipedia,ZA,,,,single
 ZA,South Africa,RS,Serbia,ev,90,wikipedia,ZA,,,,single
-ZA,South Africa,XK,Kosovo,vf,,wikipedia,ZA,,,,agree
+ZA,South Africa,XK,Kosovo,vf,,wikipedia,ZA,,,,single
 ZA,South Africa,XN,Northern Cyprus,vf,,wikipedia,ZA,,,,single
 ZA,South Africa,SC,Seychelles,ev,90,wikipedia,ZA,,,,single
 ZA,South Africa,SL,Sierra Leone,ev,90,wikipedia,ZA,,,,single
