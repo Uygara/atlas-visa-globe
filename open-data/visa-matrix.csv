@@ -16383,7 +16383,7 @@ IN,India,AE,United Arab Emirates,vr,,wikipedia,IN,,,,conflict
 IN,India,GB,United Kingdom,vr,,curated,IN,,,,official
 IN,India,US,United States,vr,,wikipedia,IN,,,,official
 IN,India,UY,Uruguay,vr,,wikipedia,IN,,,,single
-IN,India,UZ,Uzbekistan,ev,30,wikipedia,IN,,,yes,conflict
+IN,India,UZ,Uzbekistan,ev,30,wikipedia,IN,,,,conflict
 IN,India,VU,Vanuatu,vf,120,wikipedia,IN,,,,agree
 IN,India,VA,Vatican City,vr,,wikipedia,IN,,,,single
 IN,India,VE,Venezuela,ev,,wikipedia,IN,,,,single
@@ -28276,7 +28276,7 @@ PA,Panama,UY,Uruguay,vf,90,wikipedia,PA,,,,agree
 PA,Panama,UZ,Uzbekistan,vf,30,wikipedia,PA,,,,official
 PA,Panama,VU,Vanuatu,vr,,wikipedia,PA,,,,single
 PA,Panama,VA,Vatican City,vf,90,wikipedia,PA,,,,single
-PA,Panama,VE,Venezuela,ev,,wikipedia,PA,,,,single
+PA,Panama,VE,Venezuela,ev,,wikipedia,PA,,,,conflict
 PA,Panama,VN,Vietnam,vf,90,wikipedia,PA,,,,agree
 PA,Panama,YE,Yemen,vr,,wikipedia,PA,,,,single
 PA,Panama,ZM,Zambia,ev,90,wikipedia,PA,,,,single
@@ -37192,7 +37192,7 @@ TW,Taiwan,JP,Japan,vf,90,wikipedia,TW,,,,official
 TW,Taiwan,JO,Jordan,ev,,wikipedia,TW,,,,single
 TW,Taiwan,KZ,Kazakhstan,vr,,wikipedia,TW,,,,single
 TW,Taiwan,KE,Kenya,ev,,wikipedia,TW,,,,single
-TW,Taiwan,KI,Kiribati,ban,,wikipedia,TW,2026-08-31,,,single
+TW,Taiwan,KI,Kiribati,vr,,wikipedia,TW,2026-12-03,,,single
 TW,Taiwan,KP,North Korea,vr,,wikipedia,TW,,,,single
 TW,Taiwan,KR,South Korea,ev,,wikipedia,TW,,,,single
 TW,Taiwan,KW,Kuwait,vr,,wikipedia,TW,,,,single
@@ -37296,7 +37296,7 @@ TW,Taiwan,UY,Uruguay,vr,,wikipedia,TW,,,,single
 TW,Taiwan,UZ,Uzbekistan,ev,,wikipedia,TW,,,,single
 TW,Taiwan,VU,Vanuatu,vf,30,wikipedia,TW,,,,agree
 TW,Taiwan,VA,Vatican City,vf,,wikipedia,TW,,,,single
-TW,Taiwan,VE,Venezuela,ban,,wikipedia,TW,2026-08-31,,,single
+TW,Taiwan,VE,Venezuela,vr,,wikipedia,TW,2026-12-03,,,single
 TW,Taiwan,VN,Vietnam,ev,,wikipedia,TW,,,,single
 TW,Taiwan,YE,Yemen,ev,,wikipedia,TW,,,,single
 TW,Taiwan,ZM,Zambia,ev,,wikipedia,TW,,,,single
@@ -38410,7 +38410,7 @@ UZ,Uzbekistan,HT,Haiti,vf,90,wikipedia,UZ,,,,single
 UZ,Uzbekistan,HN,Honduras,vr,,wikipedia,UZ,,,,single
 UZ,Uzbekistan,HU,Hungary,vr,,wikipedia,UZ,,,,official
 UZ,Uzbekistan,IS,Iceland,vr,,wikipedia,UZ,,,,official
-UZ,Uzbekistan,IN,India,ev,,wikipedia,UZ,,,yes,single
+UZ,Uzbekistan,IN,India,ev,,wikipedia,UZ,,,,single
 UZ,Uzbekistan,ID,Indonesia,voa,30,wikipedia,UZ,,,,agree
 UZ,Uzbekistan,IR,Iran,vf,15,wikipedia,UZ,,,,agree
 UZ,Uzbekistan,IQ,Iraq,ev,,wikipedia,UZ,,,,single
