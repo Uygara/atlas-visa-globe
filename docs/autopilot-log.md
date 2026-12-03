@@ -20,6 +20,8 @@ Newest run first. Each entry 10 lines or fewer. Playbook: `docs/AUTOPILOT.md`.
   (server start declined); table checked in Node. Turkish copy not seen in a browser.
 - Left: 12 nomad programmes (GR HU IS AL CY NA PA BR EC CO CV JP); ES consulate says EUR 2,442, the 14-payment reading of the SMI gives 2,849;
   MY FAQ v11 and a newer KR page unread. Issues 2 and 3 not commented on or closed. R5: 0 experiences.
+- 2026-12-03 mid-week light run: clean. Walk 48 visits, 0 errors (same third-party `appendChild` on 4 pages). Nothing small pending.
+- audit-pages: 0 errors, 2 warnings (404 description; new duplicate title on go/axa-schengen and go/axa-schengen-tr redirects). Left for the weekly run.
 
 ### 2026-11-26 · mid-week light run
 - Walk: 48 visits, 0 errors (third-party `appendChild` of null on /alerts/, /etias/, /passport-validity/, /about/). Shipped 07ddb04a9: default og:image on about/contact/privacy/terms/passport dir (EN + TR); audit-pages warnings 10 → 1 (404 description).
