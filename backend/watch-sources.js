@@ -119,10 +119,11 @@ const CHROME_LINES = [
   /^Thank you for your feedback$/i,
   /^There is something wrong with this page$/i,
   // Visit counters and "today" stamps that change on every run (issue #54: gov.kz, boca.gov.tw,
-  // imi.gov.my, welcometoserbia.gov.rs). Whole-line matches only, so a real edit still shows.
+  // imi.gov.my, welcometoserbia.gov.rs; #56 visitmalawi bot check). Whole-line matches only, so a real edit still shows.
   /^(Number of views|Counter|Visitors?|Views)\s*[:：]\s*[\d,.\s]+$/i,
   /^(Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday)\s*:\s*\w+ \d{1,2}, \d{4} - \d{1,2}[.:]\d{2}\s*[ap]m$/i,
   /^Last updated:\s*\d{1,2}\.\d{1,2}\.\d{4}\.?$/i,
+  /^imunify-bot-check$/i,
 ];
 
 // Visible text, one block per line. Dates, counters and tokens that change on every load are
