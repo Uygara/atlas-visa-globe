@@ -8,8 +8,9 @@
 
 000. **Trafik planı (`docs/TRAFFIC-PLAN.md`):** her pazartesi "Ölçüm" tablosuna bir satır ekle. Veri:
    `gh api repos/Uygara/atlas-visa-globe/releases --jq '.[]|select(.name=="search-report").body'` (haftalık tık/gösterim +
-   dizine girme örneklemi) ve daily-report. 22-28 Aralık Karar 1: çift sayfaları %40+ dizindeyse `scripts/pair-pages.js`
-   `PAIR_PASSPORTS`'a 2. partiyi ekle (PK BD EG GH KE VN), değilse ekleme.
+   dizine girme örneklemi) ve daily-report. Karar 1 4 Aralık'ta erken alındı (1. parti %90 dizinde): 2. parti (PK BD EG GH KE VN)
+   yayında, toplam 1.827 çift sayfası. 3. parti (CN ID TR US GB) ancak 2. parti örneklemi %40+ dizindeyse ve çift sayfaları
+   Google'dan tık almaya başladıysa (en erken 5 Ocak). Gelir açığı ve tarihler: proje hafızası `revenue-gap`.
 00. **Kural takibi (30 Kasım'da genişledi):** GitHub'da açık `rule-change` issue varsa önce onu `docs/RULE-WATCH.md`'ye göre
    işle; "Signed agreements in the news" bölümü önce. Zamanlanmış triage günde üç kez (08:13/13:13/19:13) çalışıyor.
    İlk günlerde çift haberleri gürültülü olursa `backend/pair-news.js` filtresini sıkılaştır. Gecikme: `node tools/latency-report.js`.
