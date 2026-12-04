@@ -91,6 +91,10 @@ window.CHANGELOG = [
     title: "ME → TR: vf → vr",
     affects: { dest: "TR", passports: ["ME"] },
     statusFrom: "vf", statusTo: "vr",
+    effective: "2026-12-07",
+    announced: "2026-11-27",
+    leadAt: "2026-12-03T10:14:42Z",
+    ref: "Presidential Decision 12026, Official Gazette 33443 (27 Nov 2026); start date 7 Dec 2026 per Turkish MFA visa pages",
   },
   {
     date: "2026-11-29",
