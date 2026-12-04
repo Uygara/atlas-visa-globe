@@ -13,6 +13,9 @@ const check = (ok, msg) => { console.log(`${ok ? "ok  " : "FAIL"} ${msg}`); if (
 check(lines.includes("Immigration Rules Appendix Visitor: Visa national list"), "keeps the heading");
 check(lines.includes("Afghanistan, Albania, Algeria, Angola"), "keeps list text");
 check(lines.length === 2, `drops GOV.UK feedback/search chrome (${lines.length} lines left)`);
+const stamps = htmlToLines(`<p>Number of views : 32478</p><p>Counter：1722668</p>
+<p>Wednesday : December 02, 2026 - 3.36 pm</p><p>Last updated: 02.12.2026.</p><p>3 months stay (single entry)</p>`);
+check(stamps.length === 1 && stamps[0] === "3 months stay (single entry)", `drops view counters and date stamps (${stamps.length} left)`);
 // Pair news (pair-news.js): the Jordan-Azerbaijan headlines of 22-24 Nov 2026 must pass, noise must not.
 const pn = require("./pair-news");
 check(pn.langsFor("AZ", "JO").join(",") === "en,ru,ar,az", `AZ-JO searched in en, ru, ar, az (${pn.langsFor("AZ", "JO")})`);

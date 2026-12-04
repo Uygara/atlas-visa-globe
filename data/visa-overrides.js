@@ -111,6 +111,19 @@ Object.assign((window.STATUS_OVERRIDES["TR"] = window.STATUS_OVERRIDES["TR"] || 
   note: "e-Visa required: Egypt's official e-Visa portal lists Iraq among eligible nationalities.",
 };
 
+// Czechia, Luxembourg, Slovakia → Vietnam: Government Resolution 229/NQ-CP (8 Aug 2025) exempts citizens
+// of 12 countries (Belgium, Bulgaria, Croatia, Czechia, Hungary, Luxembourg, Netherlands, Poland, Romania,
+// Slovakia, Slovenia, Switzerland) for up to 45 days, any passport type, 15 Aug 2025 to 14 Aug 2028.
+// Sources: Viet Nam Government News https://en.baochinhphu.vn/viet-nam-waives-visas-for-citizens-of-24-countries-from-mid-august-111250815144715035.htm
+// and the Vietnamese Embassy in Algeria (mofa.gov.vn), read 2026-12-02 after the rule watch cross-check
+// (issue #54). The other nine already resolved to visa-free 45 days; these three still read eVisa.
+for (const p of ["CZ", "LU", "SK"]) {
+  (window.STATUS_OVERRIDES[p] = window.STATUS_OVERRIDES[p] || {})["VN"] = {
+    status: "vf", days: 45,
+    note: "Visa-free for up to 45 days until 14 Aug 2028 (Vietnam Government Resolution 229/NQ-CP).",
+  };
+}
+
 // Israeli passport — states with no diplomatic relations with Israel that refuse
 // Israeli passport holders entry outright. Wikipedia's "Visa requirements for
 // Israeli citizens" marks these "Travel illegal under Israeli law" — origin-side
@@ -219,8 +232,8 @@ window.ENTRY_CAVEATS = {
         note: "Güney Afrika e-Vizesi yalnızca havalimanından girişte geçerlidir.",
         noteEn: "South Africa's e-Visa is valid for entry via airports only." },
   CN: { whenStatus: ["vf"],
-        note: "Birçok pasaport için vizesiz giriş geçici bir uygulamadır (şu an 31 Aralık 2026'ya kadar); bazı ülkelerin ise Çin'le kalıcı karşılıklı muafiyet anlaşması var.",
-        noteEn: "For many passports visa-free entry is a temporary scheme (currently through 31 Dec 2026); some countries have a permanent mutual exemption agreement with China." },
+        note: "Birçok pasaport için vizesiz giriş geçici bir uygulamadır (şu an 31 Aralık 2028'e kadar); bazı ülkelerin ise Çin'le kalıcı karşılıklı muafiyet anlaşması var.",
+        noteEn: "For many passports visa-free entry is a temporary scheme (currently through 31 Dec 2028); some countries have a permanent mutual exemption agreement with China." },
   // Thailand replaced its 60-day visa exemption (93 countries) with a 30-day tourist exemption
   // for 60 countries on 15 September 2026. Per-country lists: applyThailandList below.
   TH: { whenStatus: ["vf"],
