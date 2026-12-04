@@ -8802,7 +8802,7 @@ CZ,Czech Republic,UZ,Uzbekistan,vf,30,wikipedia,CZ,,,,official
 CZ,Czech Republic,VU,Vanuatu,vf,120,wikipedia,CZ,,,,single
 CZ,Czech Republic,VA,Vatican City,vf,90,wikipedia,CZ,,,,single
 CZ,Czech Republic,VE,Venezuela,vf,90,wikipedia,CZ,,,,single
-CZ,Czech Republic,VN,Vietnam,ev,90,wikipedia,CZ,,,,conflict
+CZ,Czech Republic,VN,Vietnam,vf,45,curated,CZ,,,,official
 CZ,Czech Republic,YE,Yemen,vr,,wikipedia,CZ,,,,single
 CZ,Czech Republic,ZM,Zambia,vf,30,wikipedia,CZ,,,,single
 CZ,Czech Republic,ZW,Zimbabwe,voa,30,wikipedia,CZ,,,,single
@@ -21717,7 +21717,7 @@ LU,Luxembourg,UZ,Uzbekistan,vf,30,wikipedia,LU,,,,official
 LU,Luxembourg,VU,Vanuatu,vf,90,wikipedia,LU,,,,single
 LU,Luxembourg,VA,Vatican City,vf,90,wikipedia,LU,,,,single
 LU,Luxembourg,VE,Venezuela,vf,90,wikipedia,LU,,,,single
-LU,Luxembourg,VN,Vietnam,ev,,wikipedia,LU,,,,conflict
+LU,Luxembourg,VN,Vietnam,vf,45,curated,LU,,,,official
 LU,Luxembourg,YE,Yemen,vr,,wikipedia,LU,,,,single
 LU,Luxembourg,ZM,Zambia,vf,30,wikipedia,LU,,,,single
 LU,Luxembourg,ZW,Zimbabwe,ev,30,wikipedia,LU,,,,single
@@ -22934,7 +22934,7 @@ ME,Montenegro,TG,Togo,ev,15,wikipedia,ME,,,,single
 ME,Montenegro,TO,Tonga,vr,,wikipedia,ME,,,,single
 ME,Montenegro,TT,Trinidad and Tobago,vf,30,wikipedia,ME,,,,single
 ME,Montenegro,TN,Tunisia,vf,90,wikipedia,ME,,,,agree
-ME,Montenegro,TR,Turkey,vr,,curated,ME,2026-11-29,,,official
+ME,Montenegro,TR,Turkey,vr,,curated,ME,2026-11-29,2026-12-07,,official
 ME,Montenegro,TM,Turkmenistan,ev,,wikipedia,ME,,,,single
 ME,Montenegro,TV,Tuvalu,voa,30,wikipedia,ME,,,,single
 ME,Montenegro,UG,Uganda,ev,90,wikipedia,ME,,,,single
@@ -32787,7 +32787,7 @@ SK,Slovakia,UZ,Uzbekistan,vf,30,wikipedia,SK,,,,single
 SK,Slovakia,VU,Vanuatu,vf,120,wikipedia,SK,,,,single
 SK,Slovakia,VA,Vatican City,vf,90,wikipedia,SK,,,,single
 SK,Slovakia,VE,Venezuela,vf,90,wikipedia,SK,,,,single
-SK,Slovakia,VN,Vietnam,ev,90,wikipedia,SK,,,,conflict
+SK,Slovakia,VN,Vietnam,vf,45,curated,SK,,,,official
 SK,Slovakia,YE,Yemen,vr,,wikipedia,SK,,,,single
 SK,Slovakia,ZM,Zambia,vf,90,wikipedia,SK,,,,single
 SK,Slovakia,ZW,Zimbabwe,ev,30,wikipedia,SK,,,,single

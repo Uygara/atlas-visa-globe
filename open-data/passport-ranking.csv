@@ -6,12 +6,12 @@ rank,passport_iso2,passport_name,no_advance_visa_count,easy_access_count,idc_cou
 5,FI,Finland,145,191,30,100,7,46,8,14,0
 6,NO,Norway,143,193,30,96,7,50,10,12,0
 7,IE,Ireland,143,191,30,96,5,48,12,14,0
-8,NL,Netherlands,142,194,30,100,6,52,6,11,0
-9,ES,Spain,142,193,30,99,7,51,6,12,0
-9,MT,Malta,142,193,30,99,7,51,6,12,0
-11,BE,Belgium,142,192,30,99,7,50,6,13,0
-12,LU,Luxembourg,142,191,30,96,7,49,9,14,0
-13,CZ,Czech Republic,142,190,30,94,7,48,11,15,0
+7,LU,Luxembourg,143,191,30,97,7,48,9,14,0
+9,CZ,Czech Republic,143,190,30,95,7,47,11,15,0
+10,NL,Netherlands,142,194,30,100,6,52,6,11,0
+11,ES,Spain,142,193,30,99,7,51,6,12,0
+11,MT,Malta,142,193,30,99,7,51,6,12,0
+13,BE,Belgium,142,192,30,99,7,50,6,13,0
 14,IT,Italy,141,193,30,96,7,52,8,12,0
 15,SE,Sweden,141,191,30,98,7,50,6,14,0
 16,FR,France,140,194,30,97,7,54,6,11,0
@@ -30,8 +30,8 @@ rank,passport_iso2,passport_name,no_advance_visa_count,easy_access_count,idc_cou
 29,HR,Croatia,138,194,30,95,7,56,6,11,0
 30,AT,Austria,138,193,30,95,7,55,6,12,0
 31,BG,Bulgaria,138,191,30,96,5,53,7,14,0
-32,EE,Estonia,137,190,30,91,7,53,9,15,0
-32,SK,Slovakia,137,190,30,94,7,53,6,15,0
+32,SK,Slovakia,138,190,30,95,7,52,6,15,0
+33,EE,Estonia,137,190,30,91,7,53,9,15,0
 34,JP,Japan,136,191,0,115,7,55,14,14,0
 35,LV,Latvia,136,190,30,91,7,54,8,15,0
 36,IS,Iceland,136,187,30,89,7,51,10,18,0

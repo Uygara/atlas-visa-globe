@@ -1,6 +1,8 @@
 country_a_iso2,country_b_iso2,passports,passports_text,signed,reference_url,wikipedia_page
+ME,UZ,non-ordinary,Diplomatic,2026-12-03,https://www.trend.az/casia/uzbekistan/4253763.html,Visa_policy_of_Montenegro
 EG,IQ,ordinary,All,2026-11-23,https://forbesmiddleeast.com/industry/economy/iraq-and-egypt-agree-to-scrap-visa-requirements-and-deepen-economic-ties,Visa_policy_of_Iraq
 LK,TH,ordinary,Ordinary,2026-11-22,https://adaderana.lk/news/252113,Visa_policy_of_Sri_Lanka
+OM,UZ,unknown,,2026-11-17,https://www.uzdaily.uz/en/uzbekistan-and-oman-sign-visa-free-travel-agreement/},Visa_policy_of_Uzbekistan
 SA,UA,non-ordinary,"Diplomatic, special, service",2026-11-10,https://arab.news/myagh,Visa_policy_of_Ukraine
 PK,SD,non-ordinary,"Diplomatic, official",2026-11-07,https://www.nation.com.pk/07-Nov-2026/pakistan-sudan-sign-visa-free-travel-agreement-diplomatic-official-passport-holders,Visa_policy_of_Sudan
 JO,ME,non-ordinary,"Diplomatic, service",2026-10-28,https://www.jordannews.jo/Section-109/News/Jordan-and-Montenegro-Sign-Visa-Exemption-Agreement-58087,Visa_policy_of_Montenegro
@@ -32,7 +34,6 @@ PH,PY,ordinary,Ordinary,2026-05-11,https://globalnation.inquirer.net/322623/phil
 KE,MA,non-ordinary,"Diplomatic, servive, official",2026-04,,Visa_policy_of_Morocco
 KM,MA,non-ordinary,"Diplomatic, service",2026-03,,Visa_policy_of_Morocco
 RW,TG,ordinary,All,2026-01-17,https://www.togofirst.com/en/politics/1901-18006-togo-rwanda-sign-reciprocal-visa-waiver-agreement,Visa_policy_of_Togo
-OM,UZ,unknown,,2026,https://www.uzdaily.uz/en/uzbekistan-and-oman-sign-visa-free-travel-agreement/},Visa_policy_of_Uzbekistan
 ID,LY,non-ordinary,"Diplomatic, service",2025-12-15,https://lana.gov.ly/post.php?id=347036&lang=ar,Visa_policy_of_Indonesia
 AE,TT,non-ordinary,Diplomatic,2025-09-29,,Visa_policy_of_the_United_Arab_Emirates
 HN,RS,ordinary,All,2025-09-26,https://mfa.gov.rs/lat/mediji/saopstenja/djuric-u-njujorku-sa-ministrom-spoljnih-poslova-i-medjunarodne-saradnje-hondurasa,Visa_policy_of_Honduras

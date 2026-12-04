@@ -1,8 +1,21 @@
 {
- "generated": "2026-12-04T01:23:48Z",
+ "generated": "2026-12-04T19:59:16Z",
  "source": "Wikipedia, 'Future changes' sections of the 'Visa policy of …' pages",
  "pages": 55,
  "pairs": [
+  {
+   "a": "ME",
+   "b": "UZ",
+   "passports": "non-ordinary",
+   "passportsText": "Diplomatic",
+   "signed": "2026-12-03",
+   "refs": [
+    "https://www.trend.az/casia/uzbekistan/4253763.html"
+   ],
+   "pages": [
+    "Visa_policy_of_Montenegro"
+   ]
+  },
   {
    "a": "EG",
    "b": "IQ",
@@ -29,6 +42,20 @@
    "pages": [
     "Visa_policy_of_Sri_Lanka",
     "Visa_policy_of_Thailand"
+   ]
+  },
+  {
+   "a": "OM",
+   "b": "UZ",
+   "passports": "unknown",
+   "passportsText": "",
+   "signed": "2026-11-17",
+   "note": "30 days",
+   "refs": [
+    "https://www.uzdaily.uz/en/uzbekistan-and-oman-sign-visa-free-travel-agreement/}"
+   ],
+   "pages": [
+    "Visa_policy_of_Uzbekistan"
    ]
   },
   {
@@ -445,20 +472,6 @@
    ],
    "pages": [
     "Visa_policy_of_Togo"
-   ]
-  },
-  {
-   "a": "OM",
-   "b": "UZ",
-   "passports": "unknown",
-   "passportsText": "",
-   "signed": "2026",
-   "note": "30 days",
-   "refs": [
-    "https://www.uzdaily.uz/en/uzbekistan-and-oman-sign-visa-free-travel-agreement/}"
-   ],
-   "pages": [
-    "Visa_policy_of_Uzbekistan"
    ]
   },
   {

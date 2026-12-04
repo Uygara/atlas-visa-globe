@@ -9,7 +9,7 @@ date,passport_iso2,destination_iso2,from,to,detected_at,effective_date,announced
 2026-12-01,CO,TH,vf,ev,,,,,
 2026-11-29,MK,ZM,ev,vf,,,,,
 2026-11-29,JO,AZ,ev,vf,2026-11-29T19:58:35Z,2026-11-22,2026-11-22,https://en.wikipedia.org/w/index.php?title=Visa_requirements_for_Jordanian_citizens&oldid=1388676983,2026-11-29T10:56:56Z
-2026-11-29,ME,TR,vf,vr,,,,,
+2026-11-29,ME,TR,vf,vr,,2026-12-07,2026-11-27,,
 2026-11-29,RU,CF,vr,ev,,,,,
 2026-11-29,RU,LS,vr,ev,,,,,
 2026-11-29,RU,ML,vr,ev,,,,,
