@@ -51,14 +51,12 @@
       komisyon ödüyor). 40 acente görüşmesi yapılmayacak. Gelen talebe iki iş günü içinde dön: `node tools/usage-report.js`
       "Agency pilot requests", e-posta Firebase konsolu → Firestore → waitlist (product = agency).
 
-- [ ] **P1 · AXA Schengen ortaklığı (Tradedoubler, 15 dk)**: sigorta kutusu canlıda ama şimdilik komisyonsuz.
-      1) publisher.tradedoubler.com/public/aSignup.action?language=en&country=fr adresinde yayıncı hesabı aç (site: travelnow.info,
-      ödeme ve vergi bilgisi burada istenir). 2) publisher.fr@tradedoubler.com adresine konu "AFFILIATION AXA SCHENGEN" olan
-      kısa bir e-posta at (program ID 285301). 3) Onay gelince programın takip bağlantısını (mümkünse /tr ve /en ana sayfa için
-      iki ayrı derin bağlantı) bana yaz; tek yerde değiştiririm. Komisyon oranını da yaz. Adım adım, e-posta metniyle:
-      proje klasöründe `yapilacaklar/yapilacaklar.md`. Hukukçuya ek soru: komisyonlu sigorta bağlantısı SEDDK'ya takılır mı?
-- [ ] **P2 · Travelpayouts + EKTA sigortası (10 dk, AXA'dan sonra)**: travelpayouts.com'da kayıt, EKTA programına katıl,
-      ödeme bilgisini gir; bana "marker" (partner ID) numarasını yaz. Schengen dışı ülke sayfalarına bağlantıyı ben koyarım.
+- [ ] **P1 · AXA Schengen ve Travelpayouts: onay bekleniyor (4 Aralık)**: iki kayıt da yapıldı. Tradedoubler e-postası
+      30 Kasım'da gitti, otomatik yanıt profil incelemesini 3-5 iş günü diyor; Travelpayouts projeyi inceliyor. Onay gelince
+      Uygar'ın tek işi: Tradedoubler AXA takip bağlantısı (EN + TR derin bağlantı) + oran ve Travelpayouts "marker" numarasını
+      yazmak. Bağlantıları Claude koyar (`_redirects`, `go/axa-schengen*/index.html`; EKTA Schengen dışı ülke sayfalarına).
+      9 Aralık'a kadar Tradedoubler'dan yanıt yoksa Uygar panelden AXA programına "Apply" der ve bir kez hatırlatır.
+      Hukukçuya ek soru duruyor: komisyonlu sigorta bağlantısı SEDDK'ya takılır mı?
 - [ ] **P2 · Bekleme listesi KVKK kontrolü**: `/tr/appointment-alert/` sayfasındaki aydınlatma metnini çerez onayı
       maddesindeki hukukçu kontrolüne ekle. Liste yurt dışında (Firebase, AB) tutulduğu için açık rıza alınıyor.
 - [ ] **P3 · Google Ads (karar senin)**: hesap 646-445-2494 açık ama kampanya yok, ödeme yöntemi yok, para çıkmaz.
