@@ -13,8 +13,8 @@
 const fs = require("fs");
 const path = require("path");
 
-// Batch 1 (2026-12-01). Add codes here to publish the next batch; a demonym is required for each.
-const PAIR_PASSPORTS = ["IN", "PH", "NG"];
+// Batch 1 (2026-12-01): IN PH NG. Batch 2 (2026-12-04, batch 1 sample 90% indexed): PK BD EG GH KE VN. Add codes here to publish the next batch; a demonym is required for each.
+const PAIR_PASSPORTS = ["IN", "PH", "NG", "PK", "BD", "EG", "GH", "KE", "VN"];
 const DEMONYM = {
   IN: "Indian", PH: "Filipino", NG: "Nigerian", PK: "Pakistani", BD: "Bangladeshi", EG: "Egyptian",
   GH: "Ghanaian", KE: "Kenyan", VN: "Vietnamese", CN: "Chinese", ID: "Indonesian", TR: "Turkish",
