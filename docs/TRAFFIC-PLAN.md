@@ -59,7 +59,7 @@ otorite (pasaport sorgularında 37-50. sıra, Schengen hesaplayıcıda 50-58).
 | 1-7 Ara | GSC raporu günlük ve okunur (bitti). 1. parti çift sayfaları yayında, sitemap ve IndexNow'da. | Sayfalar canlı, IndexNow 200 |
 | 8-14 Ara | Dizine girme örneklemi çalışıyor. | Günlük oran raporda |
 | 15-21 Ara | 17 Aralık ölçümü (/visa/ sayfaları). Çift sayfalarında ilk gösterimler. | Çift sayfası gösterimi > 0 |
-| 22-28 Ara | **Karar 1:** 1. parti dizine girme oranı %40 ve üstüyse 2. parti (Pakistan, Bangladeş, Mısır, Gana, Kenya, Vietnam). Altındaysa parti durur, sayfa kalitesi gözden geçirilir. | Oran %40 |
+| 22-28 Ara | **Karar 1:** 1. parti dizine girme oranı %40 ve üstüyse 2. parti (Pakistan, Bangladeş, Mısır, Gana, Kenya, Vietnam). Altındaysa parti durur, sayfa kalitesi gözden geçirilir. **4 Aralık'ta erken alındı:** örneklemde %90 (36/40), 2. parti yayında. | Oran %40 |
 | Ocak | 3. parti (Çin, Endonezya, Türkiye İngilizce, ABD, Birleşik Krallık) aynı kurala bağlı. | Google tık / hafta ≥ 80 |
 | Şubat sonu | **Karar 2:** Google tıklaması haftada 150'yi geçmediyse çift sayfası genişlemesi durur. | Tık / hafta ≥ 150 |
 
@@ -68,3 +68,4 @@ otorite (pasaport sorgularında 37-50. sıra, Schengen hesaplayıcıda 50-58).
 | Hafta başı | CF ziyaret/gün | Google tık/hafta | Çift sayfası tık | Dizine girme oranı | Not |
 |---|---|---|---|---|---|
 | 2026-11-23 | 50 | 40 | - | - | başlangıç |
+| 2026-11-30 | 60 | 14 (2 gün) | - | %90 (36/40) | 4 Ara: Karar 1 erken, 2. parti (PK BD EG GH KE VN, +1.221 sayfa) |
