@@ -1,6 +1,6 @@
 # travelnow.info: açık işler
 
-> Güncelleme: 2026-12-01 · **Yalnızca açık işler.** Biten iş silinir; ne yapıldığı `STATE.md`'de. Öncelik: **P1**
+> Güncelleme: 2026-12-02 · **Yalnızca açık işler.** Biten iş silinir; ne yapıldığı `STATE.md`'de. Öncelik: **P1**
 > sıradaki, **P2** yakında, **P3** sonra. Kurallar ve oturum rutini `CLAUDE.md`'de. Mobil: `MOBILE-SETUP.md`.
 > Oturum başında: `node tools/analytics-report.js` (GA4 + Search Console, ~40 satır).
 
@@ -18,6 +18,8 @@
    diyor, tarih yok; bizde GH→ZM ev, GH→AG ev, GH→MV voa); **Belarus ↔ Maldivler** (24 Eylül imza); **Sri Lanka ↔ Tayland**
    (22 Kasım imza, 30 gün); **Özbekistan ↔ Umman** (17-19 Kasım, 30 gün). Özbekistan'ın Hindistan muafiyeti (31 Ağustos) yalnızca
    geçerli ABD/İngiltere/Schengen vizesi olanlara: IN→UZ ev doğru, koşul notu eklenebilir. Resmî metinle doğrulanırsa uygula.
+   **17 Ocak 2027: Arnavutluk, Kazakistan vatandaşlarına vizesizliği bitiriyor** (Qazinform, 1 Aralık; Arnavut resmî metni
+   okunamadı). O gün Arnavut Dışişleri/Bakanlar Kurulu kararıyla doğrula, sonra KZ→AL `vr` override ve denetim satırı ekle.
    **Çapraz kontrol:** `node backend/cross-check.js --print 20`. Resmî sayfa çelişkileri ilk sırada (BZ→UZ, BJ/HT/VU→MW, PS→ZA).
    Resmî sayfa listesi büyütme: `data/official-pages.json`te `blocked` olmayan, çok ülke adı geçen sayfalara (AE, QA, OM, TW, IN,
    MY tablo biçiminde) `status/start/end` ekle; HK tablosu gibi satır satır olanlar için `DEST_ENTRY` deseni (visa-overrides).
@@ -32,7 +34,7 @@
    tarayıcı panelinden oku) ve Malezya SSS v11, Kore'nin güncel F-1-D sayfası, İspanya tutarı (2.442 € / 2.849 € çelişkisi);
    resmî başvuru bilgilerini (`data/official-sources.js`, şu an 18 kayıt + Schengen) sıradaki ülkelere genişlet (liste ROADMAP D10);
    yatırımla vatandaşlıkta "Source (report)" satırlarını resmî sayfayla doğrula (GD, PT, GR, TR, EG, JO, KH, NR); BAE, Güney Kore ve Çin listeleri, Nauru. 31 Aralık 2026'da İrlanda'nın İngiltere vizesi programı ve Kuzey Makedonya'nın vize/oturum muafiyeti de bitiyor (denetim uyarır). Günlük denetim `node tools/audit-data.js`; sorun çıkarsa GitHub'da "data-audit" issue açılır.
-   31 Aralık 2026: Kore K-ETA muafiyeti ve Çin vizesiz uygulaması bitiyor, uzatılmış mı bak. D6 İpek'te. Bildirimler canlı (27 Kasım): `node tools/usage-report.js` ile push cihaz sayısını izle;
+   31 Aralık 2026: Kore K-ETA muafiyeti bitiyor, uzatılmış mı bak (Çin'inki 31 Aralık 2028'e uzatıldı, 1 Aralık). D6 İpek'te. Bildirimler canlı (27 Kasım): `node tools/usage-report.js` ile push cihaz sayısını izle;
    ROADMAP R6'nın kalanı (rehberlerde "bildirim al"), A3 ölçümü (GA4 `share_answer`), R5 deneyimleri (`node tools/experiences-review.js`). iVisa canlı (19 Kasım): GA4'te
    `affiliate_click` olayını izle, 19 Aralık'ta tıklama ve sipariş sayısını yaz. 17 Aralık'ta `/visa/` sayfalarının etkisini ölç
    ("visa requirements" aramaları bota benziyor, onlarsız bak: raporun "without bot-like" satırı).

@@ -35,7 +35,9 @@ const st = (p, d) => (ctx.resolveStatus(p, d) || {}).status;
 // 1. Rules with an end date. Past the date: FAIL. Within 30 days: WARN.
 const EXPIRING = [
   { what: "Korea K-ETA waiver (CA → KR override, data/visa-overrides.js)", ends: "2026-12-31" },
-  { what: "China unilateral visa-free scheme (ENTRY_CAVEATS.CN note)", ends: "2026-12-31" },
+  // Extended on 1 Dec 2026 for 49 countries to 31 Dec 2028 (cs.mfa.gov.cn/zyxx/202612/t20261201_12070696.html).
+  { what: "China unilateral visa-free scheme (ENTRY_CAVEATS.CN note)", ends: "2028-12-31" },
+  { what: "Vietnam Resolution 229/NQ-CP 45-day exemption (CZ/LU/SK → VN overrides; 12 countries)", ends: "2028-08-14" },
   { what: "North Macedonia visa-or-permit holder entry (_PERMIT_GLOBAL_UPGRADES MK rows)", ends: "2026-12-31" },
   { what: "Ireland Short Stay Visa Waiver Programme (IE rows in data/visa-conditions.js)", ends: "2026-12-31" },
 ];
@@ -238,6 +240,8 @@ const EU = new Set(["AT","BE","BG","HR","CY","CZ","DK","EE","FI","FR","DE","GR",
     ["IN", "HK", "eta", "Hong Kong: Indian nationals register online (PAR) first"],
     ["BZ", "UZ", "vf", "Uzbek MFA visa-free list (up to 30 days), read 1 Dec 2026"],
     ["IQ", "EG", "ev", "Egypt e-Visa portal lists Iraq as e-Visa eligible, read 1 Dec 2026"],
+    ...["BE", "BG", "HR", "CZ", "HU", "LU", "NL", "PL", "RO", "SK", "SI", "CH"].map((p) =>
+      [p, "VN", "vf", "Vietnam Resolution 229/NQ-CP, visa-free 45 days 15 Aug 2025 to 14 Aug 2028"]),
   ];
   const recentBad = RECENT.filter(([p, d, want]) => (ctx.resolveStatus(p, d) || {}).status !== want)
     .map(([p, d, want, why]) => `${p}>${d}=${(ctx.resolveStatus(p, d) || {}).status} (want ${want}: ${why})`);
