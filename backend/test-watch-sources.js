@@ -16,6 +16,12 @@ check(lines.length === 2, `drops GOV.UK feedback/search chrome (${lines.length} 
 const stamps = htmlToLines(`<p>Number of views : 32478</p><p>Counter：1722668</p>
 <p>Wednesday : December 02, 2026 - 3.36 pm</p><p>Last updated: 02.12.2026.</p><p>3 months stay (single entry)</p>`);
 check(stamps.length === 1 && stamps[0] === "3 months stay (single entry)", `drops view counters and date stamps (${stamps.length} left)`);
+// fm.gov.om news sidebar (issue #62): bare dates go globally, headlines via the page's "ignore" list.
+const omPage = require("../data/official-pages.json").pages.find((p) => p.url === "https://fm.gov.om/visitors/entry-visas");
+const omRes = (omPage.ignore || []).map((s) => new RegExp(s, "i"));
+const om = htmlToLines(`<p>4 December 2026</p><p>Minister meets Iranian counterpart in Tehran</p>
+<p>His Majesty sends message to Iranian President</p><p>Citizens of Albania may enter visa-free</p>`).filter((l) => !omRes.some((re) => re.test(l)));
+check(om.length === 1 && om[0] === "Citizens of Albania may enter visa-free", `drops Oman MFA news feed lines (${om.length} left)`);
 // Pair news (pair-news.js): the Jordan-Azerbaijan headlines of 22-24 Nov 2026 must pass, noise must not.
 const pn = require("./pair-news");
 check(pn.langsFor("AZ", "JO").join(",") === "en,ru,ar,az", `AZ-JO searched in en, ru, ar, az (${pn.langsFor("AZ", "JO")})`);
