@@ -819,25 +819,25 @@ AG,Antigua and Barbuda,NC,New Caledonia,vf,90,wikipedia,AG,,,,single
 AG,Antigua and Barbuda,PF,French Polynesia,vf,90,wikipedia,AG,,,,single
 AG,Antigua and Barbuda,FK,Falkland Islands,eta,180,curated,AG,,,,single
 AG,Antigua and Barbuda,PR,Puerto Rico,vr,,wikipedia,AG,,,,single
-AL,Albania,AF,Afghanistan,ev,30,wikipedia,AL,,,,single
+AL,Albania,AF,Afghanistan,ev,,wikipedia,AL,,,,single
 AL,Albania,DZ,Algeria,vr,,wikipedia,AL,,,,single
 AL,Albania,AD,Andorra,vf,90,wikipedia,AL,,,,single
-AL,Albania,AO,Angola,ev,30,wikipedia,AL,,,,single
+AL,Albania,AO,Angola,ev,,wikipedia,AL,,,,single
 AL,Albania,AG,Antigua and Barbuda,vf,180,wikipedia,AL,,,,agree
 AL,Albania,AR,Argentina,vr,,wikipedia,AL,,,,single
 AL,Albania,AM,Armenia,vf,180,wikipedia,AL,,,,single
 AL,Albania,AU,Australia,ev,,wikipedia,AL,,,,official
 AL,Albania,AT,Austria,vf,90,wikipedia,AL,,,,official
 AL,Albania,AZ,Azerbaijan,vf,90,wikipedia,AL,,,,agree
-AL,Albania,BS,Bahamas,ev,90,wikipedia,AL,,,,single
-AL,Albania,BH,Bahrain,ev,14,wikipedia,AL,,,,single
+AL,Albania,BS,Bahamas,ev,,wikipedia,AL,,,,single
+AL,Albania,BH,Bahrain,ev,,wikipedia,AL,,,,single
 AL,Albania,BD,Bangladesh,voa,30,wikipedia,AL,,,,single
 AL,Albania,BB,Barbados,vf,28,wikipedia,AL,,,,agree
 AL,Albania,BY,Belarus,vf,30,wikipedia,AL,,,,single
 AL,Albania,BE,Belgium,vf,90,wikipedia,AL,,,,official
 AL,Albania,BZ,Belize,vr,,wikipedia,AL,,,,single
-AL,Albania,BJ,Benin,ev,30,wikipedia,AL,,,,single
-AL,Albania,BT,Bhutan,ev,90,wikipedia,AL,,,,single
+AL,Albania,BJ,Benin,ev,,wikipedia,AL,,,,single
+AL,Albania,BT,Bhutan,ev,,wikipedia,AL,,,,single
 AL,Albania,BO,Bolivia,ev,,wikipedia,AL,,,,single
 AL,Albania,BA,Bosnia and Herzegovina,idc,90,wikipedia,AL,,,,agree
 AL,Albania,BW,Botswana,ev,,wikipedia,AL,,,,single
@@ -845,9 +845,9 @@ AL,Albania,BR,Brazil,vf,90,wikipedia,AL,,,,agree
 AL,Albania,BN,Brunei,vr,,wikipedia,AL,,,,single
 AL,Albania,BG,Bulgaria,vf,90,wikipedia,AL,,,,official
 AL,Albania,BF,Burkina Faso,ev,,wikipedia,AL,,,,single
-AL,Albania,BI,Burundi,ev,30,wikipedia,AL,,,,single
+AL,Albania,BI,Burundi,ev,,wikipedia,AL,,,,single
 AL,Albania,CV,Cabo Verde,voa,30,wikipedia,AL,,,,agree
-AL,Albania,KH,Cambodia,ev,30,wikipedia,AL,,,,single
+AL,Albania,KH,Cambodia,ev,,wikipedia,AL,,,,single
 AL,Albania,CM,Cameroon,ev,,wikipedia,AL,,,,single
 AL,Albania,CA,Canada,vr,,curated,AL,,,,official
 AL,Albania,CF,Central African Republic,ev,,wikipedia,AL,2026-12-01,,,single
@@ -857,61 +857,61 @@ AL,Albania,CN,China,vf,90,wikipedia,AL,,,,agree
 AL,Albania,CO,Colombia,vf,90,wikipedia,AL,,,,agree
 AL,Albania,KM,Comoros,voa,45,wikipedia,AL,,,,single
 AL,Albania,CG,Republic of the Congo,ev,,wikipedia,AL,2026-12-01,,,single
-AL,Albania,CD,Democratic Republic of the Congo,ev,7,wikipedia,AL,,,,single
+AL,Albania,CD,Democratic Republic of the Congo,ev,,wikipedia,AL,,,,single
 AL,Albania,CR,Costa Rica,vr,,wikipedia,AL,,,,single
-AL,Albania,CI,Côte d'Ivoire,ev,90,wikipedia,AL,,,,single
+AL,Albania,CI,Côte d'Ivoire,ev,,wikipedia,AL,,,,single
 AL,Albania,HR,Croatia,vf,90,wikipedia,AL,,,,official
-AL,Albania,CU,Cuba,ev,90,wikipedia,AL,,,,single
+AL,Albania,CU,Cuba,ev,,wikipedia,AL,,,,single
 AL,Albania,CY,Cyprus,vf,90,wikipedia,AL,,,,single
 AL,Albania,CZ,Czech Republic,vf,90,wikipedia,AL,,,,official
 AL,Albania,DK,Denmark,vf,90,wikipedia,AL,,,,official
-AL,Albania,DJ,Djibouti,ev,90,wikipedia,AL,,,,single
+AL,Albania,DJ,Djibouti,ev,,wikipedia,AL,,,,single
 AL,Albania,DM,Dominica,vf,21,wikipedia,AL,,,,single
 AL,Albania,DO,Dominican Republic,vf,90,wikipedia,AL,,,,agree
 AL,Albania,EC,Ecuador,vr,,wikipedia,AL,,,,single
-AL,Albania,EG,Egypt,ev,30,wikipedia,AL,,,,single
+AL,Albania,EG,Egypt,ev,,wikipedia,AL,,,,single
 AL,Albania,SV,El Salvador,vf,90,wikipedia,AL,,,,single
 AL,Albania,GQ,Equatorial Guinea,ev,,wikipedia,AL,,,,single
 AL,Albania,ER,Eritrea,vr,,wikipedia,AL,,,,single
 AL,Albania,EE,Estonia,vf,90,wikipedia,AL,,,,official
 AL,Albania,SZ,Eswatini,ev,,wikipedia,AL,,,,single
-AL,Albania,ET,Ethiopia,ev,90,wikipedia,AL,,,,single
+AL,Albania,ET,Ethiopia,ev,,wikipedia,AL,,,,single
 AL,Albania,FJ,Fiji,ev,,wikipedia,AL,,,,single
 AL,Albania,FI,Finland,vf,90,wikipedia,AL,,,,official
 AL,Albania,FR,France,vf,90,wikipedia,AL,,,,official
-AL,Albania,GA,Gabon,ev,90,wikipedia,AL,,,,single
-AL,Albania,GM,Gambia,vf,90,wikipedia,AL,,,,single
+AL,Albania,GA,Gabon,ev,,wikipedia,AL,,,,single
+AL,Albania,GM,Gambia,vf,,wikipedia,AL,,,,single
 AL,Albania,GE,Georgia,vf,365,wikipedia,AL,,,,agree
 AL,Albania,DE,Germany,vf,90,wikipedia,AL,,,,official
-AL,Albania,GH,Ghana,ev,90,wikipedia,AL,2026-10-31,,,single
+AL,Albania,GH,Ghana,ev,,wikipedia,AL,2026-10-31,,,single
 AL,Albania,GR,Greece,vf,90,wikipedia,AL,,,,official
 AL,Albania,GD,Grenada,vr,,wikipedia,AL,,,,single
 AL,Albania,GT,Guatemala,vr,,wikipedia,AL,,,,single
-AL,Albania,GN,Guinea,ev,90,wikipedia,AL,,,,single
+AL,Albania,GN,Guinea,ev,,wikipedia,AL,,,,single
 AL,Albania,GW,Guinea-Bissau,voa,90,wikipedia,AL,,,,single
 AL,Albania,GY,Guyana,vf,90,wikipedia,AL,,,,agree
 AL,Albania,HT,Haiti,vf,90,wikipedia,AL,,,,single
 AL,Albania,HN,Honduras,vr,,wikipedia,AL,,,,single
 AL,Albania,HU,Hungary,vf,90,wikipedia,AL,,,,official
 AL,Albania,IS,Iceland,vf,90,wikipedia,AL,,,,official
-AL,Albania,IN,India,ev,30,wikipedia,AL,,,,single
+AL,Albania,IN,India,ev,,wikipedia,AL,,,,single
 AL,Albania,ID,Indonesia,voa,30,wikipedia,AL,,,,agree
-AL,Albania,IR,Iran,ev,30,wikipedia,AL,,,,single
-AL,Albania,IQ,Iraq,ev,30,wikipedia,AL,,,,single
+AL,Albania,IR,Iran,ev,,wikipedia,AL,,,,single
+AL,Albania,IQ,Iraq,ev,,wikipedia,AL,,,,single
 AL,Albania,IE,Ireland,ev,,wikipedia,AL,2026-09-01,,,single
-AL,Albania,IL,Israel,ev,90,wikipedia,AL,,,,single
+AL,Albania,IL,Israel,ev,,wikipedia,AL,,,,single
 AL,Albania,IT,Italy,vf,90,wikipedia,AL,,,,official
 AL,Albania,JM,Jamaica,voa,90,wikipedia,AL,,,,agree
 AL,Albania,JP,Japan,vr,,wikipedia,AL,,,,official
 AL,Albania,JO,Jordan,ev,,wikipedia,AL,,,,single
 AL,Albania,KZ,Kazakhstan,vf,90,wikipedia,AL,,,,agree
-AL,Albania,KE,Kenya,ev,90,wikipedia,AL,,,,single
+AL,Albania,KE,Kenya,ev,,wikipedia,AL,,,,single
 AL,Albania,KI,Kiribati,vr,,wikipedia,AL,,,,single
 AL,Albania,KP,North Korea,vr,,wikipedia,AL,,,,single
-AL,Albania,KR,South Korea,ev,30,wikipedia,AL,,,,single
+AL,Albania,KR,South Korea,ev,,wikipedia,AL,,,,single
 AL,Albania,KW,Kuwait,vr,,wikipedia,AL,,,,single
 AL,Albania,KG,Kyrgyzstan,vf,30,wikipedia,AL,,,,agree
-AL,Albania,LA,Laos,ev,30,wikipedia,AL,,,,single
+AL,Albania,LA,Laos,ev,,wikipedia,AL,,,,single
 AL,Albania,LV,Latvia,vf,90,wikipedia,AL,,,,official
 AL,Albania,LB,Lebanon,vr,,wikipedia,AL,,,,single
 AL,Albania,LS,Lesotho,vr,,wikipedia,AL,,,,single
@@ -920,40 +920,40 @@ AL,Albania,LY,Libya,ev,,wikipedia,AL,,,,single
 AL,Albania,LI,Liechtenstein,vf,90,wikipedia,AL,,,,official
 AL,Albania,LT,Lithuania,vf,90,wikipedia,AL,,,,official
 AL,Albania,LU,Luxembourg,vf,90,wikipedia,AL,,,,official
-AL,Albania,MG,Madagascar,ev,90,wikipedia,AL,,,,single
-AL,Albania,MW,Malawi,ev,30,wikipedia,AL,,,,single
+AL,Albania,MG,Madagascar,ev,,wikipedia,AL,,,,single
+AL,Albania,MW,Malawi,ev,,wikipedia,AL,,,,single
 AL,Albania,MY,Malaysia,vf,90,wikipedia,AL,,,,agree
 AL,Albania,MV,Maldives,voa,30,wikipedia,AL,,,,single
 AL,Albania,ML,Mali,vr,,wikipedia,AL,,,,single
 AL,Albania,MT,Malta,vf,90,wikipedia,AL,,,,official
 AL,Albania,MH,Marshall Islands,vr,,wikipedia,AL,,,,single
-AL,Albania,MR,Mauritania,ev,30,wikipedia,AL,,,,single
+AL,Albania,MR,Mauritania,ev,,wikipedia,AL,,,,single
 AL,Albania,MU,Mauritius,voa,60,wikipedia,AL,,,,agree
 AL,Albania,MX,Mexico,vr,,wikipedia,AL,,,,single
 AL,Albania,FM,Micronesia,vf,30,wikipedia,AL,,,,single
 AL,Albania,MD,Moldova,vf,90,wikipedia,AL,,,,single
 AL,Albania,MC,Monaco,vf,90,wikipedia,AL,,,,single
-AL,Albania,MN,Mongolia,ev,30,wikipedia,AL,,,,agree
+AL,Albania,MN,Mongolia,ev,,wikipedia,AL,,,,agree
 AL,Albania,ME,Montenegro,idc,90,wikipedia,AL,,,,agree
 AL,Albania,MA,Morocco,vf,90,wikipedia,AL,,,,agree
-AL,Albania,MZ,Mozambique,ev,30,wikipedia,AL,,,,single
-AL,Albania,MM,Myanmar,ev,28,wikipedia,AL,,,,agree
-AL,Albania,NA,Namibia,ev,90,wikipedia,AL,,,,single
+AL,Albania,MZ,Mozambique,ev,,wikipedia,AL,,,,single
+AL,Albania,MM,Myanmar,ev,,wikipedia,AL,,,,agree
+AL,Albania,NA,Namibia,ev,,wikipedia,AL,,,,single
 AL,Albania,NR,Nauru,vr,,wikipedia,AL,,,,single
-AL,Albania,NP,Nepal,ev,90,wikipedia,AL,,,,single
+AL,Albania,NP,Nepal,ev,,wikipedia,AL,,,,single
 AL,Albania,NL,Netherlands,vf,90,wikipedia,AL,,,,official
 AL,Albania,NZ,New Zealand,ev,,wikipedia,AL,,,,official
 AL,Albania,NI,Nicaragua,vf,90,wikipedia,AL,,,,agree
 AL,Albania,NE,Niger,vr,,wikipedia,AL,,,,single
-AL,Albania,NG,Nigeria,ev,30,wikipedia,AL,,,,single
+AL,Albania,NG,Nigeria,ev,,wikipedia,AL,,,,single
 AL,Albania,MK,North Macedonia,idc,90,wikipedia,AL,,,,agree
 AL,Albania,NO,Norway,vf,90,wikipedia,AL,,,,official
 AL,Albania,OM,Oman,vf,14,wikipedia,AL,,,,single
-AL,Albania,PK,Pakistan,ev,90,wikipedia,AL,,,,single
+AL,Albania,PK,Pakistan,ev,,wikipedia,AL,,,,single
 AL,Albania,PW,Palau,voa,30,wikipedia,AL,,,,single
-AL,Albania,PS,Palestine,vf,90,wikipedia,AL,,,,single
+AL,Albania,PS,Palestine,ev,,wikipedia,AL,,,,single
 AL,Albania,PA,Panama,vr,,wikipedia,AL,,,,single
-AL,Albania,PG,Papua New Guinea,ev,60,wikipedia,AL,,,,single
+AL,Albania,PG,Papua New Guinea,ev,,wikipedia,AL,,,,single
 AL,Albania,PY,Paraguay,vr,,wikipedia,AL,,,,single
 AL,Albania,PE,Peru,vr,,wikipedia,AL,,,,single
 AL,Albania,PH,Philippines,vr,,wikipedia,AL,,,,single
@@ -963,65 +963,65 @@ AL,Albania,QA,Qatar,ev,,wikipedia,AL,,,,single
 AL,Albania,RO,Romania,vf,90,wikipedia,AL,,,,official
 AL,Albania,RU,Russia,vr,,wikipedia,AL,,,,single
 AL,Albania,RW,Rwanda,vf,30,wikipedia,AL,,,,single
-AL,Albania,KN,Saint Kitts and Nevis,ev,90,wikipedia,AL,,,,single
+AL,Albania,KN,Saint Kitts and Nevis,ev,,wikipedia,AL,,,,single
 AL,Albania,LC,Saint Lucia,vr,,wikipedia,AL,,,,single
 AL,Albania,VC,Saint Vincent and the Grenadines,vf,90,wikipedia,AL,,,,single
 AL,Albania,WS,Samoa,vf,60,wikipedia,AL,,,,single
 AL,Albania,SM,San Marino,vf,90,wikipedia,AL,,,,single
 AL,Albania,ST,São Tomé and Príncipe,ev,,wikipedia,AL,,,,single
-AL,Albania,SA,Saudi Arabia,ev,90,wikipedia,AL,,,,single
+AL,Albania,SA,Saudi Arabia,ev,,wikipedia,AL,,,,single
 AL,Albania,SN,Senegal,vr,,wikipedia,AL,,,,single
 AL,Albania,RS,Serbia,idc,90,wikipedia,AL,,,,agree
-AL,Albania,XK,Kosovo,idc,90,wikipedia,AL,,,,agree
-AL,Albania,XN,Northern Cyprus,vf,90,wikipedia,AL,,,,single
-AL,Albania,SC,Seychelles,ev,90,wikipedia,AL,,,,single
-AL,Albania,SL,Sierra Leone,ev,90,wikipedia,AL,,,,single
+AL,Albania,XK,Kosovo,ev,,wikipedia,AL,,,,conflict
+AL,Albania,XN,Northern Cyprus,ev,,wikipedia,AL,,,,single
+AL,Albania,SC,Seychelles,ev,,wikipedia,AL,,,,single
+AL,Albania,SL,Sierra Leone,ev,,wikipedia,AL,,,,single
 AL,Albania,SG,Singapore,vf,30,wikipedia,AL,,,,single
 AL,Albania,SK,Slovakia,vf,90,wikipedia,AL,,,,official
 AL,Albania,SI,Slovenia,vf,90,wikipedia,AL,,,,official
 AL,Albania,SB,Solomon Islands,vr,,wikipedia,AL,,,,single
-AL,Albania,SO,Somalia,ev,30,wikipedia,AL,,,,single
+AL,Albania,SO,Somalia,ev,,wikipedia,AL,,,,single
 AL,Albania,ZA,South Africa,ev,,wikipedia,AL,,,,agree
 AL,Albania,SS,South Sudan,ev,,wikipedia,AL,,,,single
 AL,Albania,ES,Spain,vf,90,wikipedia,AL,,,,official
-AL,Albania,LK,Sri Lanka,ev,30,wikipedia,AL,,,,single
+AL,Albania,LK,Sri Lanka,ev,,wikipedia,AL,,,,single
 AL,Albania,SD,Sudan,vr,,wikipedia,AL,,,,single
 AL,Albania,SR,Suriname,vf,90,wikipedia,AL,,,,single
 AL,Albania,SE,Sweden,vf,90,wikipedia,AL,,,,official
 AL,Albania,CH,Switzerland,vf,90,wikipedia,AL,,,,official
 AL,Albania,SY,Syria,ev,,wikipedia,AL,,,,single
-AL,Albania,TW,Taiwan,vf,90,wikipedia,AL,,,,single
-AL,Albania,TJ,Tajikistan,ev,14,wikipedia,AL,,,,single
-AL,Albania,TZ,Tanzania,ev,90,wikipedia,AL,,,,single
+AL,Albania,TW,Taiwan,ev,,wikipedia,AL,,,,single
+AL,Albania,TJ,Tajikistan,ev,,wikipedia,AL,,,,single
+AL,Albania,TZ,Tanzania,ev,,wikipedia,AL,,,,single
 AL,Albania,TH,Thailand,vr,,curated,AL,,,,official
 AL,Albania,TL,Timor-Leste,voa,30,wikipedia,AL,,,,single
-AL,Albania,TG,Togo,ev,15,wikipedia,AL,,,,single
+AL,Albania,TG,Togo,ev,,wikipedia,AL,,,,single
 AL,Albania,TO,Tonga,vr,,wikipedia,AL,,,,single
 AL,Albania,TT,Trinidad and Tobago,vf,90,wikipedia,AL,,,,single
 AL,Albania,TN,Tunisia,vr,,wikipedia,AL,,,,single
 AL,Albania,TR,Turkey,vf,90,wikipedia,AL,,,,agree
 AL,Albania,TM,Turkmenistan,ev,,wikipedia,AL,2026-12-01,,,single
 AL,Albania,TV,Tuvalu,voa,30,wikipedia,AL,,,,single
-AL,Albania,UG,Uganda,ev,90,wikipedia,AL,,,,single
+AL,Albania,UG,Uganda,ev,,wikipedia,AL,,,,single
 AL,Albania,UA,Ukraine,vf,90,wikipedia,AL,,,,agree
 AL,Albania,AE,United Arab Emirates,vf,180,wikipedia,AL,,,,agree
 AL,Albania,GB,United Kingdom,vr,,curated,AL,,,,official
 AL,Albania,US,United States,vr,,wikipedia,AL,,,,official
 AL,Albania,UY,Uruguay,vr,,wikipedia,AL,,,,single
-AL,Albania,UZ,Uzbekistan,ev,30,wikipedia,AL,,,,agree
-AL,Albania,VU,Vanuatu,ev,120,wikipedia,AL,,,,single
-AL,Albania,VA,Vatican City,vf,90,wikipedia,AL,,,,single
+AL,Albania,UZ,Uzbekistan,ev,,wikipedia,AL,,,,agree
+AL,Albania,VU,Vanuatu,ev,,wikipedia,AL,,,,single
+AL,Albania,VA,Vatican City,vf,,wikipedia,AL,,,,single
 AL,Albania,VE,Venezuela,ev,,wikipedia,AL,,,,single
 AL,Albania,VN,Vietnam,ev,,wikipedia,AL,,,,single
-AL,Albania,YE,Yemen,vr,,wikipedia,AL,,,,single
+AL,Albania,YE,Yemen,ev,,wikipedia,AL,2026-12-05,,,single
 AL,Albania,ZM,Zambia,vf,30,wikipedia,AL,,,,single
-AL,Albania,ZW,Zimbabwe,ev,30,wikipedia,AL,,,,single
-AL,Albania,HK,Hong Kong,vf,14,wikipedia,AL,,,,official
-AL,Albania,MO,Macao,vf,90,wikipedia,AL,,,,official
-AL,Albania,EH,Western Sahara,vf,90,wikipedia,AL,,,,single
-AL,Albania,GL,Greenland,vf,90,wikipedia,AL,,,,single
-AL,Albania,NC,New Caledonia,vf,90,wikipedia,AL,,,,single
-AL,Albania,PF,French Polynesia,vf,90,wikipedia,AL,,,,single
+AL,Albania,ZW,Zimbabwe,ev,,wikipedia,AL,,,,single
+AL,Albania,HK,Hong Kong,vf,14,curated,AL,,,,official
+AL,Albania,MO,Macao,vf,90,curated,AL,,,,official
+AL,Albania,EH,Western Sahara,vf,90,curated,AL,,,,single
+AL,Albania,GL,Greenland,vf,90,curated,AL,,,,single
+AL,Albania,NC,New Caledonia,vf,90,curated,AL,,,,single
+AL,Albania,PF,French Polynesia,vf,90,curated,AL,,,,single
 AL,Albania,FK,Falkland Islands,vr,,curated,AL,,,,single
 AL,Albania,PR,Puerto Rico,vr,,curated,AL,,,,single
 AM,Armenia,AF,Afghanistan,ev,30,wikipedia,AM,,,,single

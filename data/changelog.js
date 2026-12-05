@@ -8,6 +8,14 @@
 
 window.CHANGELOG = [
   {
+    date: "2026-12-05",
+    title: "AL → YE: vr → ev",
+    affects: { dest: "YE", passports: ["AL"] },
+    statusFrom: "vr", statusTo: "ev",
+    detectedAt: "2026-12-05T04:24:50Z",
+    source: {"page":"Visa_requirements_for_Albanian_citizens","revid":1389698703,"editedAt":"2026-12-05T04:20:12Z"},
+  },
+  {
     date: "2026-12-03",
     title: "TW → KI: ban → vr",
     affects: { dest: "KI", passports: ["TW"] },

@@ -5,8 +5,15 @@
   <link>https://travelnow.info/tr/passport/al/</link>
   <description>Arnavutluk pasaportuyla giriş kuralı değişen ülkeler. Kamuya açık vize politikası kaynaklarının (çoğunlukla Wikipedia) günlük karşılaştırmasından. Yola çıkmadan önce resmî kaynağa bak.</description>
   <language>tr</language>
-  <lastBuildDate>Tue, 01 Dec 2026 00:00:00 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 05 Dec 2026 00:00:00 GMT</lastBuildDate>
   <atom:link href="https://travelnow.info/tr/passport/al/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Yemen: Vize gerekli → e-Vize</title>
+    <link>https://travelnow.info/tr/visa/ye/</link>
+    <guid isPermaLink="false">travelnow-AL-YE-2026-12-05-ev</guid>
+    <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+    <description>Arnavutluk pasaportu için Yemen: önce vize gerekli, şimdi e-Vize. 5 Aralık 2026 tarihli günlük veri kontrolünde görüldü.</description>
+  </item>
   <item>
     <title>Orta Afrika Cumhuriyeti: Vize gerekli → e-Vize</title>
     <link>https://travelnow.info/tr/visa/cf/</link>
