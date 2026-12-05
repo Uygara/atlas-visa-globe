@@ -9,6 +9,14 @@
 window.CHANGELOG = [
   {
     date: "2026-12-05",
+    title: "TN → TG: ev → vf",
+    affects: { dest: "TG", passports: ["TN"] },
+    statusFrom: "ev", statusTo: "vf",
+    detectedAt: "2026-12-05T08:12:46Z",
+    source: {"page":"Visa_requirements_for_Tunisian_citizens","revid":1389718656,"editedAt":"2026-12-05T06:59:09Z"},
+  },
+  {
+    date: "2026-12-05",
     title: "AL → YE: vr → ev",
     affects: { dest: "YE", passports: ["AL"] },
     statusFrom: "vr", statusTo: "ev",

@@ -132,13 +132,13 @@ rank,passport_iso2,passport_name,no_advance_visa_count,easy_access_count,idc_cou
 130,UZ,Uzbekistan,51,103,0,29,0,52,22,102,0
 132,SR,Suriname,50,112,0,37,0,62,13,93,0
 133,AM,Armenia,50,108,0,36,0,58,14,96,1
-134,CV,Cabo Verde,50,100,0,39,0,50,11,105,0
-135,SL,Sierra Leone,50,96,0,41,0,46,9,109,0
-136,DO,Dominican Republic,49,110,0,36,0,61,13,95,0
-137,PH,Philippines,49,106,0,37,0,57,12,99,0
-138,SN,Senegal,49,103,0,35,0,54,14,102,0
-139,TN,Tunisia,49,102,0,36,0,53,13,103,0
-139,ZW,Zimbabwe,49,102,0,36,0,53,13,103,0
+134,TN,Tunisia,50,102,0,37,0,52,13,103,0
+135,CV,Cabo Verde,50,100,0,39,0,50,11,105,0
+136,SL,Sierra Leone,50,96,0,41,0,46,9,109,0
+137,DO,Dominican Republic,49,110,0,36,0,61,13,95,0
+138,PH,Philippines,49,106,0,37,0,57,12,99,0
+139,SN,Senegal,49,103,0,35,0,54,14,102,0
+140,ZW,Zimbabwe,49,102,0,36,0,53,13,103,0
 141,GA,Gabon,48,93,0,31,0,45,17,112,0
 142,MN,Mongolia,47,114,0,34,0,67,13,91,0
 143,NE,Niger,47,104,0,33,0,57,14,99,2

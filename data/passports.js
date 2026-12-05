@@ -39421,6 +39421,10 @@ const RAW_PASSPORTS = {
       ],
       "SY",
       [
+        "TG",
+        30
+      ],
+      [
         "TR",
         90
       ],
@@ -39579,10 +39583,6 @@ const RAW_PASSPORTS = {
       [
         "TZ",
         90
-      ],
-      [
-        "TG",
-        15
       ],
       [
         "TT",
