@@ -972,7 +972,7 @@ AL,Albania,ST,São Tomé and Príncipe,ev,,wikipedia,AL,,,,single
 AL,Albania,SA,Saudi Arabia,ev,,wikipedia,AL,,,,single
 AL,Albania,SN,Senegal,vr,,wikipedia,AL,,,,single
 AL,Albania,RS,Serbia,idc,90,wikipedia,AL,,,,agree
-AL,Albania,XK,Kosovo,ev,,wikipedia,AL,,,,conflict
+AL,Albania,XK,Kosovo,idc,90,curated,AL,,,,official
 AL,Albania,XN,Northern Cyprus,ev,,wikipedia,AL,,,,single
 AL,Albania,SC,Seychelles,ev,,wikipedia,AL,,,,single
 AL,Albania,SL,Sierra Leone,ev,,wikipedia,AL,,,,single
@@ -6516,7 +6516,7 @@ CG,Republic of the Congo,SK,Slovakia,vr,,wikipedia,CG,,,,official
 CG,Republic of the Congo,SI,Slovenia,vr,,wikipedia,CG,,,,official
 CG,Republic of the Congo,SB,Solomon Islands,vr,,wikipedia,CG,,,,single
 CG,Republic of the Congo,SO,Somalia,ev,30,wikipedia,CG,,,,single
-CG,Republic of the Congo,ZA,South Africa,ev,,wikipedia,CG,2026-09-26,,,agree
+CG,Republic of the Congo,ZA,South Africa,ev,,wikipedia,CG,2026-09-26,,,single
 CG,Republic of the Congo,SS,South Sudan,ev,,wikipedia,CG,,,,single
 CG,Republic of the Congo,ES,Spain,vr,,wikipedia,CG,,,,official
 CG,Republic of the Congo,LK,Sri Lanka,ev,,wikipedia,CG,,,,single
