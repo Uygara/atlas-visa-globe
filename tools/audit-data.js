@@ -243,6 +243,7 @@ const EU = new Set(["AT","BE","BG","HR","CY","CZ","DK","EE","FI","FR","DE","GR",
     ["IN", "HK", "eta", "Hong Kong: Indian nationals register online (PAR) first"],
     ["BZ", "UZ", "vf", "Uzbek MFA visa-free list (up to 30 days), read 1 Dec 2026"],
     ["IQ", "EG", "ev", "Egypt e-Visa portal lists Iraq as e-Visa eligible, read 1 Dec 2026"],
+    ["AL", "XK", "idc", "Kosovo MFA 'who needs a visa' page lists Albania (90 days, ID card), read 5 Dec 2026"],
     ...["BE", "BG", "HR", "CZ", "HU", "LU", "NL", "PL", "RO", "SK", "SI", "CH"].map((p) =>
       [p, "VN", "vf", "Vietnam Resolution 229/NQ-CP, visa-free 45 days 15 Aug 2025 to 14 Aug 2028"]),
   ];
