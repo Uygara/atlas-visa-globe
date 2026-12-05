@@ -101,6 +101,16 @@ Object.assign((window.STATUS_OVERRIDES["TR"] = window.STATUS_OVERRIDES["TR"] || 
   note: "Visa-free for up to 30 days (Uzbek Ministry of Foreign Affairs list).",
 };
 
+// Albania → Kosovo: the Kosovo MFA page "Who needs a Kosovo visa" lists Albania: visit or transit without a
+// visa for up to 90 days within 6 months with a travel document or identity card.
+// https://arkivi.mfa-ks.net/al/sherbimet_konsullore/503/kush-ka-nevoj-pr-viza-t-kosovs/503.html, read
+// 2026-12-05 after the rule watch cross-check (issue #65). Albania's Wikipedia page has no Kosovo row, so the
+// pair fell back to that page's default (eVisa). Not a rule change: our answer was wrong.
+(window.STATUS_OVERRIDES["AL"] = window.STATUS_OVERRIDES["AL"] || {})["XK"] = {
+  status: "vf", days: 90,
+  note: "Visa-free for up to 90 days in 6 months; an identity card is enough (Kosovo Ministry of Foreign Affairs).",
+};
+
 // Iraq → Egypt: Egypt's e-Visa portal (Ministry of Interior) lists Iraq among the nationalities that
 // "may be issued with an e-Visa" and says a foreign citizen "generally must first obtain an e-Visa".
 // https://www.visa2egypt.gov.eg/eVisa/FAQ ("Who requires a visa"), read 2026-12-01. Wikipedia's Iraqi
