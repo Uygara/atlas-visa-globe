@@ -23780,6 +23780,7 @@ const RAW_PASSPORTS = {
       "CM",
       "CF",
       "TD",
+      "CG",
       [
         "CD",
         7
@@ -23986,7 +23987,6 @@ const RAW_PASSPORTS = {
       "BE",
       "BG",
       "CA",
-      "CG",
       "HR",
       "CY",
       "DK",

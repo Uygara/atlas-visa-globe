@@ -9,6 +9,14 @@
 window.CHANGELOG = [
   {
     date: "2026-12-05",
+    title: "RU → CG: vr → ev",
+    affects: { dest: "CG", passports: ["RU"] },
+    statusFrom: "vr", statusTo: "ev",
+    detectedAt: "2026-12-05T22:18:33Z",
+    source: {"page":"Visa_requirements_for_Russian_citizens","revid":1389816088,"editedAt":"2026-12-05T21:45:57Z"},
+  },
+  {
+    date: "2026-12-05",
     title: "TN → TG: ev → vf",
     affects: { dest: "TG", passports: ["TN"] },
     statusFrom: "ev", statusTo: "vf",

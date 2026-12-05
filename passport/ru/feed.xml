@@ -5,8 +5,15 @@
   <link>https://travelnow.info/passport/ru/</link>
   <description>Destinations whose entry rule changed for Russia passport holders, found by the daily comparison of public visa-policy sources (mainly Wikipedia). Check the official source before you travel.</description>
   <language>en</language>
-  <lastBuildDate>Sun, 29 Nov 2026 00:00:00 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 05 Dec 2026 00:00:00 GMT</lastBuildDate>
   <atom:link href="https://travelnow.info/passport/ru/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Congo (Republic): Visa required → eVisa</title>
+    <link>https://travelnow.info/visa/cg/</link>
+    <guid isPermaLink="false">travelnow-RU-CG-2026-12-05-ev</guid>
+    <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+    <description>Congo (Republic): visa required before, eVisa now, for Russia passport holders. Seen in the daily data check on 5 December 2026.</description>
+  </item>
   <item>
     <title>Central African Republic: Visa required → eVisa</title>
     <link>https://travelnow.info/visa/cf/</link>
