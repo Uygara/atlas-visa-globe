@@ -124,7 +124,16 @@ const CHROME_LINES = [
   /^(Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday)\s*:\s*\w+ \d{1,2}, \d{4} - \d{1,2}[.:]\d{2}\s*[ap]m$/i,
   /^Last updated:\s*\d{1,2}\.\d{1,2}\.\d{4}\.?$/i,
   /^imunify-bot-check$/i,
+  // Bare news-feed dates ("4 December 2026"), e.g. the fm.gov.om sidebar (issue #62).
+  /^\d{1,2} (January|February|March|April|May|June|July|August|September|October|November|December) \d{4}$/i,
 ];
+
+// Per-page noise: an entry in data/official-pages.json may carry "ignore": ["<regex>", ...]
+// for lines that change with the site's news feed, never with the rule text (whole-line regexes).
+function pageFilter(p) {
+  const res = (p.ignore || []).map((s) => new RegExp(s, "i"));
+  return (l) => !res.some((re) => re.test(l));
+}
 
 // Visible text, one block per line. Dates, counters and tokens that change on every load are
 // dropped so that only real edits show up.
@@ -165,7 +174,7 @@ async function checkPage(p, st, out) {
   const file = path.join(DIR, `${p.id}.txt`);
   let lines;
   try {
-    lines = htmlToLines(await get(p.url));
+    lines = htmlToLines(await get(p.url)).filter(pageFilter(p));
     if (lines.length < 5) throw new Error(`only ${lines.length} text lines`);
   } catch (e) {
     rec.fails = (rec.fails || 0) + 1;
@@ -179,7 +188,7 @@ async function checkPage(p, st, out) {
   rec.checked = new Date().toISOString();
   // Filter the stored baseline too, so a newly listed chrome line is not reported as removed.
   const prev = fs.existsSync(file) ? fs.readFileSync(file, "utf8").split("\n").filter(Boolean)
-    .filter((l) => !CHROME_LINES.some((re) => re.test(l))) : null;
+    .filter((l) => !CHROME_LINES.some((re) => re.test(l))).filter(pageFilter(p)) : null;
   if (!DRY) fs.writeFileSync(file, lines.join("\n") + "\n");
   if (!prev) { console.log(`base  ${p.id}: ${lines.length} lines stored`); return; }
   const d = lineDiff(prev, lines);

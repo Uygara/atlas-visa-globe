@@ -437,7 +437,10 @@
    "url": "https://fm.gov.om/visitors/entry-visas",
    "kind": "list",
    "lang": "en",
-   "note": "Oman MFA; about 78 plus 24 conditional countries; e-visa eligibility is on the ROP site"
+   "note": "Oman MFA; about 78 plus 24 conditional countries; e-visa eligibility is on the ROP site",
+   "ignore": [
+    "^(His Majesty|Minister|Ambassador|Ambassadors|Sayyid|Sheikh|Oman and|Oman,|Oman's|Omani|Undersecretary|Foreign Minister)\\b"
+   ]
   },
   {
    "id": "pk-1",
