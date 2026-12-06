@@ -386,7 +386,7 @@ AE,United Arab Emirates,TO,Tonga,vf,60,wikipedia,AE,,,,agree
 AE,United Arab Emirates,TT,Trinidad and Tobago,vf,90,wikipedia,AE,,,,single
 AE,United Arab Emirates,TN,Tunisia,vf,90,wikipedia,AE,,,,agree
 AE,United Arab Emirates,TR,Turkey,vf,90,wikipedia,AE,,,,agree
-AE,United Arab Emirates,TM,Turkmenistan,vr,,wikipedia,AE,,,,single
+AE,United Arab Emirates,TM,Turkmenistan,ev,,wikipedia,AE,2026-12-06,,,single
 AE,United Arab Emirates,TV,Tuvalu,voa,30,wikipedia,AE,,,,single
 AE,United Arab Emirates,UG,Uganda,vf,90,wikipedia,AE,,,,agree
 AE,United Arab Emirates,UA,Ukraine,vf,90,wikipedia,AE,,,,single
@@ -7527,7 +7527,7 @@ CN,China,KN,Saint Kitts and Nevis,ev,90,wikipedia,CN,,,,single
 CN,China,LC,Saint Lucia,vf,,wikipedia,CN,,,,agree
 CN,China,VC,Saint Vincent and the Grenadines,vr,,wikipedia,CN,,,,single
 CN,China,WS,Samoa,vf,30,wikipedia,CN,,,,single
-CN,China,SM,San Marino,vf,90,wikipedia,CN,,,,single
+CN,China,SM,San Marino,vr,,wikipedia,CN,2026-12-06,,,single
 CN,China,ST,São Tomé and Príncipe,ev,15,wikipedia,CN,,,,single
 CN,China,SA,Saudi Arabia,ev,90,wikipedia,CN,,,,single
 CN,China,SN,Senegal,vf,90,wikipedia,CN,2026-11-06,,,conflict

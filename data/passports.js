@@ -1507,6 +1507,7 @@ const RAW_PASSPORTS = {
         "TG",
         15
       ],
+      "TM",
       [
         "GB",
         180
@@ -1594,7 +1595,6 @@ const RAW_PASSPORTS = {
       "KP",
       "LS",
       "MM",
-      "TM",
       "US",
       "VG",
       "PR",
@@ -30196,10 +30196,6 @@ const RAW_PASSPORTS = {
       [
         "WS",
         30
-      ],
-      [
-        "SM",
-        90
       ],
       [
         "SN",

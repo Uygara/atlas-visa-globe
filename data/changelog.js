@@ -9,6 +9,22 @@
 window.CHANGELOG = [
   {
     date: "2026-12-06",
+    title: "AE → TM: vr → ev",
+    affects: { dest: "TM", passports: ["AE"] },
+    statusFrom: "vr", statusTo: "ev",
+    detectedAt: "2026-12-06T19:34:18Z",
+    source: {"page":"Visa_requirements_for_Emirati_citizens","revid":1389960686,"editedAt":"2026-12-06T19:16:31Z"},
+  },
+  {
+    date: "2026-12-06",
+    title: "CN → SM: vf → vr",
+    affects: { dest: "SM", passports: ["CN"] },
+    statusFrom: "vf", statusTo: "vr",
+    detectedAt: "2026-12-06T19:34:18Z",
+    source: {"page":"Visa_requirements_for_Chinese_citizens","revid":1389960073,"editedAt":"2026-12-06T19:12:17Z"},
+  },
+  {
+    date: "2026-12-06",
     title: "PA → VE: ev → vf",
     affects: { dest: "VE", passports: ["PA"] },
     statusFrom: "ev", statusTo: "vf",

@@ -1,7 +1,7 @@
 rank,passport_iso2,passport_name,no_advance_visa_count,easy_access_count,idc_count,vf_count,eta_count,ev_count,voa_count,vr_count,ban_count
 1,SG,Singapore,155,194,0,135,7,39,13,11,0
 2,HK,Hong Kong,153,191,0,138,1,38,14,14,0
-3,AE,United Arab Emirates,152,195,5,126,4,43,17,10,0
+3,AE,United Arab Emirates,152,196,5,126,4,44,17,9,0
 4,MY,Malaysia,149,193,0,129,4,44,16,10,2
 5,FI,Finland,145,191,30,100,7,46,8,14,0
 6,NO,Norway,143,193,30,96,7,50,10,12,0
@@ -106,8 +106,8 @@ rank,passport_iso2,passport_name,no_advance_visa_count,easy_access_count,idc_cou
 105,BH,Bahrain,65,118,5,42,3,53,15,87,0
 106,EC,Ecuador,64,124,8,40,0,60,16,81,0
 107,OM,Oman,64,117,5,43,3,53,13,88,0
-108,CN,China,62,128,0,51,0,66,11,77,0
-109,VU,Vanuatu,62,120,0,45,0,58,17,85,0
+108,VU,Vanuatu,62,120,0,45,0,58,17,85,0
+109,CN,China,61,127,0,50,0,66,11,78,0
 110,BW,Botswana,61,108,0,50,0,47,11,97,0
 111,GY,Guyana,59,116,0,44,2,57,13,89,0
 111,KZ,Kazakhstan,59,116,0,46,0,57,13,89,0
