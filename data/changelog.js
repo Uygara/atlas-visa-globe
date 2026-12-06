@@ -8,6 +8,22 @@
 
 window.CHANGELOG = [
   {
+    date: "2026-12-06",
+    title: "PA → VE: ev → vf",
+    affects: { dest: "VE", passports: ["PA"] },
+    statusFrom: "ev", statusTo: "vf",
+    detectedAt: "2026-12-06T07:57:36Z",
+    source: {"page":"Visa_requirements_for_Panamanian_citizens","revid":1389864853,"editedAt":"2026-12-06T04:23:53Z"},
+  },
+  {
+    date: "2026-12-06",
+    title: "PA → TH: vr → ev",
+    affects: { dest: "TH", passports: ["PA"] },
+    statusFrom: "vr", statusTo: "ev",
+    detectedAt: "2026-12-06T07:57:36Z",
+    source: {"page":"Visa_requirements_for_Panamanian_citizens","revid":1389864853,"editedAt":"2026-12-06T04:23:53Z"},
+  },
+  {
     date: "2026-12-05",
     title: "RU → CG: vr → ev",
     affects: { dest: "CG", passports: ["RU"] },
@@ -656,15 +672,15 @@ window.CHANGELOG = [
   },
   {
     date: "2026-10-09",
-    title: "ME → SB: vr → ev",
-    affects: { dest: "SB", passports: ["ME"] },
-    statusFrom: "vr", statusTo: "ev",
-  },
-  {
-    date: "2026-10-09",
     title: "PA → TH: vf → vr",
     affects: { dest: "TH", passports: ["PA"] },
     statusFrom: "vf", statusTo: "vr",
+  },
+  {
+    date: "2026-10-09",
+    title: "ME → SB: vr → ev",
+    affects: { dest: "SB", passports: ["ME"] },
+    statusFrom: "vr", statusTo: "ev",
   },
   {
     date: "2026-10-05",

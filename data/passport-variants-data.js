@@ -5,7 +5,7 @@
 // explicitly is emitted. passport-variants.js merges these under hand-curated entries.
 
 window.PASSPORT_VARIANTS_DATA = {
- "lastUpdated": "2026-12-05",
+ "lastUpdated": "2026-12-06",
  "AD": {
   "diplomatik": {"vf":["BO","BR","IL","IN","JP","KR",["KZ",90],"MA","MW","MY","QA",["RU",90]],"voa":[],"source":"https://en.wikipedia.org/wiki/Visa_requirements_for_Andorran_citizens"},
   "hizmet": {"vf":["BO","BR","IL","IN","JP","KR",["KZ",90],"MA","MW","MY","QA"],"voa":[],"source":"https://en.wikipedia.org/wiki/Visa_requirements_for_Andorran_citizens"}
@@ -347,8 +347,8 @@ window.PASSPORT_VARIANTS_DATA = {
   "hizmet": {"vf":["AE","AT","BE","BO","CH","CN","CU","GT","HN","IL","KR","LI","LU","MW","NL","RU","SV","TR"],"voa":[],"source":"https://en.wikipedia.org/wiki/Visa_requirements_for_Jamaican_citizens"}
  },
  "JO": {
-  "diplomatik": {"vf":["AE","AL","AM","AZ","BA","BG","BH","BO","BR","CL",["CN",90],"CU","CY","CZ","EE","EG","ES","FR","GR","GT","HR","HU","ID","IN","IT","KR","KW",["KZ",30],"LT","MA",["MM",90],"MT","MW",["MY",90],"NO","NP","OM","PE","PH","PK",["QA",90],"RO","RS",["RU",90],"SA","SK","SV","TJ","TN","VN"],"voa":[],"source":"https://en.wikipedia.org/wiki/Visa_requirements_for_Jordanian_citizens"},
-  "hizmet": {"vf":["AE","AL","AZ","BA","BG","BH","BO","BR","CL",["CN",90],"CY","CZ","EG","GT","HR","HU","ID","IN","KW",["KZ",30],"MA",["MM",90],"MW",["MY",90],"NP","OM","PE","PH","PK",["QA",90],"RS",["RU",90],"SA","SK","SV","TN","VN"],"voa":[],"source":"https://en.wikipedia.org/wiki/Visa_requirements_for_Jordanian_citizens"}
+  "diplomatik": {"vf":["AE","AL","AM","AZ","BA","BG","BH","BO","BR","CL",["CN",90],"CU","CY","CZ","EE","EG","ES","FR","GR","GT","HR","HU","ID","IN","IT","KR","KW",["KZ",30],"LT","MA","MT","MW",["MY",90],"NO","NP","OM","PE","PH","PK",["QA",90],"RO","RS",["RU",90],"SA","SK","SV","TJ","TN","VN"],"voa":[],"source":"https://en.wikipedia.org/wiki/Visa_requirements_for_Jordanian_citizens"},
+  "hizmet": {"vf":["AE","AL","AZ","BA","BG","BH","BO","BR","CL",["CN",90],"CY","CZ","EG","GT","HR","HU","ID","IN","KW",["KZ",30],"MA","MW",["MY",90],"NP","OM","PE","PH","PK",["QA",90],"RS",["RU",90],"SA","SK","SV","TN","VN"],"voa":[],"source":"https://en.wikipedia.org/wiki/Visa_requirements_for_Jordanian_citizens"}
  },
  "JP": {
   "diplomatik": {"vf":["AZ","BB",["BD",90],"BH","BN","BO","DO","ID","IL","IN","IR","KH","KR",["KZ",90],["LA",90],"MA","MH",["MM",90],"MV","MW","MX","NR","OM","QA","SA","TH",["TM",90],"VN"],"voa":[],"source":"https://en.wikipedia.org/wiki/Visa_requirements_for_Japanese_citizens"},

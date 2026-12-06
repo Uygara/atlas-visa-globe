@@ -5,21 +5,28 @@
   <link>https://travelnow.info/tr/passport/pa/</link>
   <description>Panama pasaportuyla giriş kuralı değişen ülkeler. Kamuya açık vize politikası kaynaklarının (çoğunlukla Wikipedia) günlük karşılaştırmasından. Yola çıkmadan önce resmî kaynağa bak.</description>
   <language>tr</language>
-  <lastBuildDate>Sat, 17 Oct 2026 00:00:00 GMT</lastBuildDate>
+  <lastBuildDate>Sun, 06 Dec 2026 00:00:00 GMT</lastBuildDate>
   <atom:link href="https://travelnow.info/tr/passport/pa/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Venezuela: e-Vize → Vizesiz</title>
+    <link>https://travelnow.info/tr/visa/ve/</link>
+    <guid isPermaLink="false">travelnow-PA-VE-2026-12-06-vf</guid>
+    <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+    <description>Panama pasaportu için Venezuela: önce e-Vize, şimdi vizesiz. 6 Aralık 2026 tarihli günlük veri kontrolünde görüldü.</description>
+  </item>
+  <item>
+    <title>Tayland: Vize gerekli → e-Vize</title>
+    <link>https://travelnow.info/tr/visa/th/</link>
+    <guid isPermaLink="false">travelnow-PA-TH-2026-12-06-ev</guid>
+    <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+    <description>Panama pasaportu için Tayland: önce vize gerekli, şimdi e-Vize. 6 Aralık 2026 tarihli günlük veri kontrolünde görüldü.</description>
+  </item>
   <item>
     <title>Türkmenistan: Vize gerekli → e-Vize</title>
     <link>https://travelnow.info/tr/visa/tm/</link>
     <guid isPermaLink="false">travelnow-PA-TM-2026-10-17-ev</guid>
     <pubDate>Sat, 17 Oct 2026 00:00:00 GMT</pubDate>
     <description>Panama pasaportu için Türkmenistan: önce vize gerekli, şimdi e-Vize. 17 Ekim 2026 tarihli günlük veri kontrolünde görüldü.</description>
-  </item>
-  <item>
-    <title>Tayland: Vizesiz → Vize gerekli</title>
-    <link>https://travelnow.info/tr/visa/th/</link>
-    <guid isPermaLink="false">travelnow-PA-TH-2026-10-09-vr</guid>
-    <pubDate>Fri, 09 Oct 2026 00:00:00 GMT</pubDate>
-    <description>Panama pasaportu için Tayland: önce vizesiz, şimdi vize gerekli. 9 Ekim 2026 tarihli günlük veri kontrolünde görüldü.</description>
   </item>
 </channel>
 </rss>
