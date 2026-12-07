@@ -9,6 +9,13 @@ Newest run first. Each entry 10 lines or fewer. Playbook: `docs/AUTOPILOT.md`.
 
 ## Runs
 
+### 2026-11-23 · weekly run 3 (light: no subagents, token budget)
+- Numbers (7 days to 11-22): GA users 124 (-28%), sessions 141, engaged 23% (was 12% on 11-17). SC 28 days: 49 clicks, 28.6k impr, CTR 0.2%, pos 13.9 (impr up from 17.4k). Metrics row added to `.autopilot/metrics.tsv`.
+- Walk: 56 visits, 0 errors. audit-pages 0 errors (only og:image warnings on 5 static pages + TR twins, unchanged).
+- Shipped: f7e83f91a embed-snippet block on /visa/<cc>/ (EN + TR, D6 step 2) → referral sessions `utm_source=embed`.
+- Left: og:image on static pages; ux-walker not run; passport pages not regenerated (date-only churn, daily job does it).
+- Owner: nothing new. 2026-12-17 measure of /visa/ pages still due (see 11-19 entry).
+
 ### 2026-11-30 · weekly run 4 (revenue test on: accuracy and bug fixes only)
 - Numbers (7 days to 11-29): GA users 413 (124 on 11-23), engaged 10% (was 23%): 391 sessions are direct, US 220 and SG 87, so much looks
   automated. Cloudflare without bots: 350 visits, TR 241; referrers include eksisozluk 8. SC 28 days: 68 clicks (49), 44.1k impr, pos 13.3.
