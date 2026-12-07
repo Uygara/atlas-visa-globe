@@ -9680,10 +9680,6 @@ const RAW_PASSPORTS = {
         180
       ],
       [
-        "BY",
-        30
-      ],
-      [
         "CV",
         30
       ],
@@ -9996,6 +9992,7 @@ const RAW_PASSPORTS = {
     ],
     "vr": [
       "DZ",
+      "BY",
       "CF",
       "TD",
       "CG",

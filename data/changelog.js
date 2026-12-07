@@ -9,6 +9,14 @@
 window.CHANGELOG = [
   {
     date: "2026-12-07",
+    title: "SK → BY: vf → vr",
+    affects: { dest: "BY", passports: ["SK"] },
+    statusFrom: "vf", statusTo: "vr",
+    detectedAt: "2026-12-07T15:15:24Z",
+    source: {"page":"Visa_requirements_for_Slovak_citizens","revid":1390079723,"editedAt":"2026-12-07T10:17:26Z"},
+  },
+  {
+    date: "2026-12-07",
     title: "RS → KW: ev → vr",
     affects: { dest: "KW", passports: ["RS"] },
     statusFrom: "ev", statusTo: "vr",
