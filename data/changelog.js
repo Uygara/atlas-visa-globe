@@ -8,6 +8,14 @@
 
 window.CHANGELOG = [
   {
+    date: "2026-12-07",
+    title: "RS → KW: ev → vr",
+    affects: { dest: "KW", passports: ["RS"] },
+    statusFrom: "ev", statusTo: "vr",
+    detectedAt: "2026-12-07T03:28:58Z",
+    source: {"page":"Visa_requirements_for_Serbian_citizens","revid":1390001931,"editedAt":"2026-12-07T00:04:54Z"},
+  },
+  {
     date: "2026-12-06",
     title: "PA → VE: ev → vf",
     affects: { dest: "VE", passports: ["PA"] },
