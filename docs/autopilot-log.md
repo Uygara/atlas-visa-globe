@@ -9,6 +9,14 @@ Newest run first. Each entry 10 lines or fewer. Playbook: `docs/AUTOPILOT.md`.
 
 ## Runs
 
+### 2026-12-07 · weekly run 5 (revenue test on: no new features; light run, no subagents)
+- Numbers (7 days to 12-06): GA users 1.2k (413 last run), engaged 6% (10%): US 758 and SG 306, direct, so almost all automated.
+  Cloudflare without bots: 413 visits, TR 146, US 146, JO 90. SC 28 days to 12-04: 113 clicks (68), 77.9k impr, CTR 0.1%, pos 13.5.
+  /sitemap.xml still "read never" in SC (sitemap-pages.xml read 12-05).
+- Walk: 56 visits, 0 errors; same 4 pages with the third-party 3p-err (/alerts/, /etias/, /passport-validity/, /about/).
+- Shipped: nothing. Walk clean, no bug found, and the roadmap holds feature work until 27 Dec (D10 accuracy items need browser reads of official pages).
+- Left: D10 (12 nomad programmes, ES amount, MY FAQ v11, KR page). Owner steps unchanged in TODO (AdSense before 14 Dec, Tradedoubler, Resend).
+
 ### 2026-11-23 · weekly run 3 (light: no subagents, token budget)
 - Numbers (7 days to 11-22): GA users 124 (-28%), sessions 141, engaged 23% (was 12% on 11-17). SC 28 days: 49 clicks, 28.6k impr, CTR 0.2%, pos 13.9 (impr up from 17.4k). Metrics row added to `.autopilot/metrics.tsv`.
 - Walk: 56 visits, 0 errors. audit-pages 0 errors (only og:image warnings on 5 static pages + TR twins, unchanged).
