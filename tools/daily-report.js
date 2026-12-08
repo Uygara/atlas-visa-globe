@@ -189,7 +189,8 @@ function compose({ ga, gaErr, cf, cfErr, fs: F, fsErr, ci, ciErr }) {
   if (ga) {
     const y = ga.days[date];
     const prev = gaKeys.slice(-8, -1).map((k) => ga.days[k]);
-    L.push(`Kullanıcı: ${y.users} (GA4), 7 gün ortalaması ${Math.round(avg(prev, (x) => x.users))}. Geri dönen ${y.returning}.`);
+    L.push(`Kullanıcı: ${y.users} (GA4), 7 gün ortalaması ${Math.round(avg(prev, (x) => x.users))}. Geri dönen ${y.returning}.` +
+      (y.sg > y.users * 0.2 ? ` Bunun ${y.sg} tanesi Singapur'dan, büyük olasılıkla bot; hedef göstergesi bu yüzden Cloudflare'i kullanıyor.` : ""));
     const week = gaKeys.slice(-7).map((k) => ga.days[k]);
     const clicks = [["iVisa", "ivisa"], ["AXA sigorta", "axa"], ["Randevu alarmı / Travel Pass", "waitlist_cta"], ["Yanıt paylaşma", "share_answer"]]
       .map(([label, k]) => [label, y.ev[k] || 0, sum(week, (x) => x.ev[k] || 0)]).filter((x) => x[2] > 0);
