@@ -8,6 +8,14 @@
 
 window.CHANGELOG = [
   {
+    date: "2026-12-08",
+    title: "LY → EC: vr → ev",
+    affects: { dest: "EC", passports: ["LY"] },
+    statusFrom: "vr", statusTo: "ev",
+    detectedAt: "2026-12-08T16:40:49Z",
+    source: {"page":"Visa_requirements_for_Libyan_citizens","revid":1390285383,"editedAt":"2026-12-08T16:27:38Z"},
+  },
+  {
     date: "2026-12-07",
     title: "SK → BY: vf → vr",
     affects: { dest: "BY", passports: ["SK"] },
