@@ -45,7 +45,7 @@ async function ga4() {
   const run = async (body) => {
     const r = await fetch(`https://analyticsdata.googleapis.com/v1beta/properties/${GA_PROPERTY}:runReport`, {
       method: "POST", headers: { Authorization: "Bearer " + tok, "Content-Type": "application/json" },
-      body: JSON.stringify(Object.assign({ dateRanges: [{ startDate: "8daysAgo", endDate: "yesterday" }], limit: 1000 }, body)) });
+      body: JSON.stringify(Object.assign({ dateRanges: [{ startDate: "14daysAgo", endDate: "yesterday" }], limit: 1000 }, body)) });
     const j = await r.json();
     if (!r.ok) throw new Error(r.status + " " + ((j.error && j.error.message) || "").slice(0, 160));
     return j.rows || [];
@@ -94,9 +94,9 @@ async function cloudflare() {
   const f = path.join(ROOT, ".secrets", "cloudflare-token.txt");
   if (!token && fs.existsSync(f)) token = fs.readFileSync(f, "utf8").trim();
   if (!token) return null;
-  const since = new Date(Date.now() - 9 * 864e5).toISOString().slice(0, 10);
+  const since = new Date(Date.now() - 16 * 864e5).toISOString().slice(0, 10);
   const query = `query($a:String!,$f:AccountRumPageloadEventsAdaptiveGroupsFilter_InputObject!){viewer{accounts(filter:{accountTag:$a}){
-    d:rumPageloadEventsAdaptiveGroups(filter:$f,limit:20){count sum{visits} dimensions{date}}}}}`;
+    d:rumPageloadEventsAdaptiveGroups(filter:$f,limit:40){count sum{visits} dimensions{date}}}}}`;
   const r = await fetch("https://api.cloudflare.com/client/v4/graphql", { method: "POST", headers: { Authorization: "Bearer " + token, "Content-Type": "application/json" },
     body: JSON.stringify({ query, variables: { a: CF_ACCOUNT, f: { siteTag: CF_SITE_TAG, date_geq: since, bot: 0 } } }) });
   const j = await r.json();
@@ -116,7 +116,6 @@ function firestore() {
 const MONTHS = ["Ocak", "Şubat", "Mart", "Nisan", "Mayıs", "Haziran", "Temmuz", "Ağustos", "Eylül", "Ekim", "Kasım", "Aralık"];
 const WEEKDAYS = ["Pazar", "Pazartesi", "Salı", "Çarşamba", "Perşembe", "Cuma", "Cumartesi"];
 const trDate = (ymd) => { const d = new Date(Date.UTC(+ymd.slice(0, 4), +ymd.slice(4, 6) - 1, +ymd.slice(6, 8))); return `${d.getUTCDate()} ${MONTHS[d.getUTCMonth()]} ${WEEKDAYS[d.getUTCDay()]}`; };
-const r1 = (n) => Math.round(n * 10) / 10;
 const avg = (list, f) => list.length ? list.reduce((s, x) => s + f(x), 0) / list.length : 0;
 const sum = (list, f) => list.reduce((s, x) => s + f(x), 0);
 function trend(now, base) {
@@ -124,7 +123,6 @@ function trend(now, base) {
   const p = Math.round((now - base) / base * 100);
   return p === 0 ? "aynı" : (p > 0 ? "+" : "") + p + "%";
 }
-const secs = (s) => { s = Math.round(s); return s >= 60 ? `${Math.floor(s / 60)} dk ${s % 60} sn` : `${s} sn`; };
 
 // Failed GitHub Actions runs in the last 24 hours. GitHub's own failure emails are switched off
 // (the owner wants one morning email), so failures are listed here instead.
@@ -138,64 +136,75 @@ function ciFailures() {
   return n;
 }
 
+// ---- Goal gauge (owner, 2026-12-08): how far from the targets, and is the site moving forward? ----
+// Visits per day are the measure because revenue is not measurable yet (partner programmes awaiting approval).
+// Targets and the visits-to-money conversion are ESTIMATES from docs/TRAFFIC-PLAN.md and the 4 Dec 2026
+// gap analysis (travel display ads ~20-30 $ per 1,000 visits, content sites sell for ~30-45x monthly profit).
+const BASELINE = { date: "1 Aralık'ta", visits: 50 };
+const GOALS = [
+  { label: "Mart 2027 hedefi", visits: 150 },
+  { label: "Aralık 2027 hedefi", visits: 1000 },
+  { label: "Ayda 10.000 $ (tahmini)", visits: 5000 },
+  { label: "10 milyon $ satış (tahmini)", visits: 125000 },
+];
+const bar = (pct) => { const n = Math.max(0, Math.min(10, Math.round(pct / 10))); return "█".repeat(n) + "░".repeat(10 - n); };
+const pctText = (p) => p >= 10 ? `%${Math.round(p)}` : p >= 1 ? `%${p.toFixed(1).replace(".", ",")}` : `%${p.toFixed(2).replace(".", ",")}`;
+const SPARK = "▁▂▃▄▅▆▇█";
+const spark = (vals) => { const mx = Math.max(...vals, 1); return vals.map((v) => SPARK[Math.min(7, Math.round(v / mx * 7))]).join(""); };
+
+function goalBlock(series, source) {
+  // series: [{ d: "YYYYMMDD", v: number }] oldest first, ending yesterday
+  if (series.length < 7) return [];
+  const last7 = series.slice(-7), prev7 = series.slice(-14, -7);
+  // Median, not mean: one viral day (191 on 1 Dec) would otherwise swing the direction for a week.
+  const med = (l) => { const a = l.map((x) => x.v).sort((p, q) => p - q); return a.length % 2 ? a[(a.length - 1) / 2] : (a[a.length / 2 - 1] + a[a.length / 2]) / 2; };
+  const now = med(last7), before = prev7.length >= 5 ? med(prev7) : null;
+  const L = ["HEDEF GÖSTERGESİ", `Tipik günde ziyaret (son 7 günün ortancası): ${Math.round(now)} (${source})`, ""];
+  for (const g of GOALS) L.push(`${bar(now / g.visits * 100)} ${pctText(now / g.visits * 100).padEnd(6)} ${g.label}: günde ${g.visits.toLocaleString("tr-TR")}`);
+  L.push("");
+  if (before !== null) {
+    const ch = before ? Math.round((now - before) / before * 100) : 0;
+    L.push(ch > 2 ? `Yön: ▲ İLERİ. Bu hafta geçen haftadan %${ch} fazla (${Math.round(before)} → ${Math.round(now)}).`
+      : ch < -2 ? `Yön: ▼ GERİ. Bu hafta geçen haftadan %${-ch} az (${Math.round(before)} → ${Math.round(now)}).`
+      : `Yön: ■ YERİNDE. Bu hafta geçen haftayla aynı (${Math.round(before)} → ${Math.round(now)}).`);
+  }
+  if (source === "Cloudflare") L.push(`Başlangıca göre: ${BASELINE.date} günde ${BASELINE.visits}, şimdi ${Math.round(now)} (${trend(now, BASELINE.visits)}).`);
+  const tail = series.slice(-14);
+  L.push(`Son ${tail.length} gün: ${spark(tail.map((x) => x.v))}  (en düşük ${Math.min(...tail.map((x) => x.v))}, en yüksek ${Math.max(...tail.map((x) => x.v))})`);
+  return L;
+}
+
 function compose({ ga, gaErr, cf, cfErr, fs: F, fsErr, ci, ciErr }) {
   const L = [];
-  let date = null;
+  const gaKeys = ga ? Object.keys(ga.days).sort() : [];
+  const cfKeys = cf ? Object.keys(cf).sort() : [];
+  const date = gaKeys[gaKeys.length - 1] || cfKeys[cfKeys.length - 1] || null;
+  // Goal gauge: Cloudflare counts every visitor (no cookie consent needed), GA4 only those who accept.
+  const cfSeries = cfKeys.filter((k) => !date || k <= date).map((k) => ({ d: k, v: cf[k].visits }));
+  L.push(...(cfSeries.length >= 7 ? goalBlock(cfSeries, "Cloudflare") : goalBlock(gaKeys.map((k) => ({ d: k, v: ga.days[k].users })), "GA4, çerez izni verenler")));
+  L.push("");
+
+  L.push("DÜN");
+  if (cf && date && cf[date]) L.push(`Ziyaret: ${cf[date].visits} (Cloudflare).`);
   if (ga) {
-    const keys = Object.keys(ga.days).sort();
-    date = keys[keys.length - 1];
     const y = ga.days[date];
-    const prev = keys.slice(-8, -1).map((k) => ga.days[k]);
-    const per = (x) => x.users ? x.engageSec / x.users : 0;
-    const ret = (x) => x.users ? x.returning / x.users * 100 : 0;
-    const eng = (x) => x.sessions ? x.engaged / x.sessions * 100 : 0;
-    L.push(`Ziyaretçi: ${y.users} kullanıcı (yeni ${y.newUsers}). 7 gün ortalaması ${r1(avg(prev, (x) => x.users))}, ${trend(y.users, avg(prev, (x) => x.users))}.` +
-      (y.sg ? ` Singapur'dan gelen ${y.sg} (büyük olasılıkla bot).` : ""));
-    L.push(`Geri dönen: ${y.returning} kişi, oran %${Math.round(ret(y))} (7 gün ort. %${Math.round(avg(prev, ret))}).`);
-    L.push(`Kalış: kullanıcı başına ${secs(per(y))} etkin süre (7 gün ort. ${secs(avg(prev, per))}, ${trend(per(y), avg(prev, per))}). Etkileşimli oturum %${Math.round(eng(y))}.`);
-    L.push(`Sayfa görüntüleme: ${y.views} (7 gün ort. ${Math.round(avg(prev, (x) => x.views))}).`);
-    if (cf && cf[date]) {
-      const cprev = keys.slice(-8, -1).map((k) => cf[k]).filter(Boolean);
-      L.push(`Cloudflare (çerez izni sormadan sayar): ${cf[date].visits} ziyaret, 7 gün ort. ${Math.round(avg(cprev, (x) => x.visits))}, ${trend(cf[date].visits, avg(cprev, (x) => x.visits))}.`);
-    }
-    L.push("");
-    L.push("Tıklamalar (dün · son 7 gün toplamı):");
-    const week = keys.slice(-7).map((k) => ga.days[k]);
-    const ev = (k) => `${y.ev[k] || 0} · ${sum(week, (x) => x.ev[k] || 0)}`;
-    L.push(`- iVisa'ya giden: ${ev("ivisa")}`);
-    L.push(`- AXA sigortaya giden: ${ev("axa")}`);
-    L.push(`- Randevu alarmı / Travel Pass butonu: ${ev("waitlist_cta")}`);
-    L.push(`- Yanıt paylaşma: ${ev("share_answer")}`);
-  } else {
-    L.push(`GA4 okunamadı: ${gaErr}`);
-  }
-  L.push("");
+    const prev = gaKeys.slice(-8, -1).map((k) => ga.days[k]);
+    L.push(`Kullanıcı: ${y.users} (GA4), 7 gün ortalaması ${Math.round(avg(prev, (x) => x.users))}. Geri dönen ${y.returning}.`);
+    const week = gaKeys.slice(-7).map((k) => ga.days[k]);
+    const clicks = [["iVisa", "ivisa"], ["AXA sigorta", "axa"], ["Randevu alarmı / Travel Pass", "waitlist_cta"], ["Yanıt paylaşma", "share_answer"]]
+      .map(([label, k]) => [label, y.ev[k] || 0, sum(week, (x) => x.ev[k] || 0)]).filter((x) => x[2] > 0);
+    L.push(clicks.length ? "Gelir tıklamaları (dün / 7 gün): " + clicks.map(([l, a, b]) => `${l} ${a}/${b}`).join(", ") + "." : "Gelir tıklaması: son 7 günde yok.");
+  } else L.push(`GA4 okunamadı: ${gaErr}`);
   if (F) {
-    const d = F.day, a = F.all;
-    const line = (label, n24, n7, total) => `- ${label}: ${n24} · ${n7} · toplam ${total}`;
-    L.push("Kayıtlar (son 24 saat · son 7 gün · toplam):");
-    if (a.waitlist && !a.waitlist.error) L.push(line("Randevu alarmı listesi", d.waitlist, a.waitlist.new7d, a.waitlist.total));
-    if (a.travelPass && !a.travelPass.error) L.push(line("Travel Pass listesi", d.pass, a.travelPass.new7d, a.travelPass.total));
-    if (a.agency && !a.agency.error) L.push(line("Acente pilot talebi", d.agency, a.agency.new7d, a.agency.total));
-    if (a.accounts && !a.accounts.error) L.push(line("Yeni hesap", d.accounts, a.accounts.new7d, a.accounts.total));
-    if (a.devices && !a.devices.error) L.push(line("Bildirime izin veren cihaz", d.devices, a.devices.new7d, a.devices.total));
-    const errs = ["accountsError", "usersError", "devicesError", "waitlistError"].filter((k) => d[k]).map((k) => d[k]);
-    if (errs.length) L.push("Okunamadı: " + errs.join("; ").slice(0, 200));
+    const a = F.all;
+    const rows = [["Randevu alarmı listesi", a.waitlist], ["Travel Pass listesi", a.travelPass], ["Acente talebi", a.agency], ["Yeni hesap", a.accounts], ["Bildirim cihazı", a.devices]]
+      .filter(([, x]) => x && !x.error && x.new7d > 0);
+    if (rows.length) L.push("Yeni kayıt (7 gün): " + rows.map(([l, x]) => `${l} ${x.new7d}`).join(", ") + ".");
   } else L.push(`Kayıtlar okunamadı: ${fsErr}`);
-  L.push("");
-  if (ci) {
-    const names = Object.keys(ci);
-    L.push(names.length ? "Başarısız otomatik iş (son 24 saat): " + names.map((k) => `${k} (${ci[k]} kez)`).join(", ") + "." : "Otomatik işler: son 24 saatte başarısız çalışma yok.");
-    L.push("");
-  } else if (ciErr) { L.push(`Otomatik işlerin durumu okunamadı: ${ciErr}`); L.push(""); }
-  // How fast rule changes reached the site (tools/latency-report.js); the owner wants this followed.
-  try { const lat = require("./latency-report.js"); L.push(lat.turkishLine(lat.measure(lat.load()))); L.push(""); } catch (e) { /* report still goes out */ }
-  const notes = [];
-  if (ga && ga.split === "page") notes.push("iVisa/AXA ayrımı sayfadan tahmin ediliyor (GA4'te \"partner\" boyutu kayıtlı değil).");
-  notes.push("iVisa'da formu doldurup sipariş verenleri göremiyoruz; o sayı yalnızca iVisa panelinde.");
-  if (ga) notes.push("GA4 çerez izni vermeyenleri saymaz; günlük sayılar küçük olduğu için tek günlük oynamalar normal.");
-  if (cfErr) notes.push(`Cloudflare okunamadı: ${cfErr}`);
-  L.push("Not: " + notes.join(" "));
+  if (ci && Object.keys(ci).length) L.push("Başarısız otomatik iş: " + Object.keys(ci).map((k) => `${k} (${ci[k]})`).join(", ") + ".");
+  else if (ciErr) L.push(`Otomatik işler okunamadı: ${ciErr}`);
+  if (cfErr) L.push(`Cloudflare okunamadı: ${cfErr}`);
+  L.push("", "Hedefler ve ziyaret→gelir çevrimi tahmindir; gelir ölçümü ortaklık onayları gelince eklenecek.");
   return { date, text: `travelnow.info · ${date ? trDate(date) : "dün"}\n\n` + L.join("\n").replace(/\n{3,}/g, "\n\n").trim() };
 }
 
