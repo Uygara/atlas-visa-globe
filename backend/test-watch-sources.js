@@ -20,7 +20,8 @@ check(stamps.length === 1 && stamps[0] === "3 months stay (single entry)", `drop
 const omPage = require("../data/official-pages.json").pages.find((p) => p.url === "https://fm.gov.om/visitors/entry-visas");
 const omRes = (omPage.ignore || []).map((s) => new RegExp(s, "i"));
 const om = htmlToLines(`<p>4 December 2026</p><p>Minister meets Iranian counterpart in Tehran</p>
-<p>His Majesty sends message to Iranian President</p><p>Citizens of Albania may enter visa-free</p>`).filter((l) => !omRes.some((re) => re.test(l)));
+<p>His Majesty sends message to Iranian President</p><p>Oman at “Safeguarding Humanity in War” conference</p>
+<p>President of Singapore and his wife visit National Museum</p><p>Citizens of Albania may enter visa-free</p>`).filter((l) => !omRes.some((re) => re.test(l)));
 check(om.length === 1 && om[0] === "Citizens of Albania may enter visa-free", `drops Oman MFA news feed lines (${om.length} left)`);
 // Pair news (pair-news.js): the Jordan-Azerbaijan headlines of 22-24 Nov 2026 must pass, noise must not.
 const pn = require("./pair-news");
