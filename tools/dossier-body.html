@@ -1,0 +1,69 @@
+<div class="wrap dz">
+  <h1>Schengen başvuru dosyası oluşturucu</h1>
+  <p class="sub">Formu doldur. Niyet mektubun, gün gün seyahat planın, durumuna göre belge listen ve dosya kapağın hazırlanır. Hepsini tek PDF olarak indir, yazdır, imzala.</p>
+  <p class="dz-note">Girdiğin bilgiler yalnızca bu tarayıcıda kalır. Sunucumuza gönderilmez, kaydedilmez. Bu araç bir belge şablonu hazırlar, vize tavsiyesi vermez. Son karar ve güncel belge listesi başvurduğun konsolosluğa ve vize merkezine aittir.</p>
+
+  <div class="dz-gate card" id="dz-gate" hidden>
+    <h2>Erişim kodu</h2>
+    <p>Satın aldıktan sonra gelen e-postadaki bağlantıyı aç ya da oradaki kodu buraya yaz.</p>
+    <p><input type="text" id="dz-code" autocomplete="off" maxlength="40"> <button type="button" class="primary" id="dz-code-go">Aç</button></p>
+    <p class="dz-err" id="dz-code-err" hidden>Kod tutmadı. E-postadaki kodu boşluksuz yaz.</p>
+    <p>Henüz almadıysan: <a href="/tr/schengen-dosyasi/">Schengen başvuru dosyası</a>.</p>
+  </div>
+
+  <form class="dz-form card" id="dz-form" hidden autocomplete="on">
+    <h2>1. Sen</h2>
+    <div class="dz-grid">
+      <label>Ad soyad (pasaporttaki gibi)<input name="name" required maxlength="80"></label>
+      <label>Pasaport numarası<input name="passport" maxlength="20"></label>
+      <label>Doğum tarihi<input name="dob" type="date"></label>
+      <label>Adres<input name="address" maxlength="160"></label>
+      <label>Telefon<input name="phone" maxlength="30"></label>
+      <label>E-posta<input name="email" type="email" maxlength="120"></label>
+    </div>
+    <fieldset><legend>Durumun</legend>
+      <label class="opt"><input type="radio" name="status" value="employed" checked> Çalışan</label>
+      <label class="opt"><input type="radio" name="status" value="self-employed"> Serbest meslek / işveren</label>
+      <label class="opt"><input type="radio" name="status" value="student"> Öğrenci</label>
+      <label class="opt"><input type="radio" name="status" value="retired"> Emekli</label>
+    </fieldset>
+    <label class="opt"><input type="checkbox" name="minor"> Reşit olmayan bir çocukla seyahat ediyorum</label>
+    <div class="dz-grid">
+      <label><span data-st="employed">İşyeri ve unvanın</span><span data-st="self-employed">Şirketin / mesleğin</span><span data-st="student">Okulun ve bölümün</span><span data-st="retired">Emekli olduğun kurum (isteğe bağlı)</span><input name="work" maxlength="120"></label>
+      <label data-st="employed">İzin tarihleri işverence onaylandı mı?<select name="leave"><option value="yes">Evet, izin yazısı var</option><option value="no">Henüz değil</option></select></label>
+    </div>
+
+    <h2>2. Seyahat</h2>
+    <div class="dz-grid">
+      <label>Başvuracağın ülke (en uzun kalacağın)<select name="country" id="dz-country"></select></label>
+      <label>Başvuru yaptığın şehir<select name="city"><option>İstanbul</option><option>Ankara</option><option>İzmir</option><option>Antalya</option><option>Gaziantep</option><option>Bursa</option><option>Trabzon</option><option>Diğer</option></select></label>
+      <label>Gidiş tarihi<input name="from" type="date" required></label>
+      <label>Dönüş tarihi<input name="to" type="date" required></label>
+      <label>Seyahat amacı<select name="purpose"><option value="tourism">Turizm</option><option value="family">Aile / arkadaş ziyareti</option><option value="business">İş görüşmesi</option><option value="event">Etkinlik / fuar / konser</option></select></label>
+      <label>Masrafları kim karşılıyor?<select name="funding"><option value="self">Kendim</option><option value="sponsor">Bir sponsor (aile, işveren, davet eden)</option></select></label>
+      <label data-fund="sponsor">Sponsorun adı ve yakınlığı<input name="sponsor" maxlength="100" placeholder="Ör. babam Ahmet Yılmaz"></label>
+      <label>Yanında gelenler (isteğe bağlı)<input name="companions" maxlength="160" placeholder="Ör. eşim Ayşe Yılmaz"></label>
+    </div>
+
+    <h2>3. Rota</h2>
+    <p class="dz-hint">Her durak için şehir, ülke, gece sayısı ve konaklama. Toplam gece, gidiş ve dönüş tarihleri arasındaki gece sayısına eşit olmalı.</p>
+    <div id="dz-stops"></div>
+    <p><button type="button" id="dz-add">Durak ekle</button></p>
+    <div class="dz-grid">
+      <label>Gidiş ulaşımı<input name="outbound" maxlength="80" placeholder="Ör. THY TK1823, İstanbul → Roma"></label>
+      <label>Dönüş ulaşımı<input name="inbound" maxlength="80" placeholder="Ör. THY TK1866, Paris → İstanbul"></label>
+    </div>
+    <label>Konsolosluğa eklemek istediğin bir not (isteğe bağlı)<textarea name="extra" rows="3" maxlength="600" placeholder="Ör. daha önce 2023 ve 2024'te Schengen vizesiyle seyahat ettim ve süreye uydum."></textarea></label>
+
+    <p class="cta-row"><button type="submit" class="primary">Dosyayı hazırla</button></p>
+    <p class="dz-err" id="dz-err" role="alert" hidden></p>
+  </form>
+
+  <section id="dz-out" hidden>
+    <p class="cta-row dz-noprint"><button type="button" class="primary" id="dz-print">PDF olarak indir / yazdır</button> <button type="button" id="dz-edit">Formu düzenle</button></p>
+    <p class="dz-hint dz-noprint">Yazdır penceresinde hedef olarak "PDF olarak kaydet"i seç. Mektupları imzalamayı unutma.</p>
+    <div id="dz-doc"></div>
+  </section>
+</div>
+<script src="/data/visa-checklists.js"></script>
+<script src="/assets/dossier.js?v=20261209a" defer></script>
