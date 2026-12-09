@@ -8,6 +8,14 @@
 
 window.CHANGELOG = [
   {
+    date: "2026-12-09",
+    title: "TW → ID: voa → ev",
+    affects: { dest: "ID", passports: ["TW"] },
+    statusFrom: "voa", statusTo: "ev",
+    detectedAt: "2026-12-09T16:37:23Z",
+    source: {"page":"Visa_requirements_for_Taiwanese_citizens","revid":1390461861,"editedAt":"2026-12-09T13:28:46Z"},
+  },
+  {
     date: "2026-12-08",
     title: "LY → EC: vr → ev",
     affects: { dest: "EC", passports: ["LY"] },

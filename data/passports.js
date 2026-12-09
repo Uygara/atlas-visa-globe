@@ -17807,10 +17807,6 @@ const RAW_PASSPORTS = {
         90
       ],
       [
-        "ID",
-        30
-      ],
-      [
         "MV",
         30
       ],
@@ -24048,6 +24044,18 @@ const RAW_PASSPORTS = {
           "then": "vf",
           "days": 90,
           "note": "Visa-free entry for up to 90 days for valid USA, United Kingdom or Schengen Member State ('C' or 'D' visa) visa holders."
+        }
+      ],
+      "MX": [
+        {
+          "ifHolds": [
+            "SCHENGEN",
+            "US",
+            "GB"
+          ],
+          "then": "vf",
+          "days": 180,
+          "note": "Electronic permit gives the right to enter the country only by air.\n180 days visa-free for valid Canada, Japan, USA, United Kingdom or a Schengen Member State visa holders."
         }
       ],
       "MK": [
