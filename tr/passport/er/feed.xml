@@ -5,8 +5,15 @@
   <link>https://travelnow.info/tr/passport/er/</link>
   <description>Eritre pasaportuyla giriş kuralı değişen ülkeler. Kamuya açık vize politikası kaynaklarının (çoğunlukla Wikipedia) günlük karşılaştırmasından. Yola çıkmadan önce resmî kaynağa bak.</description>
   <language>tr</language>
-  <lastBuildDate>Fri, 12 Jun 2026 00:00:00 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 00:00:00 GMT</lastBuildDate>
   <atom:link href="https://travelnow.info/tr/passport/er/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Birleşik Krallık: Vize gerekli → Girişe kapalı</title>
+    <link>https://travelnow.info/tr/visa/gb/</link>
+    <guid isPermaLink="false">travelnow-ER-GB-2026-12-10-ban</guid>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+    <description>Eritre pasaportu için Birleşik Krallık: önce vize gerekli, şimdi girişe kapalı. 10 Aralık 2026 tarihli günlük veri kontrolünde görüldü.</description>
+  </item>
   <item>
     <title>Burundi: Vize gerekli → Varışta vize</title>
     <link>https://travelnow.info/tr/visa/bi/</link>

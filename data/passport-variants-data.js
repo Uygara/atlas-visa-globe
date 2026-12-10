@@ -687,8 +687,8 @@ window.PASSPORT_VARIANTS_DATA = {
   "hizmet": {"vf":["BD","BO","IL","IN","IT","KR","MW","MZ","RS",["RU",90]],"voa":[],"source":"https://en.wikipedia.org/wiki/Visa_requirements_for_Swazi_citizens"}
  },
  "TD": {
-  "diplomatik": {"vf":["AE","BE","BO","CN",["CU",90],"DE","LU",["LY",90],"MA","MW","NA","NL"],"voa":[],"source":"https://en.wikipedia.org/wiki/Visa_requirements_for_Chadian_citizens"},
-  "hizmet": {"vf":["AE","BO","CN",["CU",90],"DE","MA","MW","NA"],"voa":[],"source":"https://en.wikipedia.org/wiki/Visa_requirements_for_Chadian_citizens"}
+  "diplomatik": {"vf":["AE","BE","BO","CN",["CU",90],"DE","LU",["LY",90],"MA","MW","NA","NL","RU"],"voa":[],"source":"https://en.wikipedia.org/wiki/Visa_requirements_for_Chadian_citizens"},
+  "hizmet": {"vf":["AE","BO","CN",["CU",90],"DE","MA","MW","NA","RU"],"voa":[],"source":"https://en.wikipedia.org/wiki/Visa_requirements_for_Chadian_citizens"}
  },
  "TG": {
   "diplomatik": {"vf":["BO","BR","CN","CU","HK","IL","IN","IT","MA","MW","NA","RS",["RU",90],"SD","TR","ZA"],"voa":[],"source":"https://en.wikipedia.org/wiki/Visa_requirements_for_Togolese_citizens"},

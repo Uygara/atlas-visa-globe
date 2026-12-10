@@ -8,6 +8,14 @@
 
 window.CHANGELOG = [
   {
+    date: "2026-12-10",
+    title: "ER → GB: vr → ban",
+    affects: { dest: "GB", passports: ["ER"] },
+    statusFrom: "vr", statusTo: "ban",
+    detectedAt: "2026-12-10T14:44:34Z",
+    source: {"page":"Visa_requirements_for_Eritrean_citizens","revid":1390672047,"editedAt":"2026-12-10T11:48:49Z"},
+  },
+  {
     date: "2026-12-09",
     title: "TW → ID: voa → ev",
     affects: { dest: "ID", passports: ["TW"] },

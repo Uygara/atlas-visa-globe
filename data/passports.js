@@ -45869,6 +45869,7 @@ const RAW_PASSPORTS = {
       "MO"
     ],
     "ban": [
+      "GB",
       "US"
     ],
     "cond": {

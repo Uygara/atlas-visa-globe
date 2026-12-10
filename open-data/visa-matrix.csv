@@ -10845,7 +10845,7 @@ ER,Eritrea,TV,Tuvalu,voa,30,wikipedia,ER,,,,single
 ER,Eritrea,UG,Uganda,vf,90,wikipedia,ER,,,,agree
 ER,Eritrea,UA,Ukraine,vr,,wikipedia,ER,,,,single
 ER,Eritrea,AE,United Arab Emirates,ev,,wikipedia,ER,,,,single
-ER,Eritrea,GB,United Kingdom,vr,,wikipedia,ER,,,,official
+ER,Eritrea,GB,United Kingdom,ban,,wikipedia,ER,2026-12-10,,,official
 ER,Eritrea,US,United States,ban,,wikipedia,ER,,,,official
 ER,Eritrea,UY,Uruguay,vr,,wikipedia,ER,,,,single
 ER,Eritrea,UZ,Uzbekistan,vr,,wikipedia,ER,,,,single
@@ -10862,7 +10862,7 @@ ER,Eritrea,EH,Western Sahara,vr,,wikipedia,ER,,,,single
 ER,Eritrea,GL,Greenland,vr,,wikipedia,ER,,,,single
 ER,Eritrea,NC,New Caledonia,vr,,wikipedia,ER,,,,single
 ER,Eritrea,PF,French Polynesia,vr,,wikipedia,ER,,,,single
-ER,Eritrea,FK,Falkland Islands,vr,,wikipedia,ER,,,,single
+ER,Eritrea,FK,Falkland Islands,ban,,curated,ER,,,,single
 ER,Eritrea,PR,Puerto Rico,ban,,curated,ER,,,,single
 ES,Spain,AF,Afghanistan,ev,30,wikipedia,ES,,,,single
 ES,Spain,AL,Albania,vf,90,wikipedia,ES,,,,single
