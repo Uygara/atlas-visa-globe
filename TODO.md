@@ -53,12 +53,13 @@
       komisyon ödüyor). 40 acente görüşmesi yapılmayacak. Gelen talebe iki iş günü içinde dön: `node tools/usage-report.js`
       "Agency pilot requests", e-posta Firebase konsolu → Firestore → waitlist (product = agency).
 
-- [ ] **P1 · AXA Schengen ve Travelpayouts: onay bekleniyor (4 Aralık)**: iki kayıt da yapıldı. Tradedoubler e-postası
-      30 Kasım'da gitti, otomatik yanıt profil incelemesini 3-5 iş günü diyor; Travelpayouts projeyi inceliyor. Onay gelince
-      Uygar'ın tek işi: Tradedoubler AXA takip bağlantısı (EN + TR derin bağlantı) + oran ve Travelpayouts "marker" numarasını
-      yazmak. Bağlantıları Claude koyar (`_redirects`, `go/axa-schengen*/index.html`; EKTA Schengen dışı ülke sayfalarına).
-      9 Aralık'a kadar Tradedoubler'dan yanıt yoksa Uygar panelden AXA programına "Apply" der ve bir kez hatırlatır.
-      Hukukçuya ek soru duruyor: komisyonlu sigorta bağlantısı SEDDK'ya takılır mı?
+- [ ] **P1 · Ödeme sağlayıcısı (11 Aralık)**: Shopier başvurusu 10 Aralık'ta reddedildi ("platform kurallarına uygun
+      değil", ayrıntı yok). Schengen dosya oluşturucu (`/tr/schengen-dosyasi/`, gizli) satışa açılamıyor. Sağlayıcı kararı
+      Uygar'da; seçilince hesap açma Uygar'ın, bağlantıyı koymak Claude'un işi (proje hafızası `first-cash-dossier`).
+- [ ] **P1 · Travelpayouts onaylandı (4 Aralık)**: Uygar EKTA'ya "Connect" der, marker numarasını yazar; Claude EKTA
+      bağlantılarını Schengen dışı ülke sayfalarına koyar.
+- [ ] **P1 · Tradedoubler (AXA) yanıt yok (30 Kasım'dan beri)**: Uygar panelden AXA Schengen'e (285301) "Apply" der ve
+      hatırlatma atar. Onay gelince `_redirects` ve `go/axa-schengen*/index.html`. Hukukçu sorusu (SEDDK) duruyor.
 - [ ] **P2 · Bekleme listesi KVKK kontrolü**: `/tr/appointment-alert/` sayfasındaki aydınlatma metnini çerez onayı
       maddesindeki hukukçu kontrolüne ekle. Liste yurt dışında (Firebase, AB) tutulduğu için açık rıza alınıyor.
 - [ ] **P3 · Google Ads (karar senin)**: hesap 646-445-2494 açık ama kampanya yok, ödeme yöntemi yok, para çıkmaz.
