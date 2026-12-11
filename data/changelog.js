@@ -9,6 +9,38 @@
 window.CHANGELOG = [
   {
     date: "2026-12-11",
+    title: "LT → LS: ev → vf",
+    affects: { dest: "LS", passports: ["LT"] },
+    statusFrom: "ev", statusTo: "vf",
+    detectedAt: "2026-12-11T15:00:25Z",
+    source: {"page":"Visa_requirements_for_Lithuanian_citizens","revid":1390916814,"editedAt":"2026-12-11T12:37:05Z"},
+  },
+  {
+    date: "2026-12-11",
+    title: "LT → NI: ev → vf",
+    affects: { dest: "NI", passports: ["LT"] },
+    statusFrom: "ev", statusTo: "vf",
+    detectedAt: "2026-12-11T15:00:25Z",
+    source: {"page":"Visa_requirements_for_Lithuanian_citizens","revid":1390916814,"editedAt":"2026-12-11T12:37:05Z"},
+  },
+  {
+    date: "2026-12-11",
+    title: "LT → SY: ev → voa",
+    affects: { dest: "SY", passports: ["LT"] },
+    statusFrom: "ev", statusTo: "voa",
+    detectedAt: "2026-12-11T15:00:25Z",
+    source: {"page":"Visa_requirements_for_Lithuanian_citizens","revid":1390916814,"editedAt":"2026-12-11T12:37:05Z"},
+  },
+  {
+    date: "2026-12-11",
+    title: "LT → GH: vr → ev",
+    affects: { dest: "GH", passports: ["LT"] },
+    statusFrom: "vr", statusTo: "ev",
+    detectedAt: "2026-12-11T15:00:25Z",
+    source: {"page":"Visa_requirements_for_Lithuanian_citizens","revid":1390916814,"editedAt":"2026-12-11T12:37:05Z"},
+  },
+  {
+    date: "2026-12-11",
     title: "PS → CG: vr → ev",
     affects: { dest: "CG", passports: ["PS"] },
     statusFrom: "vr", statusTo: "ev",

@@ -5776,7 +5776,7 @@ CA,Canada,CL,Chile,vf,90,wikipedia,CA,,,,agree
 CA,Canada,CN,China,vf,30,wikipedia,CA,,,,agree
 CA,Canada,CO,Colombia,vf,90,wikipedia,CA,,,,agree
 CA,Canada,KM,Comoros,voa,45,wikipedia,CA,,,,single
-CA,Canada,CG,Republic of the Congo,ev,,wikipedia,CA,,,,single
+CA,Canada,CG,Republic of the Congo,ev,30,wikipedia,CA,,,,single
 CA,Canada,CD,Democratic Republic of the Congo,ev,7,wikipedia,CA,,,,single
 CA,Canada,CR,Costa Rica,vf,180,wikipedia,CA,2026-08-30,,,agree
 CA,Canada,CI,Côte d'Ivoire,ev,90,wikipedia,CA,,,,single
@@ -21384,7 +21384,7 @@ LT,Lithuania,GA,Gabon,ev,90,wikipedia,LT,,,,single
 LT,Lithuania,GM,Gambia,vf,28,wikipedia,LT,,,,single
 LT,Lithuania,GE,Georgia,vf,365,wikipedia,LT,,,,single
 LT,Lithuania,DE,Germany,idc,,wikipedia,LT,,,,official
-LT,Lithuania,GH,Ghana,vr,,wikipedia,LT,,,,single
+LT,Lithuania,GH,Ghana,ev,,wikipedia,LT,2026-12-11,,,single
 LT,Lithuania,GR,Greece,idc,,wikipedia,LT,,,,official
 LT,Lithuania,GD,Grenada,vf,90,wikipedia,LT,,,,single
 LT,Lithuania,GT,Guatemala,vf,90,wikipedia,LT,,,,single
@@ -21415,7 +21415,7 @@ LT,Lithuania,KG,Kyrgyzstan,vf,60,wikipedia,LT,,,,single
 LT,Lithuania,LA,Laos,ev,30,wikipedia,LT,,,,single
 LT,Lithuania,LV,Latvia,idc,,wikipedia,LT,,,,official
 LT,Lithuania,LB,Lebanon,voa,30,wikipedia,LT,,,,single
-LT,Lithuania,LS,Lesotho,ev,,wikipedia,LT,,,,single
+LT,Lithuania,LS,Lesotho,vf,14,wikipedia,LT,2026-12-11,,,single
 LT,Lithuania,LR,Liberia,ev,,wikipedia,LT,,,,single
 LT,Lithuania,LY,Libya,ev,,wikipedia,LT,,,,single
 LT,Lithuania,LI,Liechtenstein,idc,,wikipedia,LT,,,,official
@@ -21443,7 +21443,7 @@ LT,Lithuania,NR,Nauru,vr,,wikipedia,LT,,,,single
 LT,Lithuania,NP,Nepal,ev,90,wikipedia,LT,,,,single
 LT,Lithuania,NL,Netherlands,idc,,wikipedia,LT,,,,official
 LT,Lithuania,NZ,New Zealand,eta,90,wikipedia,LT,,,,official
-LT,Lithuania,NI,Nicaragua,ev,,wikipedia,LT,2026-08-17,,,single
+LT,Lithuania,NI,Nicaragua,vf,90,wikipedia,LT,2026-12-11,,,single
 LT,Lithuania,NE,Niger,vr,,wikipedia,LT,,,,single
 LT,Lithuania,NG,Nigeria,ev,90,wikipedia,LT,,,,single
 LT,Lithuania,MK,North Macedonia,vf,90,wikipedia,LT,,,,single
@@ -21489,7 +21489,7 @@ LT,Lithuania,SD,Sudan,vr,,wikipedia,LT,,,,single
 LT,Lithuania,SR,Suriname,ev,90,wikipedia,LT,,,,single
 LT,Lithuania,SE,Sweden,idc,,wikipedia,LT,,,,official
 LT,Lithuania,CH,Switzerland,idc,,wikipedia,LT,,,,official
-LT,Lithuania,SY,Syria,ev,,wikipedia,LT,,,,single
+LT,Lithuania,SY,Syria,voa,,wikipedia,LT,2026-12-11,,,single
 LT,Lithuania,TW,Taiwan,vf,90,wikipedia,LT,,,,single
 LT,Lithuania,TJ,Tajikistan,vf,30,wikipedia,LT,,,,single
 LT,Lithuania,TZ,Tanzania,ev,90,wikipedia,LT,,,,single
@@ -29352,7 +29352,7 @@ PS,Palestine,CL,Chile,vr,,wikipedia,PS,,,,single
 PS,Palestine,CN,China,vr,,wikipedia,PS,,,,single
 PS,Palestine,CO,Colombia,ev,,wikipedia,PS,,,,single
 PS,Palestine,KM,Comoros,voa,45,wikipedia,PS,,,,single
-PS,Palestine,CG,Republic of the Congo,ev,,wikipedia,PS,2026-12-11,,,single
+PS,Palestine,CG,Republic of the Congo,ev,30,wikipedia,PS,2026-12-11,,,single
 PS,Palestine,CD,Democratic Republic of the Congo,ev,7,wikipedia,PS,,,,single
 PS,Palestine,CR,Costa Rica,vr,,wikipedia,PS,,,,single
 PS,Palestine,CI,Côte d'Ivoire,ev,90,wikipedia,PS,,,,single

@@ -10072,6 +10072,10 @@ const RAW_PASSPORTS = {
         60
       ],
       [
+        "LS",
+        14
+      ],
+      [
         "MX",
         180
       ],
@@ -10180,6 +10184,7 @@ const RAW_PASSPORTS = {
         "GA",
         90
       ],
+      "GH",
       [
         "GN",
         90
@@ -10225,7 +10230,6 @@ const RAW_PASSPORTS = {
         "LA",
         30
       ],
-      "LS",
       "LR",
       "LY",
       [
@@ -10253,7 +10257,6 @@ const RAW_PASSPORTS = {
         "NZ",
         90
       ],
-      "NI",
       [
         "NG",
         90
@@ -10292,7 +10295,6 @@ const RAW_PASSPORTS = {
         "SR",
         90
       ],
-      "SY",
       [
         "TZ",
         90
@@ -10336,7 +10338,8 @@ const RAW_PASSPORTS = {
       [
         "NA",
         90
-      ]
+      ],
+      "SY"
     ],
     "vr": [
       "DZ",
@@ -10344,7 +10347,6 @@ const RAW_PASSPORTS = {
       "CN",
       "CG",
       "ER",
-      "GH",
       "KP",
       "ML",
       "NR",
@@ -13091,7 +13093,10 @@ const RAW_PASSPORTS = {
         "TD",
         90
       ],
-      "CG",
+      [
+        "CG",
+        30
+      ],
       [
         "CD",
         7
@@ -62901,7 +62906,10 @@ const RAW_PASSPORTS = {
         90
       ],
       "CO",
-      "CG",
+      [
+        "CG",
+        30
+      ],
       [
         "CD",
         7

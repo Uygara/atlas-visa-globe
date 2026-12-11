@@ -5,14 +5,35 @@
   <link>https://travelnow.info/tr/passport/lt/</link>
   <description>Litvanya pasaportuyla giriş kuralı değişen ülkeler. Kamuya açık vize politikası kaynaklarının (çoğunlukla Wikipedia) günlük karşılaştırmasından. Yola çıkmadan önce resmî kaynağa bak.</description>
   <language>tr</language>
-  <lastBuildDate>Mon, 17 Aug 2026 00:00:00 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 00:00:00 GMT</lastBuildDate>
   <atom:link href="https://travelnow.info/tr/passport/lt/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
-    <title>Nikaragua: Vize gerekli → e-Vize</title>
+    <title>Lesotho: e-Vize → Vizesiz</title>
+    <link>https://travelnow.info/tr/visa/ls/</link>
+    <guid isPermaLink="false">travelnow-LT-LS-2026-12-11-vf</guid>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+    <description>Litvanya pasaportu için Lesotho: önce e-Vize, şimdi vizesiz. 11 Aralık 2026 tarihli günlük veri kontrolünde görüldü.</description>
+  </item>
+  <item>
+    <title>Nikaragua: e-Vize → Vizesiz</title>
     <link>https://travelnow.info/tr/visa/ni/</link>
-    <guid isPermaLink="false">travelnow-LT-NI-2026-08-17-ev</guid>
-    <pubDate>Mon, 17 Aug 2026 00:00:00 GMT</pubDate>
-    <description>Litvanya pasaportu için Nikaragua: önce vize gerekli, şimdi e-Vize. 17 Ağustos 2026 tarihli günlük veri kontrolünde görüldü.</description>
+    <guid isPermaLink="false">travelnow-LT-NI-2026-12-11-vf</guid>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+    <description>Litvanya pasaportu için Nikaragua: önce e-Vize, şimdi vizesiz. 11 Aralık 2026 tarihli günlük veri kontrolünde görüldü.</description>
+  </item>
+  <item>
+    <title>Suriye: e-Vize → Varışta vize</title>
+    <link>https://travelnow.info/tr/visa/sy/</link>
+    <guid isPermaLink="false">travelnow-LT-SY-2026-12-11-voa</guid>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+    <description>Litvanya pasaportu için Suriye: önce e-Vize, şimdi varışta vize. 11 Aralık 2026 tarihli günlük veri kontrolünde görüldü.</description>
+  </item>
+  <item>
+    <title>Gana: Vize gerekli → e-Vize</title>
+    <link>https://travelnow.info/tr/visa/gh/</link>
+    <guid isPermaLink="false">travelnow-LT-GH-2026-12-11-ev</guid>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+    <description>Litvanya pasaportu için Gana: önce vize gerekli, şimdi e-Vize. 11 Aralık 2026 tarihli günlük veri kontrolünde görüldü.</description>
   </item>
 </channel>
 </rss>
