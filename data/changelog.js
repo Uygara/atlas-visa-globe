@@ -8,6 +8,30 @@
 
 window.CHANGELOG = [
   {
+    date: "2026-12-12",
+    title: "DZ → GH: voa → ev",
+    affects: { dest: "GH", passports: ["DZ"] },
+    statusFrom: "voa", statusTo: "ev",
+    detectedAt: "2026-12-12T07:43:35Z",
+    source: {"page":"Visa_requirements_for_Algerian_citizens","revid":1391072630,"editedAt":"2026-12-12T05:24:39Z"},
+  },
+  {
+    date: "2026-12-12",
+    title: "PG → AE: vr → vf",
+    affects: { dest: "AE", passports: ["PG"] },
+    statusFrom: "vr", statusTo: "vf",
+    detectedAt: "2026-12-12T07:43:35Z",
+    source: {"page":"Visa_requirements_for_Papua_New_Guinean_citizens","revid":1391069006,"editedAt":"2026-12-12T04:41:29Z"},
+  },
+  {
+    date: "2026-12-12",
+    title: "BZ → GH: vr → ev",
+    affects: { dest: "GH", passports: ["BZ"] },
+    statusFrom: "vr", statusTo: "ev",
+    detectedAt: "2026-12-12T07:43:35Z",
+    source: {"page":"Visa_requirements_for_Belizean_citizens","revid":1391071816,"editedAt":"2026-12-12T05:15:53Z"},
+  },
+  {
     date: "2026-12-11",
     title: "LT → LS: ev → vf",
     affects: { dest: "LS", passports: ["LT"] },

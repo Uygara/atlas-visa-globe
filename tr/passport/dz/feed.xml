@@ -5,8 +5,15 @@
   <link>https://travelnow.info/tr/passport/dz/</link>
   <description>Cezayir pasaportuyla giriş kuralı değişen ülkeler. Kamuya açık vize politikası kaynaklarının (çoğunlukla Wikipedia) günlük karşılaştırmasından. Yola çıkmadan önce resmî kaynağa bak.</description>
   <language>tr</language>
-  <lastBuildDate>Tue, 30 Jun 2026 00:00:00 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 12 Dec 2026 00:00:00 GMT</lastBuildDate>
   <atom:link href="https://travelnow.info/tr/passport/dz/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Gana: Varışta vize → e-Vize</title>
+    <link>https://travelnow.info/tr/visa/gh/</link>
+    <guid isPermaLink="false">travelnow-DZ-GH-2026-12-12-ev</guid>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+    <description>Cezayir pasaportu için Gana: önce varışta vize, şimdi e-Vize. 12 Aralık 2026 tarihli günlük veri kontrolünde görüldü.</description>
+  </item>
   <item>
     <title>Fas: Vize gerekli → Vizesiz</title>
     <link>https://travelnow.info/tr/visa/ma/</link>

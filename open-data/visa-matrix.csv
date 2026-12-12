@@ -5598,7 +5598,7 @@ BZ,Belize,GA,Gabon,ev,,wikipedia,BZ,,,,single
 BZ,Belize,GM,Gambia,vf,90,wikipedia,BZ,,,,single
 BZ,Belize,GE,Georgia,vf,365,wikipedia,BZ,,,,agree
 BZ,Belize,DE,Germany,vr,,wikipedia,BZ,,,,official
-BZ,Belize,GH,Ghana,vr,,wikipedia,BZ,,,,single
+BZ,Belize,GH,Ghana,ev,,wikipedia,BZ,2026-12-12,,,single
 BZ,Belize,GR,Greece,vr,,wikipedia,BZ,,,,official
 BZ,Belize,GD,Grenada,vf,180,wikipedia,BZ,,,,agree
 BZ,Belize,GT,Guatemala,vf,90,wikipedia,BZ,,,,single
@@ -5803,7 +5803,7 @@ CA,Canada,GA,Gabon,ev,90,wikipedia,CA,,,,single
 CA,Canada,GM,Gambia,vf,30,wikipedia,CA,2026-08-30,,,single
 CA,Canada,GE,Georgia,vf,365,wikipedia,CA,,,,agree
 CA,Canada,DE,Germany,vf,90,wikipedia,CA,,,,official
-CA,Canada,GH,Ghana,ev,,wikipedia,CA,,,,single
+CA,Canada,GH,Ghana,ev,30,wikipedia,CA,,,,single
 CA,Canada,GR,Greece,vf,90,wikipedia,CA,,,,official
 CA,Canada,GD,Grenada,vf,90,wikipedia,CA,,,,agree
 CA,Canada,GT,Guatemala,vf,90,wikipedia,CA,,,,single
@@ -9903,7 +9903,7 @@ DZ,Algeria,GA,Gabon,ev,90,wikipedia,DZ,,,,single
 DZ,Algeria,GM,Gambia,vf,90,wikipedia,DZ,,,,single
 DZ,Algeria,GE,Georgia,ev,30,wikipedia,DZ,,,,single
 DZ,Algeria,DE,Germany,vr,,wikipedia,DZ,,,,official
-DZ,Algeria,GH,Ghana,voa,30,wikipedia,DZ,,,,single
+DZ,Algeria,GH,Ghana,ev,30,wikipedia,DZ,2026-12-12,,,single
 DZ,Algeria,GR,Greece,vr,,wikipedia,DZ,,,,official
 DZ,Algeria,GD,Grenada,vr,,wikipedia,DZ,,,,single
 DZ,Algeria,GT,Guatemala,vr,,wikipedia,DZ,,,,single
@@ -28679,7 +28679,7 @@ PG,Papua New Guinea,TM,Turkmenistan,vr,,wikipedia,PG,,,,single
 PG,Papua New Guinea,TV,Tuvalu,voa,30,wikipedia,PG,,,,single
 PG,Papua New Guinea,UG,Uganda,ev,90,wikipedia,PG,,,,single
 PG,Papua New Guinea,UA,Ukraine,vr,,wikipedia,PG,,,,single
-PG,Papua New Guinea,AE,United Arab Emirates,vr,,wikipedia,PG,,,,conflict
+PG,Papua New Guinea,AE,United Arab Emirates,vf,90,wikipedia,PG,2026-12-12,,,agree
 PG,Papua New Guinea,GB,United Kingdom,eta,180,wikipedia,PG,,,,official
 PG,Papua New Guinea,US,United States,vr,,wikipedia,PG,,,,official
 PG,Papua New Guinea,UY,Uruguay,vr,,wikipedia,PG,,,,single

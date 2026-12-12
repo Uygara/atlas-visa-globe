@@ -13126,7 +13126,10 @@ const RAW_PASSPORTS = {
         "GA",
         90
       ],
-      "GH",
+      [
+        "GH",
+        30
+      ],
       [
         "GN",
         90
@@ -39881,6 +39884,10 @@ const RAW_PASSPORTS = {
         30
       ],
       [
+        "GH",
+        30
+      ],
+      [
         "IR",
         30
       ],
@@ -40009,10 +40016,6 @@ const RAW_PASSPORTS = {
       [
         "KM",
         45
-      ],
-      [
-        "GH",
-        30
       ],
       [
         "GW",
@@ -63308,6 +63311,10 @@ const RAW_PASSPORTS = {
         60
       ],
       [
+        "AE",
+        90
+      ],
+      [
         "VU",
         120
       ],
@@ -71316,6 +71323,7 @@ const RAW_PASSPORTS = {
         90
       ],
       "GA",
+      "GH",
       "GN",
       "GW",
       [

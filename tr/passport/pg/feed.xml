@@ -5,8 +5,14 @@
   <link>https://travelnow.info/tr/passport/pg/</link>
   <description>Papua Yeni Gine pasaportuyla giriş kuralı değişen ülkeler. Kamuya açık vize politikası kaynaklarının (çoğunlukla Wikipedia) günlük karşılaştırmasından. Yola çıkmadan önce resmî kaynağa bak.</description>
   <language>tr</language>
-  <lastBuildDate>Thu, 21 May 2026 00:00:00 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 12 Dec 2026 00:00:00 GMT</lastBuildDate>
   <atom:link href="https://travelnow.info/tr/passport/pg/feed.xml" rel="self" type="application/rss+xml"/>
-
+  <item>
+    <title>Birleşik Arap Emirlikleri: Vize gerekli → Vizesiz</title>
+    <link>https://travelnow.info/tr/visa/ae/</link>
+    <guid isPermaLink="false">travelnow-PG-AE-2026-12-12-vf</guid>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+    <description>Papua Yeni Gine pasaportu için Birleşik Arap Emirlikleri: önce vize gerekli, şimdi vizesiz. 12 Aralık 2026 tarihli günlük veri kontrolünde görüldü.</description>
+  </item>
 </channel>
 </rss>

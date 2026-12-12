@@ -5,8 +5,14 @@
   <link>https://travelnow.info/tr/passport/bz/</link>
   <description>Belize pasaportuyla giriş kuralı değişen ülkeler. Kamuya açık vize politikası kaynaklarının (çoğunlukla Wikipedia) günlük karşılaştırmasından. Yola çıkmadan önce resmî kaynağa bak.</description>
   <language>tr</language>
-  <lastBuildDate>Thu, 21 May 2026 00:00:00 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 12 Dec 2026 00:00:00 GMT</lastBuildDate>
   <atom:link href="https://travelnow.info/tr/passport/bz/feed.xml" rel="self" type="application/rss+xml"/>
-
+  <item>
+    <title>Gana: Vize gerekli → e-Vize</title>
+    <link>https://travelnow.info/tr/visa/gh/</link>
+    <guid isPermaLink="false">travelnow-BZ-GH-2026-12-12-ev</guid>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+    <description>Belize pasaportu için Gana: önce vize gerekli, şimdi e-Vize. 12 Aralık 2026 tarihli günlük veri kontrolünde görüldü.</description>
+  </item>
 </channel>
 </rss>
