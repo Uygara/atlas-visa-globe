@@ -150,6 +150,9 @@
 
 ## Veri ve içerik
 
+- [ ] **1 Oca 2027 · IN → MY vize**: Malezya'nın Hintlilere 30 günlük muafiyeti bitiyor (Bernama, 7 Ara 2026, İçişleri Bakan Yardımcısı). O gün MyVISA sayfasından türü (eVisa/vize) oku, `STATUS_OVERRIDES` satırı + changelog. audit-data.js EXPIRING satırı hatırlatır.
+- [ ] **İzle · Doğu Libya**: Hammad hükümetinin 178 sayılı kararı (25 Kas 2026) Türklere vize harcı muafiyeti; yalnız doğu bölgesi, resmi metin okunamadı. Ülke verisi değişmedi.
+
 - [ ] **P2 · Vize ücreti verisi**: 80 çift; yüksek trafikli rotalar için genişlet.
 - [ ] **P3 · Güvenlik haritası: ABD düzyazısı**: TR, IN gibi ülkelerde ABD paragrafları bölge notu gibi görünüyor.
 - [ ] **P3 · Pasaport türleri: koşullu girişler** ("(biometric only)" satırları şu an dışarıda).
