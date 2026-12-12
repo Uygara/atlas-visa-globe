@@ -21,6 +21,8 @@
    geçerli ABD/İngiltere/Schengen vizesi olanlara: IN→UZ ev doğru, koşul notu eklenebilir. Resmî metinle doğrulanırsa uygula.
    **17 Ocak 2027: Arnavutluk, Kazakistan vatandaşlarına vizesizliği bitiriyor** (Qazinform, 1 Aralık; Arnavut resmî metni
    okunamadı). O gün Arnavut Dışişleri/Bakanlar Kurulu kararıyla doğrula, sonra KZ→AL `vr` override ve denetim satırı ekle.
+   **1 Ocak 2027: Çad, tüm Afrika ülkesi vatandaşlarına vizeyi kaldırıyor** (Temmuz 2026 duyurusu, haber: APA, Financial Afrik;
+   11 Aralık'ta resmî Çad kararnamesi okunamadı). O tarihte Çad hükümeti/Dışişleri metniyle doğrula, sonra Afrika→TD satırları.
    **Kongo → Güney Afrika (6 Aralık, #67):** Wikipedia CG'yi Güney Afrika e-Vize listesinden çıkardı (ETA'ya geçiş olabilir);
    DHA resmî listesi okunamadı, bizde CG→ZA `ev` duruyor. DHA ETA/e-Vize listesinden doğrula.
    **Çapraz kontrol:** `node backend/cross-check.js --print 20`. Resmî sayfa çelişkileri ilk sırada (BZ→UZ, BJ/HT/VU→MW, PS→ZA).
