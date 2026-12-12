@@ -30,6 +30,8 @@
 0. **Gelir testi (27 Kasım – 27 Aralık, yeni özellik yok):** `docs/revenue-test.md`. Her oturumda
    `node tools/analytics-report.js` "revenue test" satırı ve `node tools/usage-report.js` iki bekleme listesi satırı (randevu alarmı TR, Travel Pass global).
    27 Aralık'ta tablodaki ölçütlere göre karar ver. Tradedoubler bağlantısı gelince `_redirects` ve `go/axa-schengen*/index.html`'i değiştir.
+0-d. **Tasarım kimliği (`docs/DESIGN-PLAN.md`, 12 Aralık):** önce Uygar + İpek referans panosu (`docs/design-refs/`), sonra
+   Claude 3 maket. Canlıya en erken 28 Aralık (gelir testi ve 18 Aralık AdSense başvurusu bozulmasın). Yeni palet turu yok.
 0a. **AdSense (1 Aralık'ta reddedildi, sebep yazmıyor):** 18 Aralık'ta yeniden gönderilecek (zamanlanmış kontrol var). O güne kadar
    özgün, kaynaklı içerik eklemeye devam: yeni rehberler ve `data/destination-notes.js`'e ülke notları (şu an GB CA AU KR TH CY IE).
    Sıradaki aday ülkeler en çok aranan hedefler; ABD ve İrlanda resmî siteleri bot doğrulaması gösteriyor, tarayıcıdan oku.
