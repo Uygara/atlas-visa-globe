@@ -9,6 +9,38 @@
 window.CHANGELOG = [
   {
     date: "2026-12-12",
+    title: "MX → GH: vr → ev",
+    affects: { dest: "GH", passports: ["MX"] },
+    statusFrom: "vr", statusTo: "ev",
+    detectedAt: "2026-12-12T15:01:33Z",
+    source: {"page":"Visa_requirements_for_Mexican_citizens","revid":1391112946,"editedAt":"2026-12-12T11:51:39Z"},
+  },
+  {
+    date: "2026-12-12",
+    title: "PK → IN: vr → ban",
+    affects: { dest: "IN", passports: ["PK"] },
+    statusFrom: "vr", statusTo: "ban",
+    detectedAt: "2026-12-12T15:01:33Z",
+    source: {"page":"Visa_requirements_for_Pakistani_citizens","revid":1391115171,"editedAt":"2026-12-12T12:25:12Z"},
+  },
+  {
+    date: "2026-12-12",
+    title: "OM → GH: vr → ev",
+    affects: { dest: "GH", passports: ["OM"] },
+    statusFrom: "vr", statusTo: "ev",
+    detectedAt: "2026-12-12T15:01:33Z",
+    source: {"page":"Visa_requirements_for_Omani_citizens","revid":1391111657,"editedAt":"2026-12-12T11:33:09Z"},
+  },
+  {
+    date: "2026-12-12",
+    title: "DO → GH: vr → ev",
+    affects: { dest: "GH", passports: ["DO"] },
+    statusFrom: "vr", statusTo: "ev",
+    detectedAt: "2026-12-12T15:01:33Z",
+    source: {"page":"Visa_requirements_for_Dominican_Republic_citizens","revid":1391111510,"editedAt":"2026-12-12T11:30:41Z"},
+  },
+  {
+    date: "2026-12-12",
     title: "DZ → GH: voa → ev",
     affects: { dest: "GH", passports: ["DZ"] },
     statusFrom: "voa", statusTo: "ev",

@@ -7530,7 +7530,7 @@ CN,China,WS,Samoa,vf,30,wikipedia,CN,,,,single
 CN,China,SM,San Marino,vf,90,wikipedia,CN,,,,single
 CN,China,ST,São Tomé and Príncipe,ev,15,wikipedia,CN,,,,single
 CN,China,SA,Saudi Arabia,ev,90,wikipedia,CN,,,,single
-CN,China,SN,Senegal,vf,90,wikipedia,CN,2026-11-06,,,conflict
+CN,China,SN,Senegal,vf,90,wikipedia,CN,2026-11-06,,,single
 CN,China,RS,Serbia,vf,30,wikipedia,CN,,,,agree
 CN,China,XK,Kosovo,vr,,wikipedia,CN,,,,single
 CN,China,XN,Northern Cyprus,vf,,wikipedia,CN,,,,single
@@ -9698,7 +9698,7 @@ DO,Dominican Republic,GA,Gabon,ev,,wikipedia,DO,,,,single
 DO,Dominican Republic,GM,Gambia,vf,,wikipedia,DO,,,,single
 DO,Dominican Republic,GE,Georgia,vf,365,wikipedia,DO,,,,agree
 DO,Dominican Republic,DE,Germany,vr,,wikipedia,DO,,,,official
-DO,Dominican Republic,GH,Ghana,vr,,wikipedia,DO,,,,single
+DO,Dominican Republic,GH,Ghana,ev,,wikipedia,DO,2026-12-12,,,single
 DO,Dominican Republic,GR,Greece,vr,,wikipedia,DO,,,,official
 DO,Dominican Republic,GD,Grenada,vf,90,wikipedia,DO,,,,agree
 DO,Dominican Republic,GT,Guatemala,vr,,wikipedia,DO,,,,single
@@ -25484,7 +25484,7 @@ MX,Mexico,GA,Gabon,ev,90,wikipedia,MX,,,,single
 MX,Mexico,GM,Gambia,vr,,wikipedia,MX,,,,single
 MX,Mexico,GE,Georgia,vf,365,wikipedia,MX,,,,agree
 MX,Mexico,DE,Germany,vf,90,wikipedia,MX,,,,official
-MX,Mexico,GH,Ghana,vr,,wikipedia,MX,,,,single
+MX,Mexico,GH,Ghana,ev,30,wikipedia,MX,2026-12-12,,,single
 MX,Mexico,GR,Greece,vf,90,wikipedia,MX,,,,official
 MX,Mexico,GD,Grenada,vf,90,wikipedia,MX,,,,agree
 MX,Mexico,GT,Guatemala,vf,90,wikipedia,MX,,,,single
@@ -27944,7 +27944,7 @@ OM,Oman,GA,Gabon,ev,90,wikipedia,OM,,,,single
 OM,Oman,GM,Gambia,vr,,wikipedia,OM,,,,single
 OM,Oman,GE,Georgia,vf,365,wikipedia,OM,,,,agree
 OM,Oman,DE,Germany,vr,,wikipedia,OM,,,,official
-OM,Oman,GH,Ghana,vr,,wikipedia,OM,,,,single
+OM,Oman,GH,Ghana,ev,30,wikipedia,OM,2026-12-12,,,single
 OM,Oman,GR,Greece,vr,,wikipedia,OM,,,,official
 OM,Oman,GD,Grenada,vr,,wikipedia,OM,,,,single
 OM,Oman,GT,Guatemala,vr,,wikipedia,OM,,,,single
@@ -28980,7 +28980,7 @@ PK,Pakistan,HT,Haiti,vf,90,wikipedia,PK,,,,single
 PK,Pakistan,HN,Honduras,vr,,wikipedia,PK,,,,single
 PK,Pakistan,HU,Hungary,vr,,wikipedia,PK,,,,official
 PK,Pakistan,IS,Iceland,vr,,wikipedia,PK,,,,official
-PK,Pakistan,IN,India,vr,,wikipedia,PK,,,,single
+PK,Pakistan,IN,India,ban,,wikipedia,PK,2026-12-12,,,single
 PK,Pakistan,ID,Indonesia,ev,60,wikipedia,PK,,,,single
 PK,Pakistan,IR,Iran,vr,,wikipedia,PK,,,,single
 PK,Pakistan,IQ,Iraq,ev,30,wikipedia,PK,,,,single

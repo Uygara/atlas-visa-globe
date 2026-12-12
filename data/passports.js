@@ -16859,6 +16859,10 @@ const RAW_PASSPORTS = {
         90
       ],
       [
+        "GH",
+        30
+      ],
+      [
         "GN",
         90
       ],
@@ -17068,7 +17072,6 @@ const RAW_PASSPORTS = {
       "ER",
       "SZ",
       "GM",
-      "GH",
       "KP",
       "KW",
       "ML",
@@ -34320,7 +34323,9 @@ const RAW_PASSPORTS = {
         30
       ]
     ],
-    "ban": [],
+    "ban": [
+      "IN"
+    ],
     "cond": {
       "AM": [
         {
@@ -37334,6 +37339,10 @@ const RAW_PASSPORTS = {
       [
         "GA",
         90
+      ],
+      [
+        "GH",
+        30
       ],
       [
         "GN",
@@ -51238,6 +51247,7 @@ const RAW_PASSPORTS = {
         90
       ],
       "GA",
+      "GH",
       [
         "GN",
         90

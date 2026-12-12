@@ -62,7 +62,7 @@ rank,passport_iso2,passport_name,no_advance_visa_count,easy_access_count,idc_cou
 61,CR,Costa Rica,115,175,0,97,2,60,16,30,0
 62,PE,Peru,115,173,8,91,2,58,14,32,0
 63,MU,Mauritius,115,162,0,98,3,47,14,43,0
-64,MX,Mexico,114,175,0,100,3,61,11,30,0
+64,MX,Mexico,114,176,0,100,3,62,11,29,0
 65,VA,Vatican City,114,170,0,99,4,56,11,35,0
 66,DM,Dominica,114,167,0,98,0,53,16,38,0
 67,LC,Saint Lucia,109,160,0,93,0,51,16,45,0
@@ -105,7 +105,7 @@ rank,passport_iso2,passport_name,no_advance_visa_count,easy_access_count,idc_cou
 104,FJ,Fiji,66,126,0,50,0,60,16,79,0
 105,BH,Bahrain,65,118,5,42,3,53,15,87,0
 106,EC,Ecuador,64,124,8,40,0,60,16,81,0
-107,OM,Oman,64,117,5,43,3,53,13,88,0
+107,OM,Oman,64,118,5,43,3,54,13,87,0
 108,CN,China,62,128,0,51,0,66,11,77,0
 109,VU,Vanuatu,62,120,0,45,0,58,17,85,0
 110,BW,Botswana,61,108,0,50,0,47,11,97,0
@@ -135,7 +135,7 @@ rank,passport_iso2,passport_name,no_advance_visa_count,easy_access_count,idc_cou
 134,TN,Tunisia,50,102,0,37,0,52,13,103,0
 135,CV,Cabo Verde,50,100,0,39,0,50,11,105,0
 136,SL,Sierra Leone,50,96,0,41,0,46,9,109,0
-137,DO,Dominican Republic,49,110,0,36,0,61,13,95,0
+137,DO,Dominican Republic,49,111,0,36,0,62,13,94,0
 138,PH,Philippines,49,106,0,37,0,57,12,99,0
 139,SN,Senegal,49,103,0,35,0,54,14,102,0
 140,ZW,Zimbabwe,49,102,0,36,0,53,13,103,0
@@ -193,7 +193,7 @@ rank,passport_iso2,passport_name,no_advance_visa_count,easy_access_count,idc_cou
 192,IR,Iran,23,88,0,13,0,65,10,113,4
 193,NP,Nepal,21,88,0,9,0,67,12,117,0
 194,KP,North Korea,20,84,0,8,0,64,12,120,1
-195,PK,Pakistan,20,82,0,10,0,62,10,123,0
+195,PK,Pakistan,20,82,0,10,0,62,10,122,1
 196,IQ,Iraq,20,71,0,10,0,51,10,133,1
 197,YE,Yemen,17,86,0,7,0,69,10,118,1
 198,SY,Syria,15,68,0,5,0,53,10,134,3
