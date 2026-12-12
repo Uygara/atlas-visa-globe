@@ -40,6 +40,9 @@ const EXPIRING = [
   { what: "Vietnam Resolution 229/NQ-CP 45-day exemption (CZ/LU/SK → VN overrides; 12 countries)", ends: "2028-08-14" },
   { what: "North Macedonia visa-or-permit holder entry (_PERMIT_GLOBAL_UPGRADES MK rows)", ends: "2026-12-31" },
   { what: "Ireland Short Stay Visa Waiver Programme (IE rows in data/visa-conditions.js)", ends: "2026-12-31" },
+  // Bernama 7 Dec 2026 (Deputy Home Minister, Dewan Negara): Indians need a visa for Malaysia from 1 Jan 2027.
+  // On that date add an IN → MY STATUS_OVERRIDES row unless the scraped data already changed.
+  { what: "Malaysia 30-day visa exemption for Indian nationals (IN → MY)", ends: "2026-12-31" },
 ];
 for (const e of EXPIRING) {
   const d = days(e.ends);
