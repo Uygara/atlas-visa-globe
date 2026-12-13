@@ -10108,7 +10108,7 @@ EC,Ecuador,GA,Gabon,ev,90,wikipedia,EC,,,,single
 EC,Ecuador,GM,Gambia,vf,,wikipedia,EC,,,,single
 EC,Ecuador,GE,Georgia,vf,365,wikipedia,EC,,,,agree
 EC,Ecuador,DE,Germany,vr,,wikipedia,EC,,,,official
-EC,Ecuador,GH,Ghana,vr,,wikipedia,EC,,,,single
+EC,Ecuador,GH,Ghana,ev,,wikipedia,EC,2026-12-13,,,single
 EC,Ecuador,GR,Greece,vr,,wikipedia,EC,,,,official
 EC,Ecuador,GD,Grenada,vf,90,wikipedia,EC,,,,agree
 EC,Ecuador,GT,Guatemala,vr,,wikipedia,EC,,,,single
@@ -14414,7 +14414,7 @@ GY,Guyana,GA,Gabon,ev,90,wikipedia,GY,,,,single
 GY,Guyana,GM,Gambia,vf,90,wikipedia,GY,,,,single
 GY,Guyana,GE,Georgia,ev,30,wikipedia,GY,,,,agree
 GY,Guyana,DE,Germany,vr,,wikipedia,GY,,,,official
-GY,Guyana,GH,Ghana,vf,90,wikipedia,GY,,,,single
+GY,Guyana,GH,Ghana,ev,90,wikipedia,GY,2026-12-13,,,single
 GY,Guyana,GR,Greece,vr,,wikipedia,GY,,,,official
 GY,Guyana,GD,Grenada,vf,180,wikipedia,GY,,,,agree
 GY,Guyana,GT,Guatemala,vr,,wikipedia,GY,,,,single
@@ -35324,7 +35324,7 @@ TH,Thailand,GA,Gabon,ev,90,wikipedia,TH,,,,single
 TH,Thailand,GM,Gambia,vr,,wikipedia,TH,,,,single
 TH,Thailand,GE,Georgia,vf,365,wikipedia,TH,,,,agree
 TH,Thailand,DE,Germany,vr,,wikipedia,TH,,,,official
-TH,Thailand,GH,Ghana,vr,,wikipedia,TH,,,,single
+TH,Thailand,GH,Ghana,ev,,wikipedia,TH,2026-12-13,,,single
 TH,Thailand,GR,Greece,vr,,wikipedia,TH,,,,official
 TH,Thailand,GD,Grenada,vr,,wikipedia,TH,,,,single
 TH,Thailand,GT,Guatemala,vr,,wikipedia,TH,,,,single
@@ -38085,7 +38085,7 @@ US,United States,SL,Sierra Leone,ev,90,wikipedia,US,,,,single
 US,United States,SG,Singapore,vf,90,wikipedia,US,,,,single
 US,United States,SK,Slovakia,vf,90,wikipedia,US,,,,official
 US,United States,SI,Slovenia,vf,90,wikipedia,US,,,,official
-US,United States,SB,Solomon Islands,voa,90,wikipedia,US,,,,agree
+US,United States,SB,Solomon Islands,ev,90,wikipedia,US,2026-12-13,,,conflict
 US,United States,SO,Somalia,ev,30,wikipedia,US,,,,single
 US,United States,ZA,South Africa,vf,90,wikipedia,US,,,,agree
 US,United States,SS,South Sudan,ev,,wikipedia,US,,,,single

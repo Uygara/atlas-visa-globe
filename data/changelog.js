@@ -9,6 +9,38 @@
 window.CHANGELOG = [
   {
     date: "2026-12-13",
+    title: "US → SB: voa → ev",
+    affects: { dest: "SB", passports: ["US"] },
+    statusFrom: "voa", statusTo: "ev",
+    detectedAt: "2026-12-13T13:25:16Z",
+    source: {"page":"Visa_requirements_for_United_States_citizens","revid":1391297295,"editedAt":"2026-12-13T13:09:52Z"},
+  },
+  {
+    date: "2026-12-13",
+    title: "TH → GH: vr → ev",
+    affects: { dest: "GH", passports: ["TH"] },
+    statusFrom: "vr", statusTo: "ev",
+    detectedAt: "2026-12-13T13:25:16Z",
+    source: {"page":"Visa_requirements_for_Thai_citizens","revid":1391285161,"editedAt":"2026-12-13T11:14:18Z"},
+  },
+  {
+    date: "2026-12-13",
+    title: "EC → GH: vr → ev",
+    affects: { dest: "GH", passports: ["EC"] },
+    statusFrom: "vr", statusTo: "ev",
+    detectedAt: "2026-12-13T13:25:16Z",
+    source: {"page":"Visa_requirements_for_Ecuadorian_citizens","revid":1391284634,"editedAt":"2026-12-13T11:09:13Z"},
+  },
+  {
+    date: "2026-12-13",
+    title: "GY → GH: vf → ev",
+    affects: { dest: "GH", passports: ["GY"] },
+    statusFrom: "vf", statusTo: "ev",
+    detectedAt: "2026-12-13T13:25:16Z",
+    source: {"page":"Visa_requirements_for_Guyanese_citizens","revid":1391284926,"editedAt":"2026-12-13T11:11:58Z"},
+  },
+  {
+    date: "2026-12-13",
     title: "CY → GH: vr → ev",
     affects: { dest: "GH", passports: ["CY"] },
     statusFrom: "vr", statusTo: "ev",
