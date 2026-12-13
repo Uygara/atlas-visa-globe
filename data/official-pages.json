@@ -441,8 +441,8 @@
    "ignore": [
     "^(His Majesty|Minister|Ambassador|Ambassadors|Sayyid|Sheikh|Oman and|Oman,|Oman's|Omani|Undersecretary|Foreign Minister)\\b",
     "^Oman\\b(?!.*\\b(visas?|entry|citizens|nationals|passports?)\\b).{0,160}$",
-    "^(President|Prime Minister|Vice President|King|Queen|Crown Prince|Emir|Speaker)\\b.{0,120}$",
-    "^.{0,140}\\b(arrives in|arrives at|departs|concludes (a |an |his |her )?(official |state )?visit|holds talks|congratulates|condoles|sends (a )?message)\\b.{0,140}$"
+    "^(President|Prime Minister|Vice President|King|Queen|Crown Prince|Emir|Speaker|Political|Undersecretary|Secretary-General)\\b.{0,120}$",
+    "^.{0,140}\\b(arrives in|arrives at|departs|concludes (a |an |his |her )?(official |state )?visit|holds talks|congratulates|condoles|condolences|sends (a )?message|welcomes)\\b.{0,140}$"
    ]
   },
   {

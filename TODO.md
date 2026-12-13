@@ -23,6 +23,8 @@
    okunamadı). O gün Arnavut Dışişleri/Bakanlar Kurulu kararıyla doğrula, sonra KZ→AL `vr` override ve denetim satırı ekle.
    **Kongo → Güney Afrika (6 Aralık, #67):** Wikipedia CG'yi Güney Afrika e-Vize listesinden çıkardı (ETA'ya geçiş olabilir);
    DHA resmî listesi okunamadı, bizde CG→ZA `ev` duruyor. DHA ETA/e-Vize listesinden doğrula.
+   **Uganda → BAE diplomatik/hizmet pasaportu vizesiz (10 Şubat 2026'dan beri, #86):** Uganda Dışişleri açıklaması (UBC, 18 Şubat).
+   Diplomatik veri Wikipedia'dan geliyor ve override yolu yok; Wikipedia güncellenince kendiliğinden düzelir (P3).
    **Çapraz kontrol:** `node backend/cross-check.js --print 20`. Resmî sayfa çelişkileri ilk sırada (BZ→UZ, BJ/HT/VU→MW, PS→ZA).
    Resmî sayfa listesi büyütme: `data/official-pages.json`te `blocked` olmayan, çok ülke adı geçen sayfalara (AE, QA, OM, TW, IN,
    MY tablo biçiminde) `status/start/end` ekle; HK tablosu gibi satır satır olanlar için `DEST_ENTRY` deseni (visa-overrides).
