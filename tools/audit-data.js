@@ -43,6 +43,8 @@ const EXPIRING = [
   // Bernama 7 Dec 2026 (Deputy Home Minister, Dewan Negara): Indians need a visa for Malaysia from 1 Jan 2027.
   // On that date add an IN → MY STATUS_OVERRIDES row unless the scraped data already changed.
   { what: "Malaysia 30-day visa exemption for Indian nationals (IN → MY)", ends: "2026-12-31" },
+  // mfa.gov.by/en/visa/freemove/europe/ (read 13 Dec 2026): "until December 31, 2027 inclusive" (rule-change #86).
+  { what: "Belarus visa-free entry for 38 European countries (scraped BY rows)", ends: "2027-12-31" },
 ];
 for (const e of EXPIRING) {
   const d = days(e.ends);
