@@ -5,8 +5,22 @@
   <link>https://travelnow.info/tr/passport/me/</link>
   <description>Karadağ pasaportuyla giriş kuralı değişen ülkeler. Kamuya açık vize politikası kaynaklarının (çoğunlukla Wikipedia) günlük karşılaştırmasından. Yola çıkmadan önce resmî kaynağa bak.</description>
   <language>tr</language>
-  <lastBuildDate>Sun, 29 Nov 2026 00:00:00 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 14 Dec 2026 00:00:00 GMT</lastBuildDate>
   <atom:link href="https://travelnow.info/tr/passport/me/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Cezayir: e-Vize → Vize gerekli</title>
+    <link>https://travelnow.info/tr/visa/dz/</link>
+    <guid isPermaLink="false">travelnow-ME-DZ-2026-12-14-vr</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    <description>Karadağ pasaportu için Cezayir: önce e-Vize, şimdi vize gerekli. 14 Aralık 2026 tarihli günlük veri kontrolünde görüldü.</description>
+  </item>
+  <item>
+    <title>Gana: Vize gerekli → e-Vize</title>
+    <link>https://travelnow.info/tr/visa/gh/</link>
+    <guid isPermaLink="false">travelnow-ME-GH-2026-12-14-ev</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    <description>Karadağ pasaportu için Gana: önce vize gerekli, şimdi e-Vize. 14 Aralık 2026 tarihli günlük veri kontrolünde görüldü.</description>
+  </item>
   <item>
     <title>Türkiye: Vizesiz → Vize gerekli</title>
     <link>https://travelnow.info/tr/visa/tr/</link>

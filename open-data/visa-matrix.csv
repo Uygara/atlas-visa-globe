@@ -63,7 +63,7 @@ AD,Andorra,GA,Gabon,ev,,wikipedia,AD,,,,single
 AD,Andorra,GM,Gambia,vf,90,wikipedia,AD,,,,single
 AD,Andorra,GE,Georgia,vf,365,wikipedia,AD,,,,agree
 AD,Andorra,DE,Germany,vf,90,wikipedia,AD,,,,official
-AD,Andorra,GH,Ghana,vr,,wikipedia,AD,,,,single
+AD,Andorra,GH,Ghana,ev,90,wikipedia,AD,2026-12-14,,,single
 AD,Andorra,GR,Greece,vf,90,wikipedia,AD,,,,official
 AD,Andorra,GD,Grenada,vr,,wikipedia,AD,,,,single
 AD,Andorra,GT,Guatemala,vf,90,wikipedia,AD,,,,single
@@ -1293,7 +1293,7 @@ AO,Angola,GA,Gabon,ev,,wikipedia,AO,,,,single
 AO,Angola,GM,Gambia,vf,90,wikipedia,AO,,,,single
 AO,Angola,GE,Georgia,ev,120,wikipedia,AO,,,,single
 AO,Angola,DE,Germany,vr,,wikipedia,AO,,,,official
-AO,Angola,GH,Ghana,voa,30,wikipedia,AO,,,,single
+AO,Angola,GH,Ghana,ev,30,wikipedia,AO,2026-12-14,,,single
 AO,Angola,GR,Greece,vr,,wikipedia,AO,,,,official
 AO,Angola,GD,Grenada,vr,,wikipedia,AO,,,,single
 AO,Angola,GT,Guatemala,vr,,wikipedia,AO,,,,single
@@ -1498,7 +1498,7 @@ AR,Argentina,GA,Gabon,ev,90,wikipedia,AR,,,,single
 AR,Argentina,GM,Gambia,vr,,wikipedia,AR,,,,single
 AR,Argentina,GE,Georgia,vf,365,wikipedia,AR,,,,agree
 AR,Argentina,DE,Germany,vf,90,wikipedia,AR,,,,official
-AR,Argentina,GH,Ghana,vr,,wikipedia,AR,,,,single
+AR,Argentina,GH,Ghana,ev,,wikipedia,AR,2026-12-14,,,single
 AR,Argentina,GR,Greece,vf,90,wikipedia,AR,,,,official
 AR,Argentina,GD,Grenada,vf,30,wikipedia,AR,,,,agree
 AR,Argentina,GT,Guatemala,vf,90,wikipedia,AR,,,,single
@@ -1703,7 +1703,7 @@ AT,Austria,GA,Gabon,ev,90,wikipedia,AT,,,,single
 AT,Austria,GM,Gambia,vf,90,wikipedia,AT,,,,single
 AT,Austria,GE,Georgia,vf,365,wikipedia,AT,,,,single
 AT,Austria,DE,Germany,idc,,wikipedia,AT,,,,official
-AT,Austria,GH,Ghana,vr,,wikipedia,AT,,,,single
+AT,Austria,GH,Ghana,ev,90,wikipedia,AT,2026-12-14,,,single
 AT,Austria,GR,Greece,idc,,wikipedia,AT,,,,official
 AT,Austria,GD,Grenada,vf,90,wikipedia,AT,,,,single
 AT,Austria,GT,Guatemala,vf,90,wikipedia,AT,,,,single
@@ -2318,7 +2318,7 @@ BA,Bosnia and Herzegovina,GA,Gabon,ev,90,wikipedia,BA,,,,single
 BA,Bosnia and Herzegovina,GM,Gambia,vr,,wikipedia,BA,,,,single
 BA,Bosnia and Herzegovina,GE,Georgia,vf,365,wikipedia,BA,,,,agree
 BA,Bosnia and Herzegovina,DE,Germany,vf,90,wikipedia,BA,,,,official
-BA,Bosnia and Herzegovina,GH,Ghana,vr,,wikipedia,BA,,,,single
+BA,Bosnia and Herzegovina,GH,Ghana,ev,,wikipedia,BA,2026-12-14,,,single
 BA,Bosnia and Herzegovina,GR,Greece,vf,90,wikipedia,BA,,,,official
 BA,Bosnia and Herzegovina,GD,Grenada,vr,,wikipedia,BA,,,,conflict
 BA,Bosnia and Herzegovina,GT,Guatemala,vr,,wikipedia,BA,,,,single
@@ -2523,7 +2523,7 @@ BB,Barbados,GA,Gabon,ev,,wikipedia,BB,,,,single
 BB,Barbados,GM,Gambia,vf,90,wikipedia,BB,,,,single
 BB,Barbados,GE,Georgia,vf,365,wikipedia,BB,,,,agree
 BB,Barbados,DE,Germany,vf,90,wikipedia,BB,,,,official
-BB,Barbados,GH,Ghana,vf,60,wikipedia,BB,,,,single
+BB,Barbados,GH,Ghana,ev,90,wikipedia,BB,2026-12-14,,,single
 BB,Barbados,GR,Greece,vf,90,wikipedia,BB,,,,official
 BB,Barbados,GD,Grenada,vf,90,wikipedia,BB,,,,agree
 BB,Barbados,GT,Guatemala,vf,90,wikipedia,BB,,,,single
@@ -2933,7 +2933,7 @@ BE,Belgium,GA,Gabon,ev,90,wikipedia,BE,,,,single
 BE,Belgium,GM,Gambia,vf,90,wikipedia,BE,,,,single
 BE,Belgium,GE,Georgia,vf,365,wikipedia,BE,,,,single
 BE,Belgium,DE,Germany,idc,,wikipedia,BE,,,,official
-BE,Belgium,GH,Ghana,vr,,wikipedia,BE,,,,single
+BE,Belgium,GH,Ghana,ev,90,wikipedia,BE,2026-12-14,,,single
 BE,Belgium,GR,Greece,idc,,wikipedia,BE,,,,official
 BE,Belgium,GD,Grenada,vf,90,wikipedia,BE,,,,single
 BE,Belgium,GT,Guatemala,vf,90,wikipedia,BE,,,,single
@@ -3343,7 +3343,7 @@ BG,Bulgaria,GA,Gabon,ev,90,wikipedia,BG,,,,single
 BG,Bulgaria,GM,Gambia,vf,90,wikipedia,BG,,,,single
 BG,Bulgaria,GE,Georgia,vf,365,wikipedia,BG,,,,single
 BG,Bulgaria,DE,Germany,idc,,wikipedia,BG,,,,official
-BG,Bulgaria,GH,Ghana,vr,,wikipedia,BG,,,,single
+BG,Bulgaria,GH,Ghana,ev,90,wikipedia,BG,2026-12-14,,,single
 BG,Bulgaria,GR,Greece,idc,,wikipedia,BG,,,,official
 BG,Bulgaria,GD,Grenada,vf,90,wikipedia,BG,,,,single
 BG,Bulgaria,GT,Guatemala,vf,90,wikipedia,BG,,,,single
@@ -3753,7 +3753,7 @@ BI,Burundi,GA,Gabon,ev,90,wikipedia,BI,,,,single
 BI,Burundi,GM,Gambia,vf,,wikipedia,BI,,,,single
 BI,Burundi,GE,Georgia,ev,,wikipedia,BI,,,,single
 BI,Burundi,DE,Germany,vr,,wikipedia,BI,,,,official
-BI,Burundi,GH,Ghana,voa,30,wikipedia,BI,,,,single
+BI,Burundi,GH,Ghana,ev,30,wikipedia,BI,2026-12-14,,,single
 BI,Burundi,GR,Greece,vr,,wikipedia,BI,,,,official
 BI,Burundi,GD,Grenada,vr,,wikipedia,BI,,,,single
 BI,Burundi,GT,Guatemala,vr,,wikipedia,BI,,,,single
@@ -4778,7 +4778,7 @@ BS,Bahamas,GA,Gabon,ev,,wikipedia,BS,,,,single
 BS,Bahamas,GM,Gambia,vf,90,wikipedia,BS,,,,single
 BS,Bahamas,GE,Georgia,vf,365,wikipedia,BS,,,,agree
 BS,Bahamas,DE,Germany,vf,90,wikipedia,BS,,,,official
-BS,Bahamas,GH,Ghana,vf,90,wikipedia,BS,,,,single
+BS,Bahamas,GH,Ghana,ev,90,wikipedia,BS,2026-12-14,,,single
 BS,Bahamas,GR,Greece,vf,90,wikipedia,BS,,,,official
 BS,Bahamas,GD,Grenada,vf,90,wikipedia,BS,,,,agree
 BS,Bahamas,GT,Guatemala,vf,90,wikipedia,BS,,,,single
@@ -5393,7 +5393,7 @@ BY,Belarus,GA,Gabon,ev,90,wikipedia,BY,,,,single
 BY,Belarus,GM,Gambia,vr,,wikipedia,BY,,,,single
 BY,Belarus,GE,Georgia,vf,365,wikipedia,BY,,,,agree
 BY,Belarus,DE,Germany,vr,,wikipedia,BY,,,,official
-BY,Belarus,GH,Ghana,vr,,wikipedia,BY,,,,single
+BY,Belarus,GH,Ghana,ev,90,wikipedia,BY,2026-12-14,,,single
 BY,Belarus,GR,Greece,vr,,wikipedia,BY,,,,official
 BY,Belarus,GD,Grenada,voa,,wikipedia,BY,,,,agree
 BY,Belarus,GT,Guatemala,vr,,wikipedia,BY,,,,single
@@ -5803,7 +5803,7 @@ CA,Canada,GA,Gabon,ev,90,wikipedia,CA,,,,single
 CA,Canada,GM,Gambia,vf,30,wikipedia,CA,2026-08-30,,,single
 CA,Canada,GE,Georgia,vf,365,wikipedia,CA,,,,agree
 CA,Canada,DE,Germany,vf,90,wikipedia,CA,,,,official
-CA,Canada,GH,Ghana,ev,30,wikipedia,CA,,,,single
+CA,Canada,GH,Ghana,ev,60,wikipedia,CA,,,,single
 CA,Canada,GR,Greece,vf,90,wikipedia,CA,,,,official
 CA,Canada,GD,Grenada,vf,90,wikipedia,CA,,,,agree
 CA,Canada,GT,Guatemala,vf,90,wikipedia,CA,,,,single
@@ -6624,7 +6624,7 @@ CH,Switzerland,GA,Gabon,ev,90,wikipedia,CH,,,,single
 CH,Switzerland,GM,Gambia,vf,90,wikipedia,CH,,,,single
 CH,Switzerland,GE,Georgia,vf,365,wikipedia,CH,,,,agree
 CH,Switzerland,DE,Germany,idc,,wikipedia,CH,,,,official
-CH,Switzerland,GH,Ghana,vr,,wikipedia,CH,,,,single
+CH,Switzerland,GH,Ghana,ev,90,wikipedia,CH,2026-12-14,,,single
 CH,Switzerland,GR,Greece,idc,,wikipedia,CH,,,,official
 CH,Switzerland,GD,Grenada,vf,90,wikipedia,CH,,,,agree
 CH,Switzerland,GT,Guatemala,vf,90,wikipedia,CH,,,,single
@@ -8673,7 +8673,7 @@ CZ,Czech Republic,GA,Gabon,ev,90,wikipedia,CZ,,,,single
 CZ,Czech Republic,GM,Gambia,vf,90,wikipedia,CZ,,,,single
 CZ,Czech Republic,GE,Georgia,vf,365,wikipedia,CZ,,,,single
 CZ,Czech Republic,DE,Germany,idc,,wikipedia,CZ,,,,official
-CZ,Czech Republic,GH,Ghana,vr,,wikipedia,CZ,,,,single
+CZ,Czech Republic,GH,Ghana,ev,90,wikipedia,CZ,2026-12-14,,,single
 CZ,Czech Republic,GR,Greece,idc,,wikipedia,CZ,,,,official
 CZ,Czech Republic,GD,Grenada,vf,90,wikipedia,CZ,,,,single
 CZ,Czech Republic,GT,Guatemala,vf,90,wikipedia,CZ,,,,single
@@ -10313,7 +10313,7 @@ EE,Estonia,GA,Gabon,ev,90,wikipedia,EE,,,,single
 EE,Estonia,GM,Gambia,vf,90,wikipedia,EE,,,,single
 EE,Estonia,GE,Georgia,vf,365,wikipedia,EE,,,,single
 EE,Estonia,DE,Germany,idc,,wikipedia,EE,,,,official
-EE,Estonia,GH,Ghana,vr,,wikipedia,EE,,,,single
+EE,Estonia,GH,Ghana,ev,90,wikipedia,EE,2026-12-14,,,single
 EE,Estonia,GR,Greece,idc,,wikipedia,EE,,,,official
 EE,Estonia,GD,Grenada,vf,90,wikipedia,EE,,,,single
 EE,Estonia,GT,Guatemala,vf,90,wikipedia,EE,,,,single
@@ -10518,7 +10518,7 @@ EG,Egypt,GA,Gabon,ev,90,wikipedia,EG,,,,single
 EG,Egypt,GM,Gambia,vf,90,wikipedia,EG,,,,single
 EG,Egypt,GE,Georgia,ev,30,wikipedia,EG,,,,agree
 EG,Egypt,DE,Germany,vr,,wikipedia,EG,,,,official
-EG,Egypt,GH,Ghana,voa,60,wikipedia,EG,,,,single
+EG,Egypt,GH,Ghana,ev,90,wikipedia,EG,2026-12-14,,,single
 EG,Egypt,GR,Greece,vr,,wikipedia,EG,,,,official
 EG,Egypt,GD,Grenada,vr,,wikipedia,EG,,,,conflict
 EG,Egypt,GT,Guatemala,vr,,wikipedia,EG,,,,single
@@ -10929,7 +10929,7 @@ ES,Spain,GA,Gabon,ev,90,wikipedia,ES,,,,single
 ES,Spain,GM,Gambia,vf,90,wikipedia,ES,,,,single
 ES,Spain,GE,Georgia,vf,365,wikipedia,ES,,,,single
 ES,Spain,DE,Germany,idc,,wikipedia,ES,,,,official
-ES,Spain,GH,Ghana,vr,,wikipedia,ES,,,,single
+ES,Spain,GH,Ghana,ev,90,wikipedia,ES,2026-12-14,,,single
 ES,Spain,GR,Greece,idc,,wikipedia,ES,,,,official
 ES,Spain,GD,Grenada,vf,90,wikipedia,ES,,,,single
 ES,Spain,GT,Guatemala,vf,90,wikipedia,ES,,,,single
@@ -11338,7 +11338,7 @@ FI,Finland,GA,Gabon,ev,90,wikipedia,FI,,,,single
 FI,Finland,GM,Gambia,vf,90,wikipedia,FI,,,,single
 FI,Finland,GE,Georgia,vf,365,wikipedia,FI,,,,single
 FI,Finland,DE,Germany,idc,,wikipedia,FI,,,,official
-FI,Finland,GH,Ghana,vr,,wikipedia,FI,,,,single
+FI,Finland,GH,Ghana,ev,90,wikipedia,FI,2026-12-14,,,single
 FI,Finland,GR,Greece,idc,,wikipedia,FI,,,,official
 FI,Finland,GD,Grenada,vf,90,wikipedia,FI,,,,single
 FI,Finland,GT,Guatemala,vf,90,wikipedia,FI,,,,single
@@ -11749,7 +11749,7 @@ FM,Micronesia,GA,Gabon,ev,,wikipedia,FM,,,,single
 FM,Micronesia,GM,Gambia,vr,90,wikipedia,FM,,,,single
 FM,Micronesia,GE,Georgia,ev,90,wikipedia,FM,,,,agree
 FM,Micronesia,DE,Germany,vf,90,wikipedia,FM,,,,official
-FM,Micronesia,GH,Ghana,vr,,wikipedia,FM,,,,single
+FM,Micronesia,GH,Ghana,ev,90,wikipedia,FM,,,,single
 FM,Micronesia,GR,Greece,vf,90,wikipedia,FM,,,,official
 FM,Micronesia,GD,Grenada,vf,90,wikipedia,FM,,,,agree
 FM,Micronesia,GT,Guatemala,vr,,wikipedia,FM,,,,single
@@ -12569,7 +12569,7 @@ GD,Grenada,GA,Gabon,ev,,wikipedia,GD,,,,single
 GD,Grenada,GM,Gambia,vf,90,wikipedia,GD,,,,single
 GD,Grenada,GE,Georgia,ev,,wikipedia,GD,,,,agree
 GD,Grenada,DE,Germany,vf,90,wikipedia,GD,,,,official
-GD,Grenada,GH,Ghana,vf,30,wikipedia,GD,,,,single
+GD,Grenada,GH,Ghana,ev,30,wikipedia,GD,2026-12-14,,,single
 GD,Grenada,GR,Greece,vf,90,wikipedia,GD,,,,official
 GD,Grenada,GT,Guatemala,vr,,wikipedia,GD,,,,single
 GD,Grenada,GN,Guinea,ev,,wikipedia,GD,,,,single
@@ -12773,7 +12773,7 @@ GE,Georgia,FR,France,vf,90,wikipedia,GE,,,,official
 GE,Georgia,GA,Gabon,ev,90,wikipedia,GE,,,,single
 GE,Georgia,GM,Gambia,vr,,wikipedia,GE,,,,single
 GE,Georgia,DE,Germany,vf,90,wikipedia,GE,,,,official
-GE,Georgia,GH,Ghana,vr,,wikipedia,GE,,,,single
+GE,Georgia,GH,Ghana,ev,,wikipedia,GE,2026-12-14,,,single
 GE,Georgia,GR,Greece,vf,90,wikipedia,GE,,,,official
 GE,Georgia,GD,Grenada,vf,90,wikipedia,GE,,,,agree
 GE,Georgia,GT,Guatemala,vr,,wikipedia,GE,,,,single
@@ -13799,7 +13799,7 @@ GR,Greece,GA,Gabon,ev,90,wikipedia,GR,,,,single
 GR,Greece,GM,Gambia,vf,90,wikipedia,GR,,,,single
 GR,Greece,GE,Georgia,vf,365,wikipedia,GR,,,,single
 GR,Greece,DE,Germany,idc,,wikipedia,GR,,,,official
-GR,Greece,GH,Ghana,vr,,wikipedia,GR,,,,single
+GR,Greece,GH,Ghana,ev,90,wikipedia,GR,2026-12-14,,,single
 GR,Greece,GD,Grenada,vf,90,wikipedia,GR,,,,single
 GR,Greece,GT,Guatemala,vf,90,wikipedia,GR,,,,single
 GR,Greece,GN,Guinea,ev,90,wikipedia,GR,,,,single
@@ -15439,7 +15439,7 @@ HU,Hungary,GA,Gabon,ev,90,wikipedia,HU,,,,single
 HU,Hungary,GM,Gambia,vf,90,wikipedia,HU,,,,single
 HU,Hungary,GE,Georgia,vf,365,wikipedia,HU,,,,single
 HU,Hungary,DE,Germany,idc,,wikipedia,HU,,,,official
-HU,Hungary,GH,Ghana,vr,,wikipedia,HU,,,,single
+HU,Hungary,GH,Ghana,ev,90,wikipedia,HU,2026-12-14,,,single
 HU,Hungary,GR,Greece,idc,,wikipedia,HU,,,,official
 HU,Hungary,GD,Grenada,vf,90,wikipedia,HU,,,,single
 HU,Hungary,GT,Guatemala,vf,90,wikipedia,HU,,,,single
@@ -15849,7 +15849,7 @@ IE,Ireland,GA,Gabon,ev,90,wikipedia,IE,,,,single
 IE,Ireland,GM,Gambia,vf,90,wikipedia,IE,,,,single
 IE,Ireland,GE,Georgia,vf,365,wikipedia,IE,,,,single
 IE,Ireland,DE,Germany,idc,,wikipedia,IE,,,,official
-IE,Ireland,GH,Ghana,vr,,wikipedia,IE,,,,single
+IE,Ireland,GH,Ghana,ev,90,wikipedia,IE,2026-12-14,,,single
 IE,Ireland,GR,Greece,idc,,wikipedia,IE,,,,official
 IE,Ireland,GD,Grenada,vf,90,wikipedia,IE,,,,single
 IE,Ireland,GT,Guatemala,vf,90,wikipedia,IE,,,,single
@@ -16259,7 +16259,7 @@ IN,India,GA,Gabon,ev,90,wikipedia,IN,,,,single
 IN,India,GM,Gambia,vf,90,wikipedia,IN,,,,single
 IN,India,GE,Georgia,ev,30,wikipedia,IN,,,,agree
 IN,India,DE,Germany,vr,,wikipedia,IN,,,,official
-IN,India,GH,Ghana,vr,,wikipedia,IN,,,,single
+IN,India,GH,Ghana,ev,,wikipedia,IN,2026-12-14,,,single
 IN,India,GR,Greece,vr,,wikipedia,IN,,,,official
 IN,India,GD,Grenada,vf,90,wikipedia,IN,,,,agree
 IN,India,GT,Guatemala,vr,,wikipedia,IN,,,,single
@@ -16874,7 +16874,7 @@ IS,Iceland,GA,Gabon,ev,90,wikipedia,IS,,,,single
 IS,Iceland,GM,Gambia,vr,,wikipedia,IS,,,,single
 IS,Iceland,GE,Georgia,vf,365,wikipedia,IS,,,,agree
 IS,Iceland,DE,Germany,idc,,wikipedia,IS,,,,official
-IS,Iceland,GH,Ghana,vr,,wikipedia,IS,,,,single
+IS,Iceland,GH,Ghana,ev,90,wikipedia,IS,2026-12-14,,,single
 IS,Iceland,GR,Greece,idc,,wikipedia,IS,,,,official
 IS,Iceland,GD,Grenada,vf,90,wikipedia,IS,,,,agree
 IS,Iceland,GT,Guatemala,vf,90,wikipedia,IS,,,,single
@@ -17079,7 +17079,7 @@ IT,Italy,GA,Gabon,ev,90,wikipedia,IT,,,,single
 IT,Italy,GM,Gambia,vf,90,wikipedia,IT,,,,single
 IT,Italy,GE,Georgia,vf,365,wikipedia,IT,,,,single
 IT,Italy,DE,Germany,idc,,wikipedia,IT,,,,official
-IT,Italy,GH,Ghana,vr,,wikipedia,IT,,,,single
+IT,Italy,GH,Ghana,ev,90,wikipedia,IT,2026-12-14,,,single
 IT,Italy,GR,Greece,idc,,wikipedia,IT,,,,official
 IT,Italy,GD,Grenada,vf,90,wikipedia,IT,,,,single
 IT,Italy,GT,Guatemala,vf,90,wikipedia,IT,,,,single
@@ -18514,7 +18514,7 @@ KI,Kiribati,GA,Gabon,ev,90,wikipedia,KI,,,,single
 KI,Kiribati,GM,Gambia,vf,90,wikipedia,KI,,,,single
 KI,Kiribati,GE,Georgia,ev,90,wikipedia,KI,,,,agree
 KI,Kiribati,DE,Germany,vf,90,wikipedia,KI,,,,official
-KI,Kiribati,GH,Ghana,vr,,wikipedia,KI,,,,single
+KI,Kiribati,GH,Ghana,ev,90,wikipedia,KI,2026-12-14,,,single
 KI,Kiribati,GR,Greece,vf,90,wikipedia,KI,,,,official
 KI,Kiribati,GD,Grenada,vf,90,wikipedia,KI,,,,agree
 KI,Kiribati,GT,Guatemala,vr,,wikipedia,KI,,,,single
@@ -20564,7 +20564,7 @@ LI,Liechtenstein,GA,Gabon,ev,,wikipedia,LI,,,,single
 LI,Liechtenstein,GM,Gambia,vf,90,wikipedia,LI,,,,single
 LI,Liechtenstein,GE,Georgia,vf,365,wikipedia,LI,,,,agree
 LI,Liechtenstein,DE,Germany,idc,,wikipedia,LI,,,,official
-LI,Liechtenstein,GH,Ghana,vr,,wikipedia,LI,,,,single
+LI,Liechtenstein,GH,Ghana,ev,90,wikipedia,LI,2026-12-14,,,single
 LI,Liechtenstein,GR,Greece,idc,,wikipedia,LI,,,,official
 LI,Liechtenstein,GD,Grenada,vf,90,wikipedia,LI,,,,agree
 LI,Liechtenstein,GT,Guatemala,vf,90,wikipedia,LI,,,,single
@@ -20769,7 +20769,7 @@ LK,Sri Lanka,GA,Gabon,ev,90,wikipedia,LK,,,,single
 LK,Sri Lanka,GM,Gambia,vf,90,wikipedia,LK,,,,single
 LK,Sri Lanka,GE,Georgia,vr,,wikipedia,LK,,,,single
 LK,Sri Lanka,DE,Germany,vr,,wikipedia,LK,,,,official
-LK,Sri Lanka,GH,Ghana,vr,,wikipedia,LK,,,,single
+LK,Sri Lanka,GH,Ghana,ev,,wikipedia,LK,2026-12-14,,,single
 LK,Sri Lanka,GR,Greece,vr,,wikipedia,LK,,,,official
 LK,Sri Lanka,GD,Grenada,vf,90,wikipedia,LK,,,,agree
 LK,Sri Lanka,GT,Guatemala,vr,,wikipedia,LK,,,,single
@@ -21589,7 +21589,7 @@ LU,Luxembourg,GA,Gabon,ev,90,wikipedia,LU,,,,single
 LU,Luxembourg,GM,Gambia,vf,90,wikipedia,LU,,,,single
 LU,Luxembourg,GE,Georgia,vf,365,wikipedia,LU,,,,single
 LU,Luxembourg,DE,Germany,idc,,wikipedia,LU,,,,official
-LU,Luxembourg,GH,Ghana,vr,,wikipedia,LU,,,,single
+LU,Luxembourg,GH,Ghana,ev,90,wikipedia,LU,2026-12-14,,,single
 LU,Luxembourg,GR,Greece,idc,,wikipedia,LU,,,,official
 LU,Luxembourg,GD,Grenada,vf,90,wikipedia,LU,,,,single
 LU,Luxembourg,GT,Guatemala,vf,90,wikipedia,LU,,,,single
@@ -21794,7 +21794,7 @@ LV,Latvia,GA,Gabon,ev,90,wikipedia,LV,,,,single
 LV,Latvia,GM,Gambia,vf,90,wikipedia,LV,,,,single
 LV,Latvia,GE,Georgia,vf,365,wikipedia,LV,,,,single
 LV,Latvia,DE,Germany,idc,,wikipedia,LV,,,,official
-LV,Latvia,GH,Ghana,vr,,wikipedia,LV,,,,single
+LV,Latvia,GH,Ghana,ev,90,wikipedia,LV,2026-12-14,,,single
 LV,Latvia,GR,Greece,idc,,wikipedia,LV,,,,official
 LV,Latvia,GD,Grenada,vf,90,wikipedia,LV,,,,single
 LV,Latvia,GT,Guatemala,vf,90,wikipedia,LV,,,,single
@@ -22409,7 +22409,7 @@ MC,Monaco,GA,Gabon,ev,,wikipedia,MC,,,,single
 MC,Monaco,GM,Gambia,vf,90,wikipedia,MC,,,,single
 MC,Monaco,GE,Georgia,vf,365,wikipedia,MC,,,,agree
 MC,Monaco,DE,Germany,vf,90,wikipedia,MC,,,,official
-MC,Monaco,GH,Ghana,vr,,wikipedia,MC,,,,single
+MC,Monaco,GH,Ghana,ev,90,wikipedia,MC,2026-12-14,,,single
 MC,Monaco,GR,Greece,vf,90,wikipedia,MC,,,,official
 MC,Monaco,GD,Grenada,vf,90,wikipedia,MC,,,,agree
 MC,Monaco,GT,Guatemala,vf,90,wikipedia,MC,,,,single
@@ -22756,7 +22756,7 @@ MD,Moldova,FK,Falkland Islands,vr,,curated,MD,,,,single
 MD,Moldova,PR,Puerto Rico,vr,,curated,MD,,,,single
 ME,Montenegro,AF,Afghanistan,ev,30,wikipedia,ME,,,,single
 ME,Montenegro,AL,Albania,idc,90,wikipedia,ME,,,,agree
-ME,Montenegro,DZ,Algeria,ev,,wikipedia,ME,,,,single
+ME,Montenegro,DZ,Algeria,vr,,wikipedia,ME,2026-12-14,,,single
 ME,Montenegro,AD,Andorra,vf,90,wikipedia,ME,,,,single
 ME,Montenegro,AO,Angola,vr,,wikipedia,ME,,,,single
 ME,Montenegro,AG,Antigua and Barbuda,ev,,wikipedia,ME,,,,single
@@ -22819,7 +22819,7 @@ ME,Montenegro,GA,Gabon,ev,90,wikipedia,ME,,,,single
 ME,Montenegro,GM,Gambia,vr,,wikipedia,ME,,,,single
 ME,Montenegro,GE,Georgia,vf,365,wikipedia,ME,,,,agree
 ME,Montenegro,DE,Germany,vf,90,wikipedia,ME,,,,official
-ME,Montenegro,GH,Ghana,vr,,wikipedia,ME,,,,single
+ME,Montenegro,GH,Ghana,ev,90,wikipedia,ME,2026-12-14,,,single
 ME,Montenegro,GR,Greece,vf,90,wikipedia,ME,,,,official
 ME,Montenegro,GD,Grenada,voa,90,wikipedia,ME,,,,agree
 ME,Montenegro,GT,Guatemala,vr,,wikipedia,ME,,,,single
@@ -23229,7 +23229,7 @@ MH,Marshall Islands,GA,Gabon,ev,,wikipedia,MH,,,,single
 MH,Marshall Islands,GM,Gambia,vr,,wikipedia,MH,,,,single
 MH,Marshall Islands,GE,Georgia,ev,90,wikipedia,MH,,,,agree
 MH,Marshall Islands,DE,Germany,vf,90,wikipedia,MH,,,,official
-MH,Marshall Islands,GH,Ghana,vr,,wikipedia,MH,,,,single
+MH,Marshall Islands,GH,Ghana,ev,90,wikipedia,MH,2026-12-14,,,single
 MH,Marshall Islands,GR,Greece,vf,90,wikipedia,MH,,,,official
 MH,Marshall Islands,GD,Grenada,vr,,wikipedia,MH,,,,single
 MH,Marshall Islands,GT,Guatemala,vf,90,wikipedia,MH,,,,single
@@ -23434,7 +23434,7 @@ MK,North Macedonia,GA,Gabon,ev,90,wikipedia,MK,,,,single
 MK,North Macedonia,GM,Gambia,vr,,wikipedia,MK,,,,single
 MK,North Macedonia,GE,Georgia,vf,90,wikipedia,MK,,,,agree
 MK,North Macedonia,DE,Germany,vf,90,wikipedia,MK,,,,official
-MK,North Macedonia,GH,Ghana,vr,,wikipedia,MK,,,,single
+MK,North Macedonia,GH,Ghana,ev,90,wikipedia,MK,2026-12-14,,,single
 MK,North Macedonia,GR,Greece,vf,90,wikipedia,MK,,,,official
 MK,North Macedonia,GD,Grenada,voa,90,wikipedia,MK,,,,agree
 MK,North Macedonia,GT,Guatemala,vf,90,wikipedia,MK,,,,single
@@ -24664,7 +24664,7 @@ MT,Malta,GA,Gabon,ev,90,wikipedia,MT,,,,single
 MT,Malta,GM,Gambia,vf,90,wikipedia,MT,,,,single
 MT,Malta,GE,Georgia,vf,365,wikipedia,MT,,,,single
 MT,Malta,DE,Germany,idc,,wikipedia,MT,,,,official
-MT,Malta,GH,Ghana,vr,,wikipedia,MT,,,,single
+MT,Malta,GH,Ghana,ev,90,wikipedia,MT,2026-12-14,,,single
 MT,Malta,GR,Greece,idc,,wikipedia,MT,,,,official
 MT,Malta,GD,Grenada,vf,90,wikipedia,MT,,,,single
 MT,Malta,GT,Guatemala,vf,90,wikipedia,MT,,,,single
@@ -26919,7 +26919,7 @@ NL,Netherlands,GA,Gabon,ev,90,wikipedia,NL,,,,single
 NL,Netherlands,GM,Gambia,vf,90,wikipedia,NL,,,,single
 NL,Netherlands,GE,Georgia,vf,365,wikipedia,NL,,,,single
 NL,Netherlands,DE,Germany,idc,,wikipedia,NL,,,,official
-NL,Netherlands,GH,Ghana,vr,,wikipedia,NL,,,,single
+NL,Netherlands,GH,Ghana,ev,,wikipedia,NL,2026-12-14,,,single
 NL,Netherlands,GR,Greece,idc,,wikipedia,NL,,,,official
 NL,Netherlands,GD,Grenada,vf,90,wikipedia,NL,,,,single
 NL,Netherlands,GT,Guatemala,vf,90,wikipedia,NL,,,,single
@@ -27124,7 +27124,7 @@ NO,Norway,GA,Gabon,ev,90,wikipedia,NO,,,,single
 NO,Norway,GM,Gambia,vf,90,wikipedia,NO,,,,single
 NO,Norway,GE,Georgia,vf,365,wikipedia,NO,,,,agree
 NO,Norway,DE,Germany,idc,,wikipedia,NO,,,,official
-NO,Norway,GH,Ghana,vr,,wikipedia,NO,,,,single
+NO,Norway,GH,Ghana,ev,90,wikipedia,NO,2026-12-14,,,single
 NO,Norway,GR,Greece,idc,,wikipedia,NO,,,,official
 NO,Norway,GD,Grenada,vf,90,wikipedia,NO,,,,agree
 NO,Norway,GT,Guatemala,vf,90,wikipedia,NO,,,,single
@@ -27534,7 +27534,7 @@ NR,Nauru,GA,Gabon,ev,,wikipedia,NR,,,,single
 NR,Nauru,GM,Gambia,vf,90,wikipedia,NR,,,,single
 NR,Nauru,GE,Georgia,ev,90,wikipedia,NR,,,,single
 NR,Nauru,DE,Germany,vr,,wikipedia,NR,,,,official
-NR,Nauru,GH,Ghana,vr,,wikipedia,NR,,,,single
+NR,Nauru,GH,Ghana,ev,90,wikipedia,NR,,,,single
 NR,Nauru,GR,Greece,vr,,wikipedia,NR,,,,official
 NR,Nauru,GD,Grenada,vf,90,wikipedia,NR,,,,agree
 NR,Nauru,GT,Guatemala,vf,90,wikipedia,NR,,,,single
@@ -28559,7 +28559,7 @@ PG,Papua New Guinea,GA,Gabon,ev,90,wikipedia,PG,,,,single
 PG,Papua New Guinea,GM,Gambia,vf,90,wikipedia,PG,,,,single
 PG,Papua New Guinea,GE,Georgia,ev,30,wikipedia,PG,,,,agree
 PG,Papua New Guinea,DE,Germany,vr,,wikipedia,PG,,,,official
-PG,Papua New Guinea,GH,Ghana,vr,,wikipedia,PG,,,,single
+PG,Papua New Guinea,GH,Ghana,ev,90,wikipedia,PG,,,,single
 PG,Papua New Guinea,GR,Greece,vr,,wikipedia,PG,,,,official
 PG,Papua New Guinea,GD,Grenada,vf,90,wikipedia,PG,,,,agree
 PG,Papua New Guinea,GT,Guatemala,vr,,wikipedia,PG,,,,single
@@ -29174,7 +29174,7 @@ PL,Poland,GA,Gabon,ev,90,wikipedia,PL,,,,single
 PL,Poland,GM,Gambia,vf,90,wikipedia,PL,,,,single
 PL,Poland,GE,Georgia,vf,365,wikipedia,PL,,,,single
 PL,Poland,DE,Germany,idc,,wikipedia,PL,,,,official
-PL,Poland,GH,Ghana,vr,,wikipedia,PL,,,,single
+PL,Poland,GH,Ghana,ev,90,wikipedia,PL,2026-12-14,,,single
 PL,Poland,GR,Greece,idc,,wikipedia,PL,,,,official
 PL,Poland,GD,Grenada,vf,90,wikipedia,PL,,,,single
 PL,Poland,GT,Guatemala,vf,90,wikipedia,PL,,,,single
@@ -29379,7 +29379,7 @@ PS,Palestine,GA,Gabon,ev,90,wikipedia,PS,,,,single
 PS,Palestine,GM,Gambia,vr,,wikipedia,PS,,,,single
 PS,Palestine,GE,Georgia,vr,,wikipedia,PS,,,,single
 PS,Palestine,DE,Germany,vr,,wikipedia,PS,,,,official
-PS,Palestine,GH,Ghana,ev,,wikipedia,PS,,,,single
+PS,Palestine,GH,Ghana,ev,90,wikipedia,PS,,,,single
 PS,Palestine,GR,Greece,vr,,wikipedia,PS,,,,official
 PS,Palestine,GD,Grenada,vr,,wikipedia,PS,,,,single
 PS,Palestine,GT,Guatemala,vr,,wikipedia,PS,,,,single
@@ -29584,7 +29584,7 @@ PT,Portugal,GA,Gabon,ev,90,wikipedia,PT,,,,single
 PT,Portugal,GM,Gambia,vf,90,wikipedia,PT,,,,single
 PT,Portugal,GE,Georgia,vf,365,wikipedia,PT,,,,single
 PT,Portugal,DE,Germany,idc,,wikipedia,PT,,,,official
-PT,Portugal,GH,Ghana,vr,,wikipedia,PT,,,,single
+PT,Portugal,GH,Ghana,ev,90,wikipedia,PT,2026-12-14,,,single
 PT,Portugal,GR,Greece,idc,,wikipedia,PT,,,,official
 PT,Portugal,GD,Grenada,vf,90,wikipedia,PT,,,,single
 PT,Portugal,GT,Guatemala,vf,90,wikipedia,PT,,,,single
@@ -29789,7 +29789,7 @@ PW,Palau,GA,Gabon,ev,90,wikipedia,PW,,,,single
 PW,Palau,GM,Gambia,vr,,wikipedia,PW,,,,single
 PW,Palau,GE,Georgia,ev,90,wikipedia,PW,,,,agree
 PW,Palau,DE,Germany,vf,90,wikipedia,PW,,,,official
-PW,Palau,GH,Ghana,vr,,wikipedia,PW,,,,single
+PW,Palau,GH,Ghana,ev,90,wikipedia,PW,,,,single
 PW,Palau,GR,Greece,vf,90,wikipedia,PW,,,,official
 PW,Palau,GD,Grenada,vr,90,wikipedia,PW,,,,conflict
 PW,Palau,GT,Guatemala,vr,,wikipedia,PW,,,,single
@@ -30609,7 +30609,7 @@ RS,Serbia,GA,Gabon,ev,90,wikipedia,RS,,,,single
 RS,Serbia,GM,Gambia,vf,90,wikipedia,RS,,,,single
 RS,Serbia,GE,Georgia,vf,365,wikipedia,RS,,,,agree
 RS,Serbia,DE,Germany,vf,90,wikipedia,RS,,,,official
-RS,Serbia,GH,Ghana,vr,,wikipedia,RS,,,,single
+RS,Serbia,GH,Ghana,ev,90,wikipedia,RS,2026-12-14,,,single
 RS,Serbia,GR,Greece,vf,90,wikipedia,RS,,,,official
 RS,Serbia,GD,Grenada,vf,90,wikipedia,RS,,,,agree
 RS,Serbia,GT,Guatemala,vr,,wikipedia,RS,,,2023-09-22,single
@@ -31429,7 +31429,7 @@ SB,Solomon Islands,GA,Gabon,ev,90,wikipedia,SB,,,,single
 SB,Solomon Islands,GM,Gambia,vf,90,wikipedia,SB,,,,single
 SB,Solomon Islands,GE,Georgia,ev,90,wikipedia,SB,,,,agree
 SB,Solomon Islands,DE,Germany,vf,90,wikipedia,SB,,,,official
-SB,Solomon Islands,GH,Ghana,vr,,wikipedia,SB,,,,single
+SB,Solomon Islands,GH,Ghana,ev,90,wikipedia,SB,,,,single
 SB,Solomon Islands,GR,Greece,vf,90,wikipedia,SB,,,,official
 SB,Solomon Islands,GD,Grenada,vf,90,wikipedia,SB,,,,agree
 SB,Solomon Islands,GT,Guatemala,vf,90,wikipedia,SB,,,,single
@@ -32044,7 +32044,7 @@ SE,Sweden,GA,Gabon,ev,90,wikipedia,SE,,,,single
 SE,Sweden,GM,Gambia,vf,90,wikipedia,SE,,,,single
 SE,Sweden,GE,Georgia,vf,365,wikipedia,SE,,,,single
 SE,Sweden,DE,Germany,idc,,wikipedia,SE,,,,official
-SE,Sweden,GH,Ghana,vr,,wikipedia,SE,,,,single
+SE,Sweden,GH,Ghana,ev,90,wikipedia,SE,2026-12-14,,,single
 SE,Sweden,GR,Greece,idc,,wikipedia,SE,,,,official
 SE,Sweden,GD,Grenada,vf,90,wikipedia,SE,,,,single
 SE,Sweden,GT,Guatemala,vf,90,wikipedia,SE,,,,single
@@ -32249,7 +32249,7 @@ SG,Singapore,GA,Gabon,ev,90,wikipedia,SG,2026-06-14,,,single
 SG,Singapore,GM,Gambia,vf,90,wikipedia,SG,,,,single
 SG,Singapore,GE,Georgia,vf,365,wikipedia,SG,,,,agree
 SG,Singapore,DE,Germany,vf,90,wikipedia,SG,,,,official
-SG,Singapore,GH,Ghana,vf,60,wikipedia,SG,,,,single
+SG,Singapore,GH,Ghana,ev,90,wikipedia,SG,2026-12-14,,,single
 SG,Singapore,GR,Greece,vf,90,wikipedia,SG,,,,official
 SG,Singapore,GD,Grenada,vf,90,wikipedia,SG,,,,agree
 SG,Singapore,GT,Guatemala,vf,90,wikipedia,SG,,,,single
@@ -32659,7 +32659,7 @@ SK,Slovakia,GA,Gabon,ev,90,wikipedia,SK,,,,single
 SK,Slovakia,GM,Gambia,vf,90,wikipedia,SK,,,,single
 SK,Slovakia,GE,Georgia,vf,365,wikipedia,SK,,,,single
 SK,Slovakia,DE,Germany,idc,,wikipedia,SK,,,,official
-SK,Slovakia,GH,Ghana,vr,,wikipedia,SK,,,,single
+SK,Slovakia,GH,Ghana,ev,90,wikipedia,SK,2026-12-14,,,single
 SK,Slovakia,GR,Greece,idc,,wikipedia,SK,,,,official
 SK,Slovakia,GD,Grenada,vf,90,wikipedia,SK,,,,single
 SK,Slovakia,GT,Guatemala,vf,90,wikipedia,SK,,,,single
@@ -33069,7 +33069,7 @@ SM,San Marino,GA,Gabon,ev,,wikipedia,SM,,,,single
 SM,San Marino,GM,Gambia,vf,90,wikipedia,SM,,,,single
 SM,San Marino,GE,Georgia,vf,365,wikipedia,SM,,,,agree
 SM,San Marino,DE,Germany,vf,90,wikipedia,SM,,,,official
-SM,San Marino,GH,Ghana,vr,,wikipedia,SM,,,,single
+SM,San Marino,GH,Ghana,ev,90,wikipedia,SM,2026-12-14,,,single
 SM,San Marino,GR,Greece,vf,90,wikipedia,SM,,,,official
 SM,San Marino,GD,Grenada,vf,90,wikipedia,SM,,,,agree
 SM,San Marino,GT,Guatemala,vf,90,wikipedia,SM,,,,single
@@ -33684,7 +33684,7 @@ SR,Suriname,GA,Gabon,ev,90,wikipedia,SR,,,,single
 SR,Suriname,GM,Gambia,vr,,wikipedia,SR,,,,single
 SR,Suriname,GE,Georgia,ev,90,wikipedia,SR,,,,agree
 SR,Suriname,DE,Germany,vr,,wikipedia,SR,,,,official
-SR,Suriname,GH,Ghana,vr,,wikipedia,SR,,,,single
+SR,Suriname,GH,Ghana,ev,,wikipedia,SR,,,,single
 SR,Suriname,GR,Greece,vr,,wikipedia,SR,,,,official
 SR,Suriname,GD,Grenada,vf,90,wikipedia,SR,,,,agree
 SR,Suriname,GT,Guatemala,vr,,wikipedia,SR,,,,single
@@ -34298,7 +34298,7 @@ SV,El Salvador,GA,Gabon,ev,90,wikipedia,SV,,,,single
 SV,El Salvador,GM,Gambia,vr,,wikipedia,SV,,,,single
 SV,El Salvador,GE,Georgia,vf,365,wikipedia,SV,,,,agree
 SV,El Salvador,DE,Germany,vf,90,wikipedia,SV,,,,official
-SV,El Salvador,GH,Ghana,vr,,wikipedia,SV,,,,single
+SV,El Salvador,GH,Ghana,ev,,wikipedia,SV,2026-12-14,,,single
 SV,El Salvador,GR,Greece,vf,90,wikipedia,SV,,,,official
 SV,El Salvador,GD,Grenada,vf,90,wikipedia,SV,,,,agree
 SV,El Salvador,GT,Guatemala,vf,90,wikipedia,SV,,,,single
@@ -34504,7 +34504,7 @@ SY,Syria,GA,Gabon,ev,90,wikipedia,SY,,,,single
 SY,Syria,GM,Gambia,vr,,wikipedia,SY,,,,single
 SY,Syria,GE,Georgia,vr,,wikipedia,SY,,,,single
 SY,Syria,DE,Germany,vr,,wikipedia,SY,,,,official
-SY,Syria,GH,Ghana,vr,,wikipedia,SY,,,,single
+SY,Syria,GH,Ghana,ev,,wikipedia,SY,2026-12-14,,,single
 SY,Syria,GR,Greece,vr,,wikipedia,SY,,,,official
 SY,Syria,GD,Grenada,vr,,wikipedia,SY,,,,single
 SY,Syria,GT,Guatemala,vr,,wikipedia,SY,,,,single
@@ -35529,7 +35529,7 @@ TJ,Tajikistan,GA,Gabon,ev,90,wikipedia,TJ,,,,single
 TJ,Tajikistan,GM,Gambia,vf,90,wikipedia,TJ,,,,single
 TJ,Tajikistan,GE,Georgia,vf,365,wikipedia,TJ,,,,agree
 TJ,Tajikistan,DE,Germany,vr,,wikipedia,TJ,,,,official
-TJ,Tajikistan,GH,Ghana,vr,,wikipedia,TJ,,,,single
+TJ,Tajikistan,GH,Ghana,ev,,wikipedia,TJ,,,,single
 TJ,Tajikistan,GR,Greece,vr,,wikipedia,TJ,,,,official
 TJ,Tajikistan,GD,Grenada,voa,90,wikipedia,TJ,,,,agree
 TJ,Tajikistan,GT,Guatemala,vr,,wikipedia,TJ,,,,single
@@ -36349,7 +36349,7 @@ TO,Tonga,GA,Gabon,ev,90,wikipedia,TO,,,,single
 TO,Tonga,GM,Gambia,vf,90,wikipedia,TO,,,,single
 TO,Tonga,GE,Georgia,ev,90,wikipedia,TO,,,,single
 TO,Tonga,DE,Germany,vf,90,wikipedia,TO,,,,official
-TO,Tonga,GH,Ghana,vr,,wikipedia,TO,,,,single
+TO,Tonga,GH,Ghana,ev,90,wikipedia,TO,,,,single
 TO,Tonga,GR,Greece,vf,90,wikipedia,TO,,,,official
 TO,Tonga,GD,Grenada,vf,90,wikipedia,TO,,,,agree
 TO,Tonga,GT,Guatemala,vr,,wikipedia,TO,,,,single
@@ -36964,7 +36964,7 @@ TV,Tuvalu,GA,Gabon,ev,90,wikipedia,TV,,,,single
 TV,Tuvalu,GM,Gambia,vf,90,wikipedia,TV,,,,single
 TV,Tuvalu,GE,Georgia,ev,90,wikipedia,TV,,,,agree
 TV,Tuvalu,DE,Germany,vf,90,wikipedia,TV,,,,official
-TV,Tuvalu,GH,Ghana,vr,,wikipedia,TV,,,,single
+TV,Tuvalu,GH,Ghana,ev,90,wikipedia,TV,,,,single
 TV,Tuvalu,GR,Greece,vf,90,wikipedia,TV,,,,official
 TV,Tuvalu,GD,Grenada,vf,90,wikipedia,TV,,,,agree
 TV,Tuvalu,GT,Guatemala,vf,90,wikipedia,TV,,,,single
@@ -38604,7 +38604,7 @@ VA,Vatican City,GA,Gabon,ev,90,wikipedia,VA,,,,single
 VA,Vatican City,GM,Gambia,vf,90,wikipedia,VA,,,,single
 VA,Vatican City,GE,Georgia,vf,365,wikipedia,VA,,,,agree
 VA,Vatican City,DE,Germany,vf,90,wikipedia,VA,,,,official
-VA,Vatican City,GH,Ghana,vr,,wikipedia,VA,,,,single
+VA,Vatican City,GH,Ghana,ev,90,wikipedia,VA,2026-12-14,,,single
 VA,Vatican City,GR,Greece,vf,90,wikipedia,VA,,,,official
 VA,Vatican City,GD,Grenada,vf,90,wikipedia,VA,,,,agree
 VA,Vatican City,GT,Guatemala,vf,90,wikipedia,VA,,,,single
@@ -39219,7 +39219,7 @@ VN,Vietnam,GA,Gabon,ev,90,wikipedia,VN,,,,single
 VN,Vietnam,GM,Gambia,vr,,wikipedia,VN,,,,single
 VN,Vietnam,GE,Georgia,ev,30,wikipedia,VN,,,,agree
 VN,Vietnam,DE,Germany,vr,,wikipedia,VN,,,,official
-VN,Vietnam,GH,Ghana,vr,,wikipedia,VN,,,,single
+VN,Vietnam,GH,Ghana,ev,,wikipedia,VN,2026-12-14,,,single
 VN,Vietnam,GR,Greece,vr,,wikipedia,VN,,,,official
 VN,Vietnam,GD,Grenada,vr,,wikipedia,VN,,,,single
 VN,Vietnam,GT,Guatemala,vr,,wikipedia,VN,,,,single
@@ -39424,7 +39424,7 @@ VU,Vanuatu,GA,Gabon,ev,90,wikipedia,VU,,,,single
 VU,Vanuatu,GM,Gambia,vf,90,wikipedia,VU,,,,single
 VU,Vanuatu,GE,Georgia,ev,90,wikipedia,VU,,,,agree
 VU,Vanuatu,DE,Germany,vr,,wikipedia,VU,,,,official
-VU,Vanuatu,GH,Ghana,vr,,wikipedia,VU,,,,single
+VU,Vanuatu,GH,Ghana,ev,90,wikipedia,VU,,,,single
 VU,Vanuatu,GR,Greece,vr,,wikipedia,VU,,,,official
 VU,Vanuatu,GD,Grenada,vf,90,wikipedia,VU,,,,agree
 VU,Vanuatu,GT,Guatemala,vf,90,wikipedia,VU,,,,single
@@ -39629,7 +39629,7 @@ WS,Samoa,GA,Gabon,ev,90,wikipedia,WS,,,,single
 WS,Samoa,GM,Gambia,vf,90,wikipedia,WS,,,,single
 WS,Samoa,GE,Georgia,ev,,wikipedia,WS,,,,agree
 WS,Samoa,DE,Germany,vf,90,wikipedia,WS,,,,official
-WS,Samoa,GH,Ghana,vr,,wikipedia,WS,,,,single
+WS,Samoa,GH,Ghana,ev,90,wikipedia,WS,,,,single
 WS,Samoa,GR,Greece,vf,90,wikipedia,WS,,,,official
 WS,Samoa,GD,Grenada,vf,90,wikipedia,WS,,,,agree
 WS,Samoa,GT,Guatemala,vr,,wikipedia,WS,,,,single
@@ -39834,7 +39834,7 @@ XK,Kosovo,GA,Gabon,ev,90,wikipedia,XK,,,,single
 XK,Kosovo,GM,Gambia,vf,90,wikipedia,XK,,,,single
 XK,Kosovo,GE,Georgia,vr,,wikipedia,XK,,,,single
 XK,Kosovo,DE,Germany,vf,90,wikipedia,XK,,,,official
-XK,Kosovo,GH,Ghana,vr,,wikipedia,XK,,,,single
+XK,Kosovo,GH,Ghana,ev,90,wikipedia,XK,,,,single
 XK,Kosovo,GR,Greece,vf,90,wikipedia,XK,,,,official
 XK,Kosovo,GD,Grenada,vr,,wikipedia,XK,,,,single
 XK,Kosovo,GT,Guatemala,vr,,wikipedia,XK,,,,single
@@ -40244,7 +40244,7 @@ YE,Yemen,GA,Gabon,ev,,wikipedia,YE,,,,single
 YE,Yemen,GM,Gambia,vr,,wikipedia,YE,,,,single
 YE,Yemen,GE,Georgia,vr,,wikipedia,YE,,,,single
 YE,Yemen,DE,Germany,vr,,wikipedia,YE,,,,official
-YE,Yemen,GH,Ghana,vr,,wikipedia,YE,,,,single
+YE,Yemen,GH,Ghana,ev,,wikipedia,YE,2026-12-14,,,single
 YE,Yemen,GR,Greece,vr,,wikipedia,YE,,,,official
 YE,Yemen,GD,Grenada,vr,,wikipedia,YE,,,,single
 YE,Yemen,GT,Guatemala,vr,,wikipedia,YE,,,,single

@@ -1,9 +1,9 @@
 {
  "AD": {
   "page": "Visa_requirements_for_Andorran_citizens",
-  "revid": 1389062637,
-  "editedAt": "2026-12-01T16:23:27Z",
-  "checkedAt": "2026-12-14T14:41:15Z"
+  "revid": 1391489969,
+  "editedAt": "2026-12-14T16:24:54Z",
+  "checkedAt": "2026-12-14T22:35:19Z"
  },
  "AE": {
   "page": "Visa_requirements_for_Emirati_citizens",
@@ -37,21 +37,21 @@
  },
  "AO": {
   "page": "Visa_requirements_for_Angolan_citizens",
-  "revid": 1356522921,
-  "editedAt": "2026-05-28T07:55:24Z",
-  "checkedAt": "2026-12-14T14:41:15Z"
+  "revid": 1391501871,
+  "editedAt": "2026-12-14T17:55:39Z",
+  "checkedAt": "2026-12-14T22:35:19Z"
  },
  "AR": {
   "page": "Visa_requirements_for_Argentine_citizens",
-  "revid": 1389764844,
-  "editedAt": "2026-12-05T14:53:49Z",
-  "checkedAt": "2026-12-14T14:41:15Z"
+  "revid": 1391489065,
+  "editedAt": "2026-12-14T16:16:46Z",
+  "checkedAt": "2026-12-14T22:35:19Z"
  },
  "AT": {
   "page": "Visa_requirements_for_Austrian_citizens",
-  "revid": 1389062662,
-  "editedAt": "2026-12-01T16:23:42Z",
-  "checkedAt": "2026-12-14T14:41:15Z"
+  "revid": 1391490371,
+  "editedAt": "2026-12-14T16:28:03Z",
+  "checkedAt": "2026-12-14T22:35:19Z"
  },
  "AU": {
   "page": "Visa_requirements_for_Australian_citizens",
@@ -67,15 +67,15 @@
  },
  "BA": {
   "page": "Visa_requirements_for_Bosnia_and_Herzegovina_citizens",
-  "revid": 1356518929,
-  "editedAt": "2026-05-28T06:56:41Z",
-  "checkedAt": "2026-12-14T14:41:15Z"
+  "revid": 1391491936,
+  "editedAt": "2026-12-14T16:40:30Z",
+  "checkedAt": "2026-12-14T22:35:19Z"
  },
  "BB": {
   "page": "Visa_requirements_for_Barbadian_citizens",
-  "revid": 1345338139,
-  "editedAt": "2026-03-25T15:57:26Z",
-  "checkedAt": "2026-12-14T14:41:15Z"
+  "revid": 1391491415,
+  "editedAt": "2026-12-14T16:36:25Z",
+  "checkedAt": "2026-12-14T22:35:19Z"
  },
  "BD": {
   "page": "Visa_requirements_for_Bangladeshi_citizens",
@@ -85,21 +85,21 @@
  },
  "BE": {
   "page": "Visa_requirements_for_Belgian_citizens",
-  "revid": 1389062677,
-  "editedAt": "2026-12-01T16:23:55Z",
-  "checkedAt": "2026-12-14T14:41:15Z"
+  "revid": 1391491721,
+  "editedAt": "2026-12-14T16:39:00Z",
+  "checkedAt": "2026-12-14T22:35:19Z"
  },
  "BF": {
   "page": "Visa_requirements_for_Burkinabé_citizens",
-  "revid": 1345803694,
-  "editedAt": "2026-03-28T08:19:29Z",
-  "checkedAt": "2026-12-14T14:41:15Z"
+  "revid": 1391510967,
+  "editedAt": "2026-12-14T19:04:43Z",
+  "checkedAt": "2026-12-14T22:35:19Z"
  },
  "BG": {
   "page": "Visa_requirements_for_Bulgarian_citizens",
-  "revid": 1389062796,
-  "editedAt": "2026-12-01T16:24:51Z",
-  "checkedAt": "2026-12-14T14:41:15Z"
+  "revid": 1391492194,
+  "editedAt": "2026-12-14T16:42:33Z",
+  "checkedAt": "2026-12-14T22:35:19Z"
  },
  "BH": {
   "page": "Visa_requirements_for_Bahraini_citizens",
@@ -109,15 +109,15 @@
  },
  "BI": {
   "page": "Visa_requirements_for_Burundian_citizens",
-  "revid": 1380598610,
-  "editedAt": "2026-10-16T18:54:38Z",
-  "checkedAt": "2026-12-14T14:41:15Z"
+  "revid": 1391512532,
+  "editedAt": "2026-12-14T19:15:54Z",
+  "checkedAt": "2026-12-14T22:35:19Z"
  },
  "BJ": {
   "page": "Visa_requirements_for_Beninese_citizens",
-  "revid": 1380459510,
-  "editedAt": "2026-10-15T20:50:26Z",
-  "checkedAt": "2026-12-14T14:41:15Z"
+  "revid": 1391510344,
+  "editedAt": "2026-12-14T19:00:17Z",
+  "checkedAt": "2026-12-14T22:35:19Z"
  },
  "BN": {
   "page": "Visa_requirements_for_Bruneian_citizens",
@@ -139,9 +139,9 @@
  },
  "BS": {
   "page": "Visa_requirements_for_Bahamian_citizens",
-  "revid": 1380459190,
-  "editedAt": "2026-10-15T20:48:37Z",
-  "checkedAt": "2026-12-14T14:41:15Z"
+  "revid": 1391490641,
+  "editedAt": "2026-12-14T16:30:05Z",
+  "checkedAt": "2026-12-14T22:35:19Z"
  },
  "BT": {
   "page": "Visa_requirements_for_Bhutanese_citizens",
@@ -157,9 +157,9 @@
  },
  "BY": {
   "page": "Visa_requirements_for_Belarusian_citizens",
-  "revid": 1389611763,
-  "editedAt": "2026-12-04T18:47:11Z",
-  "checkedAt": "2026-12-14T14:41:15Z"
+  "revid": 1391490894,
+  "editedAt": "2026-12-14T16:31:56Z",
+  "checkedAt": "2026-12-14T22:35:19Z"
  },
  "BZ": {
   "page": "Visa_requirements_for_Belizean_citizens",
@@ -169,9 +169,9 @@
  },
  "CA": {
   "page": "Visa_requirements_for_Canadian_citizens",
-  "revid": 1391075073,
-  "editedAt": "2026-12-12T05:43:13Z",
-  "checkedAt": "2026-12-14T14:41:15Z"
+  "revid": 1391503826,
+  "editedAt": "2026-12-14T18:10:32Z",
+  "checkedAt": "2026-12-14T22:35:19Z"
  },
  "CD": {
   "page": "Visa_requirements_for_Democratic_Republic_of_the_Congo_citizens",
@@ -193,9 +193,9 @@
  },
  "CH": {
   "page": "Visa_requirements_for_Swiss_citizens",
-  "revid": 1389069813,
-  "editedAt": "2026-12-01T17:13:19Z",
-  "checkedAt": "2026-12-14T14:41:15Z"
+  "revid": 1391498687,
+  "editedAt": "2026-12-14T17:30:00Z",
+  "checkedAt": "2026-12-14T22:35:19Z"
  },
  "CI": {
   "page": "Visa_requirements_for_Ivorian_citizens",
@@ -253,9 +253,9 @@
  },
  "CZ": {
   "page": "Visa_requirements_for_Czech_citizens",
-  "revid": 1389459452,
-  "editedAt": "2026-12-03T21:12:02Z",
-  "checkedAt": "2026-12-14T14:41:15Z"
+  "revid": 1391492496,
+  "editedAt": "2026-12-14T16:44:40Z",
+  "checkedAt": "2026-12-14T22:35:19Z"
  },
  "DE": {
   "page": "Visa_requirements_for_German_citizens",
@@ -271,9 +271,9 @@
  },
  "DK": {
   "page": "Visa_requirements_for_Danish_citizens",
-  "revid": 1389063196,
-  "editedAt": "2026-12-01T16:27:53Z",
-  "checkedAt": "2026-12-14T14:41:15Z"
+  "revid": 1391493164,
+  "editedAt": "2026-12-14T16:48:52Z",
+  "checkedAt": "2026-12-14T22:35:19Z"
  },
  "DM": {
   "page": "Visa_requirements_for_Dominica_citizens",
@@ -301,15 +301,15 @@
  },
  "EE": {
   "page": "Visa_requirements_for_Estonian_citizens",
-  "revid": 1389063375,
-  "editedAt": "2026-12-01T16:29:13Z",
-  "checkedAt": "2026-12-14T14:41:15Z"
+  "revid": 1391493600,
+  "editedAt": "2026-12-14T16:51:54Z",
+  "checkedAt": "2026-12-14T22:35:19Z"
  },
  "EG": {
   "page": "Visa_requirements_for_Egyptian_citizens",
-  "revid": 1381707003,
-  "editedAt": "2026-10-24T07:27:23Z",
-  "checkedAt": "2026-12-14T14:41:15Z"
+  "revid": 1391501849,
+  "editedAt": "2026-12-14T17:55:32Z",
+  "checkedAt": "2026-12-14T22:35:19Z"
  },
  "ER": {
   "page": "Visa_requirements_for_Eritrean_citizens",
@@ -319,9 +319,9 @@
  },
  "ES": {
   "page": "Visa_requirements_for_Spanish_citizens",
-  "revid": 1389102210,
-  "editedAt": "2026-12-01T20:57:59Z",
-  "checkedAt": "2026-12-14T14:41:15Z"
+  "revid": 1391498169,
+  "editedAt": "2026-12-14T17:26:01Z",
+  "checkedAt": "2026-12-14T22:35:19Z"
  },
  "ET": {
   "page": "Visa_requirements_for_Ethiopian_citizens",
@@ -331,9 +331,9 @@
  },
  "FI": {
   "page": "Visa_requirements_for_Finnish_citizens",
-  "revid": 1389068383,
-  "editedAt": "2026-12-01T17:04:02Z",
-  "checkedAt": "2026-12-14T14:41:15Z"
+  "revid": 1391493764,
+  "editedAt": "2026-12-14T16:53:02Z",
+  "checkedAt": "2026-12-14T22:35:19Z"
  },
  "FJ": {
   "page": "Visa_requirements_for_Fijian_citizens",
@@ -343,15 +343,15 @@
  },
  "FM": {
   "page": "Visa_requirements_for_Micronesian_citizens",
-  "revid": 1376550146,
-  "editedAt": "2026-09-24T21:33:01Z",
-  "checkedAt": "2026-12-14T14:41:15Z"
+  "revid": 1391499230,
+  "editedAt": "2026-12-14T17:33:52Z",
+  "checkedAt": "2026-12-14T22:35:19Z"
  },
  "FR": {
   "page": "Visa_requirements_for_French_citizens",
-  "revid": 1389068408,
-  "editedAt": "2026-12-01T17:04:10Z",
-  "checkedAt": "2026-12-14T14:41:15Z"
+  "revid": 1391493920,
+  "editedAt": "2026-12-14T16:54:04Z",
+  "checkedAt": "2026-12-14T22:35:19Z"
  },
  "GA": {
   "page": "Visa_requirements_for_Gabonese_citizens",
@@ -367,15 +367,15 @@
  },
  "GD": {
   "page": "Visa_requirements_for_Grenadian_citizens",
-  "revid": 1374452159,
-  "editedAt": "2026-09-12T03:31:32Z",
-  "checkedAt": "2026-12-14T14:41:15Z"
+  "revid": 1391504465,
+  "editedAt": "2026-12-14T18:15:23Z",
+  "checkedAt": "2026-12-14T22:35:19Z"
  },
  "GE": {
   "page": "Visa_requirements_for_Georgian_citizens",
-  "revid": 1389978498,
-  "editedAt": "2026-12-06T21:05:17Z",
-  "checkedAt": "2026-12-14T14:41:15Z"
+  "revid": 1391489475,
+  "editedAt": "2026-12-14T16:20:49Z",
+  "checkedAt": "2026-12-14T22:35:19Z"
  },
  "GH": {
   "page": "Visa_requirements_for_Ghanaian_citizens",
@@ -403,9 +403,9 @@
  },
  "GR": {
   "page": "Visa_requirements_for_Greek_citizens",
-  "revid": 1389068791,
-  "editedAt": "2026-12-01T17:06:42Z",
-  "checkedAt": "2026-12-14T14:41:15Z"
+  "revid": 1391494196,
+  "editedAt": "2026-12-14T16:56:01Z",
+  "checkedAt": "2026-12-14T22:35:19Z"
  },
  "GT": {
   "page": "Visa_requirements_for_Guatemalan_citizens",
@@ -451,9 +451,9 @@
  },
  "HU": {
   "page": "Visa_requirements_for_Hungarian_citizens",
-  "revid": 1391455047,
-  "editedAt": "2026-12-14T10:07:06Z",
-  "checkedAt": "2026-12-14T14:41:15Z"
+  "revid": 1391494386,
+  "editedAt": "2026-12-14T16:57:14Z",
+  "checkedAt": "2026-12-14T22:35:19Z"
  },
  "ID": {
   "page": "Visa_requirements_for_Indonesian_citizens",
@@ -463,9 +463,9 @@
  },
  "IE": {
   "page": "Visa_requirements_for_Irish_citizens",
-  "revid": 1389068927,
-  "editedAt": "2026-12-01T17:07:34Z",
-  "checkedAt": "2026-12-14T14:41:15Z"
+  "revid": 1391494903,
+  "editedAt": "2026-12-14T17:00:46Z",
+  "checkedAt": "2026-12-14T22:35:19Z"
  },
  "IL": {
   "page": "Visa_requirements_for_Israeli_citizens",
@@ -475,9 +475,9 @@
  },
  "IN": {
   "page": "Visa_requirements_for_Indian_citizens",
-  "revid": 1389183190,
-  "editedAt": "2026-12-02T06:26:07Z",
-  "checkedAt": "2026-12-14T14:41:15Z"
+  "revid": 1391489597,
+  "editedAt": "2026-12-14T16:21:51Z",
+  "checkedAt": "2026-12-14T22:35:19Z"
  },
  "IQ": {
   "page": "Visa_requirements_for_Iraqi_citizens",
@@ -493,15 +493,15 @@
  },
  "IS": {
   "page": "Visa_requirements_for_Icelandic_citizens",
-  "revid": 1389068922,
-  "editedAt": "2026-12-01T17:07:32Z",
-  "checkedAt": "2026-12-14T14:41:15Z"
+  "revid": 1391494755,
+  "editedAt": "2026-12-14T16:59:48Z",
+  "checkedAt": "2026-12-14T22:35:19Z"
  },
  "IT": {
   "page": "Visa_requirements_for_Italian_citizens",
-  "revid": 1389068930,
-  "editedAt": "2026-12-01T17:07:36Z",
-  "checkedAt": "2026-12-14T14:41:15Z"
+  "revid": 1391495068,
+  "editedAt": "2026-12-14T17:02:00Z",
+  "checkedAt": "2026-12-14T22:35:19Z"
  },
  "JM": {
   "page": "Visa_requirements_for_Jamaican_citizens",
@@ -541,9 +541,9 @@
  },
  "KI": {
   "page": "Visa_requirements_for_Kiribati_citizens",
-  "revid": 1361442541,
-  "editedAt": "2026-06-27T23:04:35Z",
-  "checkedAt": "2026-12-14T14:41:15Z"
+  "revid": 1391499002,
+  "editedAt": "2026-12-14T17:32:03Z",
+  "checkedAt": "2026-12-14T22:35:19Z"
  },
  "KM": {
   "page": "Visa_requirements_for_Comorian_citizens",
@@ -565,9 +565,9 @@
  },
  "KR": {
   "page": "Visa_requirements_for_South_Korean_citizens",
-  "revid": 1389045308,
-  "editedAt": "2026-12-01T13:44:43Z",
-  "checkedAt": "2026-12-14T14:41:15Z"
+  "revid": 1391489735,
+  "editedAt": "2026-12-14T16:22:56Z",
+  "checkedAt": "2026-12-14T22:35:19Z"
  },
  "KW": {
   "page": "Visa_requirements_for_Kuwaiti_citizens",
@@ -601,15 +601,15 @@
  },
  "LI": {
   "page": "Visa_requirements_for_Liechtenstein_citizens",
-  "revid": 1389069203,
-  "editedAt": "2026-12-01T17:09:25Z",
-  "checkedAt": "2026-12-14T14:41:15Z"
+  "revid": 1391495604,
+  "editedAt": "2026-12-14T17:05:59Z",
+  "checkedAt": "2026-12-14T22:35:19Z"
  },
  "LK": {
   "page": "Visa_requirements_for_Sri_Lankan_citizens",
-  "revid": 1379019565,
-  "editedAt": "2026-10-07T12:08:04Z",
-  "checkedAt": "2026-12-14T14:41:15Z"
+  "revid": 1391488449,
+  "editedAt": "2026-12-14T16:11:00Z",
+  "checkedAt": "2026-12-14T22:35:19Z"
  },
  "LR": {
   "page": "Visa_requirements_for_Liberian_citizens",
@@ -625,21 +625,21 @@
  },
  "LT": {
   "page": "Visa_requirements_for_Lithuanian_citizens",
-  "revid": 1390916814,
-  "editedAt": "2026-12-11T12:37:05Z",
-  "checkedAt": "2026-12-14T14:41:15Z"
+  "revid": 1391495833,
+  "editedAt": "2026-12-14T17:07:27Z",
+  "checkedAt": "2026-12-14T22:35:19Z"
  },
  "LU": {
   "page": "Visa_requirements_for_Luxembourg_citizens",
-  "revid": 1389069215,
-  "editedAt": "2026-12-01T17:09:28Z",
-  "checkedAt": "2026-12-14T14:41:15Z"
+  "revid": 1391496003,
+  "editedAt": "2026-12-14T17:08:43Z",
+  "checkedAt": "2026-12-14T22:35:19Z"
  },
  "LV": {
   "page": "Visa_requirements_for_Latvian_citizens",
-  "revid": 1389069201,
-  "editedAt": "2026-12-01T17:09:23Z",
-  "checkedAt": "2026-12-14T14:41:15Z"
+  "revid": 1391495447,
+  "editedAt": "2026-12-14T17:05:04Z",
+  "checkedAt": "2026-12-14T22:35:19Z"
  },
  "LY": {
   "page": "Visa_requirements_for_Libyan_citizens",
@@ -655,9 +655,9 @@
  },
  "MC": {
   "page": "Visa_requirements_for_Monégasque_citizens",
-  "revid": 1389069229,
-  "editedAt": "2026-12-01T17:09:35Z",
-  "checkedAt": "2026-12-14T14:41:15Z"
+  "revid": 1391496960,
+  "editedAt": "2026-12-14T17:16:05Z",
+  "checkedAt": "2026-12-14T22:35:19Z"
  },
  "MD": {
   "page": "Visa_requirements_for_Moldovan_citizens",
@@ -667,9 +667,9 @@
  },
  "ME": {
   "page": "Visa_requirements_for_Montenegrin_citizens",
-  "revid": 1389978502,
-  "editedAt": "2026-12-06T21:05:19Z",
-  "checkedAt": "2026-12-14T14:41:15Z"
+  "revid": 1391496751,
+  "editedAt": "2026-12-14T17:14:32Z",
+  "checkedAt": "2026-12-14T22:35:19Z"
  },
  "MG": {
   "page": "Visa_requirements_for_Malagasy_citizens",
@@ -679,15 +679,15 @@
  },
  "MH": {
   "page": "Visa_requirements_for_Marshall_Islands_citizens",
-  "revid": 1369115214,
-  "editedAt": "2026-08-13T00:52:45Z",
-  "checkedAt": "2026-12-14T14:41:15Z"
+  "revid": 1391499120,
+  "editedAt": "2026-12-14T17:33:00Z",
+  "checkedAt": "2026-12-14T22:35:19Z"
  },
  "MK": {
   "page": "Visa_requirements_for_North_Macedonian_citizens",
-  "revid": 1390679196,
-  "editedAt": "2026-12-10T12:45:50Z",
-  "checkedAt": "2026-12-14T14:41:15Z"
+  "revid": 1391497078,
+  "editedAt": "2026-12-14T17:17:00Z",
+  "checkedAt": "2026-12-14T22:35:19Z"
  },
  "ML": {
   "page": "Visa_requirements_for_Malian_citizens",
@@ -721,9 +721,9 @@
  },
  "MT": {
   "page": "Visa_requirements_for_Maltese_citizens",
-  "revid": 1389069225,
-  "editedAt": "2026-12-01T17:09:30Z",
-  "checkedAt": "2026-12-14T14:41:15Z"
+  "revid": 1391496119,
+  "editedAt": "2026-12-14T17:09:40Z",
+  "checkedAt": "2026-12-14T22:35:19Z"
  },
  "MU": {
   "page": "Visa_requirements_for_Mauritian_citizens",
@@ -787,15 +787,15 @@
  },
  "NL": {
   "page": "Visa_requirements_for_Dutch_citizens",
-  "revid": 1389063308,
-  "editedAt": "2026-12-01T16:28:42Z",
-  "checkedAt": "2026-12-14T14:41:15Z"
+  "revid": 1391493419,
+  "editedAt": "2026-12-14T16:50:40Z",
+  "checkedAt": "2026-12-14T22:35:19Z"
  },
  "NO": {
   "page": "Visa_requirements_for_Norwegian_citizens",
-  "revid": 1389069782,
-  "editedAt": "2026-12-01T17:13:04Z",
-  "checkedAt": "2026-12-14T14:41:15Z"
+  "revid": 1391497264,
+  "editedAt": "2026-12-14T17:18:21Z",
+  "checkedAt": "2026-12-14T22:35:19Z"
  },
  "NP": {
   "page": "Visa_requirements_for_Nepalese_citizens",
@@ -805,9 +805,9 @@
  },
  "NR": {
   "page": "Visa_requirements_for_Nauruan_citizens",
-  "revid": 1388429695,
-  "editedAt": "2026-11-28T04:35:44Z",
-  "checkedAt": "2026-12-14T14:41:15Z"
+  "revid": 1391499354,
+  "editedAt": "2026-12-14T17:34:41Z",
+  "checkedAt": "2026-12-14T22:35:19Z"
  },
  "NZ": {
   "page": "Visa_requirements_for_New_Zealand_citizens",
@@ -835,9 +835,9 @@
  },
  "PG": {
   "page": "Visa_requirements_for_Papua_New_Guinean_citizens",
-  "revid": 1391069006,
-  "editedAt": "2026-12-12T04:41:29Z",
-  "checkedAt": "2026-12-14T14:41:15Z"
+  "revid": 1391500667,
+  "editedAt": "2026-12-14T17:45:09Z",
+  "checkedAt": "2026-12-14T22:35:19Z"
  },
  "PH": {
   "page": "Visa_requirements_for_Philippine_citizens",
@@ -853,27 +853,27 @@
  },
  "PL": {
   "page": "Visa_requirements_for_Polish_citizens",
-  "revid": 1389887332,
-  "editedAt": "2026-12-06T07:56:35Z",
-  "checkedAt": "2026-12-14T14:41:15Z"
+  "revid": 1391497410,
+  "editedAt": "2026-12-14T17:19:26Z",
+  "checkedAt": "2026-12-14T22:35:19Z"
  },
  "PS": {
   "page": "Visa_requirements_for_Palestinian_citizens",
-  "revid": 1391072653,
-  "editedAt": "2026-12-12T05:24:50Z",
-  "checkedAt": "2026-12-14T14:41:15Z"
+  "revid": 1391500802,
+  "editedAt": "2026-12-14T17:46:25Z",
+  "checkedAt": "2026-12-14T22:35:19Z"
  },
  "PT": {
   "page": "Visa_requirements_for_Portuguese_citizens",
-  "revid": 1391131862,
-  "editedAt": "2026-12-12T15:27:14Z",
-  "checkedAt": "2026-12-14T14:41:15Z"
+  "revid": 1391497526,
+  "editedAt": "2026-12-14T17:20:34Z",
+  "checkedAt": "2026-12-14T22:35:19Z"
  },
  "PW": {
   "page": "Visa_requirements_for_Palauan_citizens",
-  "revid": 1356516042,
-  "editedAt": "2026-05-28T06:22:09Z",
-  "checkedAt": "2026-12-14T14:41:15Z"
+  "revid": 1391499489,
+  "editedAt": "2026-12-14T17:35:41Z",
+  "checkedAt": "2026-12-14T22:35:19Z"
  },
  "PY": {
   "page": "Visa_requirements_for_Paraguayan_citizens",
@@ -895,9 +895,9 @@
  },
  "RS": {
   "page": "Visa_requirements_for_Serbian_citizens",
-  "revid": 1391455070,
-  "editedAt": "2026-12-14T10:07:16Z",
-  "checkedAt": "2026-12-14T14:41:15Z"
+  "revid": 1391497865,
+  "editedAt": "2026-12-14T17:23:36Z",
+  "checkedAt": "2026-12-14T22:35:19Z"
  },
  "RU": {
   "page": "Visa_requirements_for_Russian_citizens",
@@ -919,9 +919,9 @@
  },
  "SB": {
   "page": "Visa_requirements_for_Solomon_Islands_citizens",
-  "revid": 1348380394,
-  "editedAt": "2026-04-12T10:15:12Z",
-  "checkedAt": "2026-12-14T14:41:15Z"
+  "revid": 1391499878,
+  "editedAt": "2026-12-14T17:38:41Z",
+  "checkedAt": "2026-12-14T22:35:19Z"
  },
  "SC": {
   "page": "Visa_requirements_for_Seychellois_citizens",
@@ -937,15 +937,15 @@
  },
  "SE": {
   "page": "Visa_requirements_for_Swedish_citizens",
-  "revid": 1389069803,
-  "editedAt": "2026-12-01T17:13:16Z",
-  "checkedAt": "2026-12-14T14:41:15Z"
+  "revid": 1391498390,
+  "editedAt": "2026-12-14T17:27:40Z",
+  "checkedAt": "2026-12-14T22:35:19Z"
  },
  "SG": {
   "page": "Visa_requirements_for_Singaporean_citizens",
-  "revid": 1388694210,
-  "editedAt": "2026-11-29T14:42:49Z",
-  "checkedAt": "2026-12-14T14:41:15Z"
+  "revid": 1391491196,
+  "editedAt": "2026-12-14T16:34:31Z",
+  "checkedAt": "2026-12-14T22:35:19Z"
  },
  "SI": {
   "page": "Visa_requirements_for_Slovenian_citizens",
@@ -955,9 +955,9 @@
  },
  "SK": {
   "page": "Visa_requirements_for_Slovak_citizens",
-  "revid": 1390079723,
-  "editedAt": "2026-12-07T10:17:26Z",
-  "checkedAt": "2026-12-14T14:41:15Z"
+  "revid": 1391497966,
+  "editedAt": "2026-12-14T17:24:36Z",
+  "checkedAt": "2026-12-14T22:35:19Z"
  },
  "SL": {
   "page": "Visa_requirements_for_Sierra_Leonean_citizens",
@@ -967,9 +967,9 @@
  },
  "SM": {
   "page": "Visa_requirements_for_Sammarinese_citizens",
-  "revid": 1389242980,
-  "editedAt": "2026-12-02T16:04:03Z",
-  "checkedAt": "2026-12-14T14:41:15Z"
+  "revid": 1391497698,
+  "editedAt": "2026-12-14T17:22:07Z",
+  "checkedAt": "2026-12-14T22:35:19Z"
  },
  "SN": {
   "page": "Visa_requirements_for_Senegalese_citizens",
@@ -985,9 +985,9 @@
  },
  "SR": {
   "page": "Visa_requirements_for_Surinamese_citizens",
-  "revid": 1349391699,
-  "editedAt": "2026-04-17T03:13:33Z",
-  "checkedAt": "2026-12-14T14:41:15Z"
+  "revid": 1391488955,
+  "editedAt": "2026-12-14T16:15:44Z",
+  "checkedAt": "2026-12-14T22:35:19Z"
  },
  "SS": {
   "page": "Visa_requirements_for_South_Sudanese_citizens",
@@ -1003,15 +1003,15 @@
  },
  "SV": {
   "page": "Visa_requirements_for_Salvadoran_citizens",
-  "revid": 1356522784,
-  "editedAt": "2026-05-28T07:53:28Z",
-  "checkedAt": "2026-12-14T14:41:15Z"
+  "revid": 1391488826,
+  "editedAt": "2026-12-14T16:14:40Z",
+  "checkedAt": "2026-12-14T22:35:19Z"
  },
  "SY": {
   "page": "Visa_requirements_for_Syrian_citizens",
-  "revid": 1380599360,
-  "editedAt": "2026-10-16T19:01:42Z",
-  "checkedAt": "2026-12-14T14:41:15Z"
+  "revid": 1391488587,
+  "editedAt": "2026-12-14T16:12:27Z",
+  "checkedAt": "2026-12-14T22:35:19Z"
  },
  "SZ": {
   "page": "Visa_requirements_for_Swazi_citizens",
@@ -1039,9 +1039,9 @@
  },
  "TJ": {
   "page": "Visa_requirements_for_Tajikistani_citizens",
-  "revid": 1380598862,
-  "editedAt": "2026-10-16T18:57:17Z",
-  "checkedAt": "2026-12-14T14:41:15Z"
+  "revid": 1391488713,
+  "editedAt": "2026-12-14T16:13:29Z",
+  "checkedAt": "2026-12-14T22:35:19Z"
  },
  "TL": {
   "page": "Visa_requirements_for_East_Timorese_citizens",
@@ -1063,9 +1063,9 @@
  },
  "TO": {
   "page": "Visa_requirements_for_Tongan_citizens",
-  "revid": 1348380252,
-  "editedAt": "2026-04-12T10:13:22Z",
-  "checkedAt": "2026-12-14T14:41:15Z"
+  "revid": 1391499973,
+  "editedAt": "2026-12-14T17:39:31Z",
+  "checkedAt": "2026-12-14T22:35:19Z"
  },
  "TR": {
   "page": "Visa_requirements_for_Turkish_citizens",
@@ -1081,9 +1081,9 @@
  },
  "TV": {
   "page": "Visa_requirements_for_Tuvaluan_citizens",
-  "revid": 1382770469,
-  "editedAt": "2026-10-30T05:33:58Z",
-  "checkedAt": "2026-12-14T14:41:15Z"
+  "revid": 1391500109,
+  "editedAt": "2026-12-14T17:40:33Z",
+  "checkedAt": "2026-12-14T22:35:19Z"
  },
  "TW": {
   "page": "Visa_requirements_for_Taiwanese_citizens",
@@ -1129,9 +1129,9 @@
  },
  "VA": {
   "page": "Visa_requirements_for_Vatican_City_citizens",
-  "revid": 1389659454,
-  "editedAt": "2026-12-04T23:57:12Z",
-  "checkedAt": "2026-12-14T14:41:15Z"
+  "revid": 1391501029,
+  "editedAt": "2026-12-14T17:48:27Z",
+  "checkedAt": "2026-12-14T22:35:19Z"
  },
  "VC": {
   "page": "Visa_requirements_for_Saint_Vincent_and_the_Grenadines_citizens",
@@ -1147,33 +1147,33 @@
  },
  "VN": {
   "page": "Visa_requirements_for_Vietnamese_citizens",
-  "revid": 1390848712,
-  "editedAt": "2026-12-11T05:42:18Z",
-  "checkedAt": "2026-12-14T14:41:15Z"
+  "revid": 1391489192,
+  "editedAt": "2026-12-14T16:18:05Z",
+  "checkedAt": "2026-12-14T22:35:19Z"
  },
  "VU": {
   "page": "Visa_requirements_for_Vanuatuan_citizens",
-  "revid": 1391070462,
-  "editedAt": "2026-12-12T05:01:30Z",
-  "checkedAt": "2026-12-14T14:41:15Z"
+  "revid": 1391500405,
+  "editedAt": "2026-12-14T17:43:08Z",
+  "checkedAt": "2026-12-14T22:35:19Z"
  },
  "WS": {
   "page": "Visa_requirements_for_Samoan_citizens",
-  "revid": 1385176065,
-  "editedAt": "2026-11-12T06:30:36Z",
-  "checkedAt": "2026-12-14T14:41:15Z"
+  "revid": 1391499615,
+  "editedAt": "2026-12-14T17:36:39Z",
+  "checkedAt": "2026-12-14T22:35:19Z"
  },
  "XK": {
   "page": "Visa_requirements_for_Kosovan_citizens",
-  "revid": 1389962693,
-  "editedAt": "2026-12-06T19:29:32Z",
-  "checkedAt": "2026-12-14T14:41:15Z"
+  "revid": 1391495326,
+  "editedAt": "2026-12-14T17:04:06Z",
+  "checkedAt": "2026-12-14T22:35:19Z"
  },
  "YE": {
   "page": "Visa_requirements_for_Yemeni_citizens",
-  "revid": 1379877710,
-  "editedAt": "2026-10-12T11:53:08Z",
-  "checkedAt": "2026-12-14T14:41:15Z"
+  "revid": 1391489302,
+  "editedAt": "2026-12-14T16:19:09Z",
+  "checkedAt": "2026-12-14T22:35:19Z"
  },
  "ZA": {
   "page": "Visa_requirements_for_South_African_citizens",
