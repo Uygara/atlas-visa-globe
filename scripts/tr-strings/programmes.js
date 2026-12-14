@@ -28,7 +28,7 @@ module.exports = {
   "ed5ac096": `<strong>Vizesiz skoru</strong>, ortaya çıkan pasaportla önceden vize başvurusu yapmadan (vizesiz, ETA ya da varışta vizeyle) girilebilen ülke sayısıdır. Sitenin her gün güncellenen kendi harita verisinden hesaplanır. RBI satırlarında "N/A" gösteriyoruz, çünkü oturma izni mevcut pasaportunun vizesiz erişimini değiştirmez.`,
   // /digital-nomad-visa/ (2026-11-30)
   "e6f6de9c": `Dijital göçebe ve uzaktan çalışma vizesi programları: gelir şartı, harç, ilk iznin süresi, vergi ve aile kuralları, resmî sayfalarda yazdığı haliyle.`,
-  "6bc06556": `34 programın 22'si Kasım 2026'da resmî sayfalardan okundu. Resmî sayfası okunamayan programlarda rakam göstermiyoruz; satırdaki bağlantı resmî siteye gider.`,
+  "1906cd13": `34 programın 30'u Kasım ve Aralık 2026'da resmî sayfalardan okundu. Resmî sayfası okunamayan programlarda rakam göstermiyoruz; satırdaki bağlantı resmî siteye gider.`,
   "b788bbfb": `Gelir veya birikim`,
   "7dc1655b": `<strong>Tabloyu nasıl okumalı.</strong> Tutarlar resmî sayfanın kullandığı para birimi ve dönemle yazılır. Gelire göre sıralama yalnızca dolar ve euro rakamlarını kapsar. Konsolosluklar kendi yerel tutarlarını belirler; başvuracağın konsolosluğun sayfasına bak. “Aileyle”, resmî sayfaya göre eşin veya çocukların katılabileceği ya da bağımlı olarak başvurabileceği anlamına gelir.`,
   "1dadd739": `Vergi sütunu yalnızca resmî sayfa vergiden söz ediyorsa dolu. Vergi anlaşmaları ve ikamet günü sınırları sonucu değiştirir; karar vermeden önce yerel bir muhasebeciye danış.`,
