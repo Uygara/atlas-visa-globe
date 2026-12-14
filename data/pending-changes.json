@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T13:45:02Z",
+ "generated": "2026-12-14T02:45:12Z",
  "source": "Wikipedia, 'Future changes' sections of the 'Visa policy of …' pages",
  "pages": 56,
  "pairs": [
@@ -366,8 +366,8 @@
     "https://www.capmad.com/post/luanda-and-macao-sign-visa-waiver-deal-for-30-day-stays"
    ],
    "pages": [
-    "Visa_policy_of_Angola",
-    "Visa_policy_of_Macau"
+    "Visa_policy_of_Macau",
+    "Visa_policy_of_Angola"
    ]
   },
   {
@@ -1159,13 +1159,14 @@
    "passports": "ordinary",
    "passportsText": "All",
    "signed": "2023-03-14",
+   "note": "30 days",
    "refs": [
     "https://foreign.gov.mv/index.php/en/media-center/news/maldives-and-ghana-sign-two-key-agreements-aimed-at-enhancing-bilateral-cooperation",
     "https://foreign.gov.mv/index.php/en/consular/for-maldivian/visa-information/visa/ghana"
    ],
    "pages": [
-    "Visa_policy_of_the_Maldives",
-    "Visa_policy_of_Ghana"
+    "Visa_policy_of_Ghana",
+    "Visa_policy_of_the_Maldives"
    ]
   },
   {
