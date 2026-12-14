@@ -33473,6 +33473,7 @@ const RAW_PASSPORTS = {
         "GA",
         90
       ],
+      "GH",
       [
         "GN",
         90
@@ -34530,6 +34531,7 @@ const RAW_PASSPORTS = {
         "GA",
         90
       ],
+      "GH",
       [
         "GN",
         90
@@ -35262,6 +35264,7 @@ const RAW_PASSPORTS = {
         "GE",
         30
       ],
+      "GH",
       [
         "GN",
         90
@@ -45492,6 +45495,7 @@ const RAW_PASSPORTS = {
         "GE",
         30
       ],
+      "GH",
       [
         "GN",
         90

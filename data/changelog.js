@@ -9,6 +9,38 @@
 window.CHANGELOG = [
   {
     date: "2026-12-14",
+    title: "NP → GH: vr → ev",
+    affects: { dest: "GH", passports: ["NP"] },
+    statusFrom: "vr", statusTo: "ev",
+    detectedAt: "2026-12-14T05:03:02Z",
+    source: {"page":"Visa_requirements_for_Nepalese_citizens","revid":1391415224,"editedAt":"2026-12-14T04:32:31Z"},
+  },
+  {
+    date: "2026-12-14",
+    title: "MM → GH: vr → ev",
+    affects: { dest: "GH", passports: ["MM"] },
+    statusFrom: "vr", statusTo: "ev",
+    detectedAt: "2026-12-14T05:03:02Z",
+    source: {"page":"Visa_requirements_for_Burmese_citizens","revid":1391415077,"editedAt":"2026-12-14T04:31:31Z"},
+  },
+  {
+    date: "2026-12-14",
+    title: "LA → GH: vr → ev",
+    affects: { dest: "GH", passports: ["LA"] },
+    statusFrom: "vr", statusTo: "ev",
+    detectedAt: "2026-12-14T05:03:02Z",
+    source: {"page":"Visa_requirements_for_Laotian_citizens","revid":1391414804,"editedAt":"2026-12-14T04:29:54Z"},
+  },
+  {
+    date: "2026-12-14",
+    title: "KP → GH: vr → ev",
+    affects: { dest: "GH", passports: ["KP"] },
+    statusFrom: "vr", statusTo: "ev",
+    detectedAt: "2026-12-14T05:03:02Z",
+    source: {"page":"Visa_requirements_for_North_Korean_citizens","revid":1391415469,"editedAt":"2026-12-14T04:33:57Z"},
+  },
+  {
+    date: "2026-12-14",
     title: "CL → GH: vr → ev",
     affects: { dest: "GH", passports: ["CL"] },
     statusFrom: "vr", statusTo: "ev",

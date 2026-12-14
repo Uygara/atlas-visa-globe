@@ -178,9 +178,9 @@ rank,passport_iso2,passport_name,no_advance_visa_count,easy_access_count,idc_cou
 177,ET,Ethiopia,32,89,0,13,0,57,19,116,0
 178,DJ,Djibouti,31,94,0,15,0,63,16,111,0
 179,SD,Sudan,30,92,0,15,0,62,15,112,1
-180,CD,Democratic Republic of the Congo,30,86,0,19,0,56,11,119,0
-180,LA,Laos,30,86,0,21,0,56,9,119,0
-182,MM,Myanmar,28,89,0,17,0,61,11,116,0
+180,LA,Laos,30,87,0,21,0,57,9,118,0
+181,CD,Democratic Republic of the Congo,30,86,0,19,0,56,11,119,0
+182,MM,Myanmar,28,90,0,17,0,62,11,115,0
 183,LB,Lebanon,27,97,0,17,0,70,10,108,0
 183,TM,Turkmenistan,27,97,0,13,0,70,14,108,0
 185,ER,Eritrea,27,82,0,13,0,55,14,119,4
@@ -191,8 +191,8 @@ rank,passport_iso2,passport_name,no_advance_visa_count,easy_access_count,idc_cou
 190,BD,Bangladesh,24,83,0,16,0,59,8,120,2
 191,PS,Palestine,23,101,0,11,0,78,12,103,1
 192,IR,Iran,23,88,0,13,0,65,10,113,4
-193,NP,Nepal,21,88,0,9,0,67,12,117,0
-194,KP,North Korea,20,84,0,8,0,64,12,120,1
+193,NP,Nepal,21,89,0,9,0,68,12,116,0
+194,KP,North Korea,20,85,0,8,0,65,12,119,1
 195,PK,Pakistan,20,82,0,10,0,62,10,122,1
 196,IQ,Iraq,20,71,0,10,0,51,10,133,1
 197,YE,Yemen,17,86,0,7,0,69,10,118,1
