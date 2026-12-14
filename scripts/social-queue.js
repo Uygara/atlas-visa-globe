@@ -73,7 +73,9 @@ function render(lang, out) {
     await page.setContent(`<html><body style="margin:0"><img src="data:image/png;base64,${b64}" style="display:block;width:1080px;height:1350px"></body></html>`);
     await page.screenshot({ path: path.join(dir, f.replace(".png", ".jpg")), type: "jpeg", quality: 90 });
   }
-  await browser.close();
+  // Headless Chrome on Windows can hang on close; don't let that stop caption.txt and post.json.
+  await Promise.race([browser.close(), new Promise((r) => setTimeout(r, 10000))]);
+  browser.process()?.kill();
 
   const capTr = fs.readFileSync(path.join(tr, "caption.txt"), "utf8").trim();
   const capEn = fs.readFileSync(path.join(en, "caption.txt"), "utf8").trim();
@@ -92,4 +94,4 @@ function render(lang, out) {
   fs.writeFileSync(meta, JSON.stringify({ publish_on: first, kind, arg: rest[0] || null, approved: false, published: null }, null, 2) + "\n");
   fs.rmSync(tmp, { recursive: true, force: true });
   console.log(`queued ${path.relative(ROOT, dir)} (${pngs.length} image(s), waiting for approval)`);
-})().catch((e) => { console.error("social-queue:", e.message); process.exit(1); });
+})().then(() => process.exit(0)).catch((e) => { console.error("social-queue:", e.message); process.exit(1); });

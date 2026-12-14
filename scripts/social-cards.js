@@ -268,7 +268,8 @@ function weekData(end, lang) {
   const dests = [...byDest.entries()].map(([iso, list]) => ({
     iso, flag: FLAG[iso], name: cn(iso, lang) || iso,
     list: list.map((x) => ({ ...x, pname: cn(x.passport, lang) || x.passport, flag: FLAG[x.passport] })).sort((a, b) => coll.compare(a.pname, b.pname)),
-  })).sort((a, b) => b.list.length - a.list.length || coll.compare(a.name, b.name));
+    // Ties break on the ISO code so every language names the same destinations.
+  })).sort((a, b) => b.list.length - a.list.length || a.iso.localeCompare(b.iso));
   return { start, end, net, dests, passports: new Set(net.map((x) => x.passport)).size };
 }
 
@@ -434,7 +435,11 @@ async function main() {
       fs.writeFileSync(path.join(dir, "caption.txt"), job.caption);
       console.log(`${job.htmls.length} slide(s) + caption: ${path.relative(ROOT, dir)}`);
     }
-  } finally { await browser.close(); }
+  } finally {
+    // Headless Chrome on Windows can hang on close; give it 10 s, then kill it.
+    await Promise.race([browser.close(), new Promise((r) => setTimeout(r, 10000))]);
+    browser.process()?.kill();
+  }
 }
 
-main().catch((e) => { console.error(e.message); process.exit(1); });
+main().then(() => process.exit(0)).catch((e) => { console.error(e.message); process.exit(1); });
