@@ -57,14 +57,17 @@ window.DESTINATION_NOTES = {
   KR: {
     en: [
       `Visa-free visitors to South Korea need a K-ETA approval before they board the plane or ship; applying after boarding or after arrival can lead to refusal. The fee is KRW 10,000 plus a 3% online payment charge and is not refunded. Processing usually takes 72 hours, sometimes longer, and there is no express service.`,
+      `Nationals of 22 countries and regions, including the United States, the United Kingdom, Japan and Australia, are temporarily exempt from the K-ETA until 31 December 2027.`,
       `A K-ETA is valid for 3 years (or until the passport expires) and can be used for many trips, but each stay is limited by the visa-free period for your nationality. Apply again if you get a new passport or if your criminal record or infectious disease information changes, and update the travel details on the K-ETA site if your plans change. Holders of an approved K-ETA do not fill in the arrival card. A K-ETA is not a visa: the immigration officer decides on entry.`,
     ],
     tr: [
       `Güney Kore'ye vizesiz giden ziyaretçilerin uçağa ya da gemiye binmeden önce K-ETA onayı alması gerekir; bindikten sonra ya da ülkeye vardıktan sonra yapılan başvuru reddedilebilir. Ücret 10.000 KRW ve %3 internet ödeme bedelidir, iade edilmez. Değerlendirme genellikle 72 saat sürer, bazen daha uzun; hızlandırılmış hizmet yoktur.`,
+      `ABD, Birleşik Krallık, Japonya ve Avustralya'nın da aralarında olduğu 22 ülke ve bölgenin vatandaşları 31 Aralık 2027'ye kadar K-ETA'dan geçici olarak muaf.`,
       `K-ETA 3 yıl (ya da pasaportun süresi bitene kadar) geçerlidir ve birçok yolculukta kullanılabilir, ama her kalış uyruğuna uygulanan vizesiz süreyle sınırlıdır. Yeni pasaport alırsan ya da adli sicil veya bulaşıcı hastalık bilgilerin değişirse yeniden başvur; planın değişirse seyahat bilgilerini K-ETA sitesinden güncelle. Onaylı K-ETA sahipleri giriş kartı doldurmaz. K-ETA vize değildir: girişe göçmenlik memuru karar verir.`,
     ],
     sources: [
       { name: "Korea Ministry of Justice, K-ETA application guide", url: "https://www.k-eta.go.kr/portal/guide/viewetaapplication.do" },
+      { name: "K-ETA, extension of the temporary exemption (23 November 2026)", url: "https://www.k-eta.go.kr/portal/board/viewboarddetail.do?bbsSn=332884&locale=en&pageIndex=1&tmpltNm=notice" },
     ],
     checked: "2026-12-01",
   },

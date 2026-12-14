@@ -42,14 +42,20 @@ CUBA_EVISA_INELIGIBLE.forEach((pp) => {
   (window.STATUS_OVERRIDES[pp] = window.STATUS_OVERRIDES[pp] || {})["CU"] = { status: "vr", days: null };
 });
 
-// South Korea waived its K-ETA for many nationalities (incl. Canada, the US, the
-// EU, UK, Japan, Australia, …) through 31 Dec 2026 — during the waiver they enter
-// visa-free. Wikipedia still lists Canada under "ETA", which is why CA→KR read
-// eVisa while US→KR read visa-free. Align Canada to the current reality.
-(window.STATUS_OVERRIDES["CA"] = window.STATUS_OVERRIDES["CA"] || {})["KR"] = {
-  status: "vf", days: 90,
-  note: "K-ETA requirement temporarily waived through 31 Dec 2026: visa-free for now.",
-};
+// South Korea exempts 22 countries and regions from the K-ETA until 31 Dec 2027, so they
+// enter without any prior authorisation. Extension notice (23 Nov 2026), "countries and
+// regions that are currently exempt":
+// https://www.k-eta.go.kr/portal/board/viewboarddetail.do?bbsSn=332884&locale=en&pageIndex=1&tmpltNm=notice
+// The 22 are enumerated by the Korean MOFA (30 Mar 2023):
+// https://overseas.mofa.go.kr/gb-en/brd/m_23721/view.do?seq=33&page=1
+// The scraped tables still read "ETA" (eVisa) for part of the list. Days are those of the
+// scraped row.
+["AU", "AT", "BE", "CA", "DK", "FI", "FR", "DE", "HK", "IT", "JP", "MO", "NL", "NZ", "NO", "PL", "SG", "ES", "SE", "TW", "GB", "US"].forEach((pp) => {
+  (window.STATUS_OVERRIDES[pp] = window.STATUS_OVERRIDES[pp] || {})["KR"] = {
+    status: "vf", days: pp === "TW" ? null : 90,
+    note: "K-ETA requirement temporarily waived through 31 Dec 2027.",
+  };
+});
 
 // Turkish ordinary passports: rows where the Turkish Ministry of Foreign Affairs list names the
 // mechanism or the number of days and the scraped table disagreed. Read 2026-11-27:

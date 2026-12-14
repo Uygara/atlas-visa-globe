@@ -34,7 +34,7 @@ const st = (p, d) => (ctx.resolveStatus(p, d) || {}).status;
 
 // 1. Rules with an end date. Past the date: FAIL. Within 30 days: WARN.
 const EXPIRING = [
-  { what: "Korea K-ETA waiver (CA → KR override, data/visa-overrides.js)", ends: "2026-12-31" },
+  { what: "Korea K-ETA exemption for 22 countries and regions (KR rows, data/visa-overrides.js)", ends: "2027-12-31" },
   // Extended on 1 Dec 2026 for 49 countries to 31 Dec 2028 (cs.mfa.gov.cn/zyxx/202612/t20261201_12070696.html).
   { what: "China unilateral visa-free scheme (ENTRY_CAVEATS.CN note)", ends: "2028-12-31" },
   { what: "Vietnam Resolution 229/NQ-CP 45-day exemption (CZ/LU/SK → VN overrides; 12 countries)", ends: "2028-08-14" },
