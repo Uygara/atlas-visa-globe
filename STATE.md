@@ -74,6 +74,10 @@ EN in those four (engine ready — just add dict entries).
 
 ## What we did this arc, and how
 
+- **Round 45 (2026-12-14: autopilot run 6):** Korea's K-ETA exemption (22 countries, to 31 Dec 2027) now overrides 12
+  passports that showed eVisa; nomad table 30/34; "An Australia passport" in descriptions; 21 Dec Instagram post queued.
+  Gotchas: headless Chrome can hang on `browser.close()` on Windows (card scripts now time out and exit); `gh` is not
+  on this machine (use the public GitHub API); generate-seo + stamp bump commits touch ~2,700 files and take minutes.
 - **Round 44 (2026-12-01: traffic plan, pair pages batch 1):** `docs/TRAFFIC-PLAN.md` holds the measured baseline,
   weekly targets and two decision gates. Search Console report now runs daily and stores its summary (weekly
   clicks/impressions + an indexing sample from `tools/index-check.js`) in a draft release "search-report" that cloud

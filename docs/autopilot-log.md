@@ -9,6 +9,16 @@ Newest run first. Each entry 10 lines or fewer. Playbook: `docs/AUTOPILOT.md`.
 
 ## Runs
 
+### 2026-12-14 · weekly run 6 (revenue test on: accuracy and bug fixes only; 3 subagents)
+- Numbers (7 days to 12-13): GA users 2.8k (1.2k last run), engaged 2% (6%): US 1.8k and SG 722, direct, so bots. Cloudflare without
+  bots: 432 visits (413), TR 129, US 91. SC 28 days to 12-11: 168 clicks (113), 118.2k impr, CTR 0.1%, pos 14.3.
+- Walk 56 visits, 0 errors; after push 32, 0 errors. audit-data 0 failed. experiences: 0.
+- Shipped: 507d8d70b2 Korea K-ETA exemption to 31 Dec 2027 (12 passports showed eVisa) · 4fdd7723db nomad table 30/34 (metric: /digital-nomad-visa/
+  engagement) · c6d32a8f69 "An Australia passport" in descriptions (metric: /passport/ CTR) · 86aac7d4b8 Instagram renderer hang + 21 Dec post.
+- Left: 24 passports outside Korea's 22 still show visa-free to KR (unverified against an official source); tr/schengen-dosyasi (hidden) buy link
+  404s until a payment provider exists; 2 unused tr-strings (fa6dce39 2cdf8ff1); audit-pages takes several minutes.
+- Owner: approve social/queue/2026-12-21-week. 27 Dec revenue-test decision is due at the next weekly run or before.
+
 ### 2026-12-07 · weekly run 5 (revenue test on: no new features; light run, no subagents)
 - Numbers (7 days to 12-06): GA users 1.2k (413 last run), engaged 6% (10%): US 758 and SG 306, direct, so almost all automated.
   Cloudflare without bots: 413 visits, TR 146, US 146, JO 90. SC 28 days to 12-04: 113 clicks (68), 77.9k impr, CTR 0.1%, pos 13.5.

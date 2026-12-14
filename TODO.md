@@ -1,6 +1,6 @@
 # travelnow.info: açık işler
 
-> Güncelleme: 2026-12-07 · **Yalnızca açık işler.** Biten iş silinir; ne yapıldığı `STATE.md`'de. Öncelik: **P1**
+> Güncelleme: 2026-12-14 · **Yalnızca açık işler.** Biten iş silinir; ne yapıldığı `STATE.md`'de. Öncelik: **P1**
 > sıradaki, **P2** yakında, **P3** sonra. Kurallar ve oturum rutini `CLAUDE.md`'de. Mobil: `MOBILE-SETUP.md`.
 > Oturum başında: `node tools/analytics-report.js` (GA4 + Search Console, ~40 satır).
 
@@ -35,11 +35,11 @@
 0a. **AdSense (1 Aralık'ta reddedildi, sebep yazmıyor):** 18 Aralık'ta yeniden gönderilecek (zamanlanmış kontrol var). O güne kadar
    özgün, kaynaklı içerik eklemeye devam: yeni rehberler ve `data/destination-notes.js`'e ülke notları (şu an GB CA AU KR TH CY IE).
    Sıradaki aday ülkeler en çok aranan hedefler; ABD ve İrlanda resmî siteleri bot doğrulaması gösteriyor, tarayıcıdan oku.
-0b. **Özellik işleri `docs/ROADMAP.md`den** (Aşama 0 → 3). Sıradaki: **D10 doğruluk denetimi devamı** (ROADMAP): dijital göçebe vizelerinin okunamayan 12 programı (GR HU IS AL CY NA PA BR EC CO CV JP; sayfada rakamsız duruyor,
-   tarayıcı panelinden oku) ve Malezya SSS v11, Kore'nin güncel F-1-D sayfası, İspanya tutarı (2.442 € / 2.849 € çelişkisi);
+0b. **Özellik işleri `docs/ROADMAP.md`den** (Aşama 0 → 3). Sıradaki: **D10 doğruluk denetimi devamı** (ROADMAP): dijital göçebe vizelerinin kalan 4 programı (AL CY IS CV; rakamsız duruyor,
+   tarayıcı panelinden oku), Kore'nin 22 ülkelik K-ETA muafiyeti dışında "vizesiz" görünen 24 pasaport (AE CH PT GR vb.; resmî kaynakla doğrula) ve Malezya SSS v11, Kore'nin güncel F-1-D sayfası, İspanya tutarı (2.442 € / 2.849 € çelişkisi);
    resmî başvuru bilgilerini (`data/official-sources.js`, şu an 18 kayıt + Schengen) sıradaki ülkelere genişlet (liste ROADMAP D10);
    yatırımla vatandaşlıkta "Source (report)" satırlarını resmî sayfayla doğrula (GD, PT, GR, TR, EG, JO, KH, NR); BAE, Güney Kore ve Çin listeleri, Nauru. 31 Aralık 2026'da İrlanda'nın İngiltere vizesi programı ve Kuzey Makedonya'nın vize/oturum muafiyeti de bitiyor (denetim uyarır). Günlük denetim `node tools/audit-data.js`; sorun çıkarsa GitHub'da "data-audit" issue açılır.
-   31 Aralık 2026: Kore K-ETA muafiyeti bitiyor, uzatılmış mı bak (Çin'inki 31 Aralık 2028'e uzatıldı, 1 Aralık). D6 İpek'te. Bildirimler canlı (27 Kasım): `node tools/usage-report.js` ile push cihaz sayısını izle;
+   **1 Ocak 2027:** K. Makedonya (ABD/İngiltere/Kanada vizesi satırları; Schengen satırı kalır) ve İrlanda'nın İngiltere vizesi programı için uzatma 14 Aralık'ta yoktu; yine yoksa satırları kaldır. D6 İpek'te. Bildirimler canlı (27 Kasım): `node tools/usage-report.js` ile push cihaz sayısını izle;
    ROADMAP R6'nın kalanı (rehberlerde "bildirim al"), A3 ölçümü (GA4 `share_answer`), R5 deneyimleri (`node tools/experiences-review.js`). iVisa canlı (19 Kasım): GA4'te
    `affiliate_click` olayını izle, 19 Aralık'ta tıklama ve sipariş sayısını yaz. 17 Aralık'ta `/visa/` sayfalarının etkisini ölç
    ("visa requirements" aramaları bota benziyor, onlarsız bak: raporun "without bot-like" satırı).
@@ -91,7 +91,7 @@
       4) Çıkan uzun anahtarı iki yere koy: GitHub → Settings → Secrets → Actions → `IG_TOKEN`, ve bilgisayarda
          `.secrets/instagram-token.txt`. Sonra bana "Instagram bağlandı" yaz; `node scripts/ig-publish.js --check`
          ile denerim. Şifre paylaşmana gerek yok.
-- [ ] **P1 · Instagram gönderilerini onayla**: `social/queue/` (24, 26, 28 Kasım, 5 ve 7 Aralık); `post.json` içinde "approved": true.
+- [ ] **P1 · Instagram gönderilerini onayla**: `social/queue/` (24, 26, 28 Kasım, 5, 7 ve 21 Aralık); `post.json` içinde "approved": true.
 - [ ] **P2 · Sabah raporuna Cloudflare sayısı (1 dk, isteğe bağlı)**: GA4 çerez izni vermeyenleri saymıyor.
       github.com/Uygara/atlas-visa-globe/settings/secrets/actions → New repository secret → ad `CLOUDFLARE_ANALYTICS_TOKEN`,
       değer: proje klasöründeki `.secrets/cloudflare-token.txt` dosyasının içeriği. (GA4 `partner` boyutu 30 Kasım'da açıldı.)
@@ -109,12 +109,8 @@
       "Limited ad serving" görünür. Uygulamalar, Banner birimleri ve AB onay (GDPR) mesajı 27 Kasım'da kuruldu.
 - [ ] **P2 · Canlıda Google ile giriş (1 dk)**: travelnow.info/account/ → "Continue with Google". Açılır pencere
       otomatik test edilemiyor.
-- [ ] **P1 · AdSense yeniden başvuru (14 Aralık'tan önce)**: AdSense 14 Kasım'da "hesap 30 gün içinde etkinleştirilmezse
-      devre dışı kalır" e-postası gönderdi (yaklaşık 14 Aralık). Devre dışı kalırsa yeniden etkinleştirilebilir, ama 10-13 Aralık
-      arası başvurmak daha temiz. Siteler sayfasında tek ret var: 17 Haziran, "Low value content"; ads.txt durumu o tarihten
-      kalma "Not found" (dosya depoda var, başvuruyla yenilenir). Başvurmadan önce: Search Console →
-      Sayfalar'da dizinlenen sayfa sayısına bak (sitemap 22-23 Kasım'da gönderildi), site adresi AdSense'te `travelnow.info`
-      (www değil) olmalı. www yönlendirmesi 22 Kasım'da düzeldi.
+- [ ] **P1 · AdSense (18 Aralık yeniden gönderim)**: hesap 14 Aralık civarında devre dışı kaldıysa AdSense'te "yeniden etkinleştir" de;
+      site adresi `travelnow.info` (www değil) olmalı.
 - [ ] **P2 · AdSense onaylanınca**: AdSense → Privacy & messaging → Avrupa (GDPR) mesajını aç. Gizlilik metni AB/BK/İsviçre
       için kişiselleştirilmiş reklamdan önce onay istendiğini söylüyor; bu açılmadan reklam o bölgede gösterilmemeli.
 - [ ] **P3 · Apple Developer (99 $/yıl)**: Android'den sonra. Sonra Mac'te iOS derlemesi + Apple ile Giriş.

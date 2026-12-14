@@ -133,6 +133,7 @@ Durum: `açık` · `sürüyor` · `bekliyor: <neyi>` · `bitti <hash>`
   Yeni Zelanda (sayfa hata veriyor), Meksika; ABD B1/B2 ücreti (travel.state.gov bot doğrulaması istiyor).
   2026-11-30: dijital göçebe tablosu resmî sayfalardan yeniden yazıldı (3d0794b04), 22/34 program okundu, okunamayan 12'si rakamsız;
   Kanada için yeşil kart muafiyeti ülke kartında (d97298e58).
+  2026-12-14: Kore K-ETA muafiyeti (22 ülke, 31 Aralık 2027) haritada düzeltildi; göçebe tablosu 30/34 (kalan AL CY IS CV).
   Kalite süreci önerisi: her kuralda kaynak bağlantısı + son kontrol tarihi (detay kartında görünür), kullanıcı
   "bu yanlış" bildirimi, denetim testinde bilinen cevaplar listesi büyür.
 
