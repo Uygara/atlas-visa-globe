@@ -21,6 +21,8 @@
 // English: Turkish searchers are the site's core audience, and text that only
 // appears after client-side translation is invisible to crawlers.
 
+// "A Australia passport" reads as a typo in search results. U-names (United, Uganda) keep "A".
+const article = (name) => (/^[AEIO]/.test(name) ? "An" : "A");
 const fs = require("fs");
 const path = require("path");
 const vm = require("vm");
@@ -97,7 +99,7 @@ const LOC = {
     crumbs: (name) => ({ home: "travelnow.info", passports: "Passports", here: name }),
     // "Visa-free" counts only entries with no visa at all (visa-free + ID card); visa on arrival is named apart.
     title: (name, c) => `${name} passport visa-free countries 2026: ${(c.vf || 0) + (c.idc || 0)} visa-free${c.voa ? ` + ${c.voa} visa on arrival` : ""}`,
-    description: (name, c, rank) => `A ${name} passport gets you into ${(c.vf || 0) + (c.idc || 0)} countries visa-free in 2026${c.idc ? ` (${c.idc} with just an ID card)` : ""}; ${[c.voa ? `${c.voa} more give a visa on arrival` : "", c.eta ? `${c.eta} need a short online permit` : "", c.ev ? `${c.ev} an eVisa` : ""].filter(Boolean).join(", ") || "no others are open without a visa"}. World rank #${rank}, updated daily.`,
+    description: (name, c, rank) => `${article(name)} ${name} passport gets you into ${(c.vf || 0) + (c.idc || 0)} countries visa-free in 2026${c.idc ? ` (${c.idc} with just an ID card)` : ""}; ${[c.voa ? `${c.voa} more give a visa on arrival` : "", c.eta ? `${c.eta} need a short online permit` : "", c.ev ? `${c.ev} an eVisa` : ""].filter(Boolean).join(", ") || "no others are open without a visa"}. World rank #${rank}, updated daily.`,
     h1: (name) => `${name} passport: visa-free countries`,
     idLine: (name, rank) => `${name} passport${rank ? ` · world rank ${rank}` : ""}`,
     metaLine: (n, date) => `${n} destinations · Checked ${date} · Public visa-policy records and official sources`,
@@ -122,7 +124,7 @@ const LOC = {
       ["/guides/how-we-count/", "How to read a passport's visa-free number"],
       ["/guides/", "All travel guides →"],
     ],
-    allHead: (name) => `All destinations for a ${name} passport`,
+    allHead: (name) => `All destinations for ${article(name).toLowerCase()} ${name} passport`,
     relatedHead: "Compare related passports",
     browseAll: (n) => `Or <a href="%ALL%">browse all ${n} passports</a>.`,
     faqHead: (name) => `${name} passport: frequently asked questions`,
@@ -133,7 +135,7 @@ const LOC = {
         c.eta ? `${c.eta} with an online travel authorization` : "",
         `${c.voa} with a visa on arrival`,
       ].filter(Boolean);
-      let h = `A ${strong(`${c.name} passport`)} currently gives its holder access to about ${strong(`${c.mob} of the ${c.total} destinations`)} we track without arranging a visa beforehand: ${LOC.en.join(easy)}.`;
+      let h = `${article(c.name)} ${strong(`${c.name} passport`)} currently gives its holder access to about ${strong(`${c.mob} of the ${c.total} destinations`)} we track without arranging a visa beforehand: ${LOC.en.join(easy)}.`;
       h += ` Beyond those, ${c.ev} destinations offer an eVisa you apply for online (counting them, that is ${strong(c.acc)} destinations with no embassy visit), and ${c.vr} still require a traditional embassy visa${c.ban ? `, while ${c.ban} refuse entry to this nationality` : ""}.`;
       if (c.rank) h += ` By visa-free access it ranks ${strong(`#${c.rank} of ${c.rankTotal}`)} passports worldwide.`;
       return h;
@@ -160,14 +162,14 @@ const LOC = {
         ban: `are currently refused entry to ${d}`,
       }[r.status] || `should check the latest requirement for ${d}`;
       return key === "US"
-        ? `Travellers on a ${name} passport ${phrase}. The US visa-waiver programme also requires an approved ESTA travel authorization even when no visa is needed: our ESTA checker covers who qualifies.`
-        : `Germany stands in for the Schengen Area: holders of a ${name} passport ${phrase}. From 2026 the EU's ETIAS travel authorization also applies to many visa-free visitors: see our ETIAS checker.`;
+        ? `Travellers on ${article(name).toLowerCase()} ${name} passport ${phrase}. The US visa-waiver programme also requires an approved ESTA travel authorization even when no visa is needed: our ESTA checker covers who qualifies.`
+        : `Germany stands in for the Schengen Area: holders of ${article(name).toLowerCase()} ${name} passport ${phrase}. From 2026 the EU's ETIAS travel authorization also applies to many visa-free visitors: see our ETIAS checker.`;
     },
     faq: (c) => [
       { q: `How many countries can ${c.name} passport holders visit without a visa?`,
         a: `Around ${c.mob} of the ${c.total} destinations we track need no visa arranged in advance: ${LOC.en.join(c.easyParts)}. A further ${c.ev} offer an eVisa online.` },
       { q: `Do ${c.name} passport holders need a visa for the United States?`, a: LOC.en.entry(c.name, "US", c.usR, "US") },
-      { q: `Can you travel to Europe (the Schengen Area) on a ${c.name} passport?`, a: LOC.en.entry(c.name, "DE", c.deR, "DE") },
+      { q: `Can you travel to Europe (the Schengen Area) on ${article(c.name).toLowerCase()} ${c.name} passport?`, a: LOC.en.entry(c.name, "DE", c.deR, "DE") },
       { q: `How is this ranked, and how current is the data?`,
         a: `Passports are ranked by how many destinations they can enter without applying for a visa: visa-free, with a national ID card, with an online travel authorization or with a visa on arrival (the same measure passport indexes use); ties are broken by eVisa access. It is the same number and the same ranking the interactive map shows. Figures are rebuilt every 24 hours from public visa-policy sources, so this page reflects the most recent change we have recorded. Always confirm with the destination's embassy before booking.` },
     ],
@@ -183,7 +185,7 @@ const LOC = {
     // c: { n, top, mob, parts: [[status, count]], home: { name, href, mob, rank } | null, how }
     dirIntro: (c) => [
       `Which passport opens the most doors? We ranked ${c.n} passports by how many countries their holders can visit without applying for a visa at an embassy.`,
-      `At the top, a ${c.top} passport gets you into ${c.mob} countries with no visa arranged in advance: ${listJoin(c.parts.map(([k, v]) => `${v} ${({ idc: "with just an ID card", vf: "completely visa-free", eta: "with a short online permit", voa: "with a visa issued at the border" })[k]}`), "and")}.<span id="dir-you" data-tpl="${escapeHtml(' With your passport ({name}) you can reach {mob} countries without a visa arranged in advance. It ranks #{rank}.')}">${c.home ? ` A <a href="${c.home.href}">${c.home.name} passport</a> reaches ${c.home.mob} and ranks ${c.home.rank}.` : ""}</span>`,
+      `At the top, ${article(c.top).toLowerCase()} ${c.top} passport gets you into ${c.mob} countries with no visa arranged in advance: ${listJoin(c.parts.map(([k, v]) => `${v} ${({ idc: "with just an ID card", vf: "completely visa-free", eta: "with a short online permit", voa: "with a visa issued at the border" })[k]}`), "and")}.<span id="dir-you" data-tpl="${escapeHtml(' With your passport ({name}) you can reach {mob} countries without a visa arranged in advance. It ranks #{rank}.')}">${c.home ? ` A <a href="${c.home.href}">${c.home.name} passport</a> reaches ${c.home.mob} and ranks ${c.home.rank}.` : ""}</span>`,
       `Open a passport to see how you enter each country, one by one. <a href="${c.how}">How we count</a>`,
     ],
     dirUnit: "countries",
@@ -677,7 +679,7 @@ const VLOC = {
       vr: (n, the) => `Yes. Citizens of ${n} need a visa for ${the} arranged in advance at an embassy or consulate.`,
       ban: (n, the) => `No. Entry to ${the} is currently not allowed for citizens of ${n}.`,
     },
-    passportLink: (name) => `Travelling on a ${name} passport? See where it takes you`,
+    passportLink: (name) => `Travelling on ${article(name).toLowerCase()} ${name} passport? See where it takes you`,
     relatedHead: "Nearby destinations",
     browseAll: (n, href) => `Or <a href="${href}">browse all ${n} destinations</a>.`,
     dirTitle: (y) => `Visa requirements by destination country ${y} · travelnow.info`,
