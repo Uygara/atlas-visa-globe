@@ -1895,7 +1895,7 @@ AU,Australia,DM,Dominica,vf,180,wikipedia,AU,,,,agree
 AU,Australia,DO,Dominican Republic,vf,90,wikipedia,AU,,,,agree
 AU,Australia,EC,Ecuador,vf,90,wikipedia,AU,,,,single
 AU,Australia,EG,Egypt,ev,30,wikipedia,AU,,,,single
-AU,Australia,SV,El Salvador,vf,90,wikipedia,AU,,,,single
+AU,Australia,SV,El Salvador,vf,180,wikipedia,AU,,,,single
 AU,Australia,GQ,Equatorial Guinea,ev,30,wikipedia,AU,,,,single
 AU,Australia,ER,Eritrea,vr,,wikipedia,AU,,,,single
 AU,Australia,EE,Estonia,vf,90,wikipedia,AU,,,,official
@@ -1953,7 +1953,7 @@ AU,Australia,ML,Mali,vr,,wikipedia,AU,,,,single
 AU,Australia,MT,Malta,vf,90,wikipedia,AU,,,,official
 AU,Australia,MH,Marshall Islands,voa,90,wikipedia,AU,,,,agree
 AU,Australia,MR,Mauritania,ev,30,wikipedia,AU,,,,single
-AU,Australia,MU,Mauritius,vf,90,wikipedia,AU,,,,agree
+AU,Australia,MU,Mauritius,vf,120,wikipedia,AU,,,,agree
 AU,Australia,MX,Mexico,vf,180,wikipedia,AU,,,,agree
 AU,Australia,FM,Micronesia,vf,30,wikipedia,AU,,,,single
 AU,Australia,MD,Moldova,vf,90,wikipedia,AU,,,,single
@@ -14587,7 +14587,7 @@ HK,Hong Kong,KH,Cambodia,vf,14,wikipedia,HK,2026-08-08,,,single
 HK,Hong Kong,CM,Cameroon,ev,,wikipedia,HK,,,,single
 HK,Hong Kong,CA,Canada,vf,180,wikipedia,HK,,,,official
 HK,Hong Kong,CF,Central African Republic,ev,,wikipedia,HK,,,,single
-HK,Hong Kong,TD,Chad,vf,90,wikipedia,HK,,,,single
+HK,Hong Kong,TD,Chad,vf,14,wikipedia,HK,,,,single
 HK,Hong Kong,CL,Chile,vf,90,wikipedia,HK,,,,agree
 HK,Hong Kong,CN,China,vf,90,wikipedia,HK,,,,single
 HK,Hong Kong,CO,Colombia,vf,90,wikipedia,HK,,,,agree

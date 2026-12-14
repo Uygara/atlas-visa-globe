@@ -12113,6 +12113,10 @@ const RAW_PASSPORTS = {
         180
       ],
       [
+        "SV",
+        180
+      ],
+      [
         "SZ",
         30
       ],
@@ -12139,6 +12143,10 @@ const RAW_PASSPORTS = {
       [
         "LS",
         14
+      ],
+      [
+        "MU",
+        120
       ],
       [
         "MX",
@@ -17165,6 +17173,10 @@ const RAW_PASSPORTS = {
       [
         "CA",
         180
+      ],
+      [
+        "TD",
+        14
       ],
       [
         "CR",
