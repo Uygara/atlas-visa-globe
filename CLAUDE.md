@@ -23,6 +23,18 @@ The owner's rule: nothing may read like AI-generated text. Write like a careful 
 - Legal text (privacy, terms): claim only what the code really does. If you change data handling
   (analytics, ads, accounts, notifications), update `/privacy/` and its Turkish twin in the same commit.
 
+## Design rules (owner's list, 15 Dec 2026: avoid the "AI slop" look)
+Applies to every page, component and generated page. None is fatal alone; the pile-up is the problem, so
+default to avoiding all of them. Made-up stats are never allowed.
+- No arrows on buttons or links ("All guides →"). No little dots between words (" · ") as separators.
+- No overused eyebrow labels above headings, no pills above the headline, no numbered sections.
+- No cream backgrounds, no blurry glows behind the hero, no dithering, no sections fading in on scroll.
+- No one italic word in a headline, no sparkle icons, no pulsing green "live" dots, no colored left borders.
+- Don't put everything in a card; no row of three icon cards.
+- Fonts: never Instrument Serif.
+- Words: avoid "quiet" and "real"/"really"; no two-word sentences.
+- Every number on a page needs a source in the data or the repo.
+
 ## Session protocol (sessions get long and expensive, so keep every step light)
 **Features:** `docs/ROADMAP.md` is the feature inventory and holds the owner's product principles (reasons to
 come back, filter by passport, push changes by email/app, dated sources, traveller experiences). Judge every new

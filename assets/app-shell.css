@@ -544,7 +544,7 @@ a.feed-item:hover { border-color: var(--rule-strong); border-inline-start-color:
 .floater-btn svg { width: 11px; height: 11px; color: var(--ink-3); transition: transform 180ms ease; }
 .floater-btn[aria-expanded="true"] svg { transform: rotate(180deg); }
 .floater-body { max-height: min(55vh, 440px); overflow-y: auto; margin-top: -1px; padding: 10px; border-top-left-radius: 0; border-top-right-radius: 0; }
-.live-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--vf); box-shadow: 0 0 0 3px color-mix(in oklab, var(--vf) 22%, transparent); }
+.live-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--vf); }
 
 .compare-strip { position: absolute; top: 58px; inset-inline-start: 14px; z-index: 5; display: flex; font-size: var(--fs-xs); }
 .compare-strip > div { display: flex; align-items: center; gap: 8px; padding: 7px 12px; }

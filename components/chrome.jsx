@@ -299,7 +299,7 @@ function Masthead({ theme, onTheme }) {
         <div className="mh-prefs">
           <button ref={prefsBtn} type="button" className="mh-prefs-btn" aria-expanded={open === "prefs"} aria-controls="mh-prefs-panel"
             aria-label={tr("nav.lang_theme", "Language and theme")} onClick={() => setOpen(o => o === "prefs" ? null : "prefs")}>
-            <span>{lang.toUpperCase()}</span><span aria-hidden="true"> · </span><span>{themeName(themeNow)}</span><IconCaret />
+            <span>{lang.toUpperCase()}</span><span style={{ marginLeft: 6 }}>{themeName(themeNow)}</span><IconCaret />
           </button>
           <div ref={prefsPanel} className="mh-panel mh-prefs-panel" id="mh-prefs-panel" hidden={open !== "prefs"} onBlur={leave(prefsBtn)}>
             <p className="mh-grp-label">{tr("nav.language", "Language")}</p>
