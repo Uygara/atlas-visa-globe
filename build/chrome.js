@@ -567,8 +567,10 @@ function Masthead(_ref9) {
       });
     }
   }, React.createElement("span", null, lang.toUpperCase()), React.createElement("span", {
-    "aria-hidden": "true"
-  }, " \xB7 "), React.createElement("span", null, themeName(themeNow)), React.createElement(IconCaret, null)), React.createElement("div", {
+    style: {
+      marginLeft: 6
+    }
+  }, themeName(themeNow)), React.createElement(IconCaret, null)), React.createElement("div", {
     ref: prefsPanel,
     className: "mh-panel mh-prefs-panel",
     id: "mh-prefs-panel",
