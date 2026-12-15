@@ -23,6 +23,14 @@ const om = htmlToLines(`<p>4 December 2026</p><p>Minister meets Iranian counterp
 <p>His Majesty sends message to Iranian President</p><p>Oman at “Safeguarding Humanity in War” conference</p>
 <p>President of Singapore and his wife visit National Museum</p><p>Citizens of Albania may enter visa-free</p>`).filter((l) => !omRes.some((re) => re.test(l)));
 check(om.length === 1 && om[0] === "Citizens of Albania may enter visa-free", `drops Oman MFA news feed lines (${om.length} left)`);
+// The watcher must carry each page's "ignore" list through (it dropped it until issue #90).
+const regOm = require("./watch-sources").registryPages().find((p) => p.url === omPage.url);
+check(regOm && Array.isArray(regOm.ignore) && regOm.ignore.length === omPage.ignore.length, "registry pages keep their ignore lists");
+// Issue #90: Ethiopia embassy news teasers and New Caledonia photo captions, rule lines kept.
+const capRes = require("../data/official-pages.json").pages.find((p) => p.id === "nc-1").ignore.map((s) => new RegExp(s, "i"));
+const cap = ["Sailing boat on the Isle of Pines", "© Sailing boat on the Isle of Pines", "Ben Thouard - The Explorers",
+  "French nationals do not need a visa", "Stays of up to 90 days without a visa"].filter((l) => !capRes.some((re) => re.test(l)));
+check(cap.length === 2, `drops New Caledonia photo captions, keeps rule lines (${cap.length} left)`);
 // Pair news (pair-news.js): the Jordan-Azerbaijan headlines of 22-24 Nov 2026 must pass, noise must not.
 const pn = require("./pair-news");
 check(pn.langsFor("AZ", "JO").join(",") === "en,ru,ar,az", `AZ-JO searched in en, ru, ar, az (${pn.langsFor("AZ", "JO")})`);
