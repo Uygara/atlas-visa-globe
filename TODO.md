@@ -149,6 +149,9 @@
 ## Veri ve içerik
 
 - [ ] **1 Oca 2027 · IN → MY vize**: Malezya'nın Hintlilere 30 günlük muafiyeti bitiyor (Bernama, 7 Ara 2026, İçişleri Bakan Yardımcısı). O gün MyVISA sayfasından türü (eVisa/vize) oku, `STATUS_OVERRIDES` satırı + changelog. audit-data.js EXPIRING satırı hatırlatır.
+- [ ] **1 Oca 2027 · Afrikalılar → Kongo (CG) vizesiz**: Cumhurbaşkanı duyurusu (Mayıs 2026, APA/Africanews); e-Vize/ETA şartı kalabilir. O gün Kongo resmî metnini/e-Vize portalını oku, türü (vf/eta) belirle, override + changelog. Resmî metin yoksa uygulama.
+- [ ] **İzle · Azerbaycan ↔ Kolombiya, Dominik C., Antigua, St Kitts (normal pasaport)**: 14 Ara 2026 Milli Meclis komisyonunda onay tasarısı (APA, Operativ); yürürlük nota değişiminden sonra, tarih yok. Azertac/Dışişleri "yürürlükte" deyince uygula (#90).
+- [ ] **İzle · Gabon (PA, ST, MY, SG vizesiz?)**: Wikipedia 14 Ara'da ekledi; DGDI e-Vize muafiyet listesi (evisa.dgdi.ga/#/exemptions) buluttan okunamadı, Temmuz 2026 listesinde bu ülkeler yok. Chrome ile oku (#90).
 - [ ] **İzle · Doğu Libya**: Hammad hükümetinin 178 sayılı kararı (25 Kas 2026) Türklere vize harcı muafiyeti; yalnız doğu bölgesi, resmi metin okunamadı. Ülke verisi değişmedi.
 
 - [ ] **P2 · Vize ücreti verisi**: 80 çift; yüksek trafikli rotalar için genişlet.

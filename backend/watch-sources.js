@@ -54,7 +54,9 @@ function registryPages() {
     return require("./official-pages.js").loadRegistry()
       // `blocked`: the GitHub runner could not read it (403, DNS, JS-only page); official-pages.js retries daily.
       .filter((p) => p.url && !p.blocked && !/\.pdf($|\?)/i.test(p.url))
-      .map((p) => ({ id: `gov-${p.id}`, name: `${p.dest}: ${p.note || p.kind || "official visa page"}`, url: p.url }));
+      // Keep `ignore`: without it the per-page noise filters never ran (issues #67, #72, #86, #90).
+      .map((p) => ({ id: `gov-${p.id}`, name: `${p.dest}: ${p.note || p.kind || "official visa page"}`, url: p.url,
+        ignore: p.ignore }));
   } catch (e) { return []; }
 }
 
@@ -439,4 +441,4 @@ async function main() {
 }
 
 if (require.main === module) main().catch((e) => { console.error(e); process.exit(1); });
-module.exports = { checkDestinationLists, htmlToLines, lineDiff, rssItems, NEWS_CHANGE, checkPending, checkPairNews, get };
+module.exports = { checkDestinationLists, htmlToLines, registryPages, lineDiff, rssItems, NEWS_CHANGE, checkPending, checkPairNews, get };
