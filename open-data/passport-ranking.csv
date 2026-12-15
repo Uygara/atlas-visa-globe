@@ -31,9 +31,9 @@ rank,passport_iso2,passport_name,no_advance_visa_count,easy_access_count,idc_cou
 29,HR,Croatia,138,194,30,95,7,56,6,11,0
 31,LT,Lithuania,138,193,30,95,7,55,6,12,0
 32,BG,Bulgaria,138,192,30,96,5,54,7,13,0
-33,EE,Estonia,137,191,30,91,7,54,9,14,0
-33,JP,Japan,137,191,0,116,7,54,14,14,0
-35,SK,Slovakia,137,190,30,94,7,53,6,15,0
+33,SK,Slovakia,138,191,30,95,7,53,6,14,0
+34,EE,Estonia,137,191,30,91,7,54,9,14,0
+34,JP,Japan,137,191,0,116,7,54,14,14,0
 36,LV,Latvia,136,191,30,91,7,55,8,14,0
 37,IS,Iceland,136,188,30,89,7,52,10,17,0
 38,AU,Australia,135,194,0,113,5,59,17,11,0

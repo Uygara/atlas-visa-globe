@@ -10041,7 +10041,6 @@ const RAW_PASSPORTS = {
     ],
     "vr": [
       "DZ",
-      "BY",
       "CF",
       "TD",
       "CG",
