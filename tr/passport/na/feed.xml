@@ -5,8 +5,14 @@
   <link>https://travelnow.info/tr/passport/na/</link>
   <description>Namibya pasaportuyla giriş kuralı değişen ülkeler. Kamuya açık vize politikası kaynaklarının (çoğunlukla Wikipedia) günlük karşılaştırmasından. Yola çıkmadan önce resmî kaynağa bak.</description>
   <language>tr</language>
-  <lastBuildDate>Thu, 21 May 2026 00:00:00 GMT</lastBuildDate>
+  <lastBuildDate>Tue, 15 Dec 2026 00:00:00 GMT</lastBuildDate>
   <atom:link href="https://travelnow.info/tr/passport/na/feed.xml" rel="self" type="application/rss+xml"/>
-
+  <item>
+    <title>Gana: Varışta vize → e-Vize</title>
+    <link>https://travelnow.info/tr/visa/gh/</link>
+    <guid isPermaLink="false">travelnow-NA-GH-2026-12-15-ev</guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    <description>Namibya pasaportu için Gana: önce varışta vize, şimdi e-Vize. 15 Aralık 2026 tarihli günlük veri kontrolünde görüldü.</description>
+  </item>
 </channel>
 </rss>
