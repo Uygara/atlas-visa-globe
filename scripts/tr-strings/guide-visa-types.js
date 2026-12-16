@@ -1,7 +1,7 @@
 // Turkish text for /guides/visa-types-explained/ — see scripts/tr-strings/index.js.
 module.exports = {
   "558c8a20": `<a href="/">travelnow.info</a> › <a href="/guides/">Rehberler</a> › Vize türleri açıklandı`,
-  "254e04df": `Vizesiz, e-Vize, varışta vize: aradaki fark gerçekte ne demek`,
+  "a8e40894": `Vizesiz, e-Vize, varışta vize: aradaki fark ne demek`,
   "94ab8a08": `travelnow.info'da bir pasaport seçtiğinde her ülke bir avuç renkten biriyle yanar. Bu renkler basit görünür, ama her biri farklı bir süreci, farklı bir maliyeti ve farklı bir tuzağı gizler. İşte her kategorinin pratikte gerçekte ne anlama geldiği, ve “vizesiz” bir seyahati kaçırılmış bir uçuşa çeviren küçük puntolar.`,
   "4f9cc0c4": `Haritadaki beş kategori`,
   "22e005f5": `Yalnızca pasaportunla uçağa binip giriş yapabilirsin. Form yok, harç yok, önceden onay yok, yine de sınır görevlisini ikna etmen gerekir (devam bileti, yeterli para kanıtı, yeterli geçerliliği kalmış bir pasaport). “Vizesiz” neredeyse her zaman azami bir kalış süresiyle gelir; genellikle 30, 90 veya 180 gün.`,

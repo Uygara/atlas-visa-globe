@@ -114,15 +114,15 @@ const LOC = {
     ofTotal: (n) => `of ${n}`,
     withEvisa: (n) => `${n} counting eVisas (apply online, no embassy visit)`,
     tallyLabel: "Visa status breakdown",
-    ctaTop: "See every country on the interactive map →",
-    ctaBarBtn: "Open the map →",
+    ctaTop: "See every country on the interactive map",
+    ctaBarBtn: "Open the map",
     guidesHead: "Helpful guides",
     guides: [
       ["/guides/visa-types-explained/", "Visa-free, eVisa, visa on arrival: what's the difference?"],
       ["/guides/schengen-90-180-rule/", "How the Schengen 90/180-day rule works"],
       ["/guides/passport-validity-six-month-rule/", "The six-month passport-validity rule"],
       ["/guides/how-we-count/", "How to read a passport's visa-free number"],
-      ["/guides/", "All travel guides →"],
+      ["/guides/", "All travel guides"],
     ],
     allHead: (name) => `All destinations for ${article(name).toLowerCase()} ${name} passport`,
     relatedHead: "Compare related passports",
@@ -225,15 +225,15 @@ const LOC = {
     ofTotal: (n) => `/ ${n}`,
     withEvisa: (n) => `e-Vize dahil ${n} (çevrimiçi başvuru, konsolosluğa gitmeden)`,
     tallyLabel: "Vize durumu dağılımı",
-    ctaTop: "Tüm ülkeleri etkileşimli haritada gör →",
-    ctaBarBtn: "Haritayı aç →",
+    ctaTop: "Tüm ülkeleri etkileşimli haritada gör",
+    ctaBarBtn: "Haritayı aç",
     guidesHead: "Faydalı rehberler",
     guides: [
       ["/guides/visa-types-explained/", "Vizesiz, e-Vize, varışta vize: fark nedir?"],
       ["/guides/schengen-90-180-rule/", "Schengen 90/180 gün kuralı nasıl işler?"],
       ["/guides/passport-validity-six-month-rule/", "Altı aylık pasaport geçerlilik kuralı"],
       ["/guides/how-we-count/", "Pasaportun vizesiz sayısı nasıl okunur?"],
-      ["/guides/", "Tüm seyahat rehberleri →"],
+      ["/guides/", "Tüm seyahat rehberleri"],
     ],
     allHead: (name) => `${name} pasaportuyla gidilecek tüm ülkeler`,
     relatedHead: "İlgili pasaportları karşılaştır",
@@ -625,7 +625,7 @@ const VLOC = {
     choose: "Choose your passport",
     who: (name) => `Citizens of ${name}`,
     more: "All destinations for this passport",
-    mapBtn: "Open on the map →",
+    mapBtn: "Open on the map",
     follow: (the) => `Get a notification when the rule for ${the} changes`,
     share: { btn: "Share this answer", copied: "Link copied", route: "{from} passport → {to}", line: "{from} passport to {to}", stay: "Stay up to {n} days", checked: (date) => `Checked against our data of ${date}. Rules change, so confirm with the official source before you travel.` },
     scoreLabel: "passports can enter without a visa application",
@@ -716,7 +716,7 @@ const VLOC = {
     choose: "Pasaportunu seç",
     who: (name) => `${name} pasaportu`,
     more: "Bu pasaportla gidilecek tüm ülkeler",
-    mapBtn: "Haritada aç →",
+    mapBtn: "Haritada aç",
     follow: (label) => `${label} kuralı değişince bildirim al`,
     share: { btn: "Bu cevabı paylaş", copied: "Bağlantı kopyalandı", route: "{from} pasaportu → {to}", line: "{from} pasaportuyla {to}", stay: "{n} güne kadar kalış", checked: (date) => `${date} tarihli verimize göre. Kurallar değişebilir; yola çıkmadan resmî kaynaktan doğrula.` },
     scoreLabel: "pasaport vize başvurusu yapmadan girebiliyor",
@@ -979,7 +979,7 @@ function renderDestPage(destCountry, allPassports, lang, ads) {
   const sameRegion = nearest(destCountry, 9);
   const related = sameRegion.map(c => `<li><a href="../${c.iso2.toLowerCase()}/"><span class="flag">${c.flag}</span> ${escapeHtml(cn(c.iso2, lang))}</a></li>`).join("");
   const passportCta = SNAPSHOT[dest]
-    ? `<p class="cta-row"><a href="${ppHref(dest)}">${escapeHtml(V.passportLink(passportName(dest, lang)))} →</a></p>`
+    ? `<p class="cta-row"><a href="${ppHref(dest)}">${escapeHtml(V.passportLink(passportName(dest, lang)))}</a></p>`
     : "";
   const destCount = COUNTRIES.filter(c => c.continent !== "AN").length;
 
@@ -1033,7 +1033,7 @@ ${trRow ? `  <p class="tr-answer"><strong>${escapeHtml(V.trAnswerHead)}</strong>
     <select id="chk-sel"><option value="">${escapeHtml(V.choose)}</option>${options}</select>
     <p class="chk-out" id="chk-out" aria-live="polite" hidden></p>
     <p class="chk-map"><a class="primary" id="chk-map" href="${lang === "tr" ? "/tr/" : "/"}">${escapeHtml(V.mapBtn)}</a> <button type="button" class="btn" id="chk-share" hidden>${escapeHtml(V.share.btn)}</button> <span id="chk-share-status" class="fine" aria-live="polite"></span></p>
-    <p class="chk-follow"><a id="chk-follow" href="${P("/alerts/")}?watch=${dest.toLowerCase()}">${escapeHtml(V.follow(lang === "tr" ? label : the))} →</a></p>
+    <p class="chk-follow"><a id="chk-follow" href="${P("/alerts/")}?watch=${dest.toLowerCase()}">${escapeHtml(V.follow(lang === "tr" ? label : the))}</a></p>
   </section>
   <script type="application/json" id="chk-data">${chkJson}</script>
   <script src="/assets/share-card.js?v=20261214a" defer></script>

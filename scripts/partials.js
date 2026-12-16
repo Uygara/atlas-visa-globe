@@ -133,7 +133,7 @@ ${groups}
   </nav>
   <div class="mh-tools">
     <div class="mh-prefs">
-      <button type="button" class="mh-prefs-btn" aria-expanded="false" aria-controls="mh-prefs-panel" aria-label="${esc(t("Language and theme"))}">${langs.length ? `<span data-lang-code data-no-i18n>${lang.toUpperCase()}</span><span aria-hidden="true" data-no-i18n> · </span>` : ""}<span data-theme-label="light">${esc(t("Light"))}</span><span data-theme-label="dark" hidden>${esc(t("Dark"))}</span>${CARET}</button>
+      <button type="button" class="mh-prefs-btn" aria-expanded="false" aria-controls="mh-prefs-panel" aria-label="${esc(t("Language and theme"))}">${langs.length ? `<span data-lang-code data-no-i18n style="margin-right:6px">${lang.toUpperCase()}</span>` : ""}<span data-theme-label="light">${esc(t("Light"))}</span><span data-theme-label="dark" hidden>${esc(t("Dark"))}</span>${CARET}</button>
       <div class="mh-panel mh-prefs-panel" id="mh-prefs-panel" hidden>
       ${langList}
       <p class="mh-grp-label">${esc(t("Theme"))}</p>

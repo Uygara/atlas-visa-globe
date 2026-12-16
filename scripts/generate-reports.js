@@ -271,7 +271,7 @@ function renderMonth(m, all, lang) {
   const desc = L.desc(mName, m.stats);
   const navLinks = [
     prev ? `<a href="${href(`/reports/${prev.ym}/`)}">&larr; ${esc(L.prev(lang === "tr" ? cap(monthLabel(prev.ym, lang)) : monthLabel(prev.ym, lang)))}</a>` : "<span></span>",
-    next ? `<a href="${href(`/reports/${next.ym}/`)}">${esc(L.next(lang === "tr" ? cap(monthLabel(next.ym, lang)) : monthLabel(next.ym, lang)))} &rarr;</a>` : "<span></span>",
+    next ? `<a href="${href(`/reports/${next.ym}/`)}">${esc(L.next(lang === "tr" ? cap(monthLabel(next.ym, lang)) : monthLabel(next.ym, lang)))}</a>` : "<span></span>",
   ].join("");
 
   const body = `<div class="wrap">

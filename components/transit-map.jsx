@@ -240,7 +240,7 @@ function TransitSource({ t }) {
   const nat = t.area === "SCHENGEN" && t.basis === "national" && window.SCHENGEN_NATIONAL_ATV;
   return (
     <p className="p-fine" style={{ margin: "6px 0 0" }}>
-      <a className="link-quiet" href={t.source} target="_blank" rel="noopener noreferrer">{window.t("tmap.source")} →</a>
+      <a className="link-quiet" href={t.source} target="_blank" rel="noopener noreferrer">{window.t("tmap.source")}</a>
       {nat && <span>{" · " + window.t("tmap.checked", { date: fmtDay(nat.checked) })}</span>}
     </p>
   );

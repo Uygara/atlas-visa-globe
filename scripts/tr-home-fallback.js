@@ -15,10 +15,10 @@ module.exports = `<main class="seo-fallback">
       </div>
 
       <section class="hm-sec">
-        <div class="hm-sec-head"><h2>Okumaya değer</h2><a href="/tr/guides/">Tüm rehberler →</a></div>
+        <div class="hm-sec-head"><h2>Okumaya değer</h2><a href="/tr/guides/">Tüm rehberler</a></div>
         <ul class="hm-cards">
-          <li><a class="hm-card" href="/tr/guides/visa-types-explained/"><span class="hm-card-t">Vizesiz, e-Vize, varışta vize: aradaki fark gerçekte ne demek</span><span class="hm-card-d">Beş giriş kategorisi sade bir dille: vizesiz, seyahat izni (ESTA/ETIAS), e-Vize, varışta vize ve vize gerekli. Ayrıca yolcuların geri çevrilmesine yol açan hatalar.</span></a></li>
-          <li><a class="hm-card" href="/tr/guides/schengen-90-180-rule/"><span class="hm-card-t">Schengen 90/180 gün kuralı gerçekte nasıl işler</span><span class="hm-card-d">Schengen 90/180 kuralı çözümlü örneklerle: kayan 180 günlük pencere, günleri nasıl sayarsın, sık yapılan hatalar ve süre aşımı nasıl cezalandırılır.</span></a></li>
+          <li><a class="hm-card" href="/tr/guides/visa-types-explained/"><span class="hm-card-t">Vizesiz, e-Vize, varışta vize: aradaki fark ne demek</span><span class="hm-card-d">Beş giriş kategorisi sade bir dille: vizesiz, seyahat izni (ESTA/ETIAS), e-Vize, varışta vize ve vize gerekli. Ayrıca yolcuların geri çevrilmesine yol açan hatalar.</span></a></li>
+          <li><a class="hm-card" href="/tr/guides/schengen-90-180-rule/"><span class="hm-card-t">Schengen 90/180 gün kuralı nasıl işler</span><span class="hm-card-d">Schengen 90/180 kuralı çözümlü örneklerle: kayan 180 günlük pencere, günleri nasıl sayarsın, sık yapılan hatalar ve süre aşımı nasıl cezalandırılır.</span></a></li>
           <li><a class="hm-card" href="/tr/guides/etias-2026-explained/"><span class="hm-card-t">2026'da ETIAS: kimler için gerekli ve vizeden farkı ne</span><span class="hm-card-d">AB'nin ETIAS seyahat izni için sade bir rehber: kimler için gerekli, kimler muaf, ne kadar tutuyor, ne kadar geçerli ve neden vize değil.</span></a></li>
         </ul>
       </section>
@@ -50,7 +50,7 @@ module.exports = `<main class="seo-fallback">
           <li><a href="/tr/visa/mt/">Malta vize şartları</a></li>
           <li><a href="/tr/visa/om/">Umman vize şartları</a></li>
           <li><a href="/tr/visa/uy/">Uruguay vize şartları</a></li>
-          <li><a href="/tr/visa/">Tüm ülkeler →</a></li>
+          <li><a href="/tr/visa/">Tüm ülkeler</a></li>
         </ul>
       </section>
 
@@ -67,7 +67,7 @@ module.exports = `<main class="seo-fallback">
           <li><a href="/tr/passport/br/">Brezilya pasaportu</a></li>
           <li><a href="/tr/passport/ph/">Filipinler pasaportu</a></li>
           <li><a href="/tr/passport/pk/">Pakistan pasaportu</a></li>
-          <li><a href="/tr/passport/">200'den fazla pasaportun tümü →</a></li>
+          <li><a href="/tr/passport/">200'den fazla pasaportun tümü</a></li>
         </ul>
       </section>
 

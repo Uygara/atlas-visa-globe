@@ -486,7 +486,7 @@ function HomePicks({ passport }) {
     <section className="hm-sec hm-picks-sec">
       <div className="hm-sec-head">
         <h2>{tr("home.picks_title", "Where your {name} passport goes without a visa application", { name })}</h2>
-        <a href={pre + "/passport/" + passport.toLowerCase() + "/"}>{tr("home.picks_all", "All countries")} →</a>
+        <a href={pre + "/passport/" + passport.toLowerCase() + "/"}>{tr("home.picks_all", "All countries")}</a>
       </div>
       <p className="hm-sub">{tr("home.picks_sub", "A few popular places. Each page has the entry rules and how long you can stay.")}</p>
       <ul className="hm-picks">

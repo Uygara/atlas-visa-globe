@@ -419,7 +419,7 @@ function TransitSource(_ref3) {
     href: t.source,
     target: "_blank",
     rel: "noopener noreferrer"
-  }, window.t("tmap.source"), " \u2192"), nat && React.createElement("span", null, " · " + window.t("tmap.checked", {
+  }, window.t("tmap.source")), nat && React.createElement("span", null, " · " + window.t("tmap.checked", {
     date: fmtDay(nat.checked)
   })));
 }

@@ -218,8 +218,8 @@ ${h.masthead({ path: enPath, i18n: false, lang: "en" })}
   ${changesHtml}
   ${details.length ? `<section class="before"><h2>Before you go</h2><ul class="pair-facts">${details.map(li => `<li>${li}</li>`).join("")}</ul></section>` : ""}
   ${insHtml}${ivisaHtml}
-  <p class="cta-row"><a class="primary" href="/?p=${p}">See every country on the map for the ${e(ppName)} passport →</a></p>
-  <p><a href="/alerts/?watch=${d.toLowerCase()}">${e(V.follow(the))} →</a></p>
+  <p class="cta-row"><a class="primary" href="/?p=${p}">See every country on the map for the ${e(ppName)} passport</a></p>
+  <p><a href="/alerts/?watch=${d.toLowerCase()}">${e(V.follow(the))}</a></p>
   <section class="faq"><h2>Questions</h2>${faqs.map(f => `<div class="qa"><h3>${e(f.q)}</h3><p>${e(f.a)}</p></div>`).join("")}</section>
   ${near.length ? `<div class="other-passports"><h2>${e(dem)} citizens: nearby destinations</h2><ul>${nearHtml}</ul></div>` : ""}
   <p class="fine">${others.length ? `${e(label)} for other passports: ${others.join(" · ")} · ` : ""}<a href="/visa/${d.toLowerCase()}/?p=${p}">All passports for ${e(the)}</a> · <a href="/passport/${p.toLowerCase()}/">${e(ppName)} passport: every destination</a></p>

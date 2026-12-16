@@ -135,9 +135,9 @@ module.exports = {
     ogDescription: "Geçerli bir pasaport neden yine de reddedilebilir, kural nasıl hesaplanır ve üç ay ne zaman yeter.",
   },
   "/guides/schengen-90-180-rule/": {
-    title: "Schengen 90/180 gün kuralı gerçekte nasıl işler (örneklerle)",
+    title: "Schengen 90/180 gün kuralı nasıl işler (örneklerle)",
     description: "Schengen 90/180 kuralı çözümlü örneklerle: kayan 180 günlük pencere, günleri nasıl sayarsın, sık yapılan hatalar ve süre aşımı nasıl cezalandırılır.",
-    ogTitle: "Schengen 90/180 gün kuralı gerçekte nasıl işler",
+    ogTitle: "Schengen 90/180 gün kuralı nasıl işler",
     ogDescription: "Kayan 180 günlük pencere çözümlü örneklerle ve “90 gün kal, 90 gün dışarıda ol” anlayışının neden yanlış olduğu.",
   },
   "/guides/transit-visa-guide/": {
@@ -147,7 +147,7 @@ module.exports = {
     ogDescription: "Airside ve landside farkı, yolcuları şaşırtan havaalanları ve bağlantının vize gerektirip gerektirmediğini anlama yolu.",
   },
   "/guides/visa-types-explained/": {
-    title: "Vizesiz, e-Vize, varışta vize: aradaki fark gerçekte ne demek",
+    title: "Vizesiz, e-Vize, varışta vize: aradaki fark ne demek",
     description: "Beş giriş kategorisi sade bir dille: vizesiz, seyahat izni (ESTA/ETIAS), e-Vize, varışta vize ve vize gerekli. Ayrıca yolcuların geri çevrilmesine yol açan hatalar.",
     ogTitle: "Vizesiz, e-Vize, varışta vize: fark ne?",
     ogDescription: "Beş giriş kategorisi, her birinin gerçekte ne gerektirdiği ve yolcuların geri çevrilmesine yol açan hatalar.",

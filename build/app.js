@@ -653,7 +653,7 @@ function HomePicks(_ref3) {
     name: name
   })), React.createElement("a", {
     href: pre + "/passport/" + passport.toLowerCase() + "/"
-  }, tr("home.picks_all", "All countries"), " \u2192")), React.createElement("p", {
+  }, tr("home.picks_all", "All countries"))), React.createElement("p", {
     className: "hm-sub"
   }, tr("home.picks_sub", "A few popular places. Each page has the entry rules and how long you can stay.")), React.createElement("ul", {
     className: "hm-picks"
