@@ -716,7 +716,7 @@ AG,Antigua and Barbuda,LI,Liechtenstein,vf,90,wikipedia,AG,,,,official
 AG,Antigua and Barbuda,LT,Lithuania,vf,90,wikipedia,AG,,,,official
 AG,Antigua and Barbuda,LU,Luxembourg,vf,90,wikipedia,AG,,,,official
 AG,Antigua and Barbuda,MG,Madagascar,ev,90,wikipedia,AG,,,,single
-AG,Antigua and Barbuda,MW,Malawi,vf,90,wikipedia,AG,,,,single
+AG,Antigua and Barbuda,MW,Malawi,vf,90,wikipedia,AG,,,,official
 AG,Antigua and Barbuda,MY,Malaysia,vf,30,wikipedia,AG,,,,agree
 AG,Antigua and Barbuda,MV,Maldives,voa,30,wikipedia,AG,,,,single
 AG,Antigua and Barbuda,ML,Mali,vr,,wikipedia,AG,,,,single
@@ -2561,7 +2561,7 @@ BB,Barbados,LI,Liechtenstein,vf,90,wikipedia,BB,,,,official
 BB,Barbados,LT,Lithuania,vf,90,wikipedia,BB,,,,official
 BB,Barbados,LU,Luxembourg,vf,90,wikipedia,BB,,,,official
 BB,Barbados,MG,Madagascar,ev,90,wikipedia,BB,,,,single
-BB,Barbados,MW,Malawi,vf,90,wikipedia,BB,,,,single
+BB,Barbados,MW,Malawi,vf,90,wikipedia,BB,,,,official
 BB,Barbados,MY,Malaysia,vf,90,wikipedia,BB,,,,agree
 BB,Barbados,MV,Maldives,voa,30,wikipedia,BB,,,,single
 BB,Barbados,ML,Mali,vr,,wikipedia,BB,,,,single
@@ -3996,7 +3996,7 @@ BJ,Benin,LI,Liechtenstein,vr,,wikipedia,BJ,,,,official
 BJ,Benin,LT,Lithuania,vr,,wikipedia,BJ,,,,official
 BJ,Benin,LU,Luxembourg,vr,,wikipedia,BJ,,,,official
 BJ,Benin,MG,Madagascar,ev,90,wikipedia,BJ,,,,single
-BJ,Benin,MW,Malawi,ev,30,wikipedia,BJ,,,,single
+BJ,Benin,MW,Malawi,ev,30,wikipedia,BJ,,,,conflict
 BJ,Benin,MY,Malaysia,vf,30,wikipedia,BJ,,,,agree
 BJ,Benin,MV,Maldives,voa,30,wikipedia,BJ,,,,single
 BJ,Benin,ML,Mali,vf,,wikipedia,BJ,,,,single
@@ -4816,7 +4816,7 @@ BS,Bahamas,LI,Liechtenstein,vf,90,wikipedia,BS,,,,official
 BS,Bahamas,LT,Lithuania,vf,90,wikipedia,BS,,,,official
 BS,Bahamas,LU,Luxembourg,vf,90,wikipedia,BS,,,,official
 BS,Bahamas,MG,Madagascar,ev,90,wikipedia,BS,,,,single
-BS,Bahamas,MW,Malawi,vf,90,wikipedia,BS,,,,single
+BS,Bahamas,MW,Malawi,vf,90,wikipedia,BS,,,,official
 BS,Bahamas,MY,Malaysia,vf,30,wikipedia,BS,,,,agree
 BS,Bahamas,MV,Maldives,voa,30,wikipedia,BS,,,,single
 BS,Bahamas,ML,Mali,vr,,wikipedia,BS,,,,single
@@ -5636,7 +5636,7 @@ BZ,Belize,LI,Liechtenstein,vr,,wikipedia,BZ,,,,official
 BZ,Belize,LT,Lithuania,vr,,wikipedia,BZ,,,,official
 BZ,Belize,LU,Luxembourg,vr,,wikipedia,BZ,,,,official
 BZ,Belize,MG,Madagascar,ev,90,wikipedia,BZ,,,,single
-BZ,Belize,MW,Malawi,vf,90,wikipedia,BZ,,,,single
+BZ,Belize,MW,Malawi,vf,90,wikipedia,BZ,,,,official
 BZ,Belize,MY,Malaysia,vf,30,wikipedia,BZ,,,,agree
 BZ,Belize,MV,Maldives,voa,30,wikipedia,BZ,,,,single
 BZ,Belize,ML,Mali,vr,,wikipedia,BZ,,,,single
@@ -5909,7 +5909,7 @@ CA,Canada,SD,Sudan,vr,,wikipedia,CA,,,,single
 CA,Canada,SR,Suriname,vf,90,wikipedia,CA,,,,single
 CA,Canada,SE,Sweden,vf,90,wikipedia,CA,,,,official
 CA,Canada,CH,Switzerland,vf,90,wikipedia,CA,,,,official
-CA,Canada,SY,Syria,vr,,wikipedia,CA,,,,single
+CA,Canada,SY,Syria,voa,30,wikipedia,CA,2026-12-16,,,single
 CA,Canada,TW,Taiwan,vf,90,wikipedia,CA,,,,single
 CA,Canada,TJ,Tajikistan,ev,30,wikipedia,CA,,,,single
 CA,Canada,TZ,Tanzania,ev,90,wikipedia,CA,,,,single
@@ -9531,7 +9531,7 @@ DM,Dominica,LI,Liechtenstein,vf,90,wikipedia,DM,,,,official
 DM,Dominica,LT,Lithuania,vf,90,wikipedia,DM,,,,official
 DM,Dominica,LU,Luxembourg,vf,90,wikipedia,DM,,,,official
 DM,Dominica,MG,Madagascar,ev,90,wikipedia,DM,,,,single
-DM,Dominica,MW,Malawi,vf,90,wikipedia,DM,,,,single
+DM,Dominica,MW,Malawi,vf,90,wikipedia,DM,,,,official
 DM,Dominica,MY,Malaysia,vf,30,wikipedia,DM,,,,agree
 DM,Dominica,MV,Maldives,voa,30,wikipedia,DM,,,2025-07-09,single
 DM,Dominica,ML,Mali,vr,,wikipedia,DM,,,,single
@@ -10146,7 +10146,7 @@ EC,Ecuador,LI,Liechtenstein,vr,,wikipedia,EC,,,,official
 EC,Ecuador,LT,Lithuania,vr,,wikipedia,EC,,,,official
 EC,Ecuador,LU,Luxembourg,vr,,wikipedia,EC,,,,official
 EC,Ecuador,MG,Madagascar,ev,90,wikipedia,EC,,,,single
-EC,Ecuador,MW,Malawi,vf,,wikipedia,EC,,,,single
+EC,Ecuador,MW,Malawi,vf,,wikipedia,EC,,,,official
 EC,Ecuador,MY,Malaysia,vf,30,wikipedia,EC,,,,agree
 EC,Ecuador,MV,Maldives,voa,30,wikipedia,EC,,,,single
 EC,Ecuador,ML,Mali,vr,,wikipedia,EC,,,,single
@@ -11581,7 +11581,7 @@ FJ,Fiji,LI,Liechtenstein,vr,,wikipedia,FJ,,,,official
 FJ,Fiji,LT,Lithuania,vr,,wikipedia,FJ,,,,official
 FJ,Fiji,LU,Luxembourg,vr,,wikipedia,FJ,,,,official
 FJ,Fiji,MG,Madagascar,ev,90,wikipedia,FJ,,,,single
-FJ,Fiji,MW,Malawi,vf,90,wikipedia,FJ,,,,single
+FJ,Fiji,MW,Malawi,vf,90,wikipedia,FJ,,,,official
 FJ,Fiji,MY,Malaysia,vf,30,wikipedia,FJ,,,,agree
 FJ,Fiji,MV,Maldives,voa,30,wikipedia,FJ,,,,single
 FJ,Fiji,ML,Mali,vr,,wikipedia,FJ,,,,single
@@ -12606,7 +12606,7 @@ GD,Grenada,LI,Liechtenstein,vf,90,wikipedia,GD,,,,official
 GD,Grenada,LT,Lithuania,vf,90,wikipedia,GD,,,,official
 GD,Grenada,LU,Luxembourg,vf,90,wikipedia,GD,,,,official
 GD,Grenada,MG,Madagascar,ev,90,wikipedia,GD,,,,single
-GD,Grenada,MW,Malawi,vf,90,wikipedia,GD,,,,single
+GD,Grenada,MW,Malawi,vf,90,wikipedia,GD,,,,official
 GD,Grenada,MY,Malaysia,vf,30,wikipedia,GD,,,,agree
 GD,Grenada,MV,Maldives,vf,30,wikipedia,GD,,,,single
 GD,Grenada,ML,Mali,vr,,wikipedia,GD,,,,single
@@ -13016,7 +13016,7 @@ GH,Ghana,LI,Liechtenstein,vr,,wikipedia,GH,,,,official
 GH,Ghana,LT,Lithuania,vr,,wikipedia,GH,,,,official
 GH,Ghana,LU,Luxembourg,vr,,wikipedia,GH,,,,official
 GH,Ghana,MG,Madagascar,ev,90,wikipedia,GH,,,,single
-GH,Ghana,MW,Malawi,vf,90,wikipedia,GH,,,,single
+GH,Ghana,MW,Malawi,vf,90,wikipedia,GH,,,,official
 GH,Ghana,MY,Malaysia,ev,14,wikipedia,GH,,,,single
 GH,Ghana,MV,Maldives,voa,30,wikipedia,GH,,,2023-03-14,single
 GH,Ghana,ML,Mali,vf,,wikipedia,GH,,,,single
@@ -13221,7 +13221,7 @@ GM,Gambia,LI,Liechtenstein,vr,,wikipedia,GM,,,,official
 GM,Gambia,LT,Lithuania,vr,,wikipedia,GM,,,,official
 GM,Gambia,LU,Luxembourg,vr,,wikipedia,GM,,,,official
 GM,Gambia,MG,Madagascar,ev,90,wikipedia,GM,,,,single
-GM,Gambia,MW,Malawi,vf,90,wikipedia,GM,,,,single
+GM,Gambia,MW,Malawi,vf,90,wikipedia,GM,,,,official
 GM,Gambia,MY,Malaysia,vf,30,wikipedia,GM,,,,agree
 GM,Gambia,MV,Maldives,voa,30,wikipedia,GM,,,2023-06-11,single
 GM,Gambia,ML,Mali,vf,,wikipedia,GM,,,,single
@@ -14657,7 +14657,7 @@ HK,Hong Kong,LI,Liechtenstein,vf,90,wikipedia,HK,,,,official
 HK,Hong Kong,LT,Lithuania,vf,90,wikipedia,HK,,,,official
 HK,Hong Kong,LU,Luxembourg,vf,90,wikipedia,HK,,,,official
 HK,Hong Kong,MG,Madagascar,voa,15,wikipedia,HK,,,,single
-HK,Hong Kong,MW,Malawi,vf,90,wikipedia,HK,,,,single
+HK,Hong Kong,MW,Malawi,vf,90,wikipedia,HK,,,,official
 HK,Hong Kong,MY,Malaysia,vf,90,wikipedia,HK,,,,agree
 HK,Hong Kong,MV,Maldives,voa,30,wikipedia,HK,,,,single
 HK,Hong Kong,ML,Mali,vf,90,wikipedia,HK,,,,agree
@@ -15271,7 +15271,7 @@ HT,Haiti,LI,Liechtenstein,vr,,wikipedia,HT,,,,official
 HT,Haiti,LT,Lithuania,vr,,wikipedia,HT,,,,official
 HT,Haiti,LU,Luxembourg,vr,,wikipedia,HT,,,,official
 HT,Haiti,MG,Madagascar,ev,90,wikipedia,HT,,,,single
-HT,Haiti,MW,Malawi,ev,,wikipedia,HT,,,,single
+HT,Haiti,MW,Malawi,ev,,wikipedia,HT,,,,conflict
 HT,Haiti,MY,Malaysia,vf,30,wikipedia,HT,,,,agree
 HT,Haiti,MV,Maldives,voa,30,wikipedia,HT,,,,single
 HT,Haiti,ML,Mali,vr,,wikipedia,HT,,,,single
@@ -17321,7 +17321,7 @@ JM,Jamaica,LI,Liechtenstein,vr,,wikipedia,JM,,,,official
 JM,Jamaica,LT,Lithuania,vr,,wikipedia,JM,,,,official
 JM,Jamaica,LU,Luxembourg,vr,,wikipedia,JM,,,,official
 JM,Jamaica,MG,Madagascar,ev,90,wikipedia,JM,,,,single
-JM,Jamaica,MW,Malawi,vf,90,wikipedia,JM,,,,single
+JM,Jamaica,MW,Malawi,vf,90,wikipedia,JM,,,,official
 JM,Jamaica,MY,Malaysia,vf,30,wikipedia,JM,,,,agree
 JM,Jamaica,MV,Maldives,voa,30,wikipedia,JM,,,,single
 JM,Jamaica,ML,Mali,vr,,wikipedia,JM,,,,single
@@ -18551,7 +18551,7 @@ KI,Kiribati,LI,Liechtenstein,vf,90,wikipedia,KI,,,,official
 KI,Kiribati,LT,Lithuania,vf,90,wikipedia,KI,,,,official
 KI,Kiribati,LU,Luxembourg,vf,90,wikipedia,KI,,,,official
 KI,Kiribati,MG,Madagascar,ev,90,wikipedia,KI,,,,single
-KI,Kiribati,MW,Malawi,vf,90,wikipedia,KI,,,,single
+KI,Kiribati,MW,Malawi,vf,90,wikipedia,KI,,,,official
 KI,Kiribati,MY,Malaysia,vf,30,wikipedia,KI,,,,agree
 KI,Kiribati,MV,Maldives,voa,30,wikipedia,KI,,,,single
 KI,Kiribati,ML,Mali,vr,,wikipedia,KI,,,,single
@@ -20397,7 +20397,7 @@ LC,Saint Lucia,LI,Liechtenstein,vf,90,wikipedia,LC,,,,official
 LC,Saint Lucia,LT,Lithuania,vf,90,wikipedia,LC,,,,official
 LC,Saint Lucia,LU,Luxembourg,vf,90,wikipedia,LC,,,,official
 LC,Saint Lucia,MG,Madagascar,ev,90,wikipedia,LC,,,,single
-LC,Saint Lucia,MW,Malawi,vf,90,wikipedia,LC,,,,single
+LC,Saint Lucia,MW,Malawi,vf,90,wikipedia,LC,,,,official
 LC,Saint Lucia,MY,Malaysia,vf,30,wikipedia,LC,,,,agree
 LC,Saint Lucia,MV,Maldives,voa,30,wikipedia,LC,,,,single
 LC,Saint Lucia,ML,Mali,vr,,wikipedia,LC,,,,single
@@ -25727,7 +25727,7 @@ MY,Malaysia,LI,Liechtenstein,vf,90,wikipedia,MY,,,,official
 MY,Malaysia,LT,Lithuania,vf,90,wikipedia,MY,,,,official
 MY,Malaysia,LU,Luxembourg,vf,90,wikipedia,MY,,,,official
 MY,Malaysia,MG,Madagascar,ev,90,wikipedia,MY,,,,single
-MY,Malaysia,MW,Malawi,vf,90,wikipedia,MY,,,,single
+MY,Malaysia,MW,Malawi,vf,90,wikipedia,MY,,,,official
 MY,Malaysia,MV,Maldives,vf,90,wikipedia,MY,,,,single
 MY,Malaysia,ML,Mali,vr,,wikipedia,MY,,,,single
 MY,Malaysia,MT,Malta,vf,90,wikipedia,MY,,,,official
@@ -28802,7 +28802,7 @@ PH,Philippines,LI,Liechtenstein,vr,,wikipedia,PH,,,,official
 PH,Philippines,LT,Lithuania,vr,,wikipedia,PH,,,,official
 PH,Philippines,LU,Luxembourg,vr,,wikipedia,PH,,,,official
 PH,Philippines,MG,Madagascar,ev,90,wikipedia,PH,,,,single
-PH,Philippines,MW,Malawi,vf,90,wikipedia,PH,,,,single
+PH,Philippines,MW,Malawi,vf,90,wikipedia,PH,,,,official
 PH,Philippines,MY,Malaysia,vf,30,wikipedia,PH,,,,single
 PH,Philippines,MV,Maldives,voa,30,wikipedia,PH,,,,single
 PH,Philippines,ML,Mali,vr,,wikipedia,PH,,,,single
@@ -32287,7 +32287,7 @@ SG,Singapore,LI,Liechtenstein,vf,90,wikipedia,SG,,,,official
 SG,Singapore,LT,Lithuania,vf,90,wikipedia,SG,,,,official
 SG,Singapore,LU,Luxembourg,vf,90,wikipedia,SG,,,,official
 SG,Singapore,MG,Madagascar,ev,90,wikipedia,SG,,,,single
-SG,Singapore,MW,Malawi,vf,30,wikipedia,SG,,,,single
+SG,Singapore,MW,Malawi,vf,30,wikipedia,SG,,,,official
 SG,Singapore,MY,Malaysia,vf,30,wikipedia,SG,,,,single
 SG,Singapore,MV,Maldives,voa,30,wikipedia,SG,,,,single
 SG,Singapore,ML,Mali,vr,,wikipedia,SG,,,,single
@@ -36797,7 +36797,7 @@ TT,Trinidad and Tobago,LI,Liechtenstein,vf,90,wikipedia,TT,,,,official
 TT,Trinidad and Tobago,LT,Lithuania,vf,90,wikipedia,TT,,,,official
 TT,Trinidad and Tobago,LU,Luxembourg,vf,90,wikipedia,TT,,,,official
 TT,Trinidad and Tobago,MG,Madagascar,ev,90,wikipedia,TT,,,,single
-TT,Trinidad and Tobago,MW,Malawi,vf,90,wikipedia,TT,,,,single
+TT,Trinidad and Tobago,MW,Malawi,vf,90,wikipedia,TT,,,,official
 TT,Trinidad and Tobago,MY,Malaysia,vf,30,wikipedia,TT,,,,agree
 TT,Trinidad and Tobago,MV,Maldives,voa,30,wikipedia,TT,,,,single
 TT,Trinidad and Tobago,ML,Mali,vr,,wikipedia,TT,,,,single
@@ -39462,7 +39462,7 @@ VU,Vanuatu,LI,Liechtenstein,vr,,wikipedia,VU,,,,official
 VU,Vanuatu,LT,Lithuania,vr,,wikipedia,VU,,,,official
 VU,Vanuatu,LU,Luxembourg,vr,,wikipedia,VU,,,,official
 VU,Vanuatu,MG,Madagascar,ev,90,wikipedia,VU,,,,single
-VU,Vanuatu,MW,Malawi,ev,30,wikipedia,VU,,,,single
+VU,Vanuatu,MW,Malawi,ev,30,wikipedia,VU,,,,conflict
 VU,Vanuatu,MY,Malaysia,vf,30,wikipedia,VU,,,,agree
 VU,Vanuatu,MV,Maldives,voa,30,wikipedia,VU,,,,single
 VU,Vanuatu,ML,Mali,vr,,wikipedia,VU,,,,single

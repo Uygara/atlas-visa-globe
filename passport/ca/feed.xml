@@ -5,8 +5,15 @@
   <link>https://travelnow.info/passport/ca/</link>
   <description>Destinations whose entry rule changed for Canada passport holders, found by the daily comparison of public visa-policy sources (mainly Wikipedia). Check the official source before you travel.</description>
   <language>en</language>
-  <lastBuildDate>Sat, 03 Oct 2026 00:00:00 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 16 Dec 2026 00:00:00 GMT</lastBuildDate>
   <atom:link href="https://travelnow.info/passport/ca/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Syria: Visa required → Visa on arrival</title>
+    <link>https://travelnow.info/visa/sy/</link>
+    <guid isPermaLink="false">travelnow-CA-SY-2026-12-16-voa</guid>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+    <description>Syria: visa required before, visa on arrival now, for Canada passport holders. Seen in the daily data check on 16 December 2026.</description>
+  </item>
   <item>
     <title>Turkmenistan: Visa required → eVisa</title>
     <link>https://travelnow.info/visa/tm/</link>

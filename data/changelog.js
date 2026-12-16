@@ -8,6 +8,14 @@
 
 window.CHANGELOG = [
   {
+    date: "2026-12-16",
+    title: "CA → SY: vr → voa",
+    affects: { dest: "SY", passports: ["CA"] },
+    statusFrom: "vr", statusTo: "voa",
+    detectedAt: "2026-12-16T05:19:02Z",
+    source: {"page":"Visa_requirements_for_Canadian_citizens","revid":1391822302,"editedAt":"2026-12-16T04:51:58Z"},
+  },
+  {
     date: "2026-12-15",
     title: "ZA → GH: vf → ev",
     affects: { dest: "GH", passports: ["ZA"] },
