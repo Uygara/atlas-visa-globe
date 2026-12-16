@@ -9,6 +9,14 @@
 window.CHANGELOG = [
   {
     date: "2026-12-16",
+    title: "JP → AZ: ev → vf",
+    affects: { dest: "AZ", passports: ["JP"] },
+    statusFrom: "ev", statusTo: "vf",
+    detectedAt: "2026-12-16T08:03:24Z",
+    source: {"page":"Visa_requirements_for_Japanese_citizens","revid":1391839329,"editedAt":"2026-12-16T07:01:12Z"},
+  },
+  {
+    date: "2026-12-16",
     title: "CA → SY: vr → voa",
     affects: { dest: "SY", passports: ["CA"] },
     statusFrom: "vr", statusTo: "voa",

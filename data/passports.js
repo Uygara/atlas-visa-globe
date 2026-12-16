@@ -438,6 +438,10 @@ const RAW_PASSPORTS = {
         180
       ],
       [
+        "AZ",
+        30
+      ],
+      [
         "BB",
         180
       ],
@@ -542,10 +546,6 @@ const RAW_PASSPORTS = {
       [
         "AU",
         90
-      ],
-      [
-        "AZ",
-        30
       ],
       [
         "BH",

@@ -5,8 +5,15 @@
   <link>https://travelnow.info/tr/passport/jp/</link>
   <description>Japonya pasaportuyla giriş kuralı değişen ülkeler. Kamuya açık vize politikası kaynaklarının (çoğunlukla Wikipedia) günlük karşılaştırmasından. Yola çıkmadan önce resmî kaynağa bak.</description>
   <language>tr</language>
-  <lastBuildDate>Thu, 11 Jun 2026 00:00:00 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 16 Dec 2026 00:00:00 GMT</lastBuildDate>
   <atom:link href="https://travelnow.info/tr/passport/jp/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Azerbaycan: e-Vize → Vizesiz</title>
+    <link>https://travelnow.info/tr/visa/az/</link>
+    <guid isPermaLink="false">travelnow-JP-AZ-2026-12-16-vf</guid>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+    <description>Japonya pasaportu için Azerbaycan: önce e-Vize, şimdi vizesiz. 16 Aralık 2026 tarihli günlük veri kontrolünde görüldü.</description>
+  </item>
   <item>
     <title>Seyşeller: Vize gerekli → e-Vize</title>
     <link>https://travelnow.info/tr/visa/sc/</link>
