@@ -130,7 +130,38 @@ function Panel(_ref) {
     onClick: function onClick() {
       return setShowPicker(true);
     }
-  }, tr("picker.guessed", "Guessed from your time zone. Not your passport? Change it")), !isPhone && typeSelector, !isPhone && permitPicker, !isPhone && dualHint), isPhone && tallyData && React.createElement("section", {
+  }, tr("picker.guessed", "Guessed from your time zone. Not your passport? Change it")), !isPhone && typeSelector, !isPhone && permitPicker, !isPhone && dualHint), setCompareMode && setGroupMode && React.createElement("section", {
+    className: "p-sec p-modes"
+  }, React.createElement(Caption, {
+    n: 3
+  }, window.t("modes.title")), React.createElement(ModeBar, {
+    compareMode: compareMode,
+    setCompareMode: setCompareMode,
+    groupMode: groupMode,
+    setGroupMode: setGroupMode,
+    needPassport: !passport ? function () {
+      return setShowPicker(true);
+    } : null
+  }), passport && showCompare && !groupMode && React.createElement("div", {
+    style: {
+      marginTop: 10
+    }
+  }, React.createElement(PassportPicker, {
+    value: compare,
+    open: showComparePicker,
+    setOpen: setShowComparePicker,
+    onChange: function onChange(v) {
+      setCompare(v);
+      setShowComparePicker(false);
+    },
+    isCompare: true,
+    placeholder: window.t("picker.pick_second"),
+    allowClear: true
+  })), passport && groupMode && React.createElement(GroupPicker, {
+    primary: passport,
+    values: groupPassports || [],
+    onChange: setGroupPassports
+  })), isPhone && tallyData && React.createElement("section", {
     className: "p-sec p-answer"
   }, React.createElement(Tally, {
     tally: tallyData,
@@ -194,35 +225,7 @@ function Panel(_ref) {
     onClose: function onClose() {
       return setDetailCountry(null);
     }
-  }), passport && setCompareMode && setGroupMode && React.createElement("section", {
-    className: "p-sec p-modes"
-  }, React.createElement(Caption, {
-    n: 3
-  }, window.t("modes.title")), React.createElement(ModeBar, {
-    compareMode: compareMode,
-    setCompareMode: setCompareMode,
-    groupMode: groupMode,
-    setGroupMode: setGroupMode
-  }), showCompare && !groupMode && React.createElement("div", {
-    style: {
-      marginTop: 10
-    }
-  }, React.createElement(PassportPicker, {
-    value: compare,
-    open: showComparePicker,
-    setOpen: setShowComparePicker,
-    onChange: function onChange(v) {
-      setCompare(v);
-      setShowComparePicker(false);
-    },
-    isCompare: true,
-    placeholder: window.t("picker.pick_second"),
-    allowClear: true
-  })), groupMode && React.createElement(GroupPicker, {
-    primary: passport,
-    values: groupPassports || [],
-    onChange: setGroupPassports
-  })), !detailCountry && passport && below(React.createElement(ForYouSection, null, React.createElement(WeeklyDigest, {
+  }), !detailCountry && passport && below(React.createElement(ForYouSection, null, React.createElement(WeeklyDigest, {
     passport: passport
   }), !groupActive && React.createElement(PassportPulse, {
     passport: passport
@@ -656,13 +659,16 @@ function ModeBar(_ref8) {
   var compareMode = _ref8.compareMode,
     setCompareMode = _ref8.setCompareMode,
     groupMode = _ref8.groupMode,
-    setGroupMode = _ref8.setGroupMode;
+    setGroupMode = _ref8.setGroupMode,
+    needPassport = _ref8.needPassport;
   var toggleCompare = function toggleCompare() {
+    if (needPassport && !compareMode) needPassport();
     var next = !compareMode;
     setCompareMode(next);
     if (next && groupMode) setGroupMode(false);
   };
   var toggleGroup = function toggleGroup() {
+    if (needPassport && !groupMode) needPassport();
     var next = !groupMode;
     setGroupMode(next);
     if (next && compareMode) setCompareMode(false);
@@ -673,7 +679,7 @@ function ModeBar(_ref8) {
       margin: "0 0 8px"
     }
   }, window.t("modes.hint")), React.createElement("div", {
-    className: "mode-pair"
+    className: "mode-pair is-prominent"
   }, React.createElement("button", {
     type: "button",
     className: "btn",

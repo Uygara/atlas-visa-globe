@@ -42,3 +42,11 @@ window.atlasTrack = function (name, params) {
   ga.src = "https://www.googletagmanager.com/gtag/js?id=G-YVQRDY5YXH";
   document.head.appendChild(ga);
 })();
+
+// travelnow Plus offer window (preview-only until checkout works; see the file header).
+(function () {
+  var s = document.createElement("script");
+  s.src = "/assets/plus-offer.js?v=20261217a";
+  s.defer = true;
+  document.head.appendChild(s);
+})();

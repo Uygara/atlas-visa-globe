@@ -2,7 +2,7 @@
    travelnow.info — design tokens (single source of truth)
 
    Visual language: "Mürdüm ve Kıyı" (redesign G, 2026-11-22).
-     • Light = warm grey paper, off-white cards, ink headings, mürdüm actions, sea-teal links.
+     • Light = white page (redesign H, 2026-12-17: FlightConnections-style white, sans headings), blue actions and links.
      • Dark  = warm charcoal with off-white text; same roles, lighter tints.
      • Status colours are printed inks, not neon, and are not used for the brand.
    Loaded by every page (SPA shells + static pages). Component CSS lives in
@@ -25,24 +25,24 @@
   /* ── Paper & ink ─────────────────────────────────────────────────────── */
   /* Redesign G, "Mürdüm ve Kıyı" (2026-11-22, rev. 2): warm grey paper, off-white cards, ink headings,
      mürdüm only for actions, kıyı (sea teal) for links and information. Status inks below are unchanged. */
-  --paper:        #EEEBE6;   /* warm grey (stone): calm and serious, softens the mürdüm */
-  --paper-raised: #F8F7F4;   /* off-white cards and panels */
-  --paper-sunk:   #E7E3DD;
-  --paper-deep:   #DEDAD4;
-  --ink:          #2A2430;   /* headings, numbers and body: night ink with a plum undertone */
-  --ink-2:        #48434D;   /* 8.1:1 on --paper */
-  --ink-3:        #66605A;   /* 5.2:1 on --paper, 5.8:1 on --paper-raised */
-  --ink-4:        #9A948E;   /* decoration only */
-  --rule:         #DEDAD4;
-  --rule-strong:  #CBC5BD;
+  --paper:        #FFFFFF;   /* warm grey (stone): calm and serious, softens the mürdüm */
+  --paper-raised: #FFFFFF;   /* off-white cards and panels */
+  --paper-sunk:   #F2F4F7;
+  --paper-deep:   #E6EAEF;
+  --ink:          #14181C;   /* headings, numbers and body: night ink with a plum undertone */
+  --ink-2:        #3A434D;   /* 8.1:1 on --paper */
+  --ink-3:        #5B6672;   /* 5.2:1 on --paper, 5.8:1 on --paper-raised */
+  --ink-4:        #98A2AD;   /* decoration only */
+  --rule:         #E3E7EC;
+  --rule-strong:  #CBD2DA;
 
-  --accent:       #6B4468;   /* mürdüm: ONLY things you click (buttons, the selected tab, focus). 6.7:1 on --paper */
+  --accent:       #1A5FD0;   /* mürdüm: ONLY things you click (buttons, the selected tab, focus). 6.7:1 on --paper */
   --on-accent:    #FFFFFF;
-  --foil:         #A39A95;
-  --foil-ink:     #6A6066;   /* 5.1:1 on --paper */
-  --link:         #2F5D62;   /* kıyı: links and information. 6.2:1 on --paper */
-  --shadow:       0 1px 2px rgba(42, 36, 48, 0.05);
-  --shadow-lift:  0 2px 6px rgba(42, 36, 48, 0.06), 0 16px 40px rgba(42, 36, 48, 0.10);
+  --foil:         #98A2AD;
+  --foil-ink:     #5B6672;   /* 5.1:1 on --paper */
+  --link:         #1A5FD0;   /* kıyı: links and information. 6.2:1 on --paper */
+  --shadow:       0 1px 2px rgba(20, 24, 28, 0.06);
+  --shadow-lift:  0 2px 6px rgba(20, 24, 28, 0.08), 0 16px 40px rgba(20, 24, 28, 0.14);
 
   /* ── Status inks ─────────────────────────────────────────────────────── */
   --idc:  #3F79A8;   /* ID card / freedom of movement */
@@ -61,15 +61,15 @@
   --risk2: #D69C3C;  /* increased caution */
   --risk3: #B05A2A;  /* reconsider travel */
   --risk4: #7C1F2B;  /* do not travel */
-  --self: #6B4468;   /* the passport's own country, in the brand colour */
-  --compare-self: #2F5D62;   /* second passport in compare mode: kıyı, so it never reads as the brand */
+  --self: #1A5FD0;   /* the passport's own country, in the brand colour */
+  --compare-self: #0E7C86;   /* second passport in compare mode: kıyı, so it never reads as the brand */
 
   /* ── Globe ───────────────────────────────────────────────────────────── */
-  --ocean:       #DDE6E3;   /* sea mist */
-  --land:        #E6E1D9;
-  --land-stroke: #F8F7F4;
-  --graticule:   rgba(42, 36, 48, 0.06);
-  --globe-edge:  #B7C2BE;
+  --ocean:       #EAF2F9;   /* sea mist */
+  --land:        #E3E7EB;
+  --land-stroke: #FFFFFF;
+  --graticule:   rgba(20, 60, 110, 0.06);
+  --globe-edge:  #C9D6E3;
   --night:       #1B2340;   /* night side of the globe, drawn at low opacity */
   --sun:         #F2B84B;   /* sun glow behind the climate globe */
 
@@ -82,7 +82,7 @@
   /* IBM Plex: Serif for headings and big numbers, Sans for text, forms and tables, Sans Arabic for Arabic.
      One family across all six interface languages. Self-hosted in /assets/fonts (tools/selfhost-fonts.js), SIL OFL. */
   --font-sans:    "Twemoji Country Flags", "IBM Plex Sans", "IBM Plex Sans Arabic", -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, Roboto, Arial, sans-serif;
-  --font-display: "Twemoji Country Flags", "IBM Plex Serif", "IBM Plex Sans Arabic", Georgia, "Times New Roman", serif;
+  --font-display: "Twemoji Country Flags", "IBM Plex Sans", "IBM Plex Sans Arabic", -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
   /* Former label face. Labels now use the text face with tabular figures; real code uses --font-code. */
   --font-mono:    var(--font-sans);
   --font-code:    ui-monospace, "SFMono-Regular", "Cascadia Mono", Menlo, Consolas, monospace;
@@ -228,7 +228,7 @@ html[lang="ar"] {
   --ls-tight: 0; --ls-caps: 0; --ls-label: 0; --ls-wide: 0;
   /* Arabic letters come from Plex where the system face has none. */
   --font-sans:    "Twemoji Country Flags", "IBM Plex Sans Arabic", "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
-  --font-display: "Twemoji Country Flags", "IBM Plex Sans Arabic", "IBM Plex Serif", Georgia, serif;
+  --font-display: "Twemoji Country Flags", "IBM Plex Sans Arabic", "IBM Plex Sans", system-ui, sans-serif;
 }
 
 ::-webkit-scrollbar { width: 10px; height: 10px; }

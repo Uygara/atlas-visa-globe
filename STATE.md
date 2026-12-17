@@ -74,6 +74,14 @@ EN in those four (engine ready — just add dict entries).
 
 ## What we did this arc, and how
 
+- **Round 46 (2026-12-17: business review + redesign H):** honest review: ~50 human visits/day, revenue 0; owner chose a
+  30-day money test (Gumroad checkout, then a small ad test, decision ~17 Jan). Shipped: country search folds Turkish
+  i/İ/ı, accents and aliases (ABD, UK, BAE) with prefix ranking (`window.searchCountries` in data/country-names.js, used
+  by every picker); white theme (tokens only: white paper, blue #1A5FD0 actions, sans headings); Compare/Combine moved
+  under the passport picker and always visible; `assets/plus-offer.js` (Plus window + "Plus" tags), loaded by
+  analytics.js, PREVIEW ONLY (`?plus=preview` / `?plus=off`) until CHECKOUT_URL + LIVE are set.
+  Gotchas: unpkg is blocked in the cloud container; UI tests route unpkg to a local npm copy.
+
 - **Round 45 (2026-12-14: autopilot run 6):** Korea's K-ETA exemption (22 countries, to 31 Dec 2027) now overrides 12
   passports that showed eVisa; nomad table 30/34; "An Australia passport" in descriptions; 21 Dec Instagram post queued.
   Gotchas: headless Chrome can hang on `browser.close()` on Windows (card scripts now time out and exit); `gh` is not

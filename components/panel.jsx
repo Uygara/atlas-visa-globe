@@ -122,6 +122,40 @@ function Panel({
         {!isPhone && dualHint}
       </section>
 
+      {/* Compare / combine sit right under the picker so people see them (owner, 17 Dec). */}
+      {setCompareMode && setGroupMode && (
+        <section className="p-sec p-modes">
+          <Caption n={3}>{window.t("modes.title")}</Caption>
+          <ModeBar
+            compareMode={compareMode}
+            setCompareMode={setCompareMode}
+            groupMode={groupMode}
+            setGroupMode={setGroupMode}
+            needPassport={!passport ? () => setShowPicker(true) : null}
+          />
+          {passport && showCompare && !groupMode && (
+            <div style={{ marginTop: 10 }}>
+              <PassportPicker
+                value={compare}
+                open={showComparePicker}
+                setOpen={setShowComparePicker}
+                onChange={(v) => { setCompare(v); setShowComparePicker(false); }}
+                isCompare
+                placeholder={window.t("picker.pick_second")}
+                allowClear
+              />
+            </div>
+          )}
+          {passport && groupMode && (
+            <GroupPicker
+              primary={passport}
+              values={groupPassports || []}
+              onChange={setGroupPassports}
+            />
+          )}
+        </section>
+      )}
+
       {/* Phones: the answer right after the picker, then one "Details" row, then the ledger. */}
       {isPhone && tallyData && (
         <section className="p-sec p-answer">
@@ -196,39 +230,6 @@ function Panel({
           variant={variant}
           onClose={() => setDetailCountry(null)}
         />
-      )}
-
-      {/* Advanced modes (compare / combine) after the core result. */}
-      {passport && setCompareMode && setGroupMode && (
-        <section className="p-sec p-modes">
-          <Caption n={3}>{window.t("modes.title")}</Caption>
-          <ModeBar
-            compareMode={compareMode}
-            setCompareMode={setCompareMode}
-            groupMode={groupMode}
-            setGroupMode={setGroupMode}
-          />
-          {showCompare && !groupMode && (
-            <div style={{ marginTop: 10 }}>
-              <PassportPicker
-                value={compare}
-                open={showComparePicker}
-                setOpen={setShowComparePicker}
-                onChange={(v) => { setCompare(v); setShowComparePicker(false); }}
-                isCompare
-                placeholder={window.t("picker.pick_second")}
-                allowClear
-              />
-            </div>
-          )}
-          {groupMode && (
-            <GroupPicker
-              primary={passport}
-              values={groupPassports || []}
-              onChange={setGroupPassports}
-            />
-          )}
-        </section>
       )}
 
       {/* "For you" — secondary, daily-return content, collapsible. */}
@@ -515,13 +516,15 @@ function DualCitizenshipHint({ primary, onAccept }) {
 }
 
 // Compare / combine toggles. Mutually exclusive: enabling one disables the other.
-function ModeBar({ compareMode, setCompareMode, groupMode, setGroupMode }) {
+function ModeBar({ compareMode, setCompareMode, groupMode, setGroupMode, needPassport }) {
   const toggleCompare = () => {
+    if (needPassport && !compareMode) needPassport();
     const next = !compareMode;
     setCompareMode(next);
     if (next && groupMode) setGroupMode(false);
   };
   const toggleGroup = () => {
+    if (needPassport && !groupMode) needPassport();
     const next = !groupMode;
     setGroupMode(next);
     if (next && compareMode) setCompareMode(false);
@@ -529,7 +532,7 @@ function ModeBar({ compareMode, setCompareMode, groupMode, setGroupMode }) {
   return (
     <div>
       <p className="p-hint" style={{ margin: "0 0 8px" }}>{window.t("modes.hint")}</p>
-      <div className="mode-pair">
+      <div className="mode-pair is-prominent">
         <button type="button" className="btn" aria-pressed={compareMode} onClick={toggleCompare}>
           <span className="mode-mark" style={{ "--m": "var(--compare-self)" }} aria-hidden="true">{compareMode ? "✓" : "+"}</span>
           {window.t("mode.compare_short")}

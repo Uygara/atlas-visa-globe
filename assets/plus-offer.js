@@ -1,0 +1,158 @@
+// travelnow Plus offer: a one-time-per-week window that shows the paid plan, plus "Plus" tags on the
+// free pages whose paid version is in the plan. Loaded on every page by assets/analytics.js.
+//
+// PREVIEW ONLY until checkout works (owner's rule, 17 Dec 2026: no ads and no offer before people can pay).
+//   • Turn the preview on in your browser:  any page + ?plus=preview   (remembered in localStorage)
+//   • Turn it off again:                     ?plus=off
+//   • Go live for everyone: set CHECKOUT_URL to the Gumroad product link and LIVE = true.
+// No cookies and no personal data: only two localStorage keys (atlas.plusPreview, atlas.plusSeen).
+(function () {
+  "use strict";
+  var LIVE = false;
+  var CHECKOUT_URL = "";            // Gumroad product link goes here
+  var SHOW_EVERY_DAYS = 7;
+  var DELAY_MS = 4000;
+
+  var ls = (function () { try { return window.localStorage; } catch (e) { return null; } })();
+  var q = location.search;
+  if (ls) {
+    if (/[?&]plus=preview\b/.test(q)) ls.setItem("atlas.plusPreview", "1");
+    if (/[?&]plus=off\b/.test(q)) { ls.removeItem("atlas.plusPreview"); ls.removeItem("atlas.plusSeen"); }
+  }
+  var preview = !!(ls && ls.getItem("atlas.plusPreview") === "1");
+  if (!LIVE && !preview) return;
+  if (window.Capacitor) return;                                         // not inside the phone app (store rules)
+  if (/^\/(tr\/)?(go|embed|account)\//.test(location.pathname)) return;
+
+  var isTr = /^\/tr(\/|$)/.test(location.pathname) || document.documentElement.lang === "tr";
+  var T = isTr ? {
+    title: "travelnow Plus",
+    sub: "Sık seyahat edenler ve vize başvurusu yapanlar için.",
+    f: [
+      ["Schengen başvuru dosyası", "Konsolosluğa uygun niyet mektubu, gün gün seyahat planı ve belge listesi. PDF olarak hazır."],
+      ["Kural değişince bildirim", "Pasaportun ya da kaydettiğin bir ülke için giriş kuralı değiştiğinde haber verir."],
+      ["Schengen 90/180 kaydın", "Seyahatlerini bir kez gir, kalan günlerini her zaman gör."]
+    ],
+    price: "Yılda 29 €", priceNote: "İstediğin zaman iptal edebilirsin.",
+    go: "Plus'a geç", later: "Şimdi değil", close: "Kapat",
+    soon: "Önizleme: ödeme yakında açılıyor.", tag: "Plus"
+  } : {
+    title: "travelnow Plus",
+    sub: "For people who travel often and apply for visas.",
+    f: [
+      ["Schengen application file", "Cover letter, day-by-day itinerary and document list for your consulate. Ready as a PDF."],
+      ["Alerts when a rule changes", "A message when an entry rule changes for your passport or a country you saved."],
+      ["Your Schengen 90/180 log", "Enter your trips once and always see the days you have left."]
+    ],
+    price: "€29 a year", priceNote: "Cancel any time.",
+    go: "Get Plus", later: "Not now", close: "Close",
+    soon: "Preview: payments open soon.", tag: "Plus"
+  };
+
+  function track(name) { try { if (window.gtag) window.gtag("event", name, { page_path: location.pathname }); } catch (e) {} }
+
+  var CSS = [
+    ".plus-ov{position:fixed;inset:0;z-index:2147483000;background:rgba(20,24,28,.45);display:flex;align-items:center;justify-content:center;padding:16px}",
+    ".plus-box{background:#fff;color:#14181c;width:100%;max-width:440px;border-radius:14px;box-shadow:0 24px 64px rgba(20,24,28,.28);padding:26px 24px 20px;position:relative;font-family:var(--font-sans,system-ui,sans-serif)}",
+    ".plus-x{position:absolute;top:10px;right:10px;width:36px;height:36px;border:0;background:none;font-size:22px;line-height:1;color:#5b6672;cursor:pointer;border-radius:8px}",
+    ".plus-x:hover{background:#f2f4f7}",
+    ".plus-box h2{margin:0 0 4px;font-size:24px;font-weight:700;letter-spacing:-.02em}",
+    ".plus-sub{margin:0 0 18px;color:#5b6672;font-size:15px}",
+    ".plus-f{list-style:none;margin:0 0 18px;padding:0;display:grid;gap:12px}",
+    ".plus-f li{display:grid;grid-template-columns:22px 1fr;gap:10px;align-items:start}",
+    ".plus-f svg{margin-top:2px}",
+    ".plus-f b{display:block;font-size:15px}",
+    ".plus-f span{display:block;color:#3a434d;font-size:14px;line-height:1.45}",
+    ".plus-price{display:flex;align-items:baseline;gap:10px;margin:0 0 14px;padding-top:14px;border-top:1px solid #e3e7ec}",
+    ".plus-price b{font-size:22px}",
+    ".plus-price span{color:#5b6672;font-size:13px}",
+    ".plus-go{display:block;width:100%;text-align:center;background:#1a5fd0;color:#fff;border:0;border-radius:10px;padding:13px 16px;font-size:16px;font-weight:600;text-decoration:none;cursor:pointer}",
+    ".plus-go:hover{background:#154ead}",
+    ".plus-later{display:block;width:100%;margin-top:6px;background:none;border:0;color:#5b6672;padding:10px;font-size:14px;cursor:pointer}",
+    ".plus-soon{margin:8px 0 0;text-align:center;color:#5b6672;font-size:12px}",
+    ".plus-tag{display:inline-flex;align-items:center;margin-inline-start:10px;vertical-align:middle;padding:2px 9px;border-radius:6px;background:#1a5fd0;color:#fff;font:600 12px/1.6 var(--font-sans,system-ui,sans-serif);letter-spacing:0;border:0;cursor:pointer}",
+    "html.theme-dark .plus-box{background:#1c2127;color:#eef1f4}html.theme-dark .plus-sub,html.theme-dark .plus-price span,html.theme-dark .plus-later,html.theme-dark .plus-soon{color:#a9b3bd}html.theme-dark .plus-f span{color:#cfd6dd}html.theme-dark .plus-price{border-color:#2c333b}"
+  ].join("");
+
+  var CHECK = '<svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#1a5fd0"/><path d="M5.5 10.3l3 3 6-6.3" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+
+  function ensureCss() {
+    if (document.getElementById("plus-css")) return;
+    var st = document.createElement("style"); st.id = "plus-css"; st.textContent = CSS; document.head.appendChild(st);
+  }
+
+  var open = null;
+  function show(source) {
+    if (open) return;
+    ensureCss();
+    var href = CHECKOUT_URL || "#";
+    var ov = document.createElement("div");
+    ov.className = "plus-ov";
+    ov.innerHTML =
+      '<div class="plus-box" role="dialog" aria-modal="true" aria-labelledby="plus-h">' +
+        '<button type="button" class="plus-x" aria-label="' + esc(T.close) + '">×</button>' +
+        '<h2 id="plus-h">' + esc(T.title) + '</h2>' +
+        '<p class="plus-sub">' + esc(T.sub) + '</p>' +
+        '<ul class="plus-f">' + T.f.map(function (x) { return "<li>" + CHECK + "<div><b>" + esc(x[0]) + "</b><span>" + esc(x[1]) + "</span></div></li>"; }).join("") + "</ul>" +
+        '<p class="plus-price"><b>' + esc(T.price) + '</b><span>' + esc(T.priceNote) + '</span></p>' +
+        '<a class="plus-go" href="' + esc(href) + '"' + (CHECKOUT_URL ? ' target="_blank" rel="noopener"' : "") + '>' + esc(T.go) + '</a>' +
+        '<button type="button" class="plus-later">' + esc(T.later) + '</button>' +
+        (LIVE ? "" : '<p class="plus-soon">' + esc(T.soon) + '</p>') +
+      "</div>";
+    var prevFocus = document.activeElement;
+    function close() {
+      if (!open) return;
+      ov.remove(); open = null; document.removeEventListener("keydown", onKey);
+      if (prevFocus && prevFocus.focus) try { prevFocus.focus(); } catch (e) {}
+    }
+    function onKey(e) {
+      if (e.key === "Escape") close();
+      if (e.key === "Tab") {                                   // keep focus inside the window
+        var f = ov.querySelectorAll("a,button"), a = f[0], z = f[f.length - 1];
+        if (e.shiftKey && document.activeElement === a) { e.preventDefault(); z.focus(); }
+        else if (!e.shiftKey && document.activeElement === z) { e.preventDefault(); a.focus(); }
+      }
+    }
+    ov.addEventListener("click", function (e) { if (e.target === ov) close(); });
+    ov.querySelector(".plus-x").addEventListener("click", close);
+    ov.querySelector(".plus-later").addEventListener("click", close);
+    ov.querySelector(".plus-go").addEventListener("click", function (e) {
+      track("plus_click");
+      if (!CHECKOUT_URL) e.preventDefault();
+    });
+    document.addEventListener("keydown", onKey);
+    document.body.appendChild(ov);
+    open = ov;
+    ov.querySelector(".plus-go").focus();
+    track(source === "tag" ? "plus_view_tag" : "plus_view");
+  }
+  window.showPlusOffer = show;
+
+  // "Plus" tag beside the heading of the free pages whose fuller version is in the plan.
+  var TAGGED = /^\/(tr\/)?(schengen-calculator|alerts|panel|schengen-dosyasi|visa-checklist\/tr-schengen)\/?$/;
+  function addTag() {
+    if (!TAGGED.test(location.pathname)) return;
+    var h = document.querySelector("main h1, h1");
+    if (!h || h.querySelector(".plus-tag")) return;
+    ensureCss();
+    var b = document.createElement("button");
+    b.type = "button"; b.className = "plus-tag"; b.textContent = T.tag;
+    b.addEventListener("click", function () { show("tag"); });
+    h.appendChild(b);
+  }
+
+  function auto() {
+    var last = ls ? +ls.getItem("atlas.plusSeen") || 0 : 0;
+    if (Date.now() - last < SHOW_EVERY_DAYS * 864e5) return;
+    setTimeout(function () {
+      if (document.visibilityState === "hidden") return;
+      if (ls) ls.setItem("atlas.plusSeen", String(Date.now()));
+      show("auto");
+    }, DELAY_MS);
+  }
+
+  function start() { addTag(); setTimeout(addTag, 2500); auto(); }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start); else start();
+})();
