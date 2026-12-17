@@ -99,10 +99,11 @@
         '<div class="pl-plan"><h2>' + esc(T.monthly) + '</h2><p class="pl-p">' + esc(T.monthlyPrice) + "</p><p>" + esc(T.monthlyNote) + "</p></div>" +
       "</div>" +
       '<p class="pl-trial">' + esc(T.trial) + "</p>" +
-      '<a class="pl-go" id="pl-go" href="' + esc(P.checkoutUrl) + '" target="_blank" rel="noopener">' + esc(T.go) + "</a>" +
+      '<a class="pl-go" id="pl-go" href="' + esc(P.checkoutUrl) + '" data-gumroad-overlay-checkout="true">' + esc(T.go) + "</a>" +
       '<section class="pl-have"><h2>' + esc(T.haveH) + "</h2><p>" + esc(T.haveP) + "</p>" +
         '<div class="pl-row"><input id="pl-key" autocomplete="off" spellcheck="false" placeholder="XXXXXXXX-XXXXXXXX-XXXXXXXX-XXXXXXXX" aria-label="' + esc(T.key) + '">' +
         '<button type="button" id="pl-act">' + esc(T.act) + '</button></div><p class="pl-msg" id="pl-msg" role="status"></p></section>';
+    P.loadCheckout();
     document.getElementById("pl-go").onclick = function () { try { if (window.gtag) window.gtag("event", "plus_click", { page_path: location.pathname }); } catch (e) {} };
     var key = document.getElementById("pl-key"), msg = document.getElementById("pl-msg"), btn = document.getElementById("pl-act");
     var fromUrl = (location.search.match(/[?&]key=([^&]+)/) || [])[1];

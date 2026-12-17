@@ -215,6 +215,27 @@ async function collect() {
   return out;
 }
 
+// travelnow Plus (17 Dec 2026): alerts go only to members. The license key reaches the user document
+// through account sync ("atlas.plus"); it is checked here, on the server, against Gumroad's license API,
+// so editing localStorage in a browser does not unlock alerts. Fixture runs (tests) skip the check.
+const PLUS_PRODUCT_ID = "uxf-1dZsvQGSqxVXnYajsA==";
+const plusCache = new Map();
+async function plusActive(userData) {
+  let key = "";
+  try { key = (JSON.parse((userData && userData["atlas.plus"] && userData["atlas.plus"].v) || "null") || {}).k || ""; } catch (e) {}
+  if (!key) return false;
+  if (plusCache.has(key)) return plusCache.get(key);
+  let ok = false;
+  try {
+    const r = await fetch("https://api.gumroad.com/v2/licenses/verify", { method: "POST",
+      body: new URLSearchParams({ product_id: PLUS_PRODUCT_ID, license_key: key, increment_uses_count: "false" }) });
+    const j = await r.json(), p = (j && j.purchase) || {};
+    ok = !!(j && j.success) && !p.refunded && !p.chargebacked && !p.disputed && !p.subscription_ended_at && !p.subscription_failed_at;
+  } catch (e) { console.warn("  ! Gumroad check failed:", e.message); }
+  plusCache.set(key, ok);
+  return ok;
+}
+
 async function main() {
   if (!FIXTURE && !process.env.FIREBASE_SERVICE_ACCOUNT) { console.log("FIREBASE_SERVICE_ACCOUNT not set — skipping push."); return; }
   const W = loadWindow();
@@ -226,6 +247,7 @@ async function main() {
 
   const messages = [], bookkeeping = [];
   for (const dev of devices) {
+    if (!FIXTURE && !(await plusActive(dev.userData))) continue;
     const profile = profileOf(dev.userData);
     const sent = new Set(dev.sent || []);
     const changes = [...pickSafetyChanges(prevAdv, curAdv, profile, sent, today), ...pickApplyReminders(profile, sent, today, W), ...pickVisaChanges(W.CHANGELOG, profile, sent, today)];

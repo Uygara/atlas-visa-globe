@@ -21,6 +21,7 @@
     "atlas.passports",       // extra passports for dual citizens (travel panel, /panel/); atlas.passport stays the main one
     "atlas.panel.seen",      // ms timestamp: when the travel panel's change list was last viewed
     "atlas.trips",           // travel planner: saved trips with dates and checklist ticks (assets/trips-core.js)
+    "atlas.plus",            // travelnow Plus license (assets/plus-offer.js); the push job verifies it with Gumroad
     // NOT synced on purpose: "atlas.passport.expiry" (passport expiry month for the validity check) stays on the device.
   ];
   // JSON arrays that are merged item-by-item the first time a device that

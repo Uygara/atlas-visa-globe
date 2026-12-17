@@ -8,8 +8,8 @@
 // No cookies and no personal data: only two localStorage keys (atlas.plusPreview, atlas.plusSeen).
 (function () {
   "use strict";
-  var LIVE = false;
-  var CHECKOUT_URL = "https://uygar5.gumroad.com/l/plus";   // Gumroad membership: 4.99 EUR/month or 29 EUR/year, 7-day trial
+  var LIVE = true;
+  var CHECKOUT_URL = "https://uygar5.gumroad.com/l/plus?wanted=true";   // Gumroad membership: 4.99 EUR/month or 29 EUR/year, 7-day trial
   var PRODUCT_ID = "uxf-1dZsvQGSqxVXnYajsA==";               // Gumroad product id for the license API (public by design)
   var SHOW_EVERY_DAYS = 7;
   var DELAY_MS = 4000;
@@ -34,7 +34,15 @@
         return { ok: ok, email: p.email || "", found: !!(j && j.success) };
       });
   }
+  // Checkout opens on our own page: Gumroad's overlay script turns links to the product into an
+  // in-page payment window (card, PayPal, Apple/Google Pay). Loaded only when the offer is shown.
+  function loadCheckout() {
+    if (document.getElementById("gumroad-js")) return;
+    var s = document.createElement("script"); s.id = "gumroad-js"; s.async = true;
+    s.src = "https://gumroad.com/js/gumroad.js"; document.head.appendChild(s);
+  }
   window.atlasPlus = {
+    loadCheckout: loadCheckout,
     active: function () { var p = ls && readPlus(); return !!(p && p.ok); },
     status: function () { return ls ? readPlus() : null; },
     checkoutUrl: CHECKOUT_URL,
@@ -141,7 +149,7 @@
         '<ul class="plus-f">' + T.f.map(function (x) { return "<li>" + CHECK + "<div><b>" + esc(x[0]) + "</b><span>" + esc(x[1]) + "</span></div></li>"; }).join("") + "</ul>" +
         '<p class="plus-price"><b>' + esc(T.price) + '</b><span>' + esc(T.priceNote) + '</span></p>' +
         '<p class="plus-trial">' + esc(T.trial) + '</p>' +
-        '<a class="plus-go" href="' + esc(href) + '"' + (CHECKOUT_URL ? ' target="_blank" rel="noopener"' : "") + '>' + esc(T.go) + '</a>' +
+        '<a class="plus-go" href="' + esc(href) + '"' + (CHECKOUT_URL ? ' data-gumroad-overlay-checkout="true"' : "") + '>' + esc(T.go) + '</a>' +
         '<button type="button" class="plus-later">' + esc(T.later) + '</button>' +
         '<a class="plus-have" href="' + (isTr ? "/tr/plus/" : "/plus/") + '">' + esc(T.have) + '</a>' +
         (LIVE ? "" : '<p class="plus-soon">' + esc(T.soon) + '</p>') +
@@ -165,11 +173,13 @@
     ov.querySelector(".plus-later").addEventListener("click", close);
     ov.querySelector(".plus-go").addEventListener("click", function (e) {
       track("plus_click");
-      if (!LIVE) e.preventDefault();                      // preview: the product is not published yet
+      if (!LIVE) e.preventDefault();
+      setTimeout(close, 400);                             // the Gumroad overlay takes over
     });
     document.addEventListener("keydown", onKey);
     document.body.appendChild(ov);
     open = ov;
+    loadCheckout();
     ov.querySelector(".plus-go").focus();
     track(source === "tag" ? "plus_view_tag" : "plus_view");
   }

@@ -81,6 +81,10 @@ EN in those four (engine ready — just add dict entries).
   under the passport picker and always visible; `assets/plus-offer.js` (Plus window + "Plus" tags), loaded by
   analytics.js, PREVIEW ONLY (`?plus=preview` / `?plus=off`) until CHECKOUT_URL + LIVE are set.
   Gotchas: unpkg is blocked in the cloud container; UI tests route unpkg to a local npm copy.
+  Later same day: Gumroad "travelnow Plus" published (uygar5.gumroad.com/l/plus, EUR 4.99/mo or 29/yr, 7-day trial),
+  offer LIVE with in-page Gumroad overlay checkout, /plus/ activation page. Alerts are enforced server-side:
+  dispatch-push.js verifies the synced atlas.plus license with Gumroad. Dossier builder and trip sync stay client-gated
+  (repo is public, so builder code is readable anyway). AXA removed.
 
 - **Round 45 (2026-12-14: autopilot run 6):** Korea's K-ETA exemption (22 countries, to 31 Dec 2027) now overrides 12
   passports that showed eVisa; nomad table 30/34; "An Australia passport" in descriptions; 21 Dec Instagram post queued.
