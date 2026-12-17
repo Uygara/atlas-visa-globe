@@ -64,7 +64,7 @@ async function ga4() {
     dimensionFilter: { filter: { fieldName: "country", stringFilter: { value: "Singapore" } } } }))
     at(r.dimensionValues[0].value).sg = Number(r.metricValues[0].value);
   for (const r of await run({ dimensions: [{ name: "date" }, { name: "eventName" }], metrics: [{ name: "eventCount" }],
-    dimensionFilter: { filter: { fieldName: "eventName", inListFilter: { values: ["affiliate_click", "waitlist_cta", "waitlist_signup", "share_answer"] } } } }))
+    dimensionFilter: { filter: { fieldName: "eventName", inListFilter: { values: ["affiliate_click", "waitlist_cta", "waitlist_signup", "share_answer", "plus_view", "plus_view_tag", "plus_click", "dossier_buy_click", "plus_activated", "file_activated"] } } } }))
     at(r.dimensionValues[0].value).ev[r.dimensionValues[1].value] = Number(r.metricValues[0].value);
   // Which partner: the affiliate_click event carries a "partner" parameter. It is readable only once
   // "partner" is registered as a GA4 custom dimension; until then the split comes from the page.
@@ -192,8 +192,12 @@ function compose({ ga, gaErr, cf, cfErr, fs: F, fsErr, ci, ciErr }) {
     L.push(`Kullanıcı: ${y.users} (GA4), 7 gün ortalaması ${Math.round(avg(prev, (x) => x.users))}. Geri dönen ${y.returning}.` +
       (y.sg > y.users * 0.2 ? ` Bunun ${y.sg} tanesi Singapur'dan, büyük olasılıkla bot; hedef göstergesi bu yüzden Cloudflare'i kullanıyor.` : ""));
     const week = gaKeys.slice(-7).map((k) => ga.days[k]);
-    const clicks = [["iVisa", "ivisa"], ["AXA sigorta", "axa"], ["Randevu alarmı / Travel Pass", "waitlist_cta"], ["Yanıt paylaşma", "share_answer"]]
+    const clicks = [["iVisa", "ivisa"], ["Yanıt paylaşma", "share_answer"]]
       .map(([label, k]) => [label, y.ev[k] || 0, sum(week, (x) => x.ev[k] || 0)]).filter((x) => x[2] > 0);
+    // travelnow Plus and the one-time file, step by step (assets/plus-offer.js, plus-page.js, dossier.js).
+    const steps = [["pencere", (e) => (e.plus_view || 0) + (e.plus_view_tag || 0)], ["satın alma tıklaması", (e) => (e.plus_click || 0) + (e.dossier_buy_click || 0)],
+      ["Plus etkinleştirme", (e) => e.plus_activated || 0], ["dosya etkinleştirme", (e) => e.file_activated || 0]];
+    L.push("Satış hunisi (dün / 7 gün): " + steps.map(([l, f]) => `${l} ${f(y.ev)}/${sum(week, (x) => f(x.ev))}`).join(", ") + ".");
     L.push(clicks.length ? "Gelir tıklamaları (dün / 7 gün): " + clicks.map(([l, a, b]) => `${l} ${a}/${b}`).join(", ") + "." : "Gelir tıklaması: son 7 günde yok.");
   } else L.push(`GA4 okunamadı: ${gaErr}`);
   if (F) {
