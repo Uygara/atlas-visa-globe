@@ -7,11 +7,12 @@
   var P0 = window.atlasPlus && window.atlasPlus.priceText ? window.atlasPlus.priceText(tr) : { month: "€4.99", year: "€29", yearPerMonth: "€2.42", save: 51 };
   var T = tr ? {
     h1: "travelnow Plus",
-    lead: "Sık seyahat edenler ve vize başvurusu yapanlar için üç araç.",
+    lead: "Sık seyahat edenler ve vize başvurusu yapanlar için dört araç.",
     f: [
       ["Schengen başvuru dosyası", "Niyet mektubu, gün gün seyahat planı ve belge listesi. PDF olarak hazır.", "/tr/schengen-dosyasi/olustur/"],
       ["Kural değişince bildirim", "İzlediğin ülkeler, seyahatindeki güvenlik uyarıları ve başvuru hatırlatmaları için bildirim. Kendi pasaportun için bildirimler ücretsiz.", "/tr/alerts/"],
-      ["Schengen 90/180 kaydın hesabında", "Seyahatlerin hesabına kaydedilir; telefonda ve bilgisayarda kalan günlerini görürsün.", "/tr/schengen-calculator/"]
+      ["Schengen 90/180 kaydın hesabında", "Seyahatlerin hesabına kaydedilir; telefonda ve bilgisayarda kalan günlerini görürsün.", "/tr/schengen-calculator/"],
+      ["Birden fazla pasaport", "Pasaportlarını birleştir, her ülkeye en kolay hangisiyle girdiğini gör; hepsini panelinde tut.", "/tr/panel/"]
     ],
     yearly: "Yıllık", yearlyPrice: "Ayda " + P0.yearPerMonth, yearlyNote: "Yılda " + P0.year + " ödenir. Aylığa göre %" + P0.save + " daha ucuz.",
     monthly: "Aylık", monthlyPrice: "Ayda " + P0.month, monthlyNote: "İstediğin ay bırak.",
@@ -37,10 +38,11 @@
     ]
   } : {
     h1: "travelnow Plus",
-    lead: "Three tools for people who travel often and apply for visas.",
+    lead: "Four tools for people who travel often and apply for visas.",
     f: [
       ["Alerts for the countries you watch", "Notifications when entry rules or safety warnings change for countries you watch or plan to visit, plus apply-by reminders. Alerts for your own passport are free.", "/alerts/"],
       ["Your Schengen 90/180 log in your account", "Your trips are saved to your account, so you see the days you have left on your phone and your computer.", "/schengen-calculator/"],
+      ["More than one passport", "Combine your passports to see the easiest way into every country, and keep them all in your panel.", "/panel/"],
       ["Schengen application file (Turkish)", "Cover letter, day-by-day itinerary and document list for Turkish citizens. Ready as a PDF. The builder is in Turkish.", "/tr/schengen-dosyasi/olustur/"]
     ],
     yearly: "Yearly", yearlyPrice: P0.yearPerMonth + " a month", yearlyNote: P0.year + " billed once a year. " + P0.save + "% less than monthly.",

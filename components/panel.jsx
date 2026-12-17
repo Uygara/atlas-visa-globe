@@ -83,6 +83,7 @@ function Panel({
     <DualCitizenshipHint
       primary={passport}
       onAccept={(secondary) => {
+        if (window.plusGate && !window.plusGate("combine")) return;
         // Switch to Combine mode (which models ONE traveller holding two
         // passports → best status per destination) and pre-populate the
         // group with [primary, suggested-secondary].
@@ -524,6 +525,8 @@ function ModeBar({ compareMode, setCompareMode, groupMode, setGroupMode, needPas
     if (next && groupMode) setGroupMode(false);
   };
   const toggleGroup = () => {
+    // Combine is part of travelnow Plus (owner, 17 Dec 2026).
+    if (!groupMode && window.plusGate && !window.plusGate("combine")) return;
     if (needPassport && !groupMode) needPassport();
     const next = !groupMode;
     setGroupMode(next);
@@ -540,6 +543,7 @@ function ModeBar({ compareMode, setCompareMode, groupMode, setGroupMode, needPas
         <button type="button" className="btn" aria-pressed={groupMode} onClick={toggleGroup}>
           <span className="mode-mark" style={{ "--m": "var(--self)" }} aria-hidden="true">{groupMode ? "✓" : "+"}</span>
           {window.t("mode.group_short")}
+          {window.atlasPlus && !window.atlasPlus.active() && !window.Capacitor && <span className="plus-mini" aria-label="travelnow Plus">Plus</span>}
         </button>
       </div>
     </div>

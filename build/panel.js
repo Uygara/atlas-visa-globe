@@ -99,6 +99,7 @@ function Panel(_ref) {
   var dualHint = passport && setGroupMode && setGroupPassports && !groupMode && React.createElement(DualCitizenshipHint, {
     primary: passport,
     onAccept: function onAccept(secondary) {
+      if (window.plusGate && !window.plusGate("combine")) return;
       setGroupPassports([passport, secondary]);
       setGroupMode(true);
       if (setCompareMode) setCompareMode(false);
@@ -668,6 +669,7 @@ function ModeBar(_ref8) {
     if (next && groupMode) setGroupMode(false);
   };
   var toggleGroup = function toggleGroup() {
+    if (!groupMode && window.plusGate && !window.plusGate("combine")) return;
     if (needPassport && !groupMode) needPassport();
     var next = !groupMode;
     setGroupMode(next);
@@ -702,7 +704,10 @@ function ModeBar(_ref8) {
       "--m": "var(--self)"
     },
     "aria-hidden": "true"
-  }, groupMode ? "✓" : "+"), window.t("mode.group_short"))));
+  }, groupMode ? "✓" : "+"), window.t("mode.group_short"), window.atlasPlus && !window.atlasPlus.active() && !window.Capacitor && React.createElement("span", {
+    className: "plus-mini",
+    "aria-label": "travelnow Plus"
+  }, "Plus"))));
 }
 function DirectionToggle(_ref9) {
   var value = _ref9.value,

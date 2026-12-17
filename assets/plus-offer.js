@@ -93,6 +93,14 @@
     },
     deactivate: function () { writePlus(null); }
   };
+  // Plus-only actions (Combine, extra passports) call this first: true means go ahead; false means the
+  // offer window was shown instead. Inside the phone app nothing is sold, so nothing is locked there.
+  window.plusGate = function (source) {
+    if (window.atlasPlus.active() || window.Capacitor) return true;
+    try { if (window.gtag) window.gtag("event", "plus_gate", { feature: source || "", page_path: location.pathname }); } catch (e) {}
+    if (window.showPlusOffer) window.showPlusOffer("tag");
+    return false;
+  };
   [[readPlus, writePlus], [readFile, writeFile]].forEach(function (rw) {   // refunds and ended plans close access
     var p = ls && rw[0]();
     if (!p || !p.k || Date.now() - (p.at || 0) < RECHECK_DAYS * 864e5) return;
@@ -117,7 +125,8 @@
     f: [
       ["Schengen başvuru dosyası", "Konsolosluğa uygun niyet mektubu, gün gün seyahat planı ve belge listesi. PDF olarak hazır."],
       ["Kural değişince bildirim", "İzlediğin ülkeler, seyahatindeki güvenlik uyarıları ve başvuru hatırlatmaları için bildirim. Kendi pasaportun için bildirimler ücretsiz."],
-      ["Schengen 90/180 kaydın", "Seyahatlerini bir kez gir, kalan günlerini her zaman gör."]
+      ["Schengen 90/180 kaydın", "Seyahatlerini bir kez gir, kalan günlerini her zaman gör."],
+      ["Birden fazla pasaport", "Pasaportlarını birleştir, her ülkeye en kolay hangisiyle girdiğini gör; hepsini panelinde tut."]
     ],
     price: "Ayda " + money(Math.round(PLAN.y / 12 * 100) / 100, true), priceNote: "Yıllık ödemede (" + money(PLAN.y, true) + "). Aylık ödersen ayda " + money(PLAN.m, true) + ".",
     trial: "İlk 7 gün ücretsiz. İstediğin zaman iptal et, 30 gün içinde paran iade.",
@@ -130,7 +139,8 @@
     // The Schengen file builder is Turkish-only, so it is offered only to visitors on Turkish prices.
     f: [
       ["Alerts for the countries you watch", "Notifications when entry rules or safety warnings change for countries you watch or plan to visit, plus apply-by reminders. Alerts for your own passport are free."],
-      ["Your Schengen 90/180 log", "Enter your trips once and see the days you have left on every device."]
+      ["Your Schengen 90/180 log", "Enter your trips once and see the days you have left on every device."],
+      ["More than one passport", "Combine your passports to see the easiest way into every country, and keep them all in your panel."]
     ].concat(CUR === "TRY" ? [["Schengen application file", "Cover letter, day-by-day itinerary and document list for Turkish citizens. Ready as a PDF, in Turkish."]] : []),
     price: money(Math.round(PLAN.y / 12 * 100) / 100) + " a month", priceNote: "Billed yearly (" + money(PLAN.y) + "). Or " + money(PLAN.m) + " month to month.",
     trial: "First 7 days free. Cancel any time, money back within 30 days.",

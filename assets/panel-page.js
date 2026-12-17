@@ -119,6 +119,7 @@
     var list = passports();
     if (!byIso[iso] || list.indexOf(iso) >= 0 || list.length >= MAX_PASSPORTS) return;
     if (!mainPassport()) { setRaw("atlas.passport", iso); return; }
+    if (window.plusGate && !window.plusGate("passports")) return;   // extra passports are travelnow Plus
     var extras = list.slice(1); extras.push(iso);
     setRaw("atlas.passports", JSON.stringify(extras));
   }
