@@ -5,14 +5,13 @@
 //   • Turn the preview on in your browser:  any page + ?plus=preview   (remembered in localStorage)
 //   • Turn it off again:                     ?plus=off
 //   • Go live for everyone: set CHECKOUT_URL to the Gumroad product link and LIVE = true.
-// No cookies and no personal data: only two localStorage keys (atlas.plusPreview, atlas.plusSeen).
+// No cookies and no personal data: localStorage atlas.plusPreview and atlas.plus, sessionStorage atlas.plusSeen.
 (function () {
   "use strict";
   var LIVE = true;
   var CHECKOUT_URL = "https://uygar5.gumroad.com/l/plus?wanted=true";   // Gumroad membership: 4.99 EUR/month or 29 EUR/year, 7-day trial
   var PRODUCT_ID = "uxf-1dZsvQGSqxVXnYajsA==";               // Gumroad product id for the license API (public by design)
-  var SHOW_EVERY_DAYS = 7;
-  var DELAY_MS = 4000;
+  var DELAY_MS = 800;   // shown at the start of every visit (owner, 17 Dec 2026), once per browser session
   var RECHECK_DAYS = 3;
 
   var ls = (function () { try { return window.localStorage; } catch (e) { return null; } })();
@@ -199,11 +198,11 @@
   }
 
   function auto() {
-    var last = ls ? +ls.getItem("atlas.plusSeen") || 0 : 0;
-    if (Date.now() - last < SHOW_EVERY_DAYS * 864e5) return;
+    var ss = null; try { ss = window.sessionStorage; } catch (e) {}
+    if (ss && ss.getItem("atlas.plusSeen")) return;
     setTimeout(function () {
       if (document.visibilityState === "hidden") return;
-      if (ls) ls.setItem("atlas.plusSeen", String(Date.now()));
+      if (ss) ss.setItem("atlas.plusSeen", "1");
       show("auto");
     }, DELAY_MS);
   }

@@ -46,7 +46,7 @@ window.atlasTrack = function (name, params) {
 // travelnow Plus offer window (preview-only until checkout works; see the file header).
 (function () {
   var s = document.createElement("script");
-  s.src = "/assets/plus-offer.js?v=20261217c";
+  s.src = "/assets/plus-offer.js?v=20261217d";
   s.defer = true;
   document.head.appendChild(s);
 })();
