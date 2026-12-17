@@ -16,16 +16,15 @@
 <script>(function(){try{var z=Intl.DateTimeFormat().resolvedOptions().timeZone||"";if(z.indexOf("Europe/")===0||["Atlantic/Canary","Atlantic/Madeira","Atlantic/Azores","Atlantic/Reykjavik","Atlantic/Faroe","Asia/Istanbul","Asia/Nicosia","Asia/Famagusta"].indexOf(z)>=0||document.documentElement.lang==="tr")(window.adsbygoogle=window.adsbygoogle||[]).requestNonPersonalizedAds=1}catch(e){}})();</script>
 <script src="/assets/analytics.js"></script>
 <!-- chrome:head -->
-<script>try{if(localStorage.getItem("atlas.lang")==="tr")location.replace("/tr"+location.pathname+location.search+location.hash)}catch(e){}</script>
-<link rel="stylesheet" href="/assets/fonts.css?v=20261217f">
-<link rel="stylesheet" href="/assets/tokens.css?v=20261217f">
-<link rel="stylesheet" href="/assets/chrome.css?v=20261217f">
-<link rel="stylesheet" href="/assets/site.css?v=20261217f">
+<link rel="stylesheet" href="/assets/fonts.css?v=20261217g">
+<link rel="stylesheet" href="/assets/tokens.css?v=20261217g">
+<link rel="stylesheet" href="/assets/chrome.css?v=20261217g">
+<link rel="stylesheet" href="/assets/site.css?v=20261217g">
 <script>try{if((JSON.parse(localStorage.getItem("atlas.tweaks")||"{}")).background==="dark")document.documentElement.classList.add("theme-dark")}catch(e){}</script>
-<script src="/assets/account-config.js?v=20261217f"></script>
-<script src="/assets/account-sync.js?v=20261217f"></script>
-<script src="/assets/account.js?v=20261217f"></script>
-<script src="/assets/site-chrome.js?v=20261217f" defer></script>
+<script src="/assets/account-config.js?v=20261217g"></script>
+<script src="/assets/account-sync.js?v=20261217g"></script>
+<script src="/assets/account.js?v=20261217g"></script>
+<script src="/assets/site-chrome.js?v=20261217g" defer></script>
 <!-- /chrome:head -->
 </head>
 <body>
@@ -47,14 +46,14 @@
     <ul class="mh-links"><li><a class="mh-link" href="/visa/">Countries</a></li></ul>
     <ul class="mh-links"><li><a class="mh-link" href="/itinerary/">Travel planner</a></li></ul>
     <div class="mh-all mh-top">
-      <button type="button" class="mh-link mh-all-btn mh-top-btn has-current" aria-expanded="false" aria-controls="mh-top-panel-1">Tools<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <button type="button" class="mh-link mh-all-btn mh-top-btn" aria-expanded="false" aria-controls="mh-top-panel-1">Tools<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
       <div class="mh-panel mh-top-panel" id="mh-top-panel-1" hidden>
         <ul>
             <li><a class="mh-tool" href="/schengen-calculator/"><span class="mh-tool-t">Schengen 90/180</span><span class="mh-tool-d">How many days are left</span></a></li>
             <li><a class="mh-tool" href="/passport-validity/"><span class="mh-tool-t">Passport validity</span><span class="mh-tool-d">The 3-month and 6-month rules</span></a></li>
             <li><a class="mh-tool" href="/etias/"><span class="mh-tool-t">ETIAS 2026</span><span class="mh-tool-d">European travel authorization</span></a></li>
             <li><a class="mh-tool" href="/travel-pass/"><span class="mh-tool-t">Travel Pass</span><span class="mh-tool-d">Day counts and expiry reminders (planned)</span></a></li>
-            <li><a class="mh-tool" href="/appointment-alert/" aria-current="page"><span class="mh-tool-t">Appointment alert</span><span class="mh-tool-d">Schengen visa slots in Türkiye (planned)</span></a></li>
+            <li><a class="mh-tool" href="/appointment-alert/"><span class="mh-tool-t">Appointment alert</span><span class="mh-tool-d">Schengen visa slots in Türkiye (planned)</span></a></li>
         </ul>
       </div>
     </div>
@@ -76,10 +75,9 @@
   </nav>
   <div class="mh-tools">
     <div class="mh-prefs">
-      <button type="button" class="mh-prefs-btn" aria-expanded="false" aria-controls="mh-prefs-panel" aria-label="Language and theme"><span data-lang-code data-no-i18n style="margin-right:6px">EN</span><span data-theme-label="light">Light</span><span data-theme-label="dark" hidden>Dark</span><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <button type="button" class="mh-prefs-btn" aria-expanded="false" aria-controls="mh-prefs-panel" aria-label="Language and theme"><span data-theme-label="light">Light</span><span data-theme-label="dark" hidden>Dark</span><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
       <div class="mh-panel mh-prefs-panel" id="mh-prefs-panel" hidden>
-      <p class="mh-grp-label">Language</p>
-      <ul class="mh-opts" data-no-i18n><li><button type="button" class="mh-opt" data-lang-set="en" aria-pressed="true">English</button></li><li><button type="button" class="mh-opt" data-lang-set="tr" aria-pressed="false">Türkçe</button></li><li><button type="button" class="mh-opt" data-lang-set="es" aria-pressed="false">Español (beta)</button></li><li><button type="button" class="mh-opt" data-lang-set="de" aria-pressed="false">Deutsch (beta)</button></li><li><button type="button" class="mh-opt" data-lang-set="fr" aria-pressed="false">Français (beta)</button></li><li><button type="button" class="mh-opt" data-lang-set="ar" aria-pressed="false">العربية (beta)</button></li></ul>
+      
       <p class="mh-grp-label">Theme</p>
       <div class="mh-opts-row" role="group" aria-label="Theme"><button type="button" class="mh-opt" data-theme-set="light" aria-pressed="true">Light</button><button type="button" class="mh-opt" data-theme-set="dark" aria-pressed="false">Dark</button></div>
       </div>
@@ -103,7 +101,7 @@
       <li><a class="mh-sheet-tool" href="/passport-validity/">Passport validity</a></li>
       <li><a class="mh-sheet-tool" href="/etias/">ETIAS 2026</a></li>
       <li><a class="mh-sheet-tool" href="/travel-pass/">Travel Pass</a></li>
-      <li><a class="mh-sheet-tool" href="/appointment-alert/" aria-current="page">Appointment alert</a></li>
+      <li><a class="mh-sheet-tool" href="/appointment-alert/">Appointment alert</a></li>
     </ul>
     <p class="mh-sheet-h">Read and explore</p>
     <ul class="mh-sheet-tools">
@@ -114,7 +112,7 @@
       <li><a class="mh-sheet-tool" href="/alerts/">Alerts</a></li>
       <li><a class="mh-sheet-tool" href="/about/">About</a></li>
     </ul>
-    <div class="mh-sheet-foot"><select class="lang-select" data-lang-select data-no-i18n aria-label="Language"><option value="en" selected>English</option><option value="tr">Türkçe</option><option value="es">Español (beta)</option><option value="de">Deutsch (beta)</option><option value="fr">Français (beta)</option><option value="ar">العربية (beta)</option></select><div class="mh-opts-row" role="group" aria-label="Theme"><button type="button" class="mh-opt" data-theme-set="light" aria-pressed="true">Light</button><button type="button" class="mh-opt" data-theme-set="dark" aria-pressed="false">Dark</button></div><a class="mh-sheet-ext" href="https://www.instagram.com/travelnow.info/" target="_blank" rel="noopener" data-no-i18n aria-label="travelnow.info on Instagram">Instagram</a><a class="mh-sheet-ext" href="https://buymeacoffee.com/travelnowinfo" target="_blank" rel="noopener">Support</a></div>
+    <div class="mh-sheet-foot"><div class="mh-opts-row" role="group" aria-label="Theme"><button type="button" class="mh-opt" data-theme-set="light" aria-pressed="true">Light</button><button type="button" class="mh-opt" data-theme-set="dark" aria-pressed="false">Dark</button></div><a class="mh-sheet-ext" href="https://www.instagram.com/travelnow.info/" target="_blank" rel="noopener" data-no-i18n aria-label="travelnow.info on Instagram">Instagram</a><a class="mh-sheet-ext" href="https://buymeacoffee.com/travelnowinfo" target="_blank" rel="noopener">Support</a></div>
   </div>
 </header>
 <div class="doc-band" aria-hidden="true"></div>
@@ -135,7 +133,7 @@
 </nav>
 <!-- /chrome:masthead -->
 <main class="wrap" id="main"><div id="plus-root"></div></main>
-<script src="/assets/plus-page.js?v=20261217f" defer></script>
+<script src="/assets/plus-page.js?v=20261217g" defer></script>
 <!-- chrome:footer -->
 <footer class="site-foot">
   <div class="site-foot-inner">

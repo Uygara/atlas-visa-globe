@@ -42,7 +42,9 @@
   }
   async function unlocked() {
     // travelnow Plus members (assets/plus-offer.js) get the builder without a code.
-    function plusOn() { try { var p = JSON.parse(localStorage.getItem("atlas.plus") || "null"); return !!(p && p.ok); } catch (e) { return false; } }
+    // Buyers of the one-time file (atlas.dosya) too.
+    function on(k) { try { var p = JSON.parse(localStorage.getItem(k) || "null"); return !!(p && p.ok); } catch (e) { return false; } }
+    function plusOn() { return on("atlas.plus") || on("atlas.dosya"); }
     if (plusOn()) return true;
     const q = new URLSearchParams(location.search).get("k");
     if (q && (await sha256(q)) === CODE_HASH) { try { localStorage.setItem(KEY, CODE_HASH); } catch (e) {} return true; }
@@ -207,8 +209,11 @@
     if (!(await unlocked())) {
       $("dz-gate").hidden = false;
       $("dz-code-go").onclick = async () => {
-        if ((await sha256($("dz-code").value)) === CODE_HASH) { try { localStorage.setItem(KEY, CODE_HASH); } catch (e) {} location.reload(); }
-        else $("dz-code-err").hidden = false;
+        const v = $("dz-code").value.trim();
+        if ((await sha256(v)) === CODE_HASH) { try { localStorage.setItem(KEY, CODE_HASH); } catch (e) {} location.reload(); return; }
+        // A Gumroad license key: the one-time file or a Plus membership (assets/plus-offer.js).
+        const r = window.atlasPlus && v ? await window.atlasPlus.activate(v).catch(() => null) : null;
+        if (r && r.ok) location.reload(); else $("dz-code-err").hidden = false;
       };
       return;
     }

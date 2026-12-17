@@ -17,15 +17,15 @@
 <script src="/assets/analytics.js"></script>
 <!-- chrome:head -->
 <script>try{localStorage.setItem("atlas.lang","tr")}catch(e){}</script>
-<link rel="stylesheet" href="/assets/fonts.css?v=20261217f">
-<link rel="stylesheet" href="/assets/tokens.css?v=20261217f">
-<link rel="stylesheet" href="/assets/chrome.css?v=20261217f">
-<link rel="stylesheet" href="/assets/site.css?v=20261217f">
+<link rel="stylesheet" href="/assets/fonts.css?v=20261217g">
+<link rel="stylesheet" href="/assets/tokens.css?v=20261217g">
+<link rel="stylesheet" href="/assets/chrome.css?v=20261217g">
+<link rel="stylesheet" href="/assets/site.css?v=20261217g">
 <script>try{if((JSON.parse(localStorage.getItem("atlas.tweaks")||"{}")).background==="dark")document.documentElement.classList.add("theme-dark")}catch(e){}</script>
-<script src="/assets/account-config.js?v=20261217f"></script>
-<script src="/assets/account-sync.js?v=20261217f"></script>
-<script src="/assets/account.js?v=20261217f"></script>
-<script src="/assets/site-chrome.js?v=20261217f" defer=""></script>
+<script src="/assets/account-config.js?v=20261217g"></script>
+<script src="/assets/account-sync.js?v=20261217g"></script>
+<script src="/assets/account.js?v=20261217g"></script>
+<script src="/assets/site-chrome.js?v=20261217g" defer=""></script>
 <!-- /chrome:head -->
 <style>.wrap{max-width:760px}
 .dz-note{border-left:3px solid var(--accent,#2f6f4f);padding:8px 14px;margin:18px 0;font-size:var(--fs-sm)}
@@ -170,10 +170,10 @@
   <p class="dz-note">Girdiğin bilgiler yalnızca bu tarayıcıda kalır. Sunucumuza gönderilmez, kaydedilmez. Bu araç bir belge şablonu hazırlar, vize tavsiyesi vermez. Son karar ve güncel belge listesi başvurduğun konsolosluğa ve vize merkezine aittir.</p>
 
   <div class="dz-gate card" id="dz-gate" hidden>
-    <h2>Erişim kodu</h2>
-    <p>Satın aldıktan sonra gelen e-postadaki bağlantıyı aç ya da oradaki kodu buraya yaz.</p>
-    <p><input type="text" id="dz-code" autocomplete="off" maxlength="40"> <button type="button" class="primary" id="dz-code-go">Aç</button></p>
-    <p class="dz-err" id="dz-code-err" hidden>Kod tutmadı. E-postadaki kodu boşluksuz yaz.</p>
+    <h2>Lisans anahtarı</h2>
+    <p>Satın aldıktan sonra Gumroad e-postandaki lisans anahtarını buraya yapıştır. Plus anahtarı da olur.</p>
+    <p><input type="text" id="dz-code" autocomplete="off" maxlength="60"> <button type="button" class="primary" id="dz-code-go">Aç</button></p>
+    <p class="dz-err" id="dz-code-err" hidden>Anahtar tutmadı. E-postadaki anahtarı boşluksuz kopyala.</p>
     <p>Henüz almadıysan: <a href="/tr/schengen-dosyasi/">Schengen başvuru dosyası</a>.</p>
   </div>
 

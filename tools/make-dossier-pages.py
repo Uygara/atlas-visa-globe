@@ -49,5 +49,5 @@ page("/tr/schengen-dosyasi/olustur/", "Schengen başvuru dosyası oluşturucu",
 sales = ROOT / "tools/dossier-sales.html"
 if sales.exists():
     page("/tr/schengen-dosyasi/", "Schengen başvuru dosyası: niyet mektubu ve seyahat planı hazır",
-         "Schengen vizesi için niyet mektubu, gün gün seyahat planı, belge listesi ve dosya kapağını 5 dakikada hazırla. travelnow Plus ile, ilk 7 gün ücretsiz.",
+         "Schengen vizesi için niyet mektubu, gün gün seyahat planı, belge listesi ve dosya kapağını 5 dakikada hazırla. Tek seferlik 149 ₺ ya da travelnow Plus ile.",
          sales.read_text(encoding="utf-8"), index=False)  # flip to True when the Shopier link is live

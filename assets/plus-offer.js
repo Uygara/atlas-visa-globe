@@ -16,6 +16,8 @@
     EUR: { url: "https://uygar5.gumroad.com/l/plus?wanted=true", id: "uxf-1dZsvQGSqxVXnYajsA==", m: 4.99, y: 29, sym: "€", after: false, save: 51 },
     USD: { url: "https://uygar5.gumroad.com/l/plus-usd?wanted=true", id: "q76UeycBZUdGvaxkcZygxg==", m: 4.99, y: 29, sym: "$", after: false, save: 51 }
   };
+  // One-time Schengen application file (Turkish only, 149 TL). Its key unlocks only the file builder.
+  var FILE = { url: "https://uygar5.gumroad.com/l/schengen-dosyasi?wanted=true", id: "D3XhtozPc1tweUSqsGdcqw==", price: 149 };
   var TZ = ""; try { TZ = Intl.DateTimeFormat().resolvedOptions().timeZone || ""; } catch (e) {}
   var CUR = (/^\/tr(\/|$)/.test(location.pathname) || TZ === "Europe/Istanbul" || TZ === "Asia/Istanbul") ? "TRY"
     : (/^Europe\//.test(TZ) || /^Atlantic\/(Canary|Madeira|Azores|Reykjavik)$/.test(TZ)) ? "EUR" : "USD";
@@ -40,6 +42,8 @@
   // Gumroad's license API (CORS allowed). This is a client-side check: good enough for a small site,
   // not tamper-proof. Re-checked every RECHECK_DAYS; a network error keeps the last answer.
   function readPlus() { try { return JSON.parse(ls.getItem("atlas.plus") || "null"); } catch (e) { return null; } }
+  function readFile() { try { return JSON.parse(ls.getItem("atlas.dosya") || "null"); } catch (e) { return null; } }
+  function writeFile(v) { try { if (v) ls.setItem("atlas.dosya", JSON.stringify(v)); else ls.removeItem("atlas.dosya"); } catch (e) {} }
   function writePlus(v) { try { if (v) ls.setItem("atlas.plus", JSON.stringify(v)); else ls.removeItem("atlas.plus"); } catch (e) {} }
   // A key belongs to one of the three products: try each until one knows it.
   function verifyOne(id, key) {
@@ -50,11 +54,11 @@
         var p = (j && j.purchase) || {};
         var ok = !!(j && j.success) && !p.refunded && !p.chargebacked && !p.disputed &&
           !p.subscription_ended_at && !p.subscription_failed_at;
-        return { ok: ok, email: p.email || "", found: !!(j && j.success) };
+        return { ok: ok, email: p.email || "", found: !!(j && j.success), kind: id === FILE.id ? "file" : "plus" };
       });
   }
   function verify(key) {
-    var ids = [PLAN.id].concat(Object.keys(PLANS).map(function (c) { return PLANS[c].id; }).filter(function (i) { return i !== PLAN.id; }));
+    var ids = [PLAN.id].concat(Object.keys(PLANS).map(function (c) { return PLANS[c].id; }).filter(function (i) { return i !== PLAN.id; })).concat([FILE.id]);
     var i = 0;
     function next() {
       return verifyOne(ids[i], key).then(function (r) { i++; return r.found || i >= ids.length ? r : next(); });
@@ -77,19 +81,23 @@
     priceText: function (tr) {
       return { month: money(PLAN.m, tr), year: money(PLAN.y, tr), yearPerMonth: money(Math.round(PLAN.y / 12 * 100) / 100, tr), save: PLAN.save };
     },
+    fileUrl: FILE.url,
+    filePrice: FILE.price,
+    // The builder opens for Plus members and for buyers of the one-time file.
+    fileUnlocked: function () { var f = ls && readFile(); return window.atlasPlus.active() || !!(f && f.ok); },
     activate: function (key) {
       return verify(key).then(function (r) {
-        if (r.ok) writePlus({ k: String(key).trim(), ok: true, at: Date.now(), email: r.email });
+        if (r.ok) (r.kind === "file" ? writeFile : writePlus)({ k: String(key).trim(), ok: true, at: Date.now(), email: r.email });
         return r;
       });
     },
     deactivate: function () { writePlus(null); }
   };
-  (function recheck() {
-    var p = ls && readPlus();
+  [[readPlus, writePlus], [readFile, writeFile]].forEach(function (rw) {   // refunds and ended plans close access
+    var p = ls && rw[0]();
     if (!p || !p.k || Date.now() - (p.at || 0) < RECHECK_DAYS * 864e5) return;
-    verify(p.k).then(function (r) { writePlus({ k: p.k, ok: r.ok, at: Date.now(), email: r.email || p.email }); }).catch(function () {});
-  })();
+    verify(p.k).then(function (r) { rw[1]({ k: p.k, ok: r.ok, at: Date.now(), email: r.email || p.email }); }).catch(function () {});
+  });
   var isMember = window.atlasPlus.active();
   var q = location.search;
   if (ls) {
@@ -113,6 +121,7 @@
     ],
     price: "Ayda " + money(Math.round(PLAN.y / 12 * 100) / 100, true), priceNote: "Yıllık ödemede (" + money(PLAN.y, true) + "). Aylık ödersen ayda " + money(PLAN.m, true) + ".",
     trial: "İlk 7 gün ücretsiz. İstediğin zaman iptal et, 30 gün içinde paran iade.",
+    once: "Sadece tek bir başvuru dosyası mı lazım? Tek seferlik " + FILE.price + " ₺",
     go: "7 gün ücretsiz dene", later: "Şimdi değil", close: "Kapat", have: "Plus'ın var mı? Etkinleştir",
     soon: "Önizleme: ödeme yakında açılıyor.", tag: "Plus"
   } : {
@@ -125,6 +134,7 @@
     ].concat(CUR === "TRY" ? [["Schengen application file", "Cover letter, day-by-day itinerary and document list for Turkish citizens. Ready as a PDF, in Turkish."]] : []),
     price: money(Math.round(PLAN.y / 12 * 100) / 100) + " a month", priceNote: "Billed yearly (" + money(PLAN.y) + "). Or " + money(PLAN.m) + " month to month.",
     trial: "First 7 days free. Cancel any time, money back within 30 days.",
+    once: "Only need one application file? " + FILE.price + " TL, one payment",
     go: "Try 7 days free", later: "Not now", close: "Close", have: "Already have Plus? Activate it",
     soon: "Preview: payments open soon.", tag: "Plus"
   };
@@ -181,6 +191,7 @@
         '<p class="plus-price"><b>' + esc(T.price) + '</b><span>' + esc(T.priceNote) + '</span></p>' +
         '<p class="plus-trial">' + esc(T.trial) + '</p>' +
         '<a class="plus-go" href="' + esc(href) + '"' + (CHECKOUT_URL ? ' data-gumroad-overlay-checkout="true"' : "") + '>' + esc(T.go) + '</a>' +
+        (CUR === "TRY" ? '<a class="plus-have" href="/tr/schengen-dosyasi/?src=offer">' + esc(T.once) + '</a>' : "") +
         '<button type="button" class="plus-later">' + esc(T.later) + '</button>' +
         '<a class="plus-have" href="' + (isTr ? "/tr/plus/" : "/plus/") + '">' + esc(T.have) + '</a>' +
         (LIVE ? "" : '<p class="plus-soon">' + esc(T.soon) + '</p>') +

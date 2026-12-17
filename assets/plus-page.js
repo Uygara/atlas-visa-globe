@@ -18,10 +18,10 @@
     best: "En avantajlı",
     trial: "İlk 7 gün ücretsiz. İstediğin zaman iptal edebilirsin; 30 gün içinde paran iade edilir. Ödeme Gumroad üzerinden alınır.",
     go: "7 gün ücretsiz dene",
-    haveH: "Plus'ın var mı?",
+    haveH: "Plus ya da dosya anahtarın var mı?",
     haveP: "Satın aldıktan sonra Gumroad e-postandaki lisans anahtarını buraya yapıştır. Kullandığın her cihazda bir kez yapman yeterli.",
-    key: "Lisans anahtarı", act: "Etkinleştir", checking: "Kontrol ediliyor…",
-    bad: "Bu anahtar geçerli bir Plus üyeliğine ait değil. Anahtarı Gumroad e-postandan tekrar kopyala.",
+    key: "Lisans anahtarı", act: "Etkinleştir", checking: "Kontrol ediliyor…", fileOn: "Schengen başvuru dosyası bu tarayıcıda açıldı.", fileGo: "Dosyanı hazırla",
+    bad: "Bu anahtar geçerli bir satın alıma ait değil. Anahtarı Gumroad e-postandan tekrar kopyala.",
     gone: "Bu üyelik sona ermiş ya da ödemesi alınamamış.",
     net: "Gumroad'a ulaşılamadı. Biraz sonra tekrar dene.",
     onH: "Plus bu cihazda açık", onP: "Üyelik e-postası: ", open: "Aç", off: "Bu cihazda kapat"
@@ -38,9 +38,9 @@
     best: "Best value",
     trial: "First 7 days free. Cancel any time; money back within 30 days. Payment is handled by Gumroad.",
     go: "Try 7 days free",
-    haveH: "Already have Plus?",
+    haveH: "Have Plus or a file key?",
     haveP: "Paste the license key from your Gumroad email. Do it once on each device you use.",
-    key: "License key", act: "Activate", checking: "Checking…",
+    key: "License key", act: "Activate", checking: "Checking…", fileOn: "The Schengen application file is unlocked in this browser.", fileGo: "Make your file",
     bad: "This key does not belong to a Plus membership. Copy it again from your Gumroad email.",
     gone: "This membership has ended or its payment failed.",
     net: "Could not reach Gumroad. Try again in a minute.",
@@ -114,6 +114,10 @@
       btn.disabled = true; msg.className = "pl-msg"; msg.textContent = T.checking;
       P.activate(key.value).then(function (r) {
         btn.disabled = false;
+        if (r.ok && r.kind === "file") {
+          try { if (window.gtag) window.gtag("event", "file_activated"); } catch (e) {}
+          msg.className = "pl-msg"; msg.innerHTML = esc(T.fileOn) + ' <a href="/tr/schengen-dosyasi/olustur/">' + esc(T.fileGo) + "</a>"; return;
+        }
         if (r.ok) { try { if (window.gtag) window.gtag("event", "plus_activated"); } catch (e) {} render(); return; }
         msg.className = "pl-msg is-risk"; msg.textContent = r.found ? T.gone : T.bad;
       }).catch(function () { btn.disabled = false; msg.className = "pl-msg is-risk"; msg.textContent = T.net; });
