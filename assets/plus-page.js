@@ -29,9 +29,9 @@
     h1: "travelnow Plus",
     lead: "Three tools for people who travel often and apply for visas.",
     f: [
-      ["Schengen application file", "Cover letter, day-by-day itinerary and document list. Ready as a PDF. The builder page is in Turkish for now.", "/tr/schengen-dosyasi/olustur/"],
       ["Alerts when a rule changes", "A notification on your phone or browser when an entry rule changes for your passport or a country you watch.", "/alerts/"],
-      ["Your Schengen 90/180 log in your account", "Your trips are saved to your account, so you see the days you have left on your phone and your computer.", "/schengen-calculator/"]
+      ["Your Schengen 90/180 log in your account", "Your trips are saved to your account, so you see the days you have left on your phone and your computer.", "/schengen-calculator/"],
+      ["Schengen application file (Turkish)", "Cover letter, day-by-day itinerary and document list for Turkish citizens. Ready as a PDF. The builder is in Turkish.", "/tr/schengen-dosyasi/olustur/"]
     ],
     yearly: "Yearly", yearlyPrice: P0.yearPerMonth + " a month", yearlyNote: P0.year + " billed once a year. " + P0.save + "% less than monthly.",
     monthly: "Monthly", monthlyPrice: P0.month + " a month", monthlyNote: "Stop in any month.",

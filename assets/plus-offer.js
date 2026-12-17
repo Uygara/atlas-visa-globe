@@ -5,7 +5,7 @@
 //   • Turn the preview on in your browser:  any page + ?plus=preview   (remembered in localStorage)
 //   • Turn it off again:                     ?plus=off
 //   • Go live for everyone: set CHECKOUT_URL to the Gumroad product link and LIVE = true.
-// No cookies and no personal data: localStorage atlas.plusPreview and atlas.plus, sessionStorage atlas.plusSeen.
+// No cookies and no personal data: localStorage atlas.plusPreview and atlas.plus, sessionStorage atlas.plusSeen and atlas.plusPages (a page count for this visit).
 (function () {
   "use strict";
   var LIVE = true;
@@ -28,7 +28,9 @@
     if (PLAN.after) return s + " " + PLAN.sym;
     return tr ? s + " " + PLAN.sym : PLAN.sym + s;
   }
-  var DELAY_MS = 800;   // shown at the start of every visit (owner, 17 Dec 2026), once per browser session
+  // Once per browser session, after the visitor got value (see auto()). Opening it on arrival was tried
+  // on 17 Dec 2026 and dropped: it blocks the answer people came from Google for.
+  var ENGAGED_MS = 40000, SECOND_PAGE_MS = 4000, ACTION_DELAY_MS = 2500;
   var RECHECK_DAYS = 3;
 
   var ls = (function () { try { return window.localStorage; } catch (e) { return null; } })();
@@ -115,12 +117,12 @@
     soon: "Önizleme: ödeme yakında açılıyor.", tag: "Plus"
   } : {
     title: "travelnow Plus",
-    sub: "For people who travel often and apply for visas.",
+    sub: "For people who travel often.",
+    // The Schengen file builder is Turkish-only, so it is offered only to visitors on Turkish prices.
     f: [
-      ["Schengen application file", "Cover letter, day-by-day itinerary and document list for your consulate. Ready as a PDF."],
-      ["Alerts when a rule changes", "A message when an entry rule changes for your passport or a country you saved."],
-      ["Your Schengen 90/180 log", "Enter your trips once and always see the days you have left."]
-    ],
+      ["Alerts when a rule changes", "A notification on your phone or browser when an entry rule changes for your passport or a country you watch."],
+      ["Your Schengen 90/180 log", "Enter your trips once and see the days you have left on every device."]
+    ].concat(CUR === "TRY" ? [["Schengen application file", "Cover letter, day-by-day itinerary and document list for Turkish citizens. Ready as a PDF, in Turkish."]] : []),
     price: money(Math.round(PLAN.y / 12 * 100) / 100) + " a month", priceNote: "Billed yearly (" + money(PLAN.y) + "). Or " + money(PLAN.m) + " month to month.",
     trial: "First 7 days free. Cancel any time, money back within 30 days.",
     go: "Try 7 days free", later: "Not now", close: "Close", have: "Already have Plus? Activate it",
@@ -227,14 +229,44 @@
     h.appendChild(b);
   }
 
+  // The window opens once per visit, after the visitor has had their answer: a passport picked or a
+  // country opened on the map, a second page in the same visit, most of a long page read, or
+  // ENGAGED_MS of visible time. Never on the first screen someone lands on from search.
   function auto() {
     var ss = null; try { ss = window.sessionStorage; } catch (e) {}
     if (ss && ss.getItem("atlas.plusSeen")) return;
-    setTimeout(function () {
+    var pages = 0; try { pages = (+ss.getItem("atlas.plusPages") || 0) + 1; ss.setItem("atlas.plusPages", String(pages)); } catch (e) {}
+    var fired = false, timer = null, visibleMs = 0, since = Date.now();
+    function fire(why) {
+      if (fired || open) return;
       if (document.visibilityState === "hidden") return;
+      fired = true;
+      clearInterval(timer); window.removeEventListener("scroll", onScroll);
       if (ss) ss.setItem("atlas.plusSeen", "1");
-      show("auto");
-    }, DELAY_MS);
+      setTimeout(function () { show("auto"); track("plus_trigger_" + why); }, why === "action" ? ACTION_DELAY_MS : 0);
+    }
+    // 1. A value action in the map app (calls go through window.atlasTrack).
+    var t0 = window.atlasTrack;
+    window.atlasTrack = function (name) {
+      var r = t0 ? t0.apply(this, arguments) : undefined;
+      if (name === "passport_select" || name === "country_open") fire("action");
+      return r;
+    };
+    // 2. Second page of the visit.
+    if (pages >= 2) { setTimeout(function () { fire("pages"); }, SECOND_PAGE_MS); }
+    // 3. Read most of a long page.
+    function onScroll() {
+      var d = document.documentElement, h = d.scrollHeight - window.innerHeight;
+      if (h > window.innerHeight && window.scrollY / h > 0.6) fire("scroll");
+    }
+    window.addEventListener("scroll", onScroll, { passive: true });
+    // 4. Time spent with the page in view.
+    timer = setInterval(function () {
+      var now = Date.now();
+      if (document.visibilityState !== "hidden") visibleMs += now - since;
+      since = now;
+      if (visibleMs >= ENGAGED_MS) fire("time");
+    }, 1000);
   }
 
   function start() { addTag(); setTimeout(addTag, 2500); auto(); }
