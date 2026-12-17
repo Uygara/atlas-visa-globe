@@ -56,8 +56,10 @@
       "Agency pilot requests", e-posta Firebase konsolu → Firestore → waitlist (product = agency).
 
 - [ ] **P1 · Ödeme sağlayıcısı (11 Aralık)**: Shopier başvurusu 10 Aralık'ta reddedildi ("platform kurallarına uygun
-      değil", ayrıntı yok). Schengen dosya oluşturucu (`/tr/schengen-dosyasi/`, gizli) satışa açılamıyor. Sağlayıcı kararı
-      Uygar'da; seçilince hesap açma Uygar'ın, bağlantıyı koymak Claude'un işi (proje hafızası `first-cash-dossier`).
+      değil", ayrıntı yok). Schengen dosya oluşturucu (`/tr/schengen-dosyasi/`, gizli) satışa açılamıyor.
+      **17 Aralık kararı: 30 günlük para testi.** Sağlayıcı Gumroad (bireysel satıcı, Türk bankasına TRY ödeme; Lemon Squeezy
+      yedek). Uygar: gumroad.com hesabı + Settings → Payments'a IBAN, ürün linkini Claude'a ver. Sonra Claude sayfaları açar,
+      ~100-150 $ reklam testi; 17 Ocak'ta karar (3+ satış → büyüt, 0 → sat ya da hobi). Ödeme yokken reklam yok.
 - [ ] **P1 · Travelpayouts onaylandı (4 Aralık)**: Uygar EKTA'ya "Connect" der, marker numarasını yazar; Claude EKTA
       bağlantılarını Schengen dışı ülke sayfalarına koyar.
 - [ ] **P1 · Tradedoubler (AXA) yanıt yok (30 Kasım'dan beri)**: Uygar panelden AXA Schengen'e (285301) "Apply" der ve
