@@ -108,7 +108,7 @@
   if (isMember) return;                                                 // members see no offer and no tags
   if (!LIVE && !preview) return;
   if (window.Capacitor) return;                                         // not inside the phone app (store rules)
-  if (/^\/(tr\/)?(go|embed|account|plus)\//.test(location.pathname)) return;
+  if (/^\/(tr\/)?(go|embed|account|plus|schengen-dosyasi)\//.test(location.pathname)) return;
 
   var isTr = /^\/tr(\/|$)/.test(location.pathname) || document.documentElement.lang === "tr";
   var T = isTr ? {
