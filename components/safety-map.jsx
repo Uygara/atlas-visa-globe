@@ -439,11 +439,8 @@ function SafetyHover({ hover, names }) {
 function SafetySearch({ onPick }) {
   const [q, setQ] = useState("");
   const results = useMemo(() => {
-    const ql = q.toLowerCase().trim();
-    if (!ql) return [];
-    return window.COUNTRIES.filter(c =>
-      c.name.toLowerCase().includes(ql) || window.countryName(c.iso2).toLowerCase().includes(ql)
-    ).slice(0, 6);
+    if (!window.searchFold(q)) return [];
+    return window.searchCountries(window.COUNTRIES, q).slice(0, 6);
   }, [q]);
   return (
     <div>

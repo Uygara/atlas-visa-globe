@@ -616,15 +616,7 @@ function GroupPicker({ primary, values, onChange }) {
 
 function GroupAddDropdown({ existing, onPick }) {
   const [q, setQ] = useState("");
-  const filtered = window.PASSPORT_LIST
-    .filter(p => !existing.includes(p.iso2))
-    .filter(p => {
-      if (!q) return true;
-      const ql = q.toLowerCase();
-      return p.name.toLowerCase().includes(ql)
-          || window.countryName(p.iso2).toLowerCase().includes(ql)
-          || p.iso2.toLowerCase().includes(ql);
-    })
+  const filtered = window.searchCountries(window.PASSPORT_LIST.filter(p => !existing.includes(p.iso2)), q)
     .slice(0, 50);
   return (
     <div className="dd">
@@ -689,13 +681,7 @@ function PassportDropdown({ value, onChange, allowClear, onClear }) {
   const [q, setQ] = useState("");
   // Pin the currently-selected passport to the top of the list.
   const list = useMemo(() => {
-    const ql = q.toLowerCase().trim();
-    const filtered = window.PASSPORT_LIST.filter(p => {
-      if (!ql) return true;
-      return p.name.toLowerCase().includes(ql)
-          || window.countryName(p.iso2).toLowerCase().includes(ql)
-          || p.iso2.toLowerCase().includes(ql);
-    });
+    const filtered = window.searchCountries(window.PASSPORT_LIST, q);
     if (!value) return filtered;
     const idx = filtered.findIndex(p => p.iso2 === value);
     if (idx <= 0) return filtered;
@@ -845,13 +831,8 @@ function FilterList({ filter, passport, direction, variant, groupPassports, onOp
 
 function CountrySearch({ passport, search, setSearch, onPick }) {
   const results = useMemo(() => {
-    const q = search.toLowerCase().trim();
-    if (!q) return [];
-    return window.COUNTRIES.filter(c =>
-      c.name.toLowerCase().includes(q)
-      || window.countryName(c.iso2).toLowerCase().includes(q)
-      || c.iso2.toLowerCase() === q
-    ).slice(0, 6);
+    if (!window.searchFold(search)) return [];
+    return window.searchCountries(window.COUNTRIES, search).slice(0, 6);
   }, [search]);
 
   return (

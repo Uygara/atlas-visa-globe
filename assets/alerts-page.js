@@ -76,10 +76,8 @@
           ]);
         }))
       : h("p", { class: "fine", text: "You're not watching any country yet. Add one here, or tap the star on a country's card on the map." });
-    var q = ui.q.trim().toLowerCase();
-    var hits = q ? countries.filter(function (c) {
-      return list.indexOf(c.iso2) < 0 && (name(c.iso2).toLowerCase().indexOf(q) >= 0 || c.name.toLowerCase().indexOf(q) >= 0 || c.iso2.toLowerCase() === q);
-    }).slice(0, 8) : [];
+    var q = window.searchFold(ui.q);
+    var hits = q ? window.searchCountries(countries.filter(function (c) { return list.indexOf(c.iso2) < 0; }), ui.q).slice(0, 8) : [];
     var input = h("input", { class: "field", type: "search", value: ui.q, autocomplete: "off", placeholder: "Add a country", "aria-label": "Add a country",
       on: { input: function (e) { ui.q = e.target.value; render(); var i = root.querySelector(".al-add input"); if (i) { i.focus(); i.setSelectionRange(i.value.length, i.value.length); } } } });
     var results = hits.length ? h("div", { class: "al-results" }, hits.map(function (c) {

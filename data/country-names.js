@@ -157,4 +157,47 @@
     }
     return (window.byIso2 && window.byIso2[iso2] && window.byIso2[iso2].name) || iso2;
   };
+
+  // Search folding: case, accents and the Turkish dotted/dotless i all compare equal,
+  // so "isp", "İsp" and "ısp" find "İspanya", and "cote" finds "Côte d'Ivoire".
+  // ("İ".toLowerCase() is "i" + U+0307, which broke plain includes() matching.)
+  window.searchFold = function (s) {
+    return String(s || "").replace(/[İIı]/g, "i").toLowerCase()
+      .normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/ß/g, "ss").trim();
+  };
+
+  // Everyday names people type that are not the official short name.
+  const SEARCH_ALIASES = {
+    GB: ["UK", "England", "İngiltere", "Britain", "Scotland", "İskoçya", "Wales", "Galler"],
+    US: ["USA", "ABD", "Amerika", "America", "United States of America"],
+    AE: ["UAE", "BAE", "Dubai", "Abu Dhabi", "Emirates"],
+    NL: ["Holland", "Hollanda"], CZ: ["Czech Republic", "Çek Cumhuriyeti"], KR: ["Korea", "Kore"],
+    KP: ["Kuzey Kore"], CI: ["Ivory Coast"], TR: ["Turkey", "Türkiye"], MK: ["Macedonia", "Makedonya"],
+    SZ: ["Swaziland", "Svaziland"], MM: ["Burma", "Birmanya"], CV: ["Cape Verde"], VA: ["Vatican", "Vatikan"],
+    RU: ["Rusya"], CN: ["China", "Çin"], TW: ["Tayvan"], HK: ["Hong Kong"], PS: ["Palestine", "Filistin"],
+  };
+
+  // Score a country against a query: 0 = no match. Name start beats word start beats
+  // anywhere; an exact ISO code ranks top. Matches the local name and the English name.
+  window.countryMatchScore = function (q, iso2, englishName) {
+    const f = window.searchFold(q);
+    if (!f) return 1;
+    let best = iso2 && f.length === 2 && f === String(iso2).toLowerCase() ? 3 : 0;
+    // The name shown in the page's language wins ties over English names and aliases.
+    [window.countryName(iso2), englishName].concat(SEARCH_ALIASES[iso2] || []).forEach((n, k) => {
+      const s = window.searchFold(n), w = k === 0 ? 0.5 : 0;
+      if (!s) return;
+      if (s.startsWith(f)) best = Math.max(best, 4 + w);
+      else if ((" " + s.replace(/[-'’()]/g, " ")).indexOf(" " + f) >= 0) best = Math.max(best, 3 + w);
+      else if (s.indexOf(f) >= 0) best = Math.max(best, 2 + w);
+    });
+    return best;
+  };
+
+  // Filter + rank a list of {iso2, name} for a query; keeps list order on ties.
+  window.searchCountries = function (list, q) {
+    if (!window.searchFold(q)) return list.slice();
+    return list.map((c, i) => ({ c, i, s: window.countryMatchScore(q, c.iso2, c.name) }))
+      .filter((x) => x.s > 0).sort((a, b) => b.s - a.s || a.i - b.i).map((x) => x.c);
+  };
 })();

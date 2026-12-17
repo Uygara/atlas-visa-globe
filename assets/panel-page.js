@@ -222,11 +222,11 @@
     } else {
       var results = h("div", { class: "pn-results", hidden: true });
       function hits() {
-        var q = ui.q.trim().toLowerCase(), cur = watchlist();
+        var q = window.searchFold(ui.q), cur = watchlist(), fold = window.searchFold;
         if (q.length < 2) return [];
-        return countries.filter(function (c) {
-          return cur.indexOf(c.iso2) < 0 && (c.name.toLowerCase().indexOf(q) >= 0 || nameIn(c.iso2, "tr").toLowerCase().indexOf(q) >= 0 || name(c.iso2).toLowerCase().indexOf(q) >= 0);
-        }).slice(0, 8);
+        return window.searchCountries(countries.filter(function (c) { return cur.indexOf(c.iso2) < 0; }), ui.q)
+          .concat(countries.filter(function (c) { return cur.indexOf(c.iso2) < 0 && fold(nameIn(c.iso2, "tr")).indexOf(q) >= 0; }))
+          .filter(function (c, i, a) { return a.indexOf(c) === i; }).slice(0, 8);
       }
       function fill() {
         results.innerHTML = "";

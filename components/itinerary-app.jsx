@@ -482,10 +482,7 @@ function CountryPicker({ value, placeholder, exclude, onPick, isPassport }) {
   }, [open]);
   const ex = exclude || new Set();
   const list = useMemo(() => {
-    const ql = q.toLowerCase().trim();
-    return window.PASSPORT_LIST.filter(p => !ex.has(p.iso2))
-      .filter(p => !ql || p.name.toLowerCase().includes(ql) || window.countryName(p.iso2).toLowerCase().includes(ql) || p.iso2.toLowerCase().includes(ql))
-      .slice(0, 80);
+    return window.searchCountries(window.PASSPORT_LIST.filter(p => !ex.has(p.iso2)), q).slice(0, 80);
   }, [q, exclude]);
   const c = value ? window.byIso2[value] : null;
   return (

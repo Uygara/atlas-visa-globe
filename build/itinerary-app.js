@@ -951,12 +951,9 @@ function CountryPicker(_ref4) {
   }, [open]);
   var ex = exclude || new Set();
   var list = useMemo(function () {
-    var ql = q.toLowerCase().trim();
-    return window.PASSPORT_LIST.filter(function (p) {
+    return window.searchCountries(window.PASSPORT_LIST.filter(function (p) {
       return !ex.has(p.iso2);
-    }).filter(function (p) {
-      return !ql || p.name.toLowerCase().includes(ql) || window.countryName(p.iso2).toLowerCase().includes(ql) || p.iso2.toLowerCase().includes(ql);
-    }).slice(0, 80);
+    }), q).slice(0, 80);
   }, [q, exclude]);
   var c = value ? window.byIso2[value] : null;
   return React.createElement("div", {

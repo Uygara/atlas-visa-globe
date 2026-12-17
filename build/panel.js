@@ -835,13 +835,9 @@ function GroupAddDropdown(_ref1) {
     _useState14 = _slicedToArray(_useState13, 2),
     q = _useState14[0],
     setQ = _useState14[1];
-  var filtered = window.PASSPORT_LIST.filter(function (p) {
+  var filtered = window.searchCountries(window.PASSPORT_LIST.filter(function (p) {
     return !existing.includes(p.iso2);
-  }).filter(function (p) {
-    if (!q) return true;
-    var ql = q.toLowerCase();
-    return p.name.toLowerCase().includes(ql) || window.countryName(p.iso2).toLowerCase().includes(ql) || p.iso2.toLowerCase().includes(ql);
-  }).slice(0, 50);
+  }), q).slice(0, 50);
   return React.createElement("div", {
     className: "dd"
   }, React.createElement("input", {
@@ -947,11 +943,7 @@ function PassportDropdown(_ref11) {
     q = _useState16[0],
     setQ = _useState16[1];
   var list = useMemo(function () {
-    var ql = q.toLowerCase().trim();
-    var filtered = window.PASSPORT_LIST.filter(function (p) {
-      if (!ql) return true;
-      return p.name.toLowerCase().includes(ql) || window.countryName(p.iso2).toLowerCase().includes(ql) || p.iso2.toLowerCase().includes(ql);
-    });
+    var filtered = window.searchCountries(window.PASSPORT_LIST, q);
     if (!value) return filtered;
     var idx = filtered.findIndex(function (p) {
       return p.iso2 === value;
@@ -1184,11 +1176,8 @@ function CountrySearch(_ref14) {
     setSearch = _ref14.setSearch,
     onPick = _ref14.onPick;
   var results = useMemo(function () {
-    var q = search.toLowerCase().trim();
-    if (!q) return [];
-    return window.COUNTRIES.filter(function (c) {
-      return c.name.toLowerCase().includes(q) || window.countryName(c.iso2).toLowerCase().includes(q) || c.iso2.toLowerCase() === q;
-    }).slice(0, 6);
+    if (!window.searchFold(search)) return [];
+    return window.searchCountries(window.COUNTRIES, search).slice(0, 6);
   }, [search]);
   return React.createElement("div", null, React.createElement("div", {
     className: "search"

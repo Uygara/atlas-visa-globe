@@ -367,11 +367,8 @@ function ClimateSearch(_ref4) {
     q = _useState10[0],
     setQ = _useState10[1];
   var results = useMemo(function () {
-    var ql = q.toLowerCase().trim();
-    if (!ql) return [];
-    return window.COUNTRIES.filter(function (c) {
-      return c.name.toLowerCase().includes(ql) || window.countryName(c.iso2).toLowerCase().includes(ql);
-    }).slice(0, 6);
+    if (!window.searchFold(q)) return [];
+    return window.searchCountries(window.COUNTRIES, q).slice(0, 6);
   }, [q]);
   return React.createElement("div", null, React.createElement("div", {
     className: "search"

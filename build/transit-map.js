@@ -179,10 +179,7 @@ function TransitPicker(_ref) {
   }, [open]);
   var country = value ? window.byIso2[value] : null;
   var list = useMemo(function () {
-    var ql = q.toLowerCase().trim();
-    return window.PASSPORT_LIST.filter(function (p) {
-      return !ql || p.name.toLowerCase().includes(ql) || window.countryName(p.iso2).toLowerCase().includes(ql) || p.iso2.toLowerCase().includes(ql);
-    });
+    return window.searchCountries(window.PASSPORT_LIST, q);
   }, [q]);
   return React.createElement("div", {
     ref: ref,

@@ -119,12 +119,7 @@ function TransitPicker({ value, onChange }) {
   }, [open]);
   const country = value ? window.byIso2[value] : null;
   const list = useMemo(() => {
-    const ql = q.toLowerCase().trim();
-    return window.PASSPORT_LIST.filter(p =>
-      !ql || p.name.toLowerCase().includes(ql)
-          || window.countryName(p.iso2).toLowerCase().includes(ql)
-          || p.iso2.toLowerCase().includes(ql)
-    );
+    return window.searchCountries(window.PASSPORT_LIST, q);
   }, [q]);
   return (
     <div ref={ref} style={{ position: "relative" }}>
