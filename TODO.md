@@ -59,13 +59,11 @@
       komisyon ödüyor). 40 acente görüşmesi yapılmayacak. Gelen talebe iki iş günü içinde dön: `node tools/usage-report.js`
       "Agency pilot requests", e-posta Firebase konsolu → Firestore → waitlist (product = agency).
 
-- [ ] **P1 · Ödeme sağlayıcısı (11 Aralık)**: Shopier başvurusu 10 Aralık'ta reddedildi ("platform kurallarına uygun
-      değil", ayrıntı yok). Schengen dosya oluşturucu (`/tr/schengen-dosyasi/`, gizli) satışa açılamıyor.
-      **17 Aralık kararı: 30 günlük para testi.** Sağlayıcı Gumroad (bireysel satıcı, Türk bankasına TRY ödeme; Lemon Squeezy
-      yedek). Gumroad ürünü hazır (taslak): "travelnow Plus", uygar5.gumroad.com/l/plus, 4,99 €/ay veya 29 €/yıl, 7 gün
-      deneme, 30 gün iade, lisans anahtarı (product_id assets/plus-offer.js içinde). **Uygar: gumroad.com/settings/payments'a
-      IBAN'ı kendin gir** (Claude banka numarası yazamaz), sonra ürünü "Publish". Ardından Claude: plus-offer.js `LIVE = true`,
-      /plus/ bağlantılarını aç, ~100-150 $ reklam testi; 17 Ocak'ta karar (3+ satış → büyüt, 0 → sat ya da hobi).
+- [ ] **P1 · Para testi (17 Aralık–17 Ocak)**: travelnow Plus canlı (Gumroad, TRY 99/599, EUR ve USD 4,99/29, 7 gün
+      deneme) + tek seferlik Schengen dosyası 149 ₺ (uygar5.gumroad.com/l/schengen-dosyasi). Kendi pasaportunun bildirimleri
+      ücretsiz; izlenen ülkeler Plus. Teklif penceresi ziyaretçi değer aldıktan sonra açılır. Günlük e-postada "Satış hunisi".
+      **Uygar: reklam bütçesini söyle (~100-150 $).** 17 Ocak kararı: 3+ ücretli → büyüt, 0 → sat ya da hobi.
+      Sırada: Plus sayfasına örnek dosya görseli; es/de/fr/ar bildirim metinleri hâlâ "izlenen ülke" diyor (Plus'a özel oldu).
 - [ ] **P1 · Travelpayouts onaylandı (4 Aralık)**: Uygar EKTA'ya "Connect" der, marker numarasını yazar; Claude EKTA
       bağlantılarını Schengen dışı ülke sayfalarına koyar.
 - [ ] **P1 · Tradedoubler (AXA) yanıt yok (30 Kasım'dan beri)**: Uygar panelden AXA Schengen'e (285301) "Apply" der ve

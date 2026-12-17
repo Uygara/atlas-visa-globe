@@ -74,6 +74,13 @@ EN in those four (engine ready — just add dict entries).
 
 ## What we did this arc, and how
 
+- **Round 47 (2026-12-17 night: Plus review fixes):** offer window opens after value (map action, 2nd page, 60% scroll,
+  40 s), never on the landing screen; non-Turkish visitors no longer see the TR-only file. One-time Schengen file 149 TL
+  (Gumroad, key in localStorage atlas.dosya; builder gate accepts it). Alerts for your own passport are free
+  (freeProfile in dispatch-push); Plus adds watched countries, trip safety, reminders. Travel Pass and appointment
+  waitlists removed from nav, footer and pages. atlas.plus/atlas.dosya sync with the account. Plus page FAQ.
+  Daily report "Satış hunisi" line. Gotcha: /tr/plus/ is written by make-plus-pages.py, so site-nav special-cases it.
+
 - **Round 46 (2026-12-17: business review + redesign H):** honest review: ~50 human visits/day, revenue 0; owner chose a
   30-day money test (Gumroad checkout, then a small ad test, decision ~17 Jan). Shipped: country search folds Turkish
   i/İ/ı, accents and aliases (ABD, UK, BAE) with prefix ranking (`window.searchCountries` in data/country-names.js, used
