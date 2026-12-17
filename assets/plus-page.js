@@ -24,7 +24,16 @@
     bad: "Bu anahtar geçerli bir satın alıma ait değil. Anahtarı Gumroad e-postandan tekrar kopyala.",
     gone: "Bu üyelik sona ermiş ya da ödemesi alınamamış.",
     net: "Gumroad'a ulaşılamadı. Biraz sonra tekrar dene.",
-    onH: "Plus bu cihazda açık", onP: "Üyelik e-postası: ", open: "Aç", off: "Bu cihazda kapat"
+    onH: "Plus bu cihazda açık", onP: "Üyelik e-postası: ", open: "Aç", off: "Bu cihazda kapat",
+    faqH: "Sık sorulanlar",
+    faq: [
+      ["7 gün sonra ne olur?", "Deneme bitince Gumroad, ödeme sırasında girdiğin karttan seçtiğin planın ücretini çeker: aylık ya da yıllık. Deneme süresinde iptal edersen hiç ödeme alınmaz."],
+      ["Nasıl iptal ederim?", "Gumroad'dan gelen e-postadaki üyelik yönetimi bağlantısından istediğin an iptal edersin. Ödediğin dönemin sonuna kadar Plus açık kalır."],
+      ["Para iadesi var mı?", "İlk ödemeden sonraki 30 gün içinde hello@travelnow.info adresine yaz, ücretin iade edilir."],
+      ["Sadece bir başvuru dosyası lazım", "Schengen başvuru dosyası tek seferlik 149 ₺ olarak da satılıyor: /tr/schengen-dosyasi/ sayfasına bak."],
+      ["Vize çıkacağını garanti ediyor musunuz?", "Hayır. Bu araçlar belge hazırlamana ve kuralları takip etmene yardım eder; vize danışmanlığı değildir. Karar konsolosluğundur."],
+      ["Bilgilerim nereye gidiyor?", "Başvuru dosyası tamamen tarayıcında hazırlanır; adın ve pasaport numaran sunucumuza gelmez. Ayrıntılar gizlilik sayfasında."]
+    ]
   } : {
     h1: "travelnow Plus",
     lead: "Three tools for people who travel often and apply for visas.",
@@ -44,7 +53,15 @@
     bad: "This key does not belong to a Plus membership. Copy it again from your Gumroad email.",
     gone: "This membership has ended or its payment failed.",
     net: "Could not reach Gumroad. Try again in a minute.",
-    onH: "Plus is on for this device", onP: "Membership email: ", open: "Open", off: "Turn off on this device"
+    onH: "Plus is on for this device", onP: "Membership email: ", open: "Open", off: "Turn off on this device",
+    faqH: "Questions",
+    faq: [
+      ["What happens after 7 days?", "When the trial ends, Gumroad charges the card you entered for the plan you picked, monthly or yearly. Cancel during the trial and you pay nothing."],
+      ["How do I cancel?", "Use the manage membership link in your Gumroad email, at any time. Plus stays on until the end of the period you paid for."],
+      ["Can I get my money back?", "Write to hello@travelnow.info within 30 days of your first payment and you get a refund."],
+      ["Is this visa advice?", "No. These tools help you prepare documents and follow rule changes. They do not guarantee a visa; the consulate decides."],
+      ["Where does my data go?", "Your trips stay in your browser and, if you sign in, in your account. Details are on the privacy page."]
+    ]
   };
 
   var CSS = [
@@ -68,6 +85,7 @@
     ".pl-row{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}",
     ".pl-row input{flex:1 1 280px;padding:10px 12px;border:1px solid var(--rule-strong);border-radius:8px;font:inherit;text-transform:uppercase}",
     ".pl-row button,.pl-btn{padding:10px 18px;border-radius:8px;border:1px solid var(--accent);background:var(--paper-raised);color:var(--accent);font-weight:600;cursor:pointer}",
+    ".pl-faq{margin-top:40px}.pl-faq h3{font-size:var(--fs-md,17px);margin:18px 0 4px}.pl-faq p{margin:0;color:var(--ink-2,#3a434d)}",
     ".pl-msg{margin-top:10px;font-size:var(--fs-sm,14px)}.pl-msg.is-risk{color:var(--vr)}",
     ".pl-on a{font-weight:600}",
     "@media (max-width:560px){.pl-plans{grid-template-columns:1fr}#plus-root h1{font-size:var(--fs-3xl,36px)}}"
@@ -103,7 +121,10 @@
       '<a class="pl-go" id="pl-go" href="' + esc(P.checkoutUrl) + '" data-gumroad-overlay-checkout="true">' + esc(T.go) + "</a>" +
       '<section class="pl-have"><h2>' + esc(T.haveH) + "</h2><p>" + esc(T.haveP) + "</p>" +
         '<div class="pl-row"><input id="pl-key" autocomplete="off" spellcheck="false" placeholder="XXXXXXXX-XXXXXXXX-XXXXXXXX-XXXXXXXX" aria-label="' + esc(T.key) + '">' +
-        '<button type="button" id="pl-act">' + esc(T.act) + '</button></div><p class="pl-msg" id="pl-msg" role="status"></p></section>';
+        '<button type="button" id="pl-act">' + esc(T.act) + '</button></div><p class="pl-msg" id="pl-msg" role="status"></p></section>' +
+      '<section class="pl-faq"><h2>' + esc(T.faqH) + "</h2>" + T.faq.map(function (x) {
+        return "<h3>" + esc(x[0]) + "</h3><p>" + esc(x[1]).replace("/tr/schengen-dosyasi/", '<a href="/tr/schengen-dosyasi/">travelnow.info/tr/schengen-dosyasi</a>') + "</p>";
+      }).join("") + "</section>";
     P.loadCheckout();
     document.getElementById("pl-go").onclick = function () { try { if (window.gtag) window.gtag("event", "plus_click", { page_path: location.pathname }); } catch (e) {} };
     var key = document.getElementById("pl-key"), msg = document.getElementById("pl-msg"), btn = document.getElementById("pl-act");
