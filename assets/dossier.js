@@ -165,6 +165,8 @@
       <table class="dz-table"><thead><tr><th>Gün</th><th>Tarih</th><th>Şehir</th><th>Konaklama</th><th>Not</th></tr></thead><tbody>${rows.join("")}</tbody></table></section>`;
   }
 
+  // Items this file already contains: ticked in the list so the buyer does not look for them elsewhere.
+  const HERE = /^(Detailed day-by-day itinerary|Cover letter explaining)/;
   function checklist(v) {
     const data = window.VISA_CHECKLISTS && window.VISA_CHECKLISTS["TR-SCHENGEN"];
     if (!data) return "";
@@ -173,7 +175,7 @@
     const secs = data.sections.map((s) => {
       const items = s.items.filter((it) => !it.conditional || active.has(it.conditional));
       if (!items.length) return "";
-      return `<h3>${esc(s.nameTr || s.name)}</h3><ol start="${n + 1}">` + items.map((it) => { n++; return `<li><span class="dz-box"></span>${esc(it.labelTr || it.label)}${it.descTr || it.desc ? `<br><span class="dz-muted">${esc(it.descTr || it.desc)}</span>` : ""}</li>`; }).join("") + "</ol>";
+      return `<h3>${esc(s.nameTr || s.name)}</h3><ol start="${n + 1}">` + items.map((it) => { n++; const done = HERE.test(it.label || ""); return `<li><span class="dz-box">${done ? "✓" : ""}</span>${esc(it.labelTr || it.label)}${done ? " <strong>(bu dosyada hazır)</strong>" : ""}${it.descTr || it.desc ? `<br><span class="dz-muted">${esc(it.descTr || it.desc)}</span>` : ""}</li>`; }).join("") + "</ol>";
     }).join("");
     return `<section class="dz-page" id="dz-list"><h2>Belge listesi ve dosya sırası</h2>
       <p class="dz-muted">Belgeleri bu sırayla diz. Liste, travelnow.info'daki Türk vatandaşları için Schengen kontrol listesinden senin durumuna göre süzüldü. Başvurmadan önce ${cTr(v.country)} için vize merkezinin güncel listesine bak; konsolosluklar ek belge isteyebilir.</p>${secs}</section>`;
@@ -193,6 +195,19 @@
     if (!route.length) return fail("En az bir durak ekle: şehir ve gece sayısı.");
     const sum = route.reduce((a, s) => a + s.nights, 0);
     if (sum !== nights) return fail(`Duraklardaki gece toplamı ${sum}, ama tarihlerin arasında ${nights} gece var. Gece sayılarını düzelt.`);
+    // EU Visa Code art. 5(1): apply to the state of the main destination (longest stay), or the state of
+    // first entry when no main destination stands out. Warn once; a second click builds anyway, because
+    // the main purpose of the trip can also decide.
+    const per = {}; route.forEach((s) => { per[s.country] = (per[s.country] || 0) + s.nights; });
+    const top = Math.max(...Object.values(per));
+    const mains = Object.keys(per).filter((c) => per[c] === top);
+    const firstIn = route[0] && route[0].country;
+    const ok = mains.length === 1 ? mains[0] === v.country : (mains.includes(v.country) && (v.country === firstIn || !mains.includes(firstIn)));
+    if (!ok && build.warned !== v.country + JSON.stringify(per)) {
+      build.warned = v.country + JSON.stringify(per);
+      const want = mains.length === 1 ? cTr(mains[0]) : cTr(mains.includes(firstIn) ? firstIn : mains[0]);
+      return fail(`Başvuru ülkesi olarak ${cTr(v.country)} seçili, ama en uzun kalışın: ${want} (${top} gece). Schengen kuralına göre başvuru, en uzun kalacağın ülkenin konsolosluğuna yapılır; süreler eşitse ilk giriş yaptığın ülkeye. Ülkeyi ya da gece sayılarını düzelt. Gezinin asıl amacı ${cTr(v.country)} ise (örneğin orada bir etkinlik) dosyayı yine oluşturmak için tekrar bas.`);
+    }
     save();
     const L = letters(v, from, to, nights, route);
     const cover = `<section class="dz-page dz-cover"><p class="dz-muted">Schengen vize başvurusu · C tipi</p><h2>${esc(v.name)}</h2>
