@@ -6,6 +6,10 @@ module.exports = {
   "12b99828": `Seyahatlerin hesabında dursun`,
   "153681c1": `travelnow Plus ile seyahatlerin hesabına kaydedilir; kalan günlerini telefonda da bilgisayarda da görürsün. Plus'a kural değişikliği bildirimleri ve Schengen başvuru dosyası da dahil. İlk 7 gün ücretsiz.`,
   "4207aad3": `<a href="/tr/plus/?src=calculator" data-pass-link="" onclick="window.gtag&amp;&amp;gtag('event','plus_click',{placement:'calculator'})">travelnow Plus'a bak</a>`,
+  // travelnow Plus file box on /visa-checklist/tr-schengen/ (17 Dec 2026, replaces the waiting list)
+  "4672fff1": `Bu listeyi başvuru dosyana dönüştür`,
+  "85261d6c": `travelnow Plus konsolosluğa niyet mektubunu ve gün gün seyahat planını yazar, bu belge listesiyle birlikte tek bir PDF'te toplar. İlk 7 gün ücretsiz.`,
+  "912ab3bb": `<a class="primary" href="/tr/schengen-dosyasi/?src=checklist" onclick="window.gtag&amp;&amp;gtag('event','plus_click',{placement:'checklist'})">Başvuru dosyasını gör</a>`,
   // Shared boxes
   "d60403aa": `Ortaklık bağlantısı: bu bağlantıdan satın alırsan travelnow.info komisyon alabilir.`,
   "318cbe85": `Schengen vizesi için seyahat sağlık sigortası`,

@@ -942,7 +942,14 @@ function renderDestPage(destCountry, allPassports, lang, ads) {
   // Schengen states: insurance partner (redirect /go/axa-schengen in _redirects, so the
   // affiliate link changes in one place) and the appointment-alert waiting list (demand test).
   const schengenDest = !!(DATA.ETIAS && DATA.ETIAS.schengenStates.includes(dest));
-  const schengenHtml = schengenDest
+  // Turkish pages: the appointment waiting list drew no sign-ups, so Turkish readers (who need a
+  // Schengen visa) get the application file from travelnow Plus instead.
+  const schengenHtml = schengenDest && lang === "tr"
+    ? `<section class="card" id="plus-box"><h2>${escapeHtml(label)} başvurun için dosyanı hazırla</h2>` +
+      `<p>Niyet mektubu, gün gün seyahat planı ve belge listesi tek bir PDF'te. Bilgilerini bir kez gir; mektup ${escapeHtml(label)} konsolosluğuna hitaben yazılır. travelnow Plus içinde, ilk 7 gün ücretsiz.</p>` +
+      `<p class="cta-row"><a class="primary" href="/tr/schengen-dosyasi/?src=visa_${dest.toLowerCase()}" ` +
+      `onclick="window.gtag&&gtag('event','plus_click',{placement:'visa_page',destination:'${dest}'})">Başvuru dosyasını gör</a></p></section>`
+    : schengenDest
     ? `<section class="card" id="appt-box"><h2>${escapeHtml(V.apptHead)}</h2><p>${escapeHtml(V.apptBody)}</p>` +
       `<p class="cta-row"><a href="${P("/appointment-alert/")}?src=visa_${dest.toLowerCase()}" ` +
       `onclick="window.gtag&&gtag('event','waitlist_cta',{placement:'visa_page',destination:'${dest}'})">${escapeHtml(V.apptBtn)}</a></p></section>`
