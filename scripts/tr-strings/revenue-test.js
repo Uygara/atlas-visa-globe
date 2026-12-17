@@ -10,6 +10,10 @@ module.exports = {
   "4672fff1": `Bu listeyi başvuru dosyana dönüştür`,
   "85261d6c": `travelnow Plus konsolosluğa niyet mektubunu ve gün gün seyahat planını yazar, bu belge listesiyle birlikte tek bir PDF'te toplar. İlk 7 gün ücretsiz.`,
   "912ab3bb": `<a class="primary" href="/tr/schengen-dosyasi/?src=checklist" onclick="window.gtag&amp;&amp;gtag('event','plus_click',{placement:'checklist'})">Başvuru dosyasını gör</a>`,
+  // travelnow Plus box on /alerts/ (17 Dec 2026, replaces Travel Pass)
+  "3c1180f6": `İzlediğin ülkeler için bildirimler`,
+  "7e2e4faa": `Kendi pasaportun için bildirimler ücretsiz. travelnow Plus; izlediğin ya da gideceğin ülkeler için bildirim, seyahatindeki güvenlik uyarıları ve ne zaman başvurman gerektiğini hatırlatma ekler. İlk 7 gün ücretsiz.`,
+  "b33c2cc3": `<a href="/tr/plus/?src=alerts" data-pass-link="" onclick="window.gtag&amp;&amp;gtag('event','plus_click',{placement:'alerts'})">travelnow Plus'a bak</a>`,
   // Shared boxes
   "d60403aa": `Ortaklık bağlantısı: bu bağlantıdan satın alırsan travelnow.info komisyon alabilir.`,
   "318cbe85": `Schengen vizesi için seyahat sağlık sigortası`,

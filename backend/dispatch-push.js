@@ -93,6 +93,12 @@ function profileOf(data) {
   return { passport, passports, watch, stops, lang, dated };
 }
 
+// Free tier (17 Dec 2026): visa-rule changes for the person's main passport only. Watched countries,
+// extra passports, planned-trip safety levels and apply-by reminders are travelnow Plus.
+function freeProfile(p) {
+  return { passport: p.passport, passports: p.passport ? [p.passport] : [], watch: new Set(), stops: new Set(), lang: p.lang, dated: [] };
+}
+
 // Visa-rule changes for this person, newest first. Watched/planned countries lead.
 function pickVisaChanges(changelog, profile, sent, today) {
   if (!profile.passport) return [];
@@ -251,8 +257,8 @@ async function main() {
 
   const messages = [], bookkeeping = [];
   for (const dev of devices) {
-    if (!FIXTURE && !(await plusActive(dev.userData))) continue;
-    const profile = profileOf(dev.userData);
+    const plus = FIXTURE ? !dev.free : await plusActive(dev.userData);
+    const profile = plus ? profileOf(dev.userData) : freeProfile(profileOf(dev.userData));
     const sent = new Set(dev.sent || []);
     const changes = [...pickSafetyChanges(prevAdv, curAdv, profile, sent, today), ...pickApplyReminders(profile, sent, today, W), ...pickVisaChanges(W.CHANGELOG, profile, sent, today)];
     if (!changes.length) continue;
@@ -295,4 +301,4 @@ async function main() {
 }
 
 if (require.main === module) main().catch((e) => { console.error(e); process.exit(1); });
-module.exports = { parseStored, profileOf, pickVisaChanges, pickSafetyChanges, pickApplyReminders, procDays, isQuiet, compose, TXT, loadWindow };
+module.exports = { parseStored, profileOf, freeProfile, pickVisaChanges, pickSafetyChanges, pickApplyReminders, procDays, isQuiet, compose, TXT, loadWindow };

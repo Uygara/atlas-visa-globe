@@ -136,6 +136,13 @@ t("compose: apply reminder opens the planner, names the country and the date", (
   const tr = p.compose(c, "tr", W);
   assert.ok(/başvur/.test(tr.title), tr.title);
 });
+t("free tier keeps only the main passport", () => {
+  const pr = p.profileOf(stored({ "atlas.passport": "tr", "atlas.passports": ["DE"], "atlas.watchlist": ["US"], "atlas.itinerary": { stops: ["FR"] } }));
+  const f = p.freeProfile(pr);
+  assert.deepStrictEqual(f.passports, ["TR"]);
+  assert.strictEqual(f.watch.size + f.stops.size + f.dated.length, 0);
+  assert.strictEqual(f.passport, "TR");
+});
 t("the real resolver loads in the sandbox", () => assert.ok(["vf", "idc", "eta", "ev", "voa", "vr", "ban"].includes(W.resolveStatus("TR", "US").status)));
 
 console.log(`\n${n} passed`);

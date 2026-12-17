@@ -116,7 +116,7 @@
     sub: "Sık seyahat edenler ve vize başvurusu yapanlar için.",
     f: [
       ["Schengen başvuru dosyası", "Konsolosluğa uygun niyet mektubu, gün gün seyahat planı ve belge listesi. PDF olarak hazır."],
-      ["Kural değişince bildirim", "Pasaportun ya da kaydettiğin bir ülke için giriş kuralı değiştiğinde haber verir."],
+      ["Kural değişince bildirim", "İzlediğin ülkeler, seyahatindeki güvenlik uyarıları ve başvuru hatırlatmaları için bildirim. Kendi pasaportun için bildirimler ücretsiz."],
       ["Schengen 90/180 kaydın", "Seyahatlerini bir kez gir, kalan günlerini her zaman gör."]
     ],
     price: "Ayda " + money(Math.round(PLAN.y / 12 * 100) / 100, true), priceNote: "Yıllık ödemede (" + money(PLAN.y, true) + "). Aylık ödersen ayda " + money(PLAN.m, true) + ".",
@@ -129,7 +129,7 @@
     sub: "For people who travel often.",
     // The Schengen file builder is Turkish-only, so it is offered only to visitors on Turkish prices.
     f: [
-      ["Alerts when a rule changes", "A notification on your phone or browser when an entry rule changes for your passport or a country you watch."],
+      ["Alerts for the countries you watch", "Notifications when entry rules or safety warnings change for countries you watch or plan to visit, plus apply-by reminders. Alerts for your own passport are free."],
       ["Your Schengen 90/180 log", "Enter your trips once and see the days you have left on every device."]
     ].concat(CUR === "TRY" ? [["Schengen application file", "Cover letter, day-by-day itinerary and document list for Turkish citizens. Ready as a PDF, in Turkish."]] : []),
     price: money(Math.round(PLAN.y / 12 * 100) / 100) + " a month", priceNote: "Billed yearly (" + money(PLAN.y) + "). Or " + money(PLAN.m) + " month to month.",

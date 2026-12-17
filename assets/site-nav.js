@@ -27,8 +27,7 @@
       { href: "/schengen-calculator/", key: "nav.schengen90",  en: "Schengen 90/180",   dkey: "nav.d_schengen", den: "How many days are left" },
       { href: "/passport-validity/",   key: "nav.validity",    en: "Passport validity", dkey: "nav.d_validity", den: "The 3-month and 6-month rules" },
       { href: "/etias/",               key: "nav.etias",       en: "ETIAS 2026",        dkey: "nav.d_etias",    den: "European travel authorization" },
-      { href: "/travel-pass/",         key: "nav.pass",        en: "Travel Pass",       dkey: "nav.d_pass",     den: "Day counts and expiry reminders (planned)" },
-      { href: "/appointment-alert/",   key: "nav.appt",        en: "Appointment alert", dkey: "nav.d_appt",     den: "Schengen visa slots in Türkiye (planned)" }
+      { href: "/plus/",                key: "nav.pass",        en: "travelnow Plus",    dkey: "nav.d_pass",     den: "Watched-country alerts and a saved 90/180 log" }
     ] },
     { key: "nav.grp_read", en: "Read and explore", top: true, pos: 5, items: [
       { href: "/passport/",                  key: "nav.passports", en: "Passports" },
@@ -68,7 +67,8 @@
   function hasTr(p) {
     // The iOS/Android app (app/) ships the English pages only and translates in place.
     if (typeof window !== "undefined" && window.ATLAS_APP) return false;
-    return TR_PAGES.indexOf(p) !== -1 || /^\/(passport|visa)\/[a-z]{2}\/$/.test(p) || /^\/reports\/\d{4}-\d{2}\/$/.test(p);
+    // /plus/ and /schengen-dosyasi/ twins are written by tools/make-*-pages.py, not build-tr.js.
+    return TR_PAGES.indexOf(p) !== -1 || p === "/plus/" || /^\/(passport|visa)\/[a-z]{2}\/$/.test(p) || /^\/reports\/\d{4}-\d{2}\/$/.test(p);
   }
   function toTr(p) { return "/tr" + p; }
   // Where a link should point for a reader of `lang`.

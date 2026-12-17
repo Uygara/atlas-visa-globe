@@ -10,7 +10,7 @@
     lead: "Sık seyahat edenler ve vize başvurusu yapanlar için üç araç.",
     f: [
       ["Schengen başvuru dosyası", "Niyet mektubu, gün gün seyahat planı ve belge listesi. PDF olarak hazır.", "/tr/schengen-dosyasi/olustur/"],
-      ["Kural değişince bildirim", "Pasaportun ya da izlediğin bir ülke için giriş kuralı değiştiğinde telefonuna veya tarayıcına bildirim gelir.", "/tr/alerts/"],
+      ["Kural değişince bildirim", "İzlediğin ülkeler, seyahatindeki güvenlik uyarıları ve başvuru hatırlatmaları için bildirim. Kendi pasaportun için bildirimler ücretsiz.", "/tr/alerts/"],
       ["Schengen 90/180 kaydın hesabında", "Seyahatlerin hesabına kaydedilir; telefonda ve bilgisayarda kalan günlerini görürsün.", "/tr/schengen-calculator/"]
     ],
     yearly: "Yıllık", yearlyPrice: "Ayda " + P0.yearPerMonth, yearlyNote: "Yılda " + P0.year + " ödenir. Aylığa göre %" + P0.save + " daha ucuz.",
@@ -38,7 +38,7 @@
     h1: "travelnow Plus",
     lead: "Three tools for people who travel often and apply for visas.",
     f: [
-      ["Alerts when a rule changes", "A notification on your phone or browser when an entry rule changes for your passport or a country you watch.", "/alerts/"],
+      ["Alerts for the countries you watch", "Notifications when entry rules or safety warnings change for countries you watch or plan to visit, plus apply-by reminders. Alerts for your own passport are free.", "/alerts/"],
       ["Your Schengen 90/180 log in your account", "Your trips are saved to your account, so you see the days you have left on your phone and your computer.", "/schengen-calculator/"],
       ["Schengen application file (Turkish)", "Cover letter, day-by-day itinerary and document list for Turkish citizens. Ready as a PDF. The builder is in Turkish.", "/tr/schengen-dosyasi/olustur/"]
     ],
