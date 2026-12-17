@@ -1,0 +1,123 @@
+// /plus/ and /tr/plus/: plans, the Gumroad buy link and license activation for travelnow Plus.
+// Membership state lives in assets/plus-offer.js (window.atlasPlus), loaded by analytics.js.
+(function () {
+  "use strict";
+  var tr = document.documentElement.lang === "tr";
+  var T = tr ? {
+    h1: "travelnow Plus",
+    lead: "Sık seyahat edenler ve vize başvurusu yapanlar için üç araç.",
+    f: [
+      ["Schengen başvuru dosyası", "Niyet mektubu, gün gün seyahat planı ve belge listesi. PDF olarak hazır.", "/tr/schengen-dosyasi/olustur/"],
+      ["Kural değişince bildirim", "Pasaportun ya da izlediğin bir ülke için giriş kuralı değiştiğinde telefonuna veya tarayıcına bildirim gelir.", "/tr/alerts/"],
+      ["Schengen 90/180 kaydın hesabında", "Seyahatlerin hesabına kaydedilir; telefonda ve bilgisayarda kalan günlerini görürsün.", "/tr/schengen-calculator/"]
+    ],
+    yearly: "Yıllık", yearlyPrice: "Ayda 2,42 €", yearlyNote: "Yılda 29 € ödenir. Aylığa göre %51 daha ucuz.",
+    monthly: "Aylık", monthlyPrice: "Ayda 4,99 €", monthlyNote: "İstediğin ay bırak.",
+    best: "En avantajlı",
+    trial: "İlk 7 gün ücretsiz. İstediğin zaman iptal edebilirsin; 30 gün içinde paran iade edilir. Ödeme Gumroad üzerinden alınır.",
+    go: "7 gün ücretsiz dene",
+    haveH: "Plus'ın var mı?",
+    haveP: "Satın aldıktan sonra Gumroad e-postandaki lisans anahtarını buraya yapıştır. Kullandığın her cihazda bir kez yapman yeterli.",
+    key: "Lisans anahtarı", act: "Etkinleştir", checking: "Kontrol ediliyor…",
+    bad: "Bu anahtar geçerli bir Plus üyeliğine ait değil. Anahtarı Gumroad e-postandan tekrar kopyala.",
+    gone: "Bu üyelik sona ermiş ya da ödemesi alınamamış.",
+    net: "Gumroad'a ulaşılamadı. Biraz sonra tekrar dene.",
+    onH: "Plus bu cihazda açık", onP: "Üyelik e-postası: ", open: "Aç", off: "Bu cihazda kapat"
+  } : {
+    h1: "travelnow Plus",
+    lead: "Three tools for people who travel often and apply for visas.",
+    f: [
+      ["Schengen application file", "Cover letter, day-by-day itinerary and document list. Ready as a PDF. The builder page is in Turkish for now.", "/tr/schengen-dosyasi/olustur/"],
+      ["Alerts when a rule changes", "A notification on your phone or browser when an entry rule changes for your passport or a country you watch.", "/alerts/"],
+      ["Your Schengen 90/180 log in your account", "Your trips are saved to your account, so you see the days you have left on your phone and your computer.", "/schengen-calculator/"]
+    ],
+    yearly: "Yearly", yearlyPrice: "€2.42 a month", yearlyNote: "€29 billed once a year. 51% less than monthly.",
+    monthly: "Monthly", monthlyPrice: "€4.99 a month", monthlyNote: "Stop in any month.",
+    best: "Best value",
+    trial: "First 7 days free. Cancel any time; money back within 30 days. Payment is handled by Gumroad.",
+    go: "Try 7 days free",
+    haveH: "Already have Plus?",
+    haveP: "Paste the license key from your Gumroad email. Do it once on each device you use.",
+    key: "License key", act: "Activate", checking: "Checking…",
+    bad: "This key does not belong to a Plus membership. Copy it again from your Gumroad email.",
+    gone: "This membership has ended or its payment failed.",
+    net: "Could not reach Gumroad. Try again in a minute.",
+    onH: "Plus is on for this device", onP: "Membership email: ", open: "Open", off: "Turn off on this device"
+  };
+
+  var CSS = [
+    "#plus-root{max-width:720px;margin:0 auto;padding:32px 0 56px}",
+    "#plus-root h1{font-size:var(--fs-4xl,44px);margin:0 0 6px}",
+    ".pl-lead{font-size:var(--fs-lg,20px);color:var(--ink-2);margin:0 0 26px}",
+    ".pl-f{list-style:none;padding:0;margin:0 0 30px;display:grid;gap:14px}",
+    ".pl-f li{display:grid;grid-template-columns:24px 1fr;gap:12px}",
+    ".pl-f b{display:block;font-size:var(--fs-md,17px)}.pl-f span{color:var(--ink-2)}",
+    ".pl-plans{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:0 0 12px}",
+    ".pl-plan{border:1px solid var(--rule-strong);border-radius:12px;padding:16px 18px;position:relative}",
+    ".pl-plan.is-best{border:2px solid var(--accent);padding:15px 17px}",
+    ".pl-plan h2{font-size:var(--fs-sm,14px);margin:0 0 6px;color:var(--ink-3);font-weight:600}",
+    ".pl-plan .pl-p{font-size:var(--fs-xl,24px);font-weight:700;margin:0 0 4px}",
+    ".pl-plan p{margin:0;color:var(--ink-2);font-size:var(--fs-sm,14px)}",
+    ".pl-best{position:absolute;top:-11px;right:14px;background:var(--accent);color:#fff;font-size:12px;font-weight:600;padding:2px 8px;border-radius:6px}",
+    ".pl-trial{color:var(--ink-2);margin:0 0 14px}",
+    ".pl-go{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;font-weight:600;font-size:var(--fs-md,17px);padding:13px 26px;border-radius:10px}",
+    ".pl-have{margin-top:40px;padding-top:24px;border-top:1px solid var(--rule)}",
+    ".pl-have h2{font-size:var(--fs-xl,24px);margin:0 0 6px}",
+    ".pl-row{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}",
+    ".pl-row input{flex:1 1 280px;padding:10px 12px;border:1px solid var(--rule-strong);border-radius:8px;font:inherit;text-transform:uppercase}",
+    ".pl-row button,.pl-btn{padding:10px 18px;border-radius:8px;border:1px solid var(--accent);background:var(--paper-raised);color:var(--accent);font-weight:600;cursor:pointer}",
+    ".pl-msg{margin-top:10px;font-size:var(--fs-sm,14px)}.pl-msg.is-risk{color:var(--vr)}",
+    ".pl-on a{font-weight:600}",
+    "@media (max-width:560px){.pl-plans{grid-template-columns:1fr}#plus-root h1{font-size:var(--fs-3xl,36px)}}"
+  ].join("");
+
+  var CHECK = '<svg width="22" height="22" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="var(--accent)"/><path d="M5.5 10.3l3 3 6-6.3" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+
+  function render() {
+    var root = document.getElementById("plus-root"), P = window.atlasPlus;
+    if (!root) return;
+    if (!P) { setTimeout(render, 150); return; }
+    if (!document.getElementById("pl-css")) { var st = document.createElement("style"); st.id = "pl-css"; st.textContent = CSS; document.head.appendChild(st); }
+    var feats = '<ul class="pl-f">' + T.f.map(function (x) {
+      return "<li>" + CHECK + "<div><b>" + esc(x[0]) + "</b><span>" + esc(x[1]) + "</span></div></li>";
+    }).join("") + "</ul>";
+    if (P.active()) {
+      var s = P.status() || {};
+      root.innerHTML = "<h1>" + esc(T.h1) + "</h1>" +
+        '<div class="pl-on"><h2>' + esc(T.onH) + "</h2>" + (s.email ? "<p>" + esc(T.onP + s.email) + "</p>" : "") +
+        '<ul class="pl-f">' + T.f.map(function (x) {
+          return "<li>" + CHECK + '<div><b><a href="' + x[2] + '">' + esc(x[0]) + "</a></b><span>" + esc(x[1]) + "</span></div></li>";
+        }).join("") + "</ul>" +
+        '<button type="button" class="pl-btn" id="pl-off">' + esc(T.off) + "</button></div>";
+      document.getElementById("pl-off").onclick = function () { P.deactivate(); render(); };
+      return;
+    }
+    root.innerHTML = "<h1>" + esc(T.h1) + "</h1>" + '<p class="pl-lead">' + esc(T.lead) + "</p>" + feats +
+      '<div class="pl-plans">' +
+        '<div class="pl-plan is-best"><span class="pl-best">' + esc(T.best) + "</span><h2>" + esc(T.yearly) + '</h2><p class="pl-p">' + esc(T.yearlyPrice) + "</p><p>" + esc(T.yearlyNote) + "</p></div>" +
+        '<div class="pl-plan"><h2>' + esc(T.monthly) + '</h2><p class="pl-p">' + esc(T.monthlyPrice) + "</p><p>" + esc(T.monthlyNote) + "</p></div>" +
+      "</div>" +
+      '<p class="pl-trial">' + esc(T.trial) + "</p>" +
+      '<a class="pl-go" id="pl-go" href="' + esc(P.checkoutUrl) + '" target="_blank" rel="noopener">' + esc(T.go) + "</a>" +
+      '<section class="pl-have"><h2>' + esc(T.haveH) + "</h2><p>" + esc(T.haveP) + "</p>" +
+        '<div class="pl-row"><input id="pl-key" autocomplete="off" spellcheck="false" placeholder="XXXXXXXX-XXXXXXXX-XXXXXXXX-XXXXXXXX" aria-label="' + esc(T.key) + '">' +
+        '<button type="button" id="pl-act">' + esc(T.act) + '</button></div><p class="pl-msg" id="pl-msg" role="status"></p></section>';
+    document.getElementById("pl-go").onclick = function () { try { if (window.gtag) window.gtag("event", "plus_click", { page_path: location.pathname }); } catch (e) {} };
+    var key = document.getElementById("pl-key"), msg = document.getElementById("pl-msg"), btn = document.getElementById("pl-act");
+    var fromUrl = (location.search.match(/[?&]key=([^&]+)/) || [])[1];
+    if (fromUrl) key.value = decodeURIComponent(fromUrl);
+    function go() {
+      if (!key.value.trim()) return;
+      btn.disabled = true; msg.className = "pl-msg"; msg.textContent = T.checking;
+      P.activate(key.value).then(function (r) {
+        btn.disabled = false;
+        if (r.ok) { try { if (window.gtag) window.gtag("event", "plus_activated"); } catch (e) {} render(); return; }
+        msg.className = "pl-msg is-risk"; msg.textContent = r.found ? T.gone : T.bad;
+      }).catch(function () { btn.disabled = false; msg.className = "pl-msg is-risk"; msg.textContent = T.net; });
+    }
+    btn.onclick = go;
+    key.onkeydown = function (e) { if (e.key === "Enter") go(); };
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", render); else render();
+})();

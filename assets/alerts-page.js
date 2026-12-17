@@ -112,7 +112,7 @@
             var job = on ? P.disable() : P.enable();
             job.then(function (r) {
               ui.busy = false;
-              if (!r.ok) { ui.msg = P.text({ denied: "push_denied", signin: "push_signin", unsupported: "push_unsupported" }[r.reason] || "push_fail"); ui.tone = "risk"; }
+              if (!r.ok) { ui.msg = P.text({ denied: "push_denied", signin: "push_signin", unsupported: "push_unsupported", plus: "push_plus" }[r.reason] || "push_fail"); ui.tone = "risk"; }
               render();
             });
           } } }, [on ? P.text("push_disable") : P.text("push_enable")]),

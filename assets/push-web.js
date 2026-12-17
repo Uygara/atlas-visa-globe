@@ -24,6 +24,11 @@
     enable: function () {
       if (!supported) return Promise.resolve({ ok: false, reason: "unsupported" });
       if (!acct.state || !acct.state.user) return Promise.resolve({ ok: false, reason: "signin" });
+      // Rule-change notifications are part of travelnow Plus (17 Dec 2026).
+      if (!(window.atlasPlus && window.atlasPlus.active())) {
+        if (window.showPlusOffer) window.showPlusOffer("tag");
+        return Promise.resolve({ ok: false, reason: "plus" });
+      }
       // Called straight from the click, so the permission prompt counts as user-initiated.
       return Notification.requestPermission().then(function (perm) {
         if (perm !== "granted") return { ok: false, reason: "denied" };

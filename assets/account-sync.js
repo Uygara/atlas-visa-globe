@@ -25,6 +25,8 @@
   ];
   // JSON arrays that are merged item-by-item the first time a device that
   // already had data joins an account, so nothing saved before signing in is lost.
+  var PLUS_KEYS = { "atlas.schengen.trips": true };
+  function plusOn() { try { var p = JSON.parse(root.localStorage.getItem("atlas.plus") || "null"); return !!(p && p.ok); } catch (e) { return false; } }
   var LIST_KEYS = { "atlas.watchlist": true, "atlas.passports": true };
 
   function parseList(raw) {
@@ -39,6 +41,9 @@
     local = local || {}; cloud = cloud || {};
     var merged = {}, toLocal = [], toCloud = false;
     SYNC_KEYS.forEach(function (k) {
+      // Keeping Schengen trips in the account is a Plus feature (17 Dec 2026). In the browser,
+      // a non-member's trips stay on the device; Node tests have no localStorage and sync all.
+      if (PLUS_KEYS[k] && root.localStorage && !plusOn()) return;
       var l = local[k], c = cloud[k];
       if (!l && !c) return;
       if (l && !c) { merged[k] = l; if (l.v != null) toCloud = true; return; }

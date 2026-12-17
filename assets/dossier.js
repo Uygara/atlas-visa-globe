@@ -41,6 +41,9 @@
     return Array.from(new Uint8Array(b)).map((x) => x.toString(16).padStart(2, "0")).join("");
   }
   async function unlocked() {
+    // travelnow Plus members (assets/plus-offer.js) get the builder without a code.
+    function plusOn() { try { var p = JSON.parse(localStorage.getItem("atlas.plus") || "null"); return !!(p && p.ok); } catch (e) { return false; } }
+    if (plusOn()) return true;
     const q = new URLSearchParams(location.search).get("k");
     if (q && (await sha256(q)) === CODE_HASH) { try { localStorage.setItem(KEY, CODE_HASH); } catch (e) {} return true; }
     try { return localStorage.getItem(KEY) === CODE_HASH; } catch (e) { return false; }

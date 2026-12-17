@@ -943,10 +943,7 @@ function renderDestPage(destCountry, allPassports, lang, ads) {
   // affiliate link changes in one place) and the appointment-alert waiting list (demand test).
   const schengenDest = !!(DATA.ETIAS && DATA.ETIAS.schengenStates.includes(dest));
   const schengenHtml = schengenDest
-    ? `<section class="card aff" id="ins-box"><p class="ad-label">${escapeHtml(V.insNote)}</p><h2>${escapeHtml(V.insHead)}</h2><p>${escapeHtml(V.insBody)}</p>` +
-      `<p class="cta-row"><a class="primary" href="/go/axa-schengen${lang === "tr" ? "-tr" : ""}" target="_blank" rel="sponsored noopener" ` +
-      `onclick="window.gtag&&gtag('event','affiliate_click',{partner:'axa-schengen',destination:'${dest}',placement:'visa_page'})">${escapeHtml(V.insBtn)}</a></p></section>` +
-      `<section class="card" id="appt-box"><h2>${escapeHtml(V.apptHead)}</h2><p>${escapeHtml(V.apptBody)}</p>` +
+    ? `<section class="card" id="appt-box"><h2>${escapeHtml(V.apptHead)}</h2><p>${escapeHtml(V.apptBody)}</p>` +
       `<p class="cta-row"><a href="${P("/appointment-alert/")}?src=visa_${dest.toLowerCase()}" ` +
       `onclick="window.gtag&&gtag('event','waitlist_cta',{placement:'visa_page',destination:'${dest}'})">${escapeHtml(V.apptBtn)}</a></p></section>`
     : "";
@@ -1036,7 +1033,7 @@ ${trRow ? `  <p class="tr-answer"><strong>${escapeHtml(V.trAnswerHead)}</strong>
     <p class="chk-follow"><a id="chk-follow" href="${P("/alerts/")}?watch=${dest.toLowerCase()}">${escapeHtml(V.follow(lang === "tr" ? label : the))}</a></p>
   </section>
   <script type="application/json" id="chk-data">${chkJson}</script>
-  <script src="/assets/share-card.js?v=20261217a" defer></script>
+  <script src="/assets/share-card.js?v=20261217b" defer></script>
   <script>(function(){var d=JSON.parse(document.getElementById("chk-data").textContent),sel=document.getElementById("chk-sel"),out=document.getElementById("chk-out"),map=document.getElementById("chk-map");
 sel.addEventListener("change",function(){var v=sel.value;if(!v||!d.p[v]){out.hidden=true;out.textContent="";map.href=d.mapBase;var ab0=document.getElementById("aff-box");if(ab0)ab0.hidden=false;return}
 var e=d.p[v],nm=sel.options[sel.selectedIndex].text,t=d.who.replace("{name}",nm)+": "+d.ph[e[0]]+(e[1]?d.days.replace("{n}",e[1]):"")+". ";

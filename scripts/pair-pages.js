@@ -148,11 +148,8 @@ function renderPair(x, all, h) {
       `<p class="cta-row"><a class="primary" href="${e(iv.url)}" target="_blank" rel="sponsored noopener noreferrer" ` +
       `onclick="window.gtag&&gtag('event','affiliate_click',{partner:'ivisa',destination:'${d}',placement:'pair_page'})">${e(V.affBtn)}</a></p></section>`
     : "";
-  const insHtml = schengen && status === "vr"
-    ? `<section class="card aff"><p class="ad-label">${e(V.insNote)}</p><h2>${e(V.insHead)}</h2><p>${e(V.insBody)}</p>` +
-      `<p class="cta-row"><a class="primary" href="/go/axa-schengen" target="_blank" rel="sponsored noopener" ` +
-      `onclick="window.gtag&&gtag('event','affiliate_click',{partner:'axa-schengen',destination:'${d}',placement:'pair_page'})">${e(V.insBtn)}</a></p></section>`
-    : "";
+  // AXA box removed 17 Dec 2026: the partnership was never approved, so the link earned nothing.
+  const insHtml = "";
 
   // Internal links: the same passport to nearby destinations that have a page, and the passport overview.
   const hasPage = (pp, dd) => all.has(pp + ">" + dd);

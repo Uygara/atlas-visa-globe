@@ -64,7 +64,7 @@
   }
   function errorText(e) {
     var code = (e && e.code) || "";
-    if (/^push-/.test(code) && window.ATLAS_PUSH) return window.ATLAS_PUSH.text({ denied: "push_denied", signin: "push_signin", unsupported: "push_unsupported" }[code.slice(5)] || "push_fail");
+    if (/^push-/.test(code) && window.ATLAS_PUSH) return window.ATLAS_PUSH.text({ denied: "push_denied", signin: "push_signin", unsupported: "push_unsupported", plus: "push_plus" }[code.slice(5)] || "push_fail");
     if (/popup-closed|cancelled-popup/.test(code)) return "Sign-in was cancelled.";
     if (/invalid-email/.test(code)) return "That email address doesn't look right.";
     if (/invalid-action-code|expired-action-code/.test(code)) return "This sign-in link has expired or was already used. Ask for a new one.";

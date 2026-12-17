@@ -9,17 +9,56 @@
 (function () {
   "use strict";
   var LIVE = false;
-  var CHECKOUT_URL = "";            // Gumroad product link goes here
+  var CHECKOUT_URL = "https://uygar5.gumroad.com/l/plus";   // Gumroad membership: 4.99 EUR/month or 29 EUR/year, 7-day trial
+  var PRODUCT_ID = "uxf-1dZsvQGSqxVXnYajsA==";               // Gumroad product id for the license API (public by design)
   var SHOW_EVERY_DAYS = 7;
   var DELAY_MS = 4000;
+  var RECHECK_DAYS = 3;
 
   var ls = (function () { try { return window.localStorage; } catch (e) { return null; } })();
+
+  // ── Plus membership state ────────────────────────────────────────────────
+  // atlas.plus = {k: license key, ok: bool, at: ms of last check, email}. Checked in the browser against
+  // Gumroad's license API (CORS allowed). This is a client-side check: good enough for a small site,
+  // not tamper-proof. Re-checked every RECHECK_DAYS; a network error keeps the last answer.
+  function readPlus() { try { return JSON.parse(ls.getItem("atlas.plus") || "null"); } catch (e) { return null; } }
+  function writePlus(v) { try { if (v) ls.setItem("atlas.plus", JSON.stringify(v)); else ls.removeItem("atlas.plus"); } catch (e) {} }
+  function verify(key) {
+    var body = new URLSearchParams({ product_id: PRODUCT_ID, license_key: String(key || "").trim(), increment_uses_count: "false" });
+    return fetch("https://api.gumroad.com/v2/licenses/verify", { method: "POST", body: body })
+      .then(function (r) { return r.json(); })
+      .then(function (j) {
+        var p = (j && j.purchase) || {};
+        var ok = !!(j && j.success) && !p.refunded && !p.chargebacked && !p.disputed &&
+          !p.subscription_ended_at && !p.subscription_failed_at;
+        return { ok: ok, email: p.email || "", found: !!(j && j.success) };
+      });
+  }
+  window.atlasPlus = {
+    active: function () { var p = ls && readPlus(); return !!(p && p.ok); },
+    status: function () { return ls ? readPlus() : null; },
+    checkoutUrl: CHECKOUT_URL,
+    activate: function (key) {
+      return verify(key).then(function (r) {
+        if (r.ok) writePlus({ k: String(key).trim(), ok: true, at: Date.now(), email: r.email });
+        return r;
+      });
+    },
+    deactivate: function () { writePlus(null); }
+  };
+  (function recheck() {
+    var p = ls && readPlus();
+    if (!p || !p.k || Date.now() - (p.at || 0) < RECHECK_DAYS * 864e5) return;
+    verify(p.k).then(function (r) { writePlus({ k: p.k, ok: r.ok, at: Date.now(), email: r.email || p.email }); }).catch(function () {});
+  })();
+  var isMember = window.atlasPlus.active();
   var q = location.search;
   if (ls) {
     if (/[?&]plus=preview\b/.test(q)) ls.setItem("atlas.plusPreview", "1");
     if (/[?&]plus=off\b/.test(q)) { ls.removeItem("atlas.plusPreview"); ls.removeItem("atlas.plusSeen"); }
   }
   var preview = !!(ls && ls.getItem("atlas.plusPreview") === "1");
+  if (isMember) return;                                                 // members see no offer and no tags
   if (!LIVE && !preview) return;
   if (window.Capacitor) return;                                         // not inside the phone app (store rules)
   if (/^\/(tr\/)?(go|embed|account)\//.test(location.pathname)) return;
@@ -33,8 +72,9 @@
       ["Kural değişince bildirim", "Pasaportun ya da kaydettiğin bir ülke için giriş kuralı değiştiğinde haber verir."],
       ["Schengen 90/180 kaydın", "Seyahatlerini bir kez gir, kalan günlerini her zaman gör."]
     ],
-    price: "Yılda 29 €", priceNote: "İstediğin zaman iptal edebilirsin.",
-    go: "Plus'a geç", later: "Şimdi değil", close: "Kapat",
+    price: "Ayda 2,42 €", priceNote: "Yıllık ödemede (29 €). Aylık ödersen ayda 4,99 €.",
+    trial: "İlk 7 gün ücretsiz. İstediğin zaman iptal et, 30 gün içinde paran iade.",
+    go: "7 gün ücretsiz dene", later: "Şimdi değil", close: "Kapat", have: "Plus'ın var mı? Etkinleştir",
     soon: "Önizleme: ödeme yakında açılıyor.", tag: "Plus"
   } : {
     title: "travelnow Plus",
@@ -44,8 +84,9 @@
       ["Alerts when a rule changes", "A message when an entry rule changes for your passport or a country you saved."],
       ["Your Schengen 90/180 log", "Enter your trips once and always see the days you have left."]
     ],
-    price: "€29 a year", priceNote: "Cancel any time.",
-    go: "Get Plus", later: "Not now", close: "Close",
+    price: "€2.42 a month", priceNote: "Billed yearly (€29). Or €4.99 month to month.",
+    trial: "First 7 days free. Cancel any time, money back within 30 days.",
+    go: "Try 7 days free", later: "Not now", close: "Close", have: "Already have Plus? Activate it",
     soon: "Preview: payments open soon.", tag: "Plus"
   };
 
@@ -64,11 +105,13 @@
     ".plus-f b{display:block;font-size:15px}",
     ".plus-f span{display:block;color:#3a434d;font-size:14px;line-height:1.45}",
     ".plus-price{display:flex;align-items:baseline;gap:10px;margin:0 0 14px;padding-top:14px;border-top:1px solid #e3e7ec}",
-    ".plus-price b{font-size:22px}",
+    ".plus-price{flex-wrap:wrap;row-gap:2px}.plus-price b{font-size:22px;white-space:nowrap}",
     ".plus-price span{color:#5b6672;font-size:13px}",
     ".plus-go{display:block;width:100%;text-align:center;background:#1a5fd0;color:#fff;border:0;border-radius:10px;padding:13px 16px;font-size:16px;font-weight:600;text-decoration:none;cursor:pointer}",
     ".plus-go:hover{background:#154ead}",
     ".plus-later{display:block;width:100%;margin-top:6px;background:none;border:0;color:#5b6672;padding:10px;font-size:14px;cursor:pointer}",
+    ".plus-trial{margin:-6px 0 12px;color:#14181c;font-size:14px}",
+    ".plus-have{display:block;text-align:center;color:#1a5fd0;font-size:13px;margin-top:2px}",
     ".plus-soon{margin:8px 0 0;text-align:center;color:#5b6672;font-size:12px}",
     ".plus-tag{display:inline-flex;align-items:center;margin-inline-start:10px;vertical-align:middle;padding:2px 9px;border-radius:6px;background:#1a5fd0;color:#fff;font:600 12px/1.6 var(--font-sans,system-ui,sans-serif);letter-spacing:0;border:0;cursor:pointer}",
     "html.theme-dark .plus-box{background:#1c2127;color:#eef1f4}html.theme-dark .plus-sub,html.theme-dark .plus-price span,html.theme-dark .plus-later,html.theme-dark .plus-soon{color:#a9b3bd}html.theme-dark .plus-f span{color:#cfd6dd}html.theme-dark .plus-price{border-color:#2c333b}"
@@ -97,8 +140,10 @@
         '<p class="plus-sub">' + esc(T.sub) + '</p>' +
         '<ul class="plus-f">' + T.f.map(function (x) { return "<li>" + CHECK + "<div><b>" + esc(x[0]) + "</b><span>" + esc(x[1]) + "</span></div></li>"; }).join("") + "</ul>" +
         '<p class="plus-price"><b>' + esc(T.price) + '</b><span>' + esc(T.priceNote) + '</span></p>' +
+        '<p class="plus-trial">' + esc(T.trial) + '</p>' +
         '<a class="plus-go" href="' + esc(href) + '"' + (CHECKOUT_URL ? ' target="_blank" rel="noopener"' : "") + '>' + esc(T.go) + '</a>' +
         '<button type="button" class="plus-later">' + esc(T.later) + '</button>' +
+        '<a class="plus-have" href="' + (isTr ? "/tr/plus/" : "/plus/") + '">' + esc(T.have) + '</a>' +
         (LIVE ? "" : '<p class="plus-soon">' + esc(T.soon) + '</p>') +
       "</div>";
     var prevFocus = document.activeElement;
@@ -120,7 +165,7 @@
     ov.querySelector(".plus-later").addEventListener("click", close);
     ov.querySelector(".plus-go").addEventListener("click", function (e) {
       track("plus_click");
-      if (!CHECKOUT_URL) e.preventDefault();
+      if (!LIVE) e.preventDefault();                      // preview: the product is not published yet
     });
     document.addEventListener("keydown", onKey);
     document.body.appendChild(ov);

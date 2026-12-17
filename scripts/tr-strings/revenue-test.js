@@ -2,6 +2,10 @@
 // on /visa-checklist/tr-schengen/ and /schengen-calculator/. UI uses "sen"; the privacy
 // notice uses "siz" like the other legal text.
 module.exports = {
+  // travelnow Plus box on /schengen-calculator/ (17 Dec 2026)
+  "12b99828": `Seyahatlerin hesabında dursun`,
+  "153681c1": `travelnow Plus ile seyahatlerin hesabına kaydedilir; kalan günlerini telefonda da bilgisayarda da görürsün. Plus'a kural değişikliği bildirimleri ve Schengen başvuru dosyası da dahil. İlk 7 gün ücretsiz.`,
+  "4207aad3": `<a href="/tr/plus/?src=calculator" data-pass-link="" onclick="window.gtag&amp;&amp;gtag('event','plus_click',{placement:'calculator'})">travelnow Plus'a bak</a>`,
   // Shared boxes
   "d60403aa": `Ortaklık bağlantısı: bu bağlantıdan satın alırsan travelnow.info komisyon alabilir.`,
   "318cbe85": `Schengen vizesi için seyahat sağlık sigortası`,
