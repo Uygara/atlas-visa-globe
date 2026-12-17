@@ -107,3 +107,5 @@ Newest run first. Each entry 10 lines or fewer. Playbook: `docs/AUTOPILOT.md`.
     English browser language: check what switches it.
   - /passport/ on phones: ~200 tap targets under 32 px.
   - Lowest CTR with most impressions: `/` (504), `/passport/cy/` (175), `/tr/passport/ua/` (108).
+
+- 2026-12-17 mid-week: clean. Walk 48 visits, 0 errors (known 3p-err only); no pending small item, nothing changed.
