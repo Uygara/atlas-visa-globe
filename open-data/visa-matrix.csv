@@ -33,7 +33,7 @@ AD,Andorra,CA,Canada,eta,180,wikipedia,AD,,,,official
 AD,Andorra,CF,Central African Republic,vr,,wikipedia,AD,,,,single
 AD,Andorra,TD,Chad,vr,,wikipedia,AD,,,,single
 AD,Andorra,CL,Chile,vf,90,wikipedia,AD,,,,agree
-AD,Andorra,CN,China,vf,30,wikipedia,AD,,,,agree
+AD,Andorra,CN,China,vf,30,wikipedia,AD,,,,single
 AD,Andorra,CO,Colombia,vf,90,wikipedia,AD,,,,agree
 AD,Andorra,KM,Comoros,voa,,wikipedia,AD,,,,single
 AD,Andorra,CG,Republic of the Congo,vr,,wikipedia,AD,,,,single
@@ -239,7 +239,7 @@ AE,United Arab Emirates,CA,Canada,eta,180,wikipedia,AE,,,,official
 AE,United Arab Emirates,CF,Central African Republic,voa,,wikipedia,AE,,,,single
 AE,United Arab Emirates,TD,Chad,vf,90,wikipedia,AE,,,,single
 AE,United Arab Emirates,CL,Chile,vf,90,wikipedia,AE,,,,agree
-AE,United Arab Emirates,CN,China,vf,30,wikipedia,AE,,,,agree
+AE,United Arab Emirates,CN,China,vf,30,wikipedia,AE,,,,single
 AE,United Arab Emirates,CO,Colombia,vf,90,wikipedia,AE,,,,agree
 AE,United Arab Emirates,KM,Comoros,voa,45,wikipedia,AE,,,,single
 AE,United Arab Emirates,CG,Republic of the Congo,voa,30,wikipedia,AE,,,,single
@@ -648,7 +648,7 @@ AG,Antigua and Barbuda,CA,Canada,vr,,wikipedia,AG,,,,official
 AG,Antigua and Barbuda,CF,Central African Republic,vr,,wikipedia,AG,,,,single
 AG,Antigua and Barbuda,TD,Chad,ev,,wikipedia,AG,,,,single
 AG,Antigua and Barbuda,CL,Chile,vf,90,wikipedia,AG,,,,agree
-AG,Antigua and Barbuda,CN,China,vf,30,wikipedia,AG,,,,agree
+AG,Antigua and Barbuda,CN,China,vf,30,wikipedia,AG,,,,single
 AG,Antigua and Barbuda,CO,Colombia,vf,90,wikipedia,AG,,,,agree
 AG,Antigua and Barbuda,KM,Comoros,voa,,wikipedia,AG,,,,single
 AG,Antigua and Barbuda,CG,Republic of the Congo,vr,,wikipedia,AG,,,,single
@@ -853,7 +853,7 @@ AL,Albania,CA,Canada,vr,,curated,AL,,,,official
 AL,Albania,CF,Central African Republic,ev,,wikipedia,AL,2026-12-01,,,single
 AL,Albania,TD,Chad,ev,,wikipedia,AL,,,,single
 AL,Albania,CL,Chile,vf,90,wikipedia,AL,,,,agree
-AL,Albania,CN,China,vf,90,wikipedia,AL,,,,agree
+AL,Albania,CN,China,vf,90,wikipedia,AL,,,,single
 AL,Albania,CO,Colombia,vf,90,wikipedia,AL,,,,agree
 AL,Albania,KM,Comoros,voa,45,wikipedia,AL,,,,single
 AL,Albania,CG,Republic of the Congo,ev,,wikipedia,AL,2026-12-01,,,single
@@ -1058,7 +1058,7 @@ AM,Armenia,CA,Canada,vr,,wikipedia,AM,,,,official
 AM,Armenia,CF,Central African Republic,vr,,wikipedia,AM,,,,single
 AM,Armenia,TD,Chad,ev,,wikipedia,AM,,,,single
 AM,Armenia,CL,Chile,vr,,wikipedia,AM,,,,single
-AM,Armenia,CN,China,vf,90,wikipedia,AM,,,,agree
+AM,Armenia,CN,China,vf,90,wikipedia,AM,,,,single
 AM,Armenia,CO,Colombia,ev,,wikipedia,AM,,,,single
 AM,Armenia,KM,Comoros,voa,45,wikipedia,AM,,,,single
 AM,Armenia,CG,Republic of the Congo,vr,,wikipedia,AM,,,,single
@@ -1468,7 +1468,7 @@ AR,Argentina,CA,Canada,vr,,wikipedia,AR,,,,official
 AR,Argentina,CF,Central African Republic,vr,,wikipedia,AR,,,,single
 AR,Argentina,TD,Chad,ev,,wikipedia,AR,,,,single
 AR,Argentina,CL,Chile,idc,90,wikipedia,AR,,,,agree
-AR,Argentina,CN,China,vf,30,wikipedia,AR,,,,agree
+AR,Argentina,CN,China,vf,30,wikipedia,AR,,,,single
 AR,Argentina,CO,Colombia,idc,90,wikipedia,AR,,,,agree
 AR,Argentina,KM,Comoros,voa,45,wikipedia,AR,,,,single
 AR,Argentina,CG,Republic of the Congo,vr,,wikipedia,AR,,,,single
@@ -1878,7 +1878,7 @@ AU,Australia,CA,Canada,eta,180,wikipedia,AU,,,,official
 AU,Australia,CF,Central African Republic,vr,,wikipedia,AU,,,,single
 AU,Australia,TD,Chad,ev,,wikipedia,AU,,,,single
 AU,Australia,CL,Chile,vf,90,wikipedia,AU,,,,agree
-AU,Australia,CN,China,vf,30,wikipedia,AU,,,,agree
+AU,Australia,CN,China,vf,30,wikipedia,AU,,,,single
 AU,Australia,CO,Colombia,vf,90,wikipedia,AU,,,,agree
 AU,Australia,KM,Comoros,voa,45,wikipedia,AU,,,,single
 AU,Australia,CG,Republic of the Congo,vr,,wikipedia,AU,,,,single
@@ -2083,7 +2083,7 @@ AZ,Azerbaijan,CA,Canada,vr,,wikipedia,AZ,,,,official
 AZ,Azerbaijan,CF,Central African Republic,vr,,wikipedia,AZ,,,,single
 AZ,Azerbaijan,TD,Chad,ev,,wikipedia,AZ,,,,single
 AZ,Azerbaijan,CL,Chile,vr,,wikipedia,AZ,,,,single
-AZ,Azerbaijan,CN,China,vf,30,wikipedia,AZ,,,,agree
+AZ,Azerbaijan,CN,China,vf,30,wikipedia,AZ,,,,single
 AZ,Azerbaijan,CO,Colombia,vf,90,wikipedia,AZ,,,2026-09-23,agree
 AZ,Azerbaijan,KM,Comoros,voa,45,wikipedia,AZ,,,,single
 AZ,Azerbaijan,CG,Republic of the Congo,vr,,wikipedia,AZ,,,,single
@@ -2288,7 +2288,7 @@ BA,Bosnia and Herzegovina,CA,Canada,vr,,wikipedia,BA,,,,official
 BA,Bosnia and Herzegovina,CF,Central African Republic,vr,,wikipedia,BA,,,,single
 BA,Bosnia and Herzegovina,TD,Chad,ev,,wikipedia,BA,,,,single
 BA,Bosnia and Herzegovina,CL,Chile,vf,90,wikipedia,BA,,,,agree
-BA,Bosnia and Herzegovina,CN,China,vf,90,wikipedia,BA,,,,agree
+BA,Bosnia and Herzegovina,CN,China,vf,90,wikipedia,BA,,,,single
 BA,Bosnia and Herzegovina,CO,Colombia,vf,90,wikipedia,BA,,,,agree
 BA,Bosnia and Herzegovina,KM,Comoros,voa,45,wikipedia,BA,,,,single
 BA,Bosnia and Herzegovina,CG,Republic of the Congo,ev,,wikipedia,BA,,,,single
@@ -2493,7 +2493,7 @@ BB,Barbados,CA,Canada,eta,180,wikipedia,BB,,,,official
 BB,Barbados,CF,Central African Republic,vr,,wikipedia,BB,,,,single
 BB,Barbados,TD,Chad,ev,,wikipedia,BB,,,,single
 BB,Barbados,CL,Chile,vf,90,wikipedia,BB,,,,agree
-BB,Barbados,CN,China,vf,30,wikipedia,BB,,,,agree
+BB,Barbados,CN,China,vf,30,wikipedia,BB,,,,single
 BB,Barbados,CO,Colombia,vf,90,wikipedia,BB,,,,agree
 BB,Barbados,KM,Comoros,voa,,wikipedia,BB,,,,single
 BB,Barbados,CG,Republic of the Congo,vr,,wikipedia,BB,,,,single
@@ -3518,7 +3518,7 @@ BH,Bahrain,CA,Canada,vr,,wikipedia,BH,,,,official
 BH,Bahrain,CF,Central African Republic,vr,,wikipedia,BH,,,,single
 BH,Bahrain,TD,Chad,vr,,wikipedia,BH,,,,single
 BH,Bahrain,CL,Chile,vr,,wikipedia,BH,,,,single
-BH,Bahrain,CN,China,vf,30,wikipedia,BH,,,,agree
+BH,Bahrain,CN,China,vf,30,wikipedia,BH,,,,single
 BH,Bahrain,CO,Colombia,ev,90,wikipedia,BH,,,,single
 BH,Bahrain,KM,Comoros,voa,45,wikipedia,BH,,,,single
 BH,Bahrain,CG,Republic of the Congo,vr,,wikipedia,BH,,,,single
@@ -4133,7 +4133,7 @@ BN,Brunei,CA,Canada,eta,180,wikipedia,BN,,,,official
 BN,Brunei,CF,Central African Republic,vr,,wikipedia,BN,,,,single
 BN,Brunei,TD,Chad,vr,,wikipedia,BN,,,,single
 BN,Brunei,CL,Chile,vr,,wikipedia,BN,,,,single
-BN,Brunei,CN,China,vf,30,wikipedia,BN,,,,agree
+BN,Brunei,CN,China,vf,30,wikipedia,BN,,,,single
 BN,Brunei,CO,Colombia,vf,90,wikipedia,BN,,,,agree
 BN,Brunei,KM,Comoros,voa,45,wikipedia,BN,,,,single
 BN,Brunei,CG,Republic of the Congo,vr,,wikipedia,BN,,,,single
@@ -4543,7 +4543,7 @@ BR,Brazil,CA,Canada,vr,,wikipedia,BR,,,,official
 BR,Brazil,CF,Central African Republic,vr,,wikipedia,BR,,,,single
 BR,Brazil,TD,Chad,ev,,wikipedia,BR,,,,single
 BR,Brazil,CL,Chile,idc,90,wikipedia,BR,,,,agree
-BR,Brazil,CN,China,vf,30,wikipedia,BR,,,,agree
+BR,Brazil,CN,China,vf,30,wikipedia,BR,,,,single
 BR,Brazil,CO,Colombia,idc,90,wikipedia,BR,,,,agree
 BR,Brazil,KM,Comoros,voa,45,wikipedia,BR,,,,single
 BR,Brazil,CG,Republic of the Congo,vr,,wikipedia,BR,,,,single
@@ -4748,7 +4748,7 @@ BS,Bahamas,CA,Canada,eta,180,wikipedia,BS,,,,official
 BS,Bahamas,CF,Central African Republic,vr,,wikipedia,BS,,,,single
 BS,Bahamas,TD,Chad,ev,,wikipedia,BS,,,,single
 BS,Bahamas,CL,Chile,vf,90,wikipedia,BS,,,,agree
-BS,Bahamas,CN,China,vf,30,wikipedia,BS,,,,agree
+BS,Bahamas,CN,China,vf,30,wikipedia,BS,,,,single
 BS,Bahamas,CO,Colombia,vf,180,wikipedia,BS,,,,agree
 BS,Bahamas,KM,Comoros,voa,,wikipedia,BS,,,,single
 BS,Bahamas,CG,Republic of the Congo,vr,,wikipedia,BS,,,,single
@@ -5363,7 +5363,7 @@ BY,Belarus,CA,Canada,vr,,wikipedia,BY,,,,official
 BY,Belarus,CF,Central African Republic,vr,,wikipedia,BY,,,,single
 BY,Belarus,TD,Chad,vr,,wikipedia,BY,,,,single
 BY,Belarus,CL,Chile,vr,,wikipedia,BY,,,,single
-BY,Belarus,CN,China,vf,30,wikipedia,BY,,,,agree
+BY,Belarus,CN,China,vf,30,wikipedia,BY,,,,single
 BY,Belarus,CO,Colombia,vf,90,wikipedia,BY,,,,agree
 BY,Belarus,KM,Comoros,voa,45,wikipedia,BY,,,,single
 BY,Belarus,CG,Republic of the Congo,vr,,wikipedia,BY,,,,single
@@ -5773,7 +5773,7 @@ CA,Canada,CM,Cameroon,ev,,wikipedia,CA,,,,single
 CA,Canada,CF,Central African Republic,vr,,wikipedia,CA,,,,single
 CA,Canada,TD,Chad,ev,90,wikipedia,CA,,,,single
 CA,Canada,CL,Chile,vf,90,wikipedia,CA,,,,agree
-CA,Canada,CN,China,vf,30,wikipedia,CA,,,,agree
+CA,Canada,CN,China,vf,30,wikipedia,CA,,,,single
 CA,Canada,CO,Colombia,vf,90,wikipedia,CA,,,,agree
 CA,Canada,KM,Comoros,voa,45,wikipedia,CA,,,,single
 CA,Canada,CG,Republic of the Congo,ev,30,wikipedia,CA,,,,single
@@ -6594,7 +6594,7 @@ CH,Switzerland,CA,Canada,eta,180,wikipedia,CH,,,,official
 CH,Switzerland,CF,Central African Republic,vr,,wikipedia,CH,,,,single
 CH,Switzerland,TD,Chad,ev,30,wikipedia,CH,,,,single
 CH,Switzerland,CL,Chile,vf,90,wikipedia,CH,,,,agree
-CH,Switzerland,CN,China,vf,30,wikipedia,CH,,,,agree
+CH,Switzerland,CN,China,vf,30,wikipedia,CH,,,,single
 CH,Switzerland,CO,Colombia,vf,90,wikipedia,CH,,,,agree
 CH,Switzerland,KM,Comoros,voa,45,wikipedia,CH,,,,single
 CH,Switzerland,CG,Republic of the Congo,vr,,wikipedia,CH,,,,single
@@ -7003,7 +7003,7 @@ CL,Chile,CM,Cameroon,ev,,wikipedia,CL,,,,single
 CL,Chile,CA,Canada,eta,180,wikipedia,CL,,,,official
 CL,Chile,CF,Central African Republic,vr,,wikipedia,CL,,,,single
 CL,Chile,TD,Chad,ev,,wikipedia,CL,,,,single
-CL,Chile,CN,China,vf,30,wikipedia,CL,,,,agree
+CL,Chile,CN,China,vf,30,wikipedia,CL,,,,single
 CL,Chile,CO,Colombia,idc,90,wikipedia,CL,,,,agree
 CL,Chile,KM,Comoros,voa,45,wikipedia,CL,,,,single
 CL,Chile,CG,Republic of the Congo,vr,,wikipedia,CL,,,,single
@@ -9464,7 +9464,7 @@ DM,Dominica,CA,Canada,vr,,wikipedia,DM,,,,official
 DM,Dominica,CF,Central African Republic,vr,,wikipedia,DM,,,,single
 DM,Dominica,TD,Chad,ev,,wikipedia,DM,,,,single
 DM,Dominica,CL,Chile,ev,,wikipedia,DM,,,,single
-DM,Dominica,CN,China,vf,30,wikipedia,DM,,,,agree
+DM,Dominica,CN,China,vf,30,wikipedia,DM,,,,single
 DM,Dominica,CO,Colombia,vf,90,wikipedia,DM,,,,agree
 DM,Dominica,KM,Comoros,voa,45,wikipedia,DM,,,,single
 DM,Dominica,CG,Republic of the Congo,vr,,wikipedia,DM,,,,single
@@ -10079,7 +10079,7 @@ EC,Ecuador,CA,Canada,vr,,wikipedia,EC,,,,official
 EC,Ecuador,CF,Central African Republic,vr,,wikipedia,EC,,,,single
 EC,Ecuador,TD,Chad,ev,,wikipedia,EC,,,,single
 EC,Ecuador,CL,Chile,idc,90,wikipedia,EC,,,,agree
-EC,Ecuador,CN,China,vf,30,wikipedia,EC,,,,agree
+EC,Ecuador,CN,China,vf,30,wikipedia,EC,,,,single
 EC,Ecuador,CO,Colombia,idc,90,wikipedia,EC,,,,agree
 EC,Ecuador,KM,Comoros,voa,45,wikipedia,EC,,,,single
 EC,Ecuador,CG,Republic of the Congo,vr,,wikipedia,EC,,,,single
@@ -11514,7 +11514,7 @@ FJ,Fiji,CA,Canada,vr,,wikipedia,FJ,,,,official
 FJ,Fiji,CF,Central African Republic,vr,,wikipedia,FJ,,,,single
 FJ,Fiji,TD,Chad,ev,,wikipedia,FJ,,,,single
 FJ,Fiji,CL,Chile,vf,90,wikipedia,FJ,,,,agree
-FJ,Fiji,CN,China,vf,30,wikipedia,FJ,,,,agree
+FJ,Fiji,CN,China,vf,30,wikipedia,FJ,,,,single
 FJ,Fiji,CO,Colombia,vf,90,wikipedia,FJ,,,,agree
 FJ,Fiji,KM,Comoros,voa,,wikipedia,FJ,,,,single
 FJ,Fiji,CG,Republic of the Congo,vr,,wikipedia,FJ,,,,single
@@ -12334,7 +12334,7 @@ GB,United Kingdom,CA,Canada,eta,180,wikipedia,GB,,,,official
 GB,United Kingdom,CF,Central African Republic,vr,,wikipedia,GB,,,,single
 GB,United Kingdom,TD,Chad,ev,,wikipedia,GB,,,,single
 GB,United Kingdom,CL,Chile,vf,90,wikipedia,GB,,,,agree
-GB,United Kingdom,CN,China,vf,30,wikipedia,GB,,,,agree
+GB,United Kingdom,CN,China,vf,30,wikipedia,GB,,,,single
 GB,United Kingdom,CO,Colombia,vf,90,wikipedia,GB,,,,agree
 GB,United Kingdom,KM,Comoros,voa,45,wikipedia,GB,,,,single
 GB,United Kingdom,CG,Republic of the Congo,vr,,wikipedia,GB,,,,single
@@ -12539,7 +12539,7 @@ GD,Grenada,CA,Canada,vr,,wikipedia,GD,,,,official
 GD,Grenada,CF,Central African Republic,vr,,wikipedia,GD,,,,single
 GD,Grenada,TD,Chad,vr,,wikipedia,GD,,,,single
 GD,Grenada,CL,Chile,vf,90,wikipedia,GD,,,,agree
-GD,Grenada,CN,China,vf,30,wikipedia,GD,,,,agree
+GD,Grenada,CN,China,vf,30,wikipedia,GD,,,,single
 GD,Grenada,CO,Colombia,vf,180,wikipedia,GD,,,,agree
 GD,Grenada,KM,Comoros,voa,,wikipedia,GD,,,,single
 GD,Grenada,CG,Republic of the Congo,vr,,wikipedia,GD,,,,single
@@ -12744,7 +12744,7 @@ GE,Georgia,CA,Canada,vr,,wikipedia,GE,,,,official
 GE,Georgia,CF,Central African Republic,vr,,wikipedia,GE,,,,single
 GE,Georgia,TD,Chad,vr,,wikipedia,GE,,,,single
 GE,Georgia,CL,Chile,vf,90,wikipedia,GE,,,,agree
-GE,Georgia,CN,China,vf,30,wikipedia,GE,,,,agree
+GE,Georgia,CN,China,vf,30,wikipedia,GE,,,,single
 GE,Georgia,CO,Colombia,vf,90,wikipedia,GE,,,,agree
 GE,Georgia,KM,Comoros,voa,45,wikipedia,GE,,,,single
 GE,Georgia,CG,Republic of the Congo,vr,,wikipedia,GE,,,,single
@@ -15614,7 +15614,7 @@ ID,Indonesia,CA,Canada,vr,,wikipedia,ID,,,,official
 ID,Indonesia,CF,Central African Republic,vr,,wikipedia,ID,,,,single
 ID,Indonesia,TD,Chad,ev,,wikipedia,ID,,,,single
 ID,Indonesia,CL,Chile,vf,60,wikipedia,ID,,,,agree
-ID,Indonesia,CN,China,vr,,wikipedia,ID,,,,conflict
+ID,Indonesia,CN,China,vr,,wikipedia,ID,,,,single
 ID,Indonesia,CO,Colombia,vf,90,wikipedia,ID,,,,agree
 ID,Indonesia,KM,Comoros,voa,45,wikipedia,ID,,,,single
 ID,Indonesia,CG,Republic of the Congo,vr,,wikipedia,ID,,,,single
@@ -16844,7 +16844,7 @@ IS,Iceland,CA,Canada,eta,180,wikipedia,IS,,,,official
 IS,Iceland,CF,Central African Republic,vr,,wikipedia,IS,,,,single
 IS,Iceland,TD,Chad,vr,,wikipedia,IS,,,,single
 IS,Iceland,CL,Chile,vf,90,wikipedia,IS,,,,agree
-IS,Iceland,CN,China,vf,30,wikipedia,IS,,,,agree
+IS,Iceland,CN,China,vf,30,wikipedia,IS,,,,single
 IS,Iceland,CO,Colombia,vf,90,wikipedia,IS,,,,agree
 IS,Iceland,KM,Comoros,voa,45,wikipedia,IS,,,,single
 IS,Iceland,CG,Republic of the Congo,vr,,wikipedia,IS,,,,single
@@ -17664,7 +17664,7 @@ JP,Japan,CA,Canada,eta,180,wikipedia,JP,,,,official
 JP,Japan,CF,Central African Republic,vr,,wikipedia,JP,,,,single
 JP,Japan,TD,Chad,ev,,wikipedia,JP,,,,single
 JP,Japan,CL,Chile,vf,90,wikipedia,JP,,,,agree
-JP,Japan,CN,China,vf,30,wikipedia,JP,,,,agree
+JP,Japan,CN,China,vf,30,wikipedia,JP,,,,single
 JP,Japan,CO,Colombia,vf,90,wikipedia,JP,,,,agree
 JP,Japan,KM,Comoros,voa,45,wikipedia,JP,,,,single
 JP,Japan,CG,Republic of the Congo,vr,,wikipedia,JP,,,,single
@@ -18074,7 +18074,7 @@ KG,Kyrgyzstan,CA,Canada,vr,,wikipedia,KG,,,,official
 KG,Kyrgyzstan,CF,Central African Republic,vr,,wikipedia,KG,,,,single
 KG,Kyrgyzstan,TD,Chad,ev,90,wikipedia,KG,,,,single
 KG,Kyrgyzstan,CL,Chile,vr,,wikipedia,KG,,,,single
-KG,Kyrgyzstan,CN,China,vr,,wikipedia,KG,,,,conflict
+KG,Kyrgyzstan,CN,China,vr,,wikipedia,KG,,,,single
 KG,Kyrgyzstan,CO,Colombia,ev,90,wikipedia,KG,,,,single
 KG,Kyrgyzstan,KM,Comoros,voa,45,wikipedia,KG,,,,single
 KG,Kyrgyzstan,CG,Republic of the Congo,vr,,wikipedia,KG,,,,single
@@ -19304,7 +19304,7 @@ KR,South Korea,CA,Canada,eta,180,wikipedia,KR,,,,official
 KR,South Korea,CF,Central African Republic,vr,,wikipedia,KR,,,,single
 KR,South Korea,TD,Chad,ev,30,wikipedia,KR,,,,single
 KR,South Korea,CL,Chile,vf,90,wikipedia,KR,,,,agree
-KR,South Korea,CN,China,vf,30,wikipedia,KR,,,,agree
+KR,South Korea,CN,China,vf,30,wikipedia,KR,,,,single
 KR,South Korea,CO,Colombia,vf,90,wikipedia,KR,,,,agree
 KR,South Korea,KM,Comoros,voa,45,wikipedia,KR,,,,single
 KR,South Korea,CG,Republic of the Congo,vr,,wikipedia,KR,,,,single
@@ -19509,7 +19509,7 @@ KW,Kuwait,CA,Canada,vr,,wikipedia,KW,,,,official
 KW,Kuwait,CF,Central African Republic,vr,,wikipedia,KW,,,,single
 KW,Kuwait,TD,Chad,ev,,wikipedia,KW,,,,single
 KW,Kuwait,CL,Chile,ev,,wikipedia,KW,,,,single
-KW,Kuwait,CN,China,vf,30,wikipedia,KW,,,,agree
+KW,Kuwait,CN,China,vf,30,wikipedia,KW,,,,single
 KW,Kuwait,CO,Colombia,ev,90,wikipedia,KW,,,,single
 KW,Kuwait,KM,Comoros,voa,45,wikipedia,KW,,,,single
 KW,Kuwait,CG,Republic of the Congo,vr,,wikipedia,KW,,,,single
@@ -19714,7 +19714,7 @@ KZ,Kazakhstan,CA,Canada,vr,,wikipedia,KZ,,,,official
 KZ,Kazakhstan,CF,Central African Republic,vr,,wikipedia,KZ,,,,single
 KZ,Kazakhstan,TD,Chad,ev,,wikipedia,KZ,,,,single
 KZ,Kazakhstan,CL,Chile,vr,,wikipedia,KZ,,,,single
-KZ,Kazakhstan,CN,China,vf,30,wikipedia,KZ,,,,agree
+KZ,Kazakhstan,CN,China,vf,30,wikipedia,KZ,,,,single
 KZ,Kazakhstan,CO,Colombia,vf,90,wikipedia,KZ,,,,agree
 KZ,Kazakhstan,KM,Comoros,voa,45,wikipedia,KZ,,,,single
 KZ,Kazakhstan,CG,Republic of the Congo,vr,,wikipedia,KZ,,,,single
@@ -20534,7 +20534,7 @@ LI,Liechtenstein,CA,Canada,eta,180,wikipedia,LI,,,,official
 LI,Liechtenstein,CF,Central African Republic,vr,,wikipedia,LI,,,,single
 LI,Liechtenstein,TD,Chad,vr,,wikipedia,LI,,,,single
 LI,Liechtenstein,CL,Chile,vf,90,wikipedia,LI,,,,agree
-LI,Liechtenstein,CN,China,vf,30,wikipedia,LI,,,,agree
+LI,Liechtenstein,CN,China,vf,30,wikipedia,LI,,,,single
 LI,Liechtenstein,CO,Colombia,vf,180,wikipedia,LI,,,,agree
 LI,Liechtenstein,KM,Comoros,voa,,wikipedia,LI,,,,single
 LI,Liechtenstein,CG,Republic of the Congo,vr,,wikipedia,LI,,,,single
@@ -22379,7 +22379,7 @@ MC,Monaco,CA,Canada,eta,180,wikipedia,MC,,,,official
 MC,Monaco,CF,Central African Republic,vr,,wikipedia,MC,,,,single
 MC,Monaco,TD,Chad,vr,,wikipedia,MC,,,,single
 MC,Monaco,CL,Chile,vf,90,wikipedia,MC,,,,agree
-MC,Monaco,CN,China,vf,30,wikipedia,MC,,,,agree
+MC,Monaco,CN,China,vf,30,wikipedia,MC,,,,single
 MC,Monaco,CO,Colombia,vf,180,wikipedia,MC,,,,agree
 MC,Monaco,KM,Comoros,voa,,wikipedia,MC,,,,single
 MC,Monaco,CG,Republic of the Congo,vr,,wikipedia,MC,,,,single
@@ -22789,7 +22789,7 @@ ME,Montenegro,CA,Canada,vr,,wikipedia,ME,,,,official
 ME,Montenegro,CF,Central African Republic,vr,,wikipedia,ME,,,,single
 ME,Montenegro,TD,Chad,ev,,wikipedia,ME,,,,single
 ME,Montenegro,CL,Chile,vf,90,wikipedia,ME,,,,agree
-ME,Montenegro,CN,China,vf,30,wikipedia,ME,,,,agree
+ME,Montenegro,CN,China,vf,30,wikipedia,ME,,,,single
 ME,Montenegro,CO,Colombia,vf,90,wikipedia,ME,,,,agree
 ME,Montenegro,KM,Comoros,voa,45,wikipedia,ME,,,,single
 ME,Montenegro,CG,Republic of the Congo,ev,,wikipedia,ME,,,,single
@@ -23404,7 +23404,7 @@ MK,North Macedonia,CA,Canada,vr,,wikipedia,MK,,,,official
 MK,North Macedonia,CF,Central African Republic,vr,,wikipedia,MK,,,,single
 MK,North Macedonia,TD,Chad,ev,,wikipedia,MK,,,,single
 MK,North Macedonia,CL,Chile,vf,90,wikipedia,MK,,,,agree
-MK,North Macedonia,CN,China,vf,30,wikipedia,MK,,,,agree
+MK,North Macedonia,CN,China,vf,30,wikipedia,MK,,,,single
 MK,North Macedonia,CO,Colombia,vf,90,wikipedia,MK,,,,agree
 MK,North Macedonia,KM,Comoros,voa,45,wikipedia,MK,,,,single
 MK,North Macedonia,CG,Republic of the Congo,ev,,wikipedia,MK,,,,single
@@ -24019,7 +24019,7 @@ MN,Mongolia,CA,Canada,vr,,wikipedia,MN,,,,official
 MN,Mongolia,CF,Central African Republic,vr,,wikipedia,MN,,,,single
 MN,Mongolia,TD,Chad,ev,,wikipedia,MN,,,,single
 MN,Mongolia,CL,Chile,vf,90,wikipedia,MN,,,,agree
-MN,Mongolia,CN,China,vf,30,wikipedia,MN,,,,agree
+MN,Mongolia,CN,China,vf,30,wikipedia,MN,,,,single
 MN,Mongolia,CO,Colombia,vf,90,wikipedia,MN,,,,agree
 MN,Mongolia,KM,Comoros,voa,45,wikipedia,MN,,,,single
 MN,Mongolia,CG,Republic of the Congo,vr,,wikipedia,MN,,,,single
@@ -24839,7 +24839,7 @@ MU,Mauritius,CA,Canada,vr,,wikipedia,MU,,,,official
 MU,Mauritius,CF,Central African Republic,vr,,wikipedia,MU,,,,single
 MU,Mauritius,TD,Chad,vr,,wikipedia,MU,,,,single
 MU,Mauritius,CL,Chile,vf,90,wikipedia,MU,,,,agree
-MU,Mauritius,CN,China,vf,60,wikipedia,MU,,,,agree
+MU,Mauritius,CN,China,vf,60,wikipedia,MU,,,,single
 MU,Mauritius,CO,Colombia,ev,,wikipedia,MU,,,,single
 MU,Mauritius,KM,Comoros,voa,,wikipedia,MU,,,,single
 MU,Mauritius,CG,Republic of the Congo,vr,,wikipedia,MU,,,,single
@@ -25044,7 +25044,7 @@ MV,Maldives,CA,Canada,vr,,wikipedia,MV,,,,official
 MV,Maldives,CF,Central African Republic,vr,,wikipedia,MV,,,,single
 MV,Maldives,TD,Chad,ev,,wikipedia,MV,,,,single
 MV,Maldives,CL,Chile,vr,,wikipedia,MV,,,,single
-MV,Maldives,CN,China,vf,30,wikipedia,MV,,,,agree
+MV,Maldives,CN,China,vf,30,wikipedia,MV,,,,single
 MV,Maldives,CO,Colombia,ev,,wikipedia,MV,,,,single
 MV,Maldives,KM,Comoros,voa,45,wikipedia,MV,,,,single
 MV,Maldives,CG,Republic of the Congo,vr,,wikipedia,MV,,,,single
@@ -25454,7 +25454,7 @@ MX,Mexico,CA,Canada,vr,,wikipedia,MX,,,,official
 MX,Mexico,CF,Central African Republic,vr,,wikipedia,MX,,,,single
 MX,Mexico,TD,Chad,ev,,wikipedia,MX,,,,single
 MX,Mexico,CL,Chile,vf,90,wikipedia,MX,,,,agree
-MX,Mexico,CN,China,vr,,wikipedia,MX,,,,conflict
+MX,Mexico,CN,China,vr,,wikipedia,MX,,,,single
 MX,Mexico,CO,Colombia,vf,90,wikipedia,MX,,,,agree
 MX,Mexico,KM,Comoros,voa,45,wikipedia,MX,,,,single
 MX,Mexico,CG,Republic of the Congo,vr,,wikipedia,MX,,,,single
@@ -25659,7 +25659,7 @@ MY,Malaysia,CA,Canada,vr,,wikipedia,MY,,,,official
 MY,Malaysia,CF,Central African Republic,vr,,wikipedia,MY,,,,single
 MY,Malaysia,TD,Chad,ev,90,wikipedia,MY,2026-06-14,,,single
 MY,Malaysia,CL,Chile,vf,30,wikipedia,MY,,,,agree
-MY,Malaysia,CN,China,vf,30,wikipedia,MY,,,,agree
+MY,Malaysia,CN,China,vf,30,wikipedia,MY,,,,single
 MY,Malaysia,CO,Colombia,ev,,wikipedia,MY,,,,single
 MY,Malaysia,KM,Comoros,voa,45,wikipedia,MY,,,,single
 MY,Malaysia,CG,Republic of the Congo,vr,,wikipedia,MY,,,,single
@@ -27094,7 +27094,7 @@ NO,Norway,CA,Canada,eta,180,wikipedia,NO,,,,official
 NO,Norway,CF,Central African Republic,vr,,wikipedia,NO,,,,single
 NO,Norway,TD,Chad,ev,90,wikipedia,NO,,,,single
 NO,Norway,CL,Chile,vf,90,wikipedia,NO,,,,agree
-NO,Norway,CN,China,vf,30,wikipedia,NO,,,,agree
+NO,Norway,CN,China,vf,30,wikipedia,NO,,,,single
 NO,Norway,CO,Colombia,vf,90,wikipedia,NO,,,,agree
 NO,Norway,KM,Comoros,voa,45,wikipedia,NO,,,,single
 NO,Norway,CG,Republic of the Congo,vr,,wikipedia,NO,,,,single
@@ -27709,7 +27709,7 @@ NZ,New Zealand,CA,Canada,eta,180,wikipedia,NZ,,,,official
 NZ,New Zealand,CF,Central African Republic,vr,,wikipedia,NZ,,,,single
 NZ,New Zealand,TD,Chad,ev,,wikipedia,NZ,,,,single
 NZ,New Zealand,CL,Chile,vf,90,wikipedia,NZ,,,,agree
-NZ,New Zealand,CN,China,vf,30,wikipedia,NZ,,,,agree
+NZ,New Zealand,CN,China,vf,30,wikipedia,NZ,,,,single
 NZ,New Zealand,CO,Colombia,vf,90,wikipedia,NZ,,,,agree
 NZ,New Zealand,KM,Comoros,voa,45,wikipedia,NZ,,,,single
 NZ,New Zealand,CG,Republic of the Congo,vr,,wikipedia,NZ,,,,single
@@ -27914,7 +27914,7 @@ OM,Oman,CA,Canada,vr,,wikipedia,OM,,,,official
 OM,Oman,CF,Central African Republic,vr,,wikipedia,OM,,,,single
 OM,Oman,TD,Chad,ev,,wikipedia,OM,,,,single
 OM,Oman,CL,Chile,vr,,wikipedia,OM,,,,single
-OM,Oman,CN,China,vf,30,wikipedia,OM,,,2021-03-29,agree
+OM,Oman,CN,China,vf,30,wikipedia,OM,,,2021-03-29,single
 OM,Oman,CO,Colombia,vf,90,wikipedia,OM,,,,single
 OM,Oman,KM,Comoros,voa,45,wikipedia,OM,,,,single
 OM,Oman,CG,Republic of the Congo,vr,,wikipedia,OM,,,,single
@@ -28324,7 +28324,7 @@ PE,Peru,CA,Canada,vr,,wikipedia,PE,,,,official
 PE,Peru,CF,Central African Republic,vr,,wikipedia,PE,,,,single
 PE,Peru,TD,Chad,ev,,wikipedia,PE,,,,single
 PE,Peru,CL,Chile,idc,90,wikipedia,PE,,,,agree
-PE,Peru,CN,China,vf,30,wikipedia,PE,,,,agree
+PE,Peru,CN,China,vf,30,wikipedia,PE,,,,single
 PE,Peru,CO,Colombia,idc,90,wikipedia,PE,,,,agree
 PE,Peru,KM,Comoros,voa,45,wikipedia,PE,,,,single
 PE,Peru,CG,Republic of the Congo,vr,,wikipedia,PE,,,,single
@@ -28734,7 +28734,7 @@ PH,Philippines,CA,Canada,vr,,wikipedia,PH,,,,official
 PH,Philippines,CF,Central African Republic,vr,,wikipedia,PH,,,,single
 PH,Philippines,TD,Chad,ev,,wikipedia,PH,,,,single
 PH,Philippines,CL,Chile,vr,,wikipedia,PH,,,,single
-PH,Philippines,CN,China,vr,,wikipedia,PH,,,,conflict
+PH,Philippines,CN,China,vr,,wikipedia,PH,,,,single
 PH,Philippines,CO,Colombia,vf,90,wikipedia,PH,,,,agree
 PH,Philippines,KM,Comoros,voa,45,wikipedia,PH,,,,single
 PH,Philippines,CG,Republic of the Congo,vr,,wikipedia,PH,,,,single
@@ -30169,7 +30169,7 @@ QA,Qatar,CA,Canada,eta,180,wikipedia,QA,,,,official
 QA,Qatar,CF,Central African Republic,vr,,wikipedia,QA,,,,single
 QA,Qatar,TD,Chad,ev,,wikipedia,QA,,,,single
 QA,Qatar,CL,Chile,vr,,wikipedia,QA,,,,single
-QA,Qatar,CN,China,vf,30,wikipedia,QA,,,,agree
+QA,Qatar,CN,China,vf,30,wikipedia,QA,,,,single
 QA,Qatar,CO,Colombia,vf,90,wikipedia,QA,,,,agree
 QA,Qatar,KM,Comoros,voa,45,wikipedia,QA,,,,single
 QA,Qatar,CG,Republic of the Congo,vr,,wikipedia,QA,,,,single
@@ -30579,7 +30579,7 @@ RS,Serbia,CA,Canada,vr,,wikipedia,RS,,,,official
 RS,Serbia,CF,Central African Republic,vr,,wikipedia,RS,,,,single
 RS,Serbia,TD,Chad,ev,,wikipedia,RS,,,,single
 RS,Serbia,CL,Chile,vf,90,wikipedia,RS,,,,agree
-RS,Serbia,CN,China,vf,30,wikipedia,RS,,,,agree
+RS,Serbia,CN,China,vf,30,wikipedia,RS,,,,single
 RS,Serbia,CO,Colombia,vf,90,wikipedia,RS,,,,agree
 RS,Serbia,KM,Comoros,voa,45,wikipedia,RS,,,,single
 RS,Serbia,CG,Republic of the Congo,vr,,wikipedia,RS,,,,single
@@ -30784,7 +30784,7 @@ RU,Russia,CA,Canada,vr,,wikipedia,RU,,,,official
 RU,Russia,CF,Central African Republic,ev,,wikipedia,RU,2026-11-29,,,single
 RU,Russia,TD,Chad,ev,,wikipedia,RU,,,,single
 RU,Russia,CL,Chile,vf,90,wikipedia,RU,,,,agree
-RU,Russia,CN,China,vf,30,wikipedia,RU,,,,agree
+RU,Russia,CN,China,vf,30,wikipedia,RU,,,,single
 RU,Russia,CO,Colombia,vf,90,wikipedia,RU,,,,agree
 RU,Russia,KM,Comoros,voa,45,wikipedia,RU,,,,single
 RU,Russia,CG,Republic of the Congo,ev,,wikipedia,RU,2026-12-05,,,single
@@ -31194,7 +31194,7 @@ SA,Saudi Arabia,CA,Canada,vr,,wikipedia,SA,,,,official
 SA,Saudi Arabia,CF,Central African Republic,vr,,wikipedia,SA,,,,single
 SA,Saudi Arabia,TD,Chad,ev,,wikipedia,SA,,,,single
 SA,Saudi Arabia,CL,Chile,vr,,wikipedia,SA,,,,single
-SA,Saudi Arabia,CN,China,vf,30,wikipedia,SA,,,,agree
+SA,Saudi Arabia,CN,China,vf,30,wikipedia,SA,,,,single
 SA,Saudi Arabia,CO,Colombia,ev,,wikipedia,SA,,,,single
 SA,Saudi Arabia,KM,Comoros,voa,45,wikipedia,SA,,,,single
 SA,Saudi Arabia,CG,Republic of the Congo,vr,,wikipedia,SA,,,,single
@@ -31399,7 +31399,7 @@ SB,Solomon Islands,CA,Canada,eta,180,wikipedia,SB,,,,official
 SB,Solomon Islands,CF,Central African Republic,vr,,wikipedia,SB,,,,single
 SB,Solomon Islands,TD,Chad,ev,90,wikipedia,SB,,,,single
 SB,Solomon Islands,CL,Chile,vr,,wikipedia,SB,,,,single
-SB,Solomon Islands,CN,China,vf,30,wikipedia,SB,,,,agree
+SB,Solomon Islands,CN,China,vf,30,wikipedia,SB,,,,single
 SB,Solomon Islands,CO,Colombia,vf,180,wikipedia,SB,,,,agree
 SB,Solomon Islands,KM,Comoros,voa,45,wikipedia,SB,,,,single
 SB,Solomon Islands,CG,Republic of the Congo,vr,,wikipedia,SB,,,,single
@@ -31604,7 +31604,7 @@ SC,Seychelles,CA,Canada,vr,,wikipedia,SC,,,,official
 SC,Seychelles,CF,Central African Republic,vr,,wikipedia,SC,,,,single
 SC,Seychelles,TD,Chad,vr,,wikipedia,SC,,,,single
 SC,Seychelles,CL,Chile,vr,,wikipedia,SC,,,,single
-SC,Seychelles,CN,China,vf,30,wikipedia,SC,,,,agree
+SC,Seychelles,CN,China,vf,30,wikipedia,SC,,,,single
 SC,Seychelles,CO,Colombia,vr,,wikipedia,SC,,,,single
 SC,Seychelles,KM,Comoros,voa,,wikipedia,SC,,,,single
 SC,Seychelles,CG,Republic of the Congo,vr,,wikipedia,SC,,,,single
@@ -32219,7 +32219,7 @@ SG,Singapore,CA,Canada,eta,180,wikipedia,SG,,,,official
 SG,Singapore,CF,Central African Republic,vr,,wikipedia,SG,,,,single
 SG,Singapore,TD,Chad,ev,90,wikipedia,SG,2026-06-14,,,single
 SG,Singapore,CL,Chile,vf,30,wikipedia,SG,,,,agree
-SG,Singapore,CN,China,vf,30,wikipedia,SG,,,,agree
+SG,Singapore,CN,China,vf,30,wikipedia,SG,,,,single
 SG,Singapore,CO,Colombia,vf,90,wikipedia,SG,,,,agree
 SG,Singapore,KM,Comoros,voa,45,wikipedia,SG,,,,single
 SG,Singapore,CG,Republic of the Congo,vr,,wikipedia,SG,,,,single
@@ -33039,7 +33039,7 @@ SM,San Marino,CA,Canada,eta,180,wikipedia,SM,,,,official
 SM,San Marino,CF,Central African Republic,vr,,wikipedia,SM,,,,single
 SM,San Marino,TD,Chad,vr,,wikipedia,SM,,,,single
 SM,San Marino,CL,Chile,vf,90,wikipedia,SM,,,,agree
-SM,San Marino,CN,China,vf,90,wikipedia,SM,,,,agree
+SM,San Marino,CN,China,vf,90,wikipedia,SM,,,,single
 SM,San Marino,CO,Colombia,vf,180,wikipedia,SM,,,,agree
 SM,San Marino,KM,Comoros,voa,45,wikipedia,SM,,,,single
 SM,San Marino,CG,Republic of the Congo,vr,,wikipedia,SM,,,,single
@@ -33654,7 +33654,7 @@ SR,Suriname,CA,Canada,vr,,wikipedia,SR,,,,official
 SR,Suriname,CF,Central African Republic,vr,,wikipedia,SR,,,,single
 SR,Suriname,TD,Chad,ev,90,wikipedia,SR,,,,single
 SR,Suriname,CL,Chile,vr,,wikipedia,SR,,,,conflict
-SR,Suriname,CN,China,vf,30,wikipedia,SR,,,,agree
+SR,Suriname,CN,China,vf,30,wikipedia,SR,,,,single
 SR,Suriname,CO,Colombia,vf,90,wikipedia,SR,,,,agree
 SR,Suriname,KM,Comoros,voa,45,wikipedia,SR,,,,single
 SR,Suriname,CG,Republic of the Congo,vr,,wikipedia,SR,,,,single
@@ -35294,7 +35294,7 @@ TH,Thailand,CA,Canada,vr,,wikipedia,TH,,,,official
 TH,Thailand,CF,Central African Republic,vr,,wikipedia,TH,,,,single
 TH,Thailand,TD,Chad,ev,,wikipedia,TH,,,,single
 TH,Thailand,CL,Chile,vf,90,wikipedia,TH,,,,agree
-TH,Thailand,CN,China,vf,30,wikipedia,TH,,,,agree
+TH,Thailand,CN,China,vf,30,wikipedia,TH,,,,single
 TH,Thailand,CO,Colombia,ev,,wikipedia,TH,,,,conflict
 TH,Thailand,KM,Comoros,voa,45,wikipedia,TH,,,,single
 TH,Thailand,CG,Republic of the Congo,vr,,wikipedia,TH,,,,single
@@ -36319,7 +36319,7 @@ TO,Tonga,CA,Canada,vr,,wikipedia,TO,,,,official
 TO,Tonga,CF,Central African Republic,vr,,wikipedia,TO,,,,single
 TO,Tonga,TD,Chad,ev,90,wikipedia,TO,,,,single
 TO,Tonga,CL,Chile,vf,90,wikipedia,TO,,,,agree
-TO,Tonga,CN,China,vf,30,wikipedia,TO,,,,agree
+TO,Tonga,CN,China,vf,30,wikipedia,TO,,,,single
 TO,Tonga,CO,Colombia,ev,90,wikipedia,TO,,,,single
 TO,Tonga,KM,Comoros,voa,45,wikipedia,TO,,,,single
 TO,Tonga,CG,Republic of the Congo,vr,,wikipedia,TO,,,,single
@@ -37549,7 +37549,7 @@ UA,Ukraine,CA,Canada,vr,,wikipedia,UA,,,,official
 UA,Ukraine,CF,Central African Republic,vr,,wikipedia,UA,,,,single
 UA,Ukraine,TD,Chad,ev,90,wikipedia,UA,,,,single
 UA,Ukraine,CL,Chile,vf,90,wikipedia,UA,,,,agree
-UA,Ukraine,CN,China,vr,,wikipedia,UA,,,,conflict
+UA,Ukraine,CN,China,vr,,wikipedia,UA,,,,single
 UA,Ukraine,CO,Colombia,vf,90,wikipedia,UA,,,,agree
 UA,Ukraine,KM,Comoros,voa,45,wikipedia,UA,,,,single
 UA,Ukraine,CG,Republic of the Congo,vr,,wikipedia,UA,,,,single
@@ -37959,7 +37959,7 @@ US,United States,CA,Canada,vf,180,wikipedia,US,,,,official
 US,United States,CF,Central African Republic,vr,,wikipedia,US,,,,single
 US,United States,TD,Chad,ban,,wikipedia,US,,,,single
 US,United States,CL,Chile,vf,90,wikipedia,US,,,,agree
-US,United States,CN,China,vr,,wikipedia,US,,,,conflict
+US,United States,CN,China,vr,,wikipedia,US,,,,single
 US,United States,CO,Colombia,vf,90,wikipedia,US,,,,agree
 US,United States,KM,Comoros,voa,45,wikipedia,US,,,,single
 US,United States,CG,Republic of the Congo,vr,,wikipedia,US,,,,single
@@ -38164,7 +38164,7 @@ UY,Uruguay,CA,Canada,vr,,wikipedia,UY,,,,official
 UY,Uruguay,CF,Central African Republic,vr,,wikipedia,UY,,,,single
 UY,Uruguay,TD,Chad,vr,,wikipedia,UY,,,,single
 UY,Uruguay,CL,Chile,idc,90,wikipedia,UY,,,,agree
-UY,Uruguay,CN,China,vf,30,wikipedia,UY,,,,agree
+UY,Uruguay,CN,China,vf,30,wikipedia,UY,,,,single
 UY,Uruguay,CO,Colombia,idc,90,wikipedia,UY,,,,agree
 UY,Uruguay,KM,Comoros,voa,45,wikipedia,UY,,,,single
 UY,Uruguay,CG,Republic of the Congo,vr,,wikipedia,UY,,,,single
@@ -38369,7 +38369,7 @@ UZ,Uzbekistan,CA,Canada,vr,,wikipedia,UZ,,,,official
 UZ,Uzbekistan,CF,Central African Republic,vr,,wikipedia,UZ,,,,single
 UZ,Uzbekistan,TD,Chad,vr,,wikipedia,UZ,,,,single
 UZ,Uzbekistan,CL,Chile,vr,,wikipedia,UZ,,,,single
-UZ,Uzbekistan,CN,China,vf,30,wikipedia,UZ,,,,agree
+UZ,Uzbekistan,CN,China,vf,30,wikipedia,UZ,,,,single
 UZ,Uzbekistan,CO,Colombia,ev,,wikipedia,UZ,,,,single
 UZ,Uzbekistan,KM,Comoros,voa,,wikipedia,UZ,,,,single
 UZ,Uzbekistan,CG,Republic of the Congo,vr,,wikipedia,UZ,,,,single
@@ -39014,7 +39014,7 @@ VE,Venezuela,GA,Gabon,ev,90,wikipedia,VE,,,,single
 VE,Venezuela,GM,Gambia,vr,90,wikipedia,VE,,,,single
 VE,Venezuela,GE,Georgia,vr,,wikipedia,VE,,,,single
 VE,Venezuela,DE,Germany,vf,90,wikipedia,VE,,,,official
-VE,Venezuela,GH,Ghana,vr,,wikipedia,VE,,,,single
+VE,Venezuela,GH,Ghana,ev,,wikipedia,VE,2026-12-17,,,single
 VE,Venezuela,GR,Greece,vf,90,wikipedia,VE,,,,official
 VE,Venezuela,GD,Grenada,vf,90,wikipedia,VE,,,,agree
 VE,Venezuela,GT,Guatemala,vr,,wikipedia,VE,,,,single
@@ -39189,7 +39189,7 @@ VN,Vietnam,CA,Canada,vr,,wikipedia,VN,,,,official
 VN,Vietnam,CF,Central African Republic,vr,,wikipedia,VN,,,,single
 VN,Vietnam,TD,Chad,ev,,wikipedia,VN,,,,single
 VN,Vietnam,CL,Chile,vf,90,wikipedia,VN,,,,agree
-VN,Vietnam,CN,China,vr,,wikipedia,VN,,,,conflict
+VN,Vietnam,CN,China,vr,,wikipedia,VN,,,,single
 VN,Vietnam,CO,Colombia,ev,,wikipedia,VN,,,,conflict
 VN,Vietnam,KM,Comoros,voa,45,wikipedia,VN,,,,single
 VN,Vietnam,CG,Republic of the Congo,vr,,wikipedia,VN,,,,single
@@ -39599,7 +39599,7 @@ WS,Samoa,CA,Canada,eta,180,wikipedia,WS,,,,official
 WS,Samoa,CF,Central African Republic,vr,,wikipedia,WS,,,,single
 WS,Samoa,TD,Chad,vr,,wikipedia,WS,,,,single
 WS,Samoa,CL,Chile,ev,,wikipedia,WS,,,,single
-WS,Samoa,CN,China,vf,30,wikipedia,WS,,,,agree
+WS,Samoa,CN,China,vf,30,wikipedia,WS,,,,single
 WS,Samoa,CO,Colombia,vf,180,wikipedia,WS,,,,agree
 WS,Samoa,KM,Comoros,voa,45,wikipedia,WS,,,,single
 WS,Samoa,CG,Republic of the Congo,vr,,wikipedia,WS,,,,single

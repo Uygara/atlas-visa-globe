@@ -8,6 +8,14 @@
 
 window.CHANGELOG = [
   {
+    date: "2026-12-17",
+    title: "VE → GH: vr → ev",
+    affects: { dest: "GH", passports: ["VE"] },
+    statusFrom: "vr", statusTo: "ev",
+    detectedAt: "2026-12-17T17:25:38Z",
+    source: {"page":"Visa_requirements_for_Venezuelan_citizens","revid":1392075149,"editedAt":"2026-12-17T15:29:38Z"},
+  },
+  {
     date: "2026-12-16",
     title: "JP → AZ: ev → vf",
     affects: { dest: "AZ", passports: ["JP"] },

@@ -24155,7 +24155,7 @@ const RAW_PASSPORTS = {
           ],
           "then": "vf",
           "days": 90,
-          "note": "Visa-free entry for up to 90 days for valid USA, United Kingdom or Schengen Member State ('C' or 'D' visa) visa holders."
+          "note": "Visa-free entry for up to 90 days for valid United States, United Kingdom or Schengen Member State ('C' or 'D' visa) visa holders."
         }
       ],
       "MX": [
@@ -24167,7 +24167,7 @@ const RAW_PASSPORTS = {
           ],
           "then": "vf",
           "days": 180,
-          "note": "Electronic permit gives the right to enter the country only by air.\n180 days visa-free for valid Canada, Japan, USA, United Kingdom or a Schengen Member State visa holders."
+          "note": "Electronic permit gives the right to enter the country only by air.\n180 days visa-free for valid Canada, Japan, United States, United Kingdom or a Schengen Member State visa holders."
         }
       ],
       "MK": [
@@ -24179,7 +24179,7 @@ const RAW_PASSPORTS = {
           ],
           "then": "vf",
           "days": 15,
-          "note": "Visa-free entry for up to 15 days for valid USA, United Kingdom or Schengen Member State (multiple 'C' visa) visa holders."
+          "note": "Visa-free entry for up to 15 days for valid United States, United Kingdom or Schengen Member State (multiple 'C' visa) visa holders."
         }
       ],
       "PF": [
@@ -70350,6 +70350,7 @@ const RAW_PASSPORTS = {
         "GA",
         90
       ],
+      "GH",
       [
         "GN",
         90
@@ -70559,7 +70560,6 @@ const RAW_PASSPORTS = {
         90
       ],
       "GE",
-      "GH",
       "GT",
       "GY",
       "HN",
