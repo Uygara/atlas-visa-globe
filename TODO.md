@@ -63,7 +63,6 @@
       deneme) + tek seferlik Schengen dosyası 149 ₺ (uygar5.gumroad.com/l/schengen-dosyasi). Kendi pasaportunun bildirimleri
       ücretsiz; izlenen ülkeler Plus. Teklif penceresi ziyaretçi değer aldıktan sonra açılır. Günlük e-postada "Satış hunisi".
       **Uygar: reklam bütçesini söyle (~100-150 $).** 17 Ocak kararı: 3+ ücretli → büyüt, 0 → sat ya da hobi.
-      Sırada: Plus sayfasına örnek dosya görseli; es/de/fr/ar bildirim metinleri hâlâ "izlenen ülke" diyor (Plus'a özel oldu).
 - [ ] **P1 · Travelpayouts onaylandı (4 Aralık)**: Uygar EKTA'ya "Connect" der, marker numarasını yazar; Claude EKTA
       bağlantılarını Schengen dışı ülke sayfalarına koyar.
 - [ ] **P1 · Tradedoubler (AXA) yanıt yok (30 Kasım'dan beri)**: Uygar panelden AXA Schengen'e (285301) "Apply" der ve

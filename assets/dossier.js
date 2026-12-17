@@ -105,9 +105,10 @@
     const routeEn = route.map((s) => `${esc(s.city)}, ${cEn(s.country)} (${s.nights} ${s.nights === 1 ? "night" : "nights"})`).join("; ");
     const routeTr = route.map((s) => `${esc(s.city)}, ${cTr(s.country)} (${s.nights} gece)`).join("; ");
     const back = fEn(addDays(to, 1)), backTr = fTr(addDays(to, 1));
-    const work = esc(v.work);
+    const work = esc((v.work || "").trim());
+    const workEnd = work.replace(/\.+$/, ""); // the sentence adds its own full stop: "A.Ş." must not become "A.Ş.."
     const stEn = {
-      employed: `I am employed${work ? " at " + work : ""}. ${v.leave === "yes" ? "My employer has approved my leave for these dates (letter attached)" : "My employer's leave letter for these dates is attached"}, and I will return to work on ${back}.`,
+      employed: `I am employed${work ? " at " + workEnd : ""}. ${v.leave === "yes" ? "My employer has approved my leave for these dates (letter attached)" : "My employer's leave letter for these dates is attached"}, and I will return to work on ${back}.`,
       "self-employed": `I run my own business${work ? " (" + work + ")" : ""}. Proof of my business activity is attached, and I will resume work on ${back}.`,
       student: `I am a student${work ? " at " + work : ""}. My student certificate is attached, and I will continue my studies after the trip.`,
       retired: `I am retired${work ? " (" + work + ")" : ""}. Proof of my pension is attached.`,

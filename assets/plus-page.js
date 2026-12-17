@@ -25,6 +25,7 @@
     gone: "Bu üyelik sona ermiş ya da ödemesi alınamamış.",
     net: "Gumroad'a ulaşılamadı. Biraz sonra tekrar dene.",
     onH: "Plus bu cihazda açık", onP: "Üyelik e-postası: ", open: "Aç", off: "Bu cihazda kapat",
+    sample: "Örnek bir dosyadan iki sayfa: niyet mektubu ve gün gün seyahat planı. Kişi ve bilgiler örnektir.",
     faqH: "Sık sorulanlar",
     faq: [
       ["7 gün sonra ne olur?", "Deneme bitince Gumroad, ödeme sırasında girdiğin karttan seçtiğin planın ücretini çeker: aylık ya da yıllık. Deneme süresinde iptal edersen hiç ödeme alınmaz."],
@@ -54,6 +55,7 @@
     gone: "This membership has ended or its payment failed.",
     net: "Could not reach Gumroad. Try again in a minute.",
     onH: "Plus is on for this device", onP: "Membership email: ", open: "Open", off: "Turn off on this device",
+    sample: "Two pages from a sample file: the cover letter and the day-by-day itinerary. The person and details are made up.",
     faqH: "Questions",
     faq: [
       ["What happens after 7 days?", "When the trial ends, Gumroad charges the card you entered for the plan you picked, monthly or yearly. Cancel during the trial and you pay nothing."],
@@ -85,6 +87,7 @@
     ".pl-row{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}",
     ".pl-row input{flex:1 1 280px;padding:10px 12px;border:1px solid var(--rule-strong);border-radius:8px;font:inherit;text-transform:uppercase}",
     ".pl-row button,.pl-btn{padding:10px 18px;border-radius:8px;border:1px solid var(--accent);background:var(--paper-raised);color:var(--accent);font-weight:600;cursor:pointer}",
+    ".pl-sample{margin:24px 0 8px}.pl-sample img{display:block;width:100%;height:auto;border-radius:8px}.pl-sample figcaption{margin-top:6px;font-size:var(--fs-sm,14px);color:var(--ink-3,#5b6672)}",
     ".pl-faq{margin-top:40px}.pl-faq h3{font-size:var(--fs-md,17px);margin:18px 0 4px}.pl-faq p{margin:0;color:var(--ink-2,#3a434d)}",
     ".pl-msg{margin-top:10px;font-size:var(--fs-sm,14px)}.pl-msg.is-risk{color:var(--vr)}",
     ".pl-on a{font-weight:600}",
@@ -113,6 +116,7 @@
       return;
     }
     root.innerHTML = "<h1>" + esc(T.h1) + "</h1>" + '<p class="pl-lead">' + esc(T.lead) + "</p>" + feats +
+      '<figure class="pl-sample"><img src="/assets/plus-sample.jpg" width="1192" height="566" loading="lazy" alt="' + esc(T.sample) + '"><figcaption>' + esc(T.sample) + "</figcaption></figure>" +
       '<div class="pl-plans">' +
         '<div class="pl-plan is-best"><span class="pl-best">' + esc(T.best) + "</span><h2>" + esc(T.yearly) + '</h2><p class="pl-p">' + esc(T.yearlyPrice) + "</p><p>" + esc(T.yearlyNote) + "</p></div>" +
         '<div class="pl-plan"><h2>' + esc(T.monthly) + '</h2><p class="pl-p">' + esc(T.monthlyPrice) + "</p><p>" + esc(T.monthlyNote) + "</p></div>" +
