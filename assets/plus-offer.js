@@ -9,8 +9,25 @@
 (function () {
   "use strict";
   var LIVE = true;
-  var CHECKOUT_URL = "https://uygar5.gumroad.com/l/plus?wanted=true";   // Gumroad membership: 4.99 EUR/month or 29 EUR/year, 7-day trial
-  var PRODUCT_ID = "uxf-1dZsvQGSqxVXnYajsA==";               // Gumroad product id for the license API (public by design)
+  // One Gumroad membership per currency (same tier, 7-day trial, 30-day refund). Product ids are public by design.
+  //   TRY for Turkey (Turkish pages or an Istanbul clock), EUR for European clocks, USD for everyone else.
+  var PLANS = {
+    TRY: { url: "https://uygar5.gumroad.com/l/plus-tr?wanted=true", id: "n3Lygwc2ByJhL4o3ZQ4wWw==", m: 99, y: 599, sym: "₺", after: true, dec: ",", save: 50 },
+    EUR: { url: "https://uygar5.gumroad.com/l/plus?wanted=true", id: "uxf-1dZsvQGSqxVXnYajsA==", m: 4.99, y: 29, sym: "€", after: false, save: 51 },
+    USD: { url: "https://uygar5.gumroad.com/l/plus-usd?wanted=true", id: "q76UeycBZUdGvaxkcZygxg==", m: 4.99, y: 29, sym: "$", after: false, save: 51 }
+  };
+  var TZ = ""; try { TZ = Intl.DateTimeFormat().resolvedOptions().timeZone || ""; } catch (e) {}
+  var CUR = (/^\/tr(\/|$)/.test(location.pathname) || TZ === "Europe/Istanbul" || TZ === "Asia/Istanbul") ? "TRY"
+    : (/^Europe\//.test(TZ) || /^Atlantic\/(Canary|Madeira|Azores|Reykjavik)$/.test(TZ)) ? "EUR" : "USD";
+  var PLAN = PLANS[CUR];
+  var CHECKOUT_URL = PLAN.url;
+  // Money in the page language: "49,92 ₺" / "€2.42" / "$2.42". Whole numbers stay whole.
+  function money(n, tr) {
+    var s = (Math.round(n * 100) % 100 === 0) ? String(Math.round(n)) : n.toFixed(2);
+    if (tr) s = s.replace(".", ",");
+    if (PLAN.after) return s + " " + PLAN.sym;
+    return tr ? s + " " + PLAN.sym : PLAN.sym + s;
+  }
   var DELAY_MS = 800;   // shown at the start of every visit (owner, 17 Dec 2026), once per browser session
   var RECHECK_DAYS = 3;
 
@@ -22,8 +39,9 @@
   // not tamper-proof. Re-checked every RECHECK_DAYS; a network error keeps the last answer.
   function readPlus() { try { return JSON.parse(ls.getItem("atlas.plus") || "null"); } catch (e) { return null; } }
   function writePlus(v) { try { if (v) ls.setItem("atlas.plus", JSON.stringify(v)); else ls.removeItem("atlas.plus"); } catch (e) {} }
-  function verify(key) {
-    var body = new URLSearchParams({ product_id: PRODUCT_ID, license_key: String(key || "").trim(), increment_uses_count: "false" });
+  // A key belongs to one of the three products: try each until one knows it.
+  function verifyOne(id, key) {
+    var body = new URLSearchParams({ product_id: id, license_key: String(key || "").trim(), increment_uses_count: "false" });
     return fetch("https://api.gumroad.com/v2/licenses/verify", { method: "POST", body: body })
       .then(function (r) { return r.json(); })
       .then(function (j) {
@@ -32,6 +50,14 @@
           !p.subscription_ended_at && !p.subscription_failed_at;
         return { ok: ok, email: p.email || "", found: !!(j && j.success) };
       });
+  }
+  function verify(key) {
+    var ids = [PLAN.id].concat(Object.keys(PLANS).map(function (c) { return PLANS[c].id; }).filter(function (i) { return i !== PLAN.id; }));
+    var i = 0;
+    function next() {
+      return verifyOne(ids[i], key).then(function (r) { i++; return r.found || i >= ids.length ? r : next(); });
+    }
+    return next();
   }
   // Checkout opens on our own page: Gumroad's overlay script turns links to the product into an
   // in-page payment window (card, PayPal, Apple/Google Pay). Loaded only when the offer is shown.
@@ -45,6 +71,10 @@
     active: function () { var p = ls && readPlus(); return !!(p && p.ok); },
     status: function () { return ls ? readPlus() : null; },
     checkoutUrl: CHECKOUT_URL,
+    currency: CUR,
+    priceText: function (tr) {
+      return { month: money(PLAN.m, tr), year: money(PLAN.y, tr), yearPerMonth: money(Math.round(PLAN.y / 12 * 100) / 100, tr), save: PLAN.save };
+    },
     activate: function (key) {
       return verify(key).then(function (r) {
         if (r.ok) writePlus({ k: String(key).trim(), ok: true, at: Date.now(), email: r.email });
@@ -68,7 +98,7 @@
   if (isMember) return;                                                 // members see no offer and no tags
   if (!LIVE && !preview) return;
   if (window.Capacitor) return;                                         // not inside the phone app (store rules)
-  if (/^\/(tr\/)?(go|embed|account)\//.test(location.pathname)) return;
+  if (/^\/(tr\/)?(go|embed|account|plus)\//.test(location.pathname)) return;
 
   var isTr = /^\/tr(\/|$)/.test(location.pathname) || document.documentElement.lang === "tr";
   var T = isTr ? {
@@ -79,7 +109,7 @@
       ["Kural değişince bildirim", "Pasaportun ya da kaydettiğin bir ülke için giriş kuralı değiştiğinde haber verir."],
       ["Schengen 90/180 kaydın", "Seyahatlerini bir kez gir, kalan günlerini her zaman gör."]
     ],
-    price: "Ayda 2,42 €", priceNote: "Yıllık ödemede (29 €). Aylık ödersen ayda 4,99 €.",
+    price: "Ayda " + money(Math.round(PLAN.y / 12 * 100) / 100, true), priceNote: "Yıllık ödemede (" + money(PLAN.y, true) + "). Aylık ödersen ayda " + money(PLAN.m, true) + ".",
     trial: "İlk 7 gün ücretsiz. İstediğin zaman iptal et, 30 gün içinde paran iade.",
     go: "7 gün ücretsiz dene", later: "Şimdi değil", close: "Kapat", have: "Plus'ın var mı? Etkinleştir",
     soon: "Önizleme: ödeme yakında açılıyor.", tag: "Plus"
@@ -91,7 +121,7 @@
       ["Alerts when a rule changes", "A message when an entry rule changes for your passport or a country you saved."],
       ["Your Schengen 90/180 log", "Enter your trips once and always see the days you have left."]
     ],
-    price: "€2.42 a month", priceNote: "Billed yearly (€29). Or €4.99 month to month.",
+    price: money(Math.round(PLAN.y / 12 * 100) / 100) + " a month", priceNote: "Billed yearly (" + money(PLAN.y) + "). Or " + money(PLAN.m) + " month to month.",
     trial: "First 7 days free. Cancel any time, money back within 30 days.",
     go: "Try 7 days free", later: "Not now", close: "Close", have: "Already have Plus? Activate it",
     soon: "Preview: payments open soon.", tag: "Plus"

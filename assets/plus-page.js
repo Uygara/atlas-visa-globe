@@ -1,8 +1,10 @@
 // /plus/ and /tr/plus/: plans, the Gumroad buy link and license activation for travelnow Plus.
 // Membership state lives in assets/plus-offer.js (window.atlasPlus), loaded by analytics.js.
-(function () {
+(function boot() {
   "use strict";
+  if (!window.atlasPlus) { setTimeout(boot, 100); return; }
   var tr = document.documentElement.lang === "tr";
+  var P0 = window.atlasPlus && window.atlasPlus.priceText ? window.atlasPlus.priceText(tr) : { month: "€4.99", year: "€29", yearPerMonth: "€2.42", save: 51 };
   var T = tr ? {
     h1: "travelnow Plus",
     lead: "Sık seyahat edenler ve vize başvurusu yapanlar için üç araç.",
@@ -11,8 +13,8 @@
       ["Kural değişince bildirim", "Pasaportun ya da izlediğin bir ülke için giriş kuralı değiştiğinde telefonuna veya tarayıcına bildirim gelir.", "/tr/alerts/"],
       ["Schengen 90/180 kaydın hesabında", "Seyahatlerin hesabına kaydedilir; telefonda ve bilgisayarda kalan günlerini görürsün.", "/tr/schengen-calculator/"]
     ],
-    yearly: "Yıllık", yearlyPrice: "Ayda 2,42 €", yearlyNote: "Yılda 29 € ödenir. Aylığa göre %51 daha ucuz.",
-    monthly: "Aylık", monthlyPrice: "Ayda 4,99 €", monthlyNote: "İstediğin ay bırak.",
+    yearly: "Yıllık", yearlyPrice: "Ayda " + P0.yearPerMonth, yearlyNote: "Yılda " + P0.year + " ödenir. Aylığa göre %" + P0.save + " daha ucuz.",
+    monthly: "Aylık", monthlyPrice: "Ayda " + P0.month, monthlyNote: "İstediğin ay bırak.",
     best: "En avantajlı",
     trial: "İlk 7 gün ücretsiz. İstediğin zaman iptal edebilirsin; 30 gün içinde paran iade edilir. Ödeme Gumroad üzerinden alınır.",
     go: "7 gün ücretsiz dene",
@@ -31,8 +33,8 @@
       ["Alerts when a rule changes", "A notification on your phone or browser when an entry rule changes for your passport or a country you watch.", "/alerts/"],
       ["Your Schengen 90/180 log in your account", "Your trips are saved to your account, so you see the days you have left on your phone and your computer.", "/schengen-calculator/"]
     ],
-    yearly: "Yearly", yearlyPrice: "€2.42 a month", yearlyNote: "€29 billed once a year. 51% less than monthly.",
-    monthly: "Monthly", monthlyPrice: "€4.99 a month", monthlyNote: "Stop in any month.",
+    yearly: "Yearly", yearlyPrice: P0.yearPerMonth + " a month", yearlyNote: P0.year + " billed once a year. " + P0.save + "% less than monthly.",
+    monthly: "Monthly", monthlyPrice: P0.month + " a month", monthlyNote: "Stop in any month.",
     best: "Best value",
     trial: "First 7 days free. Cancel any time; money back within 30 days. Payment is handled by Gumroad.",
     go: "Try 7 days free",
@@ -77,7 +79,6 @@
   function render() {
     var root = document.getElementById("plus-root"), P = window.atlasPlus;
     if (!root) return;
-    if (!P) { setTimeout(render, 150); return; }
     if (!document.getElementById("pl-css")) { var st = document.createElement("style"); st.id = "pl-css"; st.textContent = CSS; document.head.appendChild(st); }
     var feats = '<ul class="pl-f">' + T.f.map(function (x) {
       return "<li>" + CHECK + "<div><b>" + esc(x[0]) + "</b><span>" + esc(x[1]) + "</span></div></li>";

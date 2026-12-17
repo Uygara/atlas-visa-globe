@@ -3,7 +3,7 @@
 # change. The page body is rendered by assets/plus-page.js. Usage: python3 tools/make-plus-pages.py
 import re, pathlib
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-STAMP = "20261217d"
+STAMP = "20261217e"
 
 def chrome(src_path):
     src = (ROOT / src_path).read_text(encoding="utf-8").replace("\r\n", "\n")
