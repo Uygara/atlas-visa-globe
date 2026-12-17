@@ -22,12 +22,14 @@
     "atlas.panel.seen",      // ms timestamp: when the travel panel's change list was last viewed
     "atlas.trips",           // travel planner: saved trips with dates and checklist ticks (assets/trips-core.js)
     "atlas.plus",            // travelnow Plus license (assets/plus-offer.js); the push job verifies it with Gumroad
+    "atlas.dosya",           // one-time Schengen file license (assets/plus-offer.js): the builder opens on every signed-in device
     // NOT synced on purpose: "atlas.passport.expiry" (passport expiry month for the validity check) stays on the device.
   ];
   // JSON arrays that are merged item-by-item the first time a device that
   // already had data joins an account, so nothing saved before signing in is lost.
   var PLUS_KEYS = { "atlas.schengen.trips": true };
-  function plusOn() { try { var p = JSON.parse(root.localStorage.getItem("atlas.plus") || "null"); return !!(p && p.ok); } catch (e) { return false; } }
+  function okRaw(raw) { try { var p = JSON.parse(raw || "null"); return !!(p && p.ok); } catch (e) { return false; } }
+  function plusOn() { return okRaw(root.localStorage.getItem("atlas.plus")); }
   var LIST_KEYS = { "atlas.watchlist": true, "atlas.passports": true };
 
   function parseList(raw) {
@@ -41,10 +43,12 @@
   function merge(local, cloud) {
     local = local || {}; cloud = cloud || {};
     var merged = {}, toLocal = [], toCloud = false;
+    // A new device learns about Plus from the account in this same merge, so trips come along at once.
+    var member = root.localStorage ? (plusOn() || okRaw(cloud["atlas.plus"] && cloud["atlas.plus"].v)) : true;
     SYNC_KEYS.forEach(function (k) {
       // Keeping Schengen trips in the account is a Plus feature (17 Dec 2026). In the browser,
       // a non-member's trips stay on the device; Node tests have no localStorage and sync all.
-      if (PLUS_KEYS[k] && root.localStorage && !plusOn()) return;
+      if (PLUS_KEYS[k] && !member) return;
       var l = local[k], c = cloud[k];
       if (!l && !c) return;
       if (l && !c) { merged[k] = l; if (l.v != null) toCloud = true; return; }
