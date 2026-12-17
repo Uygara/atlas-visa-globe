@@ -125,6 +125,8 @@ const CHROME_LINES = [
   /^(Number of views|Counter|Visitors?|Views)\s*[:：]\s*[\d,.\s]+$/i,
   /^(Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday)\s*:\s*\w+ \d{1,2}, \d{4} - \d{1,2}[.:]\d{2}\s*[ap]m$/i,
   /^Last updated:\s*\d{1,2}\.\d{1,2}\.\d{4}\.?$/i,
+  // gov.mo republish stamp ("Last modified: 2026-12-17 17:22", issue #98).
+  /^Last modified:\s*\d{4}-\d{2}-\d{2} \d{1,2}:\d{2}$/i,
   /^imunify-bot-check$/i,
   // Bare news-feed dates ("4 December 2026"), e.g. the fm.gov.om sidebar (issue #62).
   /^\d{1,2} (January|February|March|April|May|June|July|August|September|October|November|December) \d{4}$/i,

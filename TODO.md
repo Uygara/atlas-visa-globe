@@ -25,6 +25,10 @@
    DHA resmî listesi okunamadı, bizde CG→ZA `ev` duruyor. DHA ETA/e-Vize listesinden doğrula.
    **Uganda → BAE diplomatik/hizmet pasaportu vizesiz (10 Şubat 2026'dan beri, #86):** Uganda Dışişleri açıklaması (UBC, 18 Şubat).
    Diplomatik veri Wikipedia'dan geliyor ve override yolu yok; Wikipedia güncellenince kendiliğinden düzelir (P3).
+   **Azerbaycan ↔ Kolombiya (#98):** 23 Eylül imza, nota değişiminden sonra yürürlüğe girecek. 14 Aralık haberleri gelecek
+   zamanlı, AZ Dışişleri vizesiz listesinde Kolombiya yok (17 Aralık). Yürürlük tarihi Azertac/AZ Dışişleri'nde çıkınca CO→AZ `vf` uygula.
+   **Tayland turist giriş ücreti 450 THB (#98):** Bakanlar Kurulu 15 Aralık'ta taslağı onayladı; Resmî Gazete yayımından 180 gün
+   sonra havadan girişte başlar (kara/deniz bir yıl sonra). Yayım tarihini ratchakitcha.soc.go.th'den doğrula; vize durumu değişmiyor, TH notuna eklenir.
    **Çapraz kontrol:** `node backend/cross-check.js --print 20`. Resmî sayfa çelişkileri ilk sırada (BZ→UZ, BJ/HT/VU→MW, PS→ZA).
    Resmî sayfa listesi büyütme: `data/official-pages.json`te `blocked` olmayan, çok ülke adı geçen sayfalara (AE, QA, OM, TW, IN,
    MY tablo biçiminde) `status/start/end` ekle; HK tablosu gibi satır satır olanlar için `DEST_ENTRY` deseni (visa-overrides).
