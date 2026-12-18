@@ -91,6 +91,8 @@ function run({ now = new Date() } = {}) {
     if (n >= 3 && same / n < TRUST) unreliableLists[d] = +(same / n).toFixed(2);
   }
   const counts = { official: 0, agree: 0, single: 0, conflict: 0 };
+  // Pairs a person or the triage settled on the official source (docs/RULE-WATCH.md).
+  const reviews = (readJson("conflict-reviews.json", {}).reviews) || {};
   const conflicts = [];
   const confidence = {};
   for (const p of Object.keys(snap).sort()) {
@@ -122,7 +124,8 @@ function run({ now = new Date() } = {}) {
         const destNewer = dl.editedAt && sp.editedAt ? dl.editedAt > sp.editedAt : null;
         const strong = (de && ((CLASS[de.status] === "vf" && ["vr", "ev"].includes(pubC)) || (pubC === "vf" && ["vr", "ev"].includes(CLASS[de.status])))) ||
           (opStatus && CLASS[opStatus] !== pubC);
-        conflicts.push({ p, d, published: pub.status, days: pub.days == null ? null : pub.days, passportPage: wpP,
+        const rv = reviews[`${p}>${d}>${opStatus || (de && de.status) || "absent"}`];
+        conflicts.push({ reviewed: rv ? rv.verdict : undefined, p, d, published: pub.status, days: pub.days == null ? null : pub.days, passportPage: wpP,
           other: opStatus || (de && de.status) || "absent", why, strong: !!strong,
           passportEditedAt: sp.editedAt || null, destEditedAt: dl.editedAt || null, destNewer,
           destPage: dl.page || null, officialUrl: opStatus ? op.url : null });

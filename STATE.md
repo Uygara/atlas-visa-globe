@@ -83,6 +83,10 @@ EN in those four (engine ready — just add dict entries).
   except TR/AZ (TR answer was already right). audit-data.js section 5: no hand-typed variant rows, every map
   sourced, MFA file fresh, known answers, TR ordinary vs MFA column (6 open conflicts warn, new ones fail).
   Gotchas: MFA reachable from runners and Chrome only; `node backend/test-tr-mfa.js` covers the parser.
+  Later same day: conflicts found by cross-check were reported once and then forgotten (93 strong ones open).
+  Now the rule-change issue lists the oldest ten every day until each is settled (override, or verdict in
+  data/conflict-reviews.json); where an official source is stricter, backend/source-conflicts.js makes the
+  map show the stricter answer with a note. Wikipedia-only conflicts never repaint (they are misread too often).
 
 - **Round 47 (2026-12-17 night: Plus review fixes):** offer window opens after value (map action, 2nd page, 60% scroll,
   40 s), never on the landing screen; non-Turkish visitors no longer see the TR-only file. One-time Schengen file 149 TL

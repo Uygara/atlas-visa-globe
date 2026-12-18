@@ -1,0 +1,4 @@
+{
+ "_readme": "Pairs where two sources disagree (data/cross-check.json) and someone read the official source. Key: PASSPORT>DEST>other-status. verdict: ours-right (our answer stands) or fixed (override added). A reviewed pair leaves the backlog until the other source changes its answer. Written by the rule-watch triage, docs/RULE-WATCH.md.",
+ "reviews": {}
+}

@@ -6,10 +6,10 @@
 
 ## ▶ Yeni oturumda buradan başla
 
-0000. **Türk pasaportu, Dışişleri listesiyle açık çelişkiler (18 Aralık):** sitede vizesiz görünen ama Dışişleri'nin
-   "vize gerekli" dediği 5 ülke (FM GM GQ SR VC) ve DO (site vizesiz, Dışişleri havalimanında 30 günlük vize). Her biri için
-   hedef ülkenin kendi resmî listesini oku; kim haklıysa o: Dışişleri haklıysa `TR_MFA_ROWS`'a ekle, sonra `tools/audit-data.js`
-   içindeki `OPEN` listesinden sil. Yeni bir çelişki çıkarsa denetim artık kendisi kırmızı veriyor.
+0000. **Kaynak çelişkileri kuyruğu (18 Aralık):** 93 güçlü çelişki + Dışişleri listesinin sitenin vizesiz dediği 6 ülke
+   (DO FM GM GQ SR VC). Kural takibi issue'su her gün en eski 10'unu listeliyor; her triage o 10'u resmî kaynaktan okuyup
+   ya override ekler ya `data/conflict-reviews.json`'a "ours-right" yazar (`docs/RULE-WATCH.md`). Resmî kaynak daha sıkıysa
+   harita zaten sıkı cevabı gösteriyor. Hedef: Ocak başında güçlü çelişki sayısı 0. Sayı `tools/audit-data.js` çıktısında.
 000. **Trafik planı (`docs/TRAFFIC-PLAN.md`):** her pazartesi "Ölçüm" tablosuna bir satır ekle. Veri:
    `gh api repos/Uygara/atlas-visa-globe/releases --jq '.[]|select(.name=="search-report").body'` (haftalık tık/gösterim +
    dizine girme örneklemi) ve daily-report. Karar 1 4 Aralık'ta erken alındı (1. parti %90 dizinde): 2. parti (PK BD EG GH KE VN)
