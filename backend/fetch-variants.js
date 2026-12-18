@@ -88,10 +88,18 @@ function groupOf(text) {
 // ── which passport kinds ─────────────────────────────────────────────────
 // D = diplomatic → variant "diplomatik"; everything else (official, service,
 // special, consular, public affairs) → variant "hizmet".
+// A clause that ties the exemption to a condition the map cannot show. Ireland: "Holders of
+// diplomatic passports, as well as holders of official, service, special and public affairs
+// passports travelling with a government minister on an official visit" → diplomatic only.
+// Without this, every nationality on Ireland's list showed Ireland visa-free for service passports.
+const CONDITION_CLAUSE = /travell?ing (?:with|as part)|accompan|on (?:an? )?official (?:visit|mission|business|duty)|members? of (?:an? |the )?(?:official )?delegation|official purposes only/i;
 function catsFromText(t) {
-  const c = new Set(); t = (t || "").toLowerCase();
-  if (/diplomat/.test(t)) c.add("D");
-  if (/official|service|special|consular|public affairs|all (categories|non-ordinary)/.test(t)) c.add("S");
+  const c = new Set();
+  const clauses = (t || "").split(/,?\s*\bas well as\b\s*|;\s*|\.\s+/i).filter((x) => !CONDITION_CLAUSE.test(x));
+  for (const x of clauses.map((y) => y.toLowerCase())) {
+    if (/diplomat/.test(x)) c.add("D");
+    if (/official|service|special|consular|public affairs|all (categories|non-ordinary)/.test(x)) c.add("S");
+  }
   return c;
 }
 function catsFromLetters(tokens) {

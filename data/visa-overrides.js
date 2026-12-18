@@ -235,6 +235,10 @@ window.applyIdcDisplay = function (r, passportIso2, destIso2) {
 // detail card. Keyed by destination ISO2; `whenStatus` limits the note to the
 // statuses it actually applies to (omit = always). Sourced, not invented.
 window.ENTRY_CAVEATS = {
+  // Cyprus: see SCHENGEN.CY in _PERMIT_GLOBAL_UPGRADES (Cyprus MFA, read 2026-12-18 via Wikipedia).
+  CY: { whenStatus: ["vr"],
+        note: "Kıbrıs Cumhuriyeti, çift ya da çok girişli Schengen vizesi veya Schengen oturum izni olanları 180 günde 90 güne kadar vizesiz kabul ediyor. Türkiye ve Azerbaycan vatandaşları bu kuralın dışında: Schengen belgesi olsa da Kıbrıs vizesi gerekir.",
+        noteEn: "The Republic of Cyprus admits holders of a double- or multiple-entry Schengen visa or a Schengen residence permit visa-free for up to 90 days in 180. Citizens of Türkiye and Azerbaijan are excluded and need a Cypriot visa even with a Schengen document." },
   IN: { whenStatus: ["ev"],
         note: "Hindistan e-Vizesi yalnızca belirli hava/deniz limanlarından girişte geçerlidir. Kara sınırlarında (ör. Attari–Wagah) etiket vize gerekir.",
         noteEn: "India's eVisa is valid only at designated airports/seaports. Land borders (e.g. Attari–Wagah) require a sticker visa." },
@@ -604,6 +608,12 @@ window._PERMIT_GLOBAL_UPGRADES = {
     CO: { status: "vf", days: 90, only: _CO_ONLY },
     MA: { status: "ev", days: null },
     UZ: { status: "vf", days: 30, only: ["IN"] }, // Uzbekistan: Indian citizens with a multiple-entry visa.
+    // Cyprus (EU, not Schengen): a double- or multiple-entry Schengen visa or a Schengen residence
+    // permit gives 90 days in 180, except to Turkish and Azerbaijani citizens (_PERMIT_EXCLUDED.CY).
+    // Cyprus MFA "Visas" (gov.cy/en/information/visas, blocks bots) as cited by Wikipedia "Visa policy
+    // of the Schengen Area", read 2026-12-18; EU Practical Handbook for Border Guards (2022) p. 80.
+    // Missing until 2026-12-18: the code treated Cyprus like Ireland, which accepts no Schengen document.
+    CY: { status: "vf", days: 90 },
   },
   US: {
     MX: { status: "vf", days: 180 },   // Mexico: multiple-entry visa or permanent residence.
@@ -673,6 +683,7 @@ window._PERMIT_EXCLUDED = {
   BA: new Set(["XK"]),
   GE: new Set(["XK", "PS", "TW"]),
   MA: new Set(["IR", "XK", "PS", "SY", "TW", "TV"]),
+  CY: new Set(["TR", "AZ"]),
 };
 
 window.applyResidenceUpgrade = function (r, passportIso2, destIso2) {
@@ -697,8 +708,9 @@ window.applyResidenceUpgrade = function (r, passportIso2, destIso2) {
   // Schengen permit → Schengen-internal visa-free travel (90/180), regardless
   // of the per-passport visa rule. Mirrors the well-known "Schengen residence
   // permit can substitute for a short-stay visa" rule. NOTE: Schengen Area is
-  // narrower than EEA — Ireland and Cyprus are EU but NOT in Schengen, so a
-  // Schengen permit does NOT grant visa-free entry there. Bulgaria and Romania
+  // narrower than EEA. Ireland and Cyprus are EU but NOT in Schengen: Ireland accepts
+  // no Schengen document; Cyprus accepts them for most nationalities through the
+  // SCHENGEN.CY row of _PERMIT_GLOBAL_UPGRADES (not for TR or AZ). Bulgaria and Romania
   // joined Schengen in March 2024 (air/sea) and full land in 2025.
   if (held.has("SCHENGEN") &&
       (_SCHENGEN_AREA.has(destIso2) || _SCHENGEN_ADJACENT.has(destIso2) || _SCHENGEN_PERMIT_EXTRA.has(destIso2))) {

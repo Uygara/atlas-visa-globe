@@ -1,11 +1,15 @@
 # travelnow.info: açık işler
 
-> Güncelleme: 2026-12-14 · **Yalnızca açık işler.** Biten iş silinir; ne yapıldığı `STATE.md`'de. Öncelik: **P1**
+> Güncelleme: 2026-12-18 · **Yalnızca açık işler.** Biten iş silinir; ne yapıldığı `STATE.md`'de. Öncelik: **P1**
 > sıradaki, **P2** yakında, **P3** sonra. Kurallar ve oturum rutini `CLAUDE.md`'de. Mobil: `MOBILE-SETUP.md`.
 > Oturum başında: `node tools/analytics-report.js` (GA4 + Search Console, ~40 satır).
 
 ## ▶ Yeni oturumda buradan başla
 
+0000. **Türk pasaportu, Dışişleri listesiyle açık çelişkiler (18 Aralık):** sitede vizesiz görünen ama Dışişleri'nin
+   "vize gerekli" dediği 5 ülke (FM GM GQ SR VC) ve DO (site vizesiz, Dışişleri havalimanında 30 günlük vize). Her biri için
+   hedef ülkenin kendi resmî listesini oku; kim haklıysa o: Dışişleri haklıysa `TR_MFA_ROWS`'a ekle, sonra `tools/audit-data.js`
+   içindeki `OPEN` listesinden sil. Yeni bir çelişki çıkarsa denetim artık kendisi kırmızı veriyor.
 000. **Trafik planı (`docs/TRAFFIC-PLAN.md`):** her pazartesi "Ölçüm" tablosuna bir satır ekle. Veri:
    `gh api repos/Uygara/atlas-visa-globe/releases --jq '.[]|select(.name=="search-report").body'` (haftalık tık/gösterim +
    dizine girme örneklemi) ve daily-report. Karar 1 4 Aralık'ta erken alındı (1. parti %90 dizinde): 2. parti (PK BD EG GH KE VN)

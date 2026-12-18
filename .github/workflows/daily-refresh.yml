@@ -207,7 +207,7 @@ jobs:
         run: |
           git config user.name "atlas-bot"
           git config user.email "bot@users.noreply.github.com"
-          git add data/passports.js data/passports-snapshot.json data/changelog.js data/source-revisions.json data/pending-changes.json data/destination-lists.json data/official-lists.json data/cross-check.json data/visa-news.js data/transit-visa-data.js data/passport-variants-data.js data/passport-variants-gb.js data/tr-passport-types.js data/travel-advisories.js data/advisory-history/ data/advisory-changes.js data/airports.js passport/ tr/passport/ visa/ tr/visa/ reports/ tr/reports/ open-data/ sitemap.xml robots.txt
+          git add data/passports.js data/passports-snapshot.json data/changelog.js data/source-revisions.json data/pending-changes.json data/destination-lists.json data/official-lists.json data/cross-check.json data/visa-news.js data/transit-visa-data.js data/passport-variants-data.js data/passport-variants-gb.js data/tr-passport-types.js data/tr-mfa-text.json data/travel-advisories.js data/advisory-history/ data/advisory-changes.js data/airports.js passport/ tr/passport/ visa/ tr/visa/ reports/ tr/reports/ open-data/ sitemap.xml robots.txt
           if git diff --staged --quiet; then
             echo "No changes."
           else

@@ -74,6 +74,16 @@ EN in those four (engine ready — just add dict entries).
 
 ## What we did this arc, and how
 
+- **Round 48 (2026-12-18: passport-type data from the Turkish MFA):** owner found TR green passport → Ireland
+  "visa-free". Cause: the TR green/grey/black maps were a hand-written list from 23 May 2026 ("Schengen + EU",
+  source URL that does not exist), never checked; every audit covered ordinary passports only. Now
+  `backend/fetch-tr-mfa.js` (daily step) parses the ministry list per passport type (`backend/tr-mfa-parse.js`)
+  into `data/tr-passport-types.js`; hand lists deleted. fetch-variants.js drops conditional clauses ("travelling
+  with a minister"), which had put IE on 15 service-passport maps. Cyprus: Schengen permit now gives 90 days
+  except TR/AZ (TR answer was already right). audit-data.js section 5: no hand-typed variant rows, every map
+  sourced, MFA file fresh, known answers, TR ordinary vs MFA column (6 open conflicts warn, new ones fail).
+  Gotchas: MFA reachable from runners and Chrome only; `node backend/test-tr-mfa.js` covers the parser.
+
 - **Round 47 (2026-12-17 night: Plus review fixes):** offer window opens after value (map action, 2nd page, 60% scroll,
   40 s), never on the landing screen; non-Turkish visitors no longer see the TR-only file. One-time Schengen file 149 TL
   (Gumroad, key in localStorage atlas.dosya; builder gate accepts it). Alerts for your own passport are free
