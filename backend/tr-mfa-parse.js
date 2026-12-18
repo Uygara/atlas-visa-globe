@@ -174,6 +174,10 @@ function parseTrMfa(text, trNames) {
     // Sentence split on ". " followed by a capital letter (keeps "ABD Doları", "1.000").
     const sentences = b.text.split(/(?<=\.)\s+(?=['"“‘’]*[A-ZÇĞİÖŞÜ0-9'"“‘’])/);
     for (const s of sentences) {
+      // "Hollanda Antilleri (Curacao, …): …" inside the Netherlands paragraph: a territory with its
+      // own rules starts here, so nothing after it belongs to the main destination.
+      const lab = /^([^:.]{2,90}):\s/.exec(s);
+      if (lab && !/pasaport|hamil|vatandaş|ziyaret/i.test(lab[1])) break;
       if (CONDITIONAL.test(s)) continue;
       const types = typesOf(s);
       if (!types.size) continue;
