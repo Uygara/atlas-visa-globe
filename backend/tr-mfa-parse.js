@@ -28,7 +28,7 @@ const TYPE_WORDS = [
 ];
 
 // A sentence carrying one of these is a special case, not the general rule for the type.
-const CONDITIONAL = /bakan\s+heyeti|heyete?\s+dahil|resm[iî]\s+ziyaret|resm[iî]\s+g[öo]rev|transit\s+(?:vize|uçuş)|kimlik\s+kart|sigorta|akredite|g[öo]revli\s+olarak|hamili\s+e[şs]ler/i;
+const CONDITIONAL = /bakan\s+heyeti|heyete?\s+dahil|resm[iî]\s+ziyaret|resm[iî]\s+g[öo]rev|transit\s+(?:vize|uçuş)|kimlik\s+kart|sigorta|akredite|g[öo]revli\s+olarak|hamili\s+e[şs]ler|mürettebat|gemi\s+adam/i;
 
 const lowerTr = (s) => s.replace(/İ/g, "i").replace(/I/g, "ı").toLowerCase();
 
@@ -120,7 +120,7 @@ function daysOf(s) {
   let m;
   while ((m = re.exec(t)) !== null) {
     const after = t.slice(m.index + m[0].length, m.index + m[0].length + 14);
-    if (m[2] === "de" || /^\s*(içinde|içerisinde|zarfında)/.test(after)) continue; // the window, not the stay
+    if (m[2] === "de" || m[2] === "den" || m[2] === "dan" || /^\s*(içinde|içerisinde|zarfında)/.test(after)) continue; // the window, not the stay
     nums.push(Number(m[1]));
   }
   if (nums.length) return Math.min(...nums);
@@ -134,7 +134,7 @@ function outcomeOf(s) {
   const t = lowerTr(s);
   if (/vizeden\s+muaf|vize\s+muafiyeti|vize\s+uygulanma|vizesiz|eta\s+sistem\w*\s+muaf/.test(t)) return { status: "vf", days: daysOf(s) };
   if (/e-?vize|elektronik\s+vize/.test(t)) return { status: "ev", days: daysOf(s) };
-  if (/(sınır\s+kapı|havaliman|havaalan|varışta|kapıda)[^.]{0,80}vize|vize\w*\s[^.]{0,60}(sınır\s+kapı|havaliman|havaalan)/.test(t)) return { status: "voa", days: daysOf(s) };
+  if (/(sınır\s+kapı|havaliman|havaalan|varışta|kapıda)[^.]{0,80}vize|vize\w*\s[^.]{0,60}(sınır\s+kapı|havaliman|havaalan|varışta)/.test(t)) return { status: "voa", days: daysOf(s) };
   if (/vizeye\s+tabi/.test(t)) return { status: "vr", days: null };
   return null;
 }
@@ -172,7 +172,7 @@ function parseTrMfa(text, trNames) {
     const row = rows[b.iso] || (rows[b.iso] = { name: b.name, text: "" });
     row.text = (row.text + " " + b.text).trim();
     // Sentence split on ". " followed by a capital letter (keeps "ABD Doları", "1.000").
-    const sentences = b.text.split(/(?<=\.)\s+(?=[A-ZÇĞİÖŞÜ])/);
+    const sentences = b.text.split(/(?<=\.)\s+(?=['"“‘’]*[A-ZÇĞİÖŞÜ0-9'"“‘’])/);
     for (const s of sentences) {
       if (CONDITIONAL.test(s)) continue;
       const types = typesOf(s);
