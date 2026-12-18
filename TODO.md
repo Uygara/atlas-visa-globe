@@ -158,6 +158,7 @@
 - [ ] **İzle · Azerbaycan ↔ Kolombiya, Dominik C., Antigua, St Kitts (normal pasaport)**: 14 Ara 2026 Milli Meclis komisyonunda onay tasarısı (APA, Operativ); yürürlük nota değişiminden sonra, tarih yok. Azertac/Dışişleri "yürürlükte" deyince uygula (#90).
 - [ ] **İzle · Gabon (PA, ST, MY, SG vizesiz?)**: Wikipedia 14 Ara'da ekledi; DGDI e-Vize muafiyet listesi (evisa.dgdi.ga/#/exemptions) buluttan okunamadı, Temmuz 2026 listesinde bu ülkeler yok. Chrome ile oku (#90).
 - [ ] **İzle · UZ → OM 30 gün (şu an 14)**: anlaşma 17 Kas 2026 imzalandı (Özbek Dışişleri sözcüsü); yürürlük son nota değişiminden 30 gün sonra, tarih yok (gazeta.uz 19 Kas, spot.uz 15 Ara). ONA/UzA "yürürlükte" deyince override + changelog.
+- [ ] **İzle · KZ ↔ HK, MO 30 gün (şu an 14)**: GOV.KZ ve Macau GCS 17 Ara 2026'da süre "uzatılacak" dedi, yürürlük tarihi yok (#100). Resmî metin tarih verince override + changelog.
 - [ ] **İzle · Doğu Libya**: Hammad hükümetinin 178 sayılı kararı (25 Kas 2026) Türklere vize harcı muafiyeti; yalnız doğu bölgesi, resmi metin okunamadı. Ülke verisi değişmedi.
 
 - [ ] **P2 · Vize ücreti verisi**: 80 çift; yüksek trafikli rotalar için genişlet.
