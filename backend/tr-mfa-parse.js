@@ -28,7 +28,7 @@ const TYPE_WORDS = [
 ];
 
 // A sentence carrying one of these is a special case, not the general rule for the type.
-const CONDITIONAL = /bakan\s+heyeti|heyete?\s+dahil|resm[iî]\s+ziyaret|resm[iî]\s+g[öo]rev|transit|kimlik\s+kart|sigorta|akredite|g[öo]revli\s+olarak|hamili\s+e[şs]ler/i;
+const CONDITIONAL = /bakan\s+heyeti|heyete?\s+dahil|resm[iî]\s+ziyaret|resm[iî]\s+g[öo]rev|transit\s+(?:vize|uçuş)|kimlik\s+kart|sigorta|akredite|g[öo]revli\s+olarak|hamili\s+e[şs]ler/i;
 
 const lowerTr = (s) => s.replace(/İ/g, "i").replace(/I/g, "ı").toLowerCase();
 
@@ -87,6 +87,9 @@ const MFA_ALIASES = {
   "malezya": "MY", "singapur": "SG", "tayland": "TH", "filipinler": "PH", "brunei": "BN",
   "irak": "IQ", "iran": "IR", "suriye": "SY", "israil": "IL", "mısır": "EG", "libya": "LY",
   "tunus": "TN", "cezayir": "DZ", "fas": "MA", "kuveyt": "KW", "bahreyn": "BH",
+  "ekvator": "EC", "hong kong özel idare bölgesi": "HK", "makao özel idare bölgesi": "MO",
+  "komorlar birliği": "KM", "marşal adaları": "MH", "st christopher st kitts ve nevis": "KN",
+  "st vincent grenadines": "VC", "venezuella": "VE",
   "azerbaycan": "AZ", "gürcistan": "GE", "ermenistan": "AM", "ukrayna": "UA",
 };
 
@@ -129,9 +132,9 @@ function daysOf(s) {
 
 function outcomeOf(s) {
   const t = lowerTr(s);
-  if (/vizeden\s+muaf|vize\s+uygulanma|vizesiz/.test(t)) return { status: "vf", days: daysOf(s) };
+  if (/vizeden\s+muaf|vize\s+muafiyeti|vize\s+uygulanma|vizesiz|eta\s+sistem\w*\s+muaf/.test(t)) return { status: "vf", days: daysOf(s) };
   if (/e-?vize|elektronik\s+vize/.test(t)) return { status: "ev", days: daysOf(s) };
-  if (/(sınır\s+kapı|havaliman|havaalan|varışta|kapıda)[^.]{0,80}vize/.test(t)) return { status: "voa", days: daysOf(s) };
+  if (/(sınır\s+kapı|havaliman|havaalan|varışta|kapıda)[^.]{0,80}vize|vize\w*\s[^.]{0,60}(sınır\s+kapı|havaliman|havaalan)/.test(t)) return { status: "voa", days: daysOf(s) };
   if (/vizeye\s+tabi/.test(t)) return { status: "vr", days: null };
   return null;
 }
@@ -155,6 +158,8 @@ function parseTrMfa(text, trNames) {
     if (!line) continue;
     const m = /^([^:]{2,70}?)\s*:\s*(.*)$/.exec(line);
     const iso = m ? nameToIso(m[1], idx) : null;
+    // "Resmi ziyaretlerde: …" / "Özel ziyaretlerde: …" are sub-paragraphs of the destination above.
+    if (m && /ziyaret/i.test(m[1]) && cur) { cur.text += " " + line; continue; }
     if (m && iso) { cur = { iso, name: m[1].trim(), text: m[2] }; blocks.push(cur); continue; }
     if (m && /^[A-ZÇĞİÖŞÜ]/.test(m[1]) && m[1].split(" ").length <= 6 && !/hamil|pasaport|vatandaş/i.test(m[1])) {
       cur = { iso: null, name: m[1].trim(), text: m[2] }; blocks.push(cur); continue;
