@@ -2,11 +2,9 @@
 // official source in data/visa-overrides.js instead, and it drops out of this file.
 // shown = what the main source says; status = the stricter answer of a second source, which the site shows.
 window.SOURCE_CONFLICTS = {"generated":"2026-12-18","rows":{"TR":{"DO":{"status":"voa","shown":"vf","source":"tr-mfa","url":"https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa"},
-"FM":{"status":"vr","shown":"vf","source":"tr-mfa","url":"https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa"},
 "GM":{"status":"vr","shown":"vf","source":"tr-mfa","url":"https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa"},
 "GQ":{"status":"vr","shown":"vf","source":"tr-mfa","url":"https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa"},
-"SR":{"status":"vr","shown":"vf","source":"tr-mfa","url":"https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa"},
-"VC":{"status":"vr","shown":"vf","source":"tr-mfa","url":"https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa"}}}};
+"SR":{"status":"vr","shown":"vf","source":"tr-mfa","url":"https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa"}}}};
 
 // Applied in the browser and in every Node job that loads this file after visa-overrides.js.
 (function () {

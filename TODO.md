@@ -6,8 +6,11 @@
 
 ## ▶ Yeni oturumda buradan başla
 
-0000. **Kaynak çelişkileri kuyruğu (18 Aralık):** 93 güçlü çelişki + Dışişleri listesinin sitenin vizesiz dediği 6 ülke
-   (DO FM GM GQ SR VC). Kural takibi issue'su her gün en eski 10'unu listeliyor; her triage o 10'u resmî kaynaktan okuyup
+0000. **Kaynak çelişkileri kuyruğu (18 Aralık):** 93 güçlü çelişki + Dışişleri listesinin sitenin vizesiz dediği 4 ülke
+   (DO GM GQ SR; FM ve VC 18 Aralık'ta hedef ülkenin resmî sayfasıyla kapandı). Açık kalanlar: TR→SR (Surinam resmî listesi
+   bulunamadı, sadece giriş ücreti duyuruları var), TR→DO/GM/GQ (resmî liste okunamadı), VU→MW (Malawi Yüksek Komiserliği
+   listesinde Vanuatu yok). Malawi: BJ/HT için site e-Vize diyor, Malawi Yüksek Komiserliği "kapıda vize veya temsilcilikte";
+   hangisi doğru, kontrol et. Seychelles sayfası (ics.gov.sc) 18 Aralık'ta kumar spam'i gösterdi: izleyici artık bunu okunamadı sayıyor. Kural takibi issue'su her gün en eski 10'unu listeliyor; her triage o 10'u resmî kaynaktan okuyup
    ya override ekler ya `data/conflict-reviews.json`'a "ours-right" yazar (`docs/RULE-WATCH.md`). Resmî kaynak daha sıkıysa
    harita zaten sıkı cevabı gösteriyor. Hedef: Ocak başında güçlü çelişki sayısı 0. Sayı `tools/audit-data.js` çıktısında.
 000. **Trafik planı (`docs/TRAFFIC-PLAN.md`):** her pazartesi "Ölçüm" tablosuna bir satır ekle. Veri:
@@ -17,6 +20,8 @@
    Google'dan tık almaya başladıysa (en erken 5 Ocak). Gelir açığı ve tarihler: proje hafızası `revenue-gap`.
 00. **Kural takibi (30 Kasım'da genişledi):** GitHub'da açık `rule-change` issue varsa önce onu `docs/RULE-WATCH.md`'ye göre
    işle; "Signed agreements in the news" bölümü önce. Zamanlanmış triage günde üç kez (08:13/13:13/19:13) çalışıyor.
+   18 Aralık: Azerbaycan meclisi AZ↔CO ve AZ↔DO (umuma mahsus) ile AZ↔BJ (diplomatik) anlaşmalarını onayladı; yürürlük
+   tarihi yok, nota teatisi bekleniyor. Yürürlüğe girdiğini bir devlet ajansı söyleyince uygula.
    İlk günlerde çift haberleri gürültülü olursa `backend/pair-news.js` filtresini sıkılaştır. Gecikme: `node tools/latency-report.js`.
    Açık doğrulamalar (geriye dönük tarama, 30 Kasım): **Mısır ↔ Irak** vize kaldırma anlaşması (23 Kasım imza, yürürlük tarihi
    belirsiz; 1 Aralık: Mısır e-Vize portalı Irak'ı hâlâ e-Vize listesinde tutuyor, IQ→EG override `ev`; yürürlüğe girince kaldır); **Gana → Zambiya, Maldivler, Antigua ve Barbuda** vizesiz (Gana Dışişleri 8 Eylül duyurusu, "yürürlüğe girince"

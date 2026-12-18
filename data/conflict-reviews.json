@@ -1,4 +1,10 @@
 {
  "_readme": "Pairs where two sources disagree (data/cross-check.json) and someone read the official source. Key: PASSPORT>DEST>other-status. verdict: ours-right (our answer stands) or fixed (override added). A reviewed pair leaves the backlog until the other source changes its answer. Written by the rule-watch triage, docs/RULE-WATCH.md.",
- "reviews": {}
+ "reviews": {
+  "PS>ZA>vf": { "verdict": "ours-right", "source": "https://www.gov.za/news/media-statements/home-affairs-withdraws-90-day-visa-exemption-following-abuse-palestinian", "date": "2026-12-18", "note": "Home Affairs withdrew the 90-day exemption for Palestinian ordinary passports on 6 Dec 2025; the DIRCO list (updated 2024-03-11) is stale." },
+  "BJ>MW>vf": { "verdict": "ours-right", "source": "https://malawihighcommission.co.uk/index.php/visa", "date": "2026-12-18", "note": "Malawi High Commission lists Benin under visa on arrival or at the mission, not visa-free; the undated visitmalawi.mw table predates the reciprocity system of 21 Nov 2025. eVisa vs visa on arrival not settled." },
+  "HT>MW>vf": { "verdict": "ours-right", "source": "https://malawihighcommission.co.uk/index.php/visa", "date": "2026-12-18", "note": "Malawi High Commission lists Haiti under visa on arrival or at the mission, not visa-free; the undated visitmalawi.mw table predates the reciprocity system of 21 Nov 2025. eVisa vs visa on arrival not settled." },
+  "TR>FM>vr": { "verdict": "ours-right", "source": "https://fsmembassy.fm/forms-and-documents-2/", "date": "2026-12-18", "note": "FSM Embassy: no entry permit needed for a visit of 30 days or less, any nationality. The Turkish MFA row is out of date." },
+  "TR>VC>vr": { "verdict": "ours-right", "source": "https://foreign.gov.vc/foreign/index.php/visas", "date": "2026-12-18", "note": "SVG Foreign Affairs names ten nationalities that need a visa; Turkey is not one. Most nationals are visa-free for one month." }
+ }
 }
