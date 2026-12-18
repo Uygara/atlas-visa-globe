@@ -36538,11 +36538,11 @@ TR,Turkey,CZ,Czech Republic,vr,,wikipedia,TR,,,,official
 TR,Turkey,DK,Denmark,vr,,wikipedia,TR,,,,official
 TR,Turkey,DJ,Djibouti,ev,90,wikipedia,TR,,,,single
 TR,Turkey,DM,Dominica,vf,21,wikipedia,TR,,,,single
-TR,Turkey,DO,Dominican Republic,vf,90,wikipedia,TR,,,,agree
+TR,Turkey,DO,Dominican Republic,voa,,curated,TR,,,,agree
 TR,Turkey,EC,Ecuador,vf,90,wikipedia,TR,,,,single
 TR,Turkey,EG,Egypt,voa,,wikipedia,TR,,,,single
 TR,Turkey,SV,El Salvador,vf,90,wikipedia,TR,,,,single
-TR,Turkey,GQ,Equatorial Guinea,vf,90,wikipedia,TR,,,,agree
+TR,Turkey,GQ,Equatorial Guinea,vr,,curated,TR,,,,agree
 TR,Turkey,ER,Eritrea,vr,,wikipedia,TR,,,,single
 TR,Turkey,EE,Estonia,vr,,wikipedia,TR,,,,official
 TR,Turkey,SZ,Eswatini,vf,30,wikipedia,TR,,,,agree
@@ -36551,7 +36551,7 @@ TR,Turkey,FJ,Fiji,vf,90,curated,TR,,,,official
 TR,Turkey,FI,Finland,vr,,wikipedia,TR,,,,official
 TR,Turkey,FR,France,vr,,wikipedia,TR,,,,official
 TR,Turkey,GA,Gabon,ev,90,wikipedia,TR,,,,single
-TR,Turkey,GM,Gambia,vf,90,wikipedia,TR,,,,single
+TR,Turkey,GM,Gambia,vr,,curated,TR,,,,single
 TR,Turkey,GE,Georgia,idc,365,curated,TR,,,,official
 TR,Turkey,DE,Germany,vr,,wikipedia,TR,,,,official
 TR,Turkey,GH,Ghana,ev,,wikipedia,TR,2026-12-13,,,single
@@ -36657,7 +36657,7 @@ TR,Turkey,SS,South Sudan,ev,,wikipedia,TR,,,,single
 TR,Turkey,ES,Spain,vr,,wikipedia,TR,,,,official
 TR,Turkey,LK,Sri Lanka,ev,30,wikipedia,TR,,,,single
 TR,Turkey,SD,Sudan,voa,30,wikipedia,TR,,,,single
-TR,Turkey,SR,Suriname,vf,90,wikipedia,TR,,,,single
+TR,Turkey,SR,Suriname,vr,,curated,TR,,,,single
 TR,Turkey,SE,Sweden,vr,,wikipedia,TR,,,,official
 TR,Turkey,CH,Switzerland,vr,,wikipedia,TR,,,,official
 TR,Turkey,SY,Syria,vf,90,wikipedia,TR,,,,single
