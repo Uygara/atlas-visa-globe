@@ -14323,7 +14323,7 @@ GW,Guinea-Bissau,TL,Timor-Leste,voa,30,wikipedia,GW,,,,single
 GW,Guinea-Bissau,TG,Togo,vf,,wikipedia,GW,,,,single
 GW,Guinea-Bissau,TO,Tonga,vr,,wikipedia,GW,,,,single
 GW,Guinea-Bissau,TT,Trinidad and Tobago,ev,,wikipedia,GW,,,,single
-GW,Guinea-Bissau,TN,Tunisia,vf,90,wikipedia,GW,,,,single
+GW,Guinea-Bissau,TN,Tunisia,vf,90,wikipedia,GW,,,,agree
 GW,Guinea-Bissau,TR,Turkey,vr,,wikipedia,GW,,,,single
 GW,Guinea-Bissau,TM,Turkmenistan,vr,,wikipedia,GW,,,,single
 GW,Guinea-Bissau,TV,Tuvalu,voa,30,wikipedia,GW,,,,single
@@ -24369,7 +24369,7 @@ MO,Macao,TL,Timor-Leste,voa,30,wikipedia,MO,,,,single
 MO,Macao,TG,Togo,ev,15,wikipedia,MO,,,,single
 MO,Macao,TO,Tonga,voa,31,wikipedia,MO,,,,agree
 MO,Macao,TT,Trinidad and Tobago,vr,,wikipedia,MO,,,,single
-MO,Macao,TN,Tunisia,vr,,wikipedia,MO,,,,single
+MO,Macao,TN,Tunisia,vr,,wikipedia,MO,,,,conflict
 MO,Macao,TR,Turkey,vf,30,wikipedia,MO,,,,agree
 MO,Macao,TM,Turkmenistan,vr,,wikipedia,MO,,,,single
 MO,Macao,TV,Tuvalu,voa,30,wikipedia,MO,,,,single
@@ -30723,7 +30723,7 @@ RS,Serbia,TL,Timor-Leste,voa,30,wikipedia,RS,,,,single
 RS,Serbia,TG,Togo,ev,15,wikipedia,RS,,,,single
 RS,Serbia,TO,Tonga,vr,,wikipedia,RS,,,,single
 RS,Serbia,TT,Trinidad and Tobago,vf,30,wikipedia,RS,,,,single
-RS,Serbia,TN,Tunisia,voa,,wikipedia,RS,,,,single
+RS,Serbia,TN,Tunisia,voa,,wikipedia,RS,,,,agree
 RS,Serbia,TR,Turkey,vf,90,wikipedia,RS,,,,agree
 RS,Serbia,TM,Turkmenistan,vr,,wikipedia,RS,,,,single
 RS,Serbia,TV,Tuvalu,vf,90,wikipedia,RS,,,,agree
