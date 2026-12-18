@@ -103,6 +103,13 @@ jobs:
         continue-on-error: true
         run: node fetch-variants.js
 
+      - name: Refresh Turkish green, grey and black passport maps (Turkish MFA list)
+        # The ministry's page names every destination and every Turkish passport type.
+        # A thin parse or an unreachable page keeps the previous file and fails this step.
+        working-directory: backend
+        continue-on-error: true
+        run: node fetch-tr-mfa.js
+
       - name: Refresh British nationality-class maps (BOTC / BOC)
         # Full sourced visa maps for the British Overseas Territories citizen and
         # British Overseas citizen passport classes. Soft-fails and keeps the
@@ -200,7 +207,7 @@ jobs:
         run: |
           git config user.name "atlas-bot"
           git config user.email "bot@users.noreply.github.com"
-          git add data/passports.js data/passports-snapshot.json data/changelog.js data/source-revisions.json data/pending-changes.json data/destination-lists.json data/official-lists.json data/cross-check.json data/visa-news.js data/transit-visa-data.js data/passport-variants-data.js data/passport-variants-gb.js data/travel-advisories.js data/advisory-history/ data/advisory-changes.js data/airports.js passport/ tr/passport/ visa/ tr/visa/ reports/ tr/reports/ open-data/ sitemap.xml robots.txt
+          git add data/passports.js data/passports-snapshot.json data/changelog.js data/source-revisions.json data/pending-changes.json data/destination-lists.json data/official-lists.json data/cross-check.json data/visa-news.js data/transit-visa-data.js data/passport-variants-data.js data/passport-variants-gb.js data/tr-passport-types.js data/tr-mfa-text.json data/travel-advisories.js data/advisory-history/ data/advisory-changes.js data/airports.js passport/ tr/passport/ visa/ tr/visa/ reports/ tr/reports/ open-data/ sitemap.xml robots.txt
           if git diff --staged --quiet; then
             echo "No changes."
           else

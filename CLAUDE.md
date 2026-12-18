@@ -76,7 +76,7 @@ Save durable lessons in memory (the auto-memory folder), not in this file.
   (`git grep -l "<old stamp>"`), then run the rebuild order above.
 
 ## Tests
-`node tools/test-account-sync.js` · `node backend/test-dispatch-push.js` · `node scripts/build-tr.js --check`.
+`node tools/test-account-sync.js` · `node backend/test-dispatch-push.js` · `node backend/test-tr-mfa.js` · `node scripts/build-tr.js --check`.
 UI: puppeteer-core in `tools/` against `python -m http.server 8000` (launch config "Static site (Python)"; the
 app bundle is "App www (Python)" on 8001).
 

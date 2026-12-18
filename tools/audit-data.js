@@ -17,7 +17,8 @@ ctx.window = ctx;
 vm.createContext(ctx);
 for (const f of ["countries.js", "country-names.js", "passports.js", "visa-overrides.js", "visa-conditions.js",
                  "visa-fees.js", "etias-rules.js", "esta-rules.js", "changelog.js", "official-sources.js",
-                 "transit-visa-data.js", "transit-visa-rules.js"]) {
+                 "transit-visa-data.js", "transit-visa-rules.js", "passport-variants-data.js", "passport-variants-gb.js",
+                 "tr-passport-types.js", "passport-variants.js"]) {
   vm.runInContext(fs.readFileSync(path.join(ROOT, "data", f), "utf8"), ctx, { filename: f });
 }
 const SNAP = JSON.parse(fs.readFileSync(path.join(ROOT, "data", "passports-snapshot.json"), "utf8"));
@@ -263,6 +264,72 @@ const EU = new Set(["AT","BE","BG","HR","CY","CZ","DK","EE","FI","FR","DE","GR",
     for (const st of list) if (!S.has(st) || !ctx.byIso2[n]) badStates.push(`${n}>${st}`);
   check("national ATV rows valid", badStates, "rows");
 }
+// 5. Passport types (diplomatic / service / special). Until 18 Dec 2026 no check covered them, and a
+// hand-written Turkish list showed Ireland and Cyprus visa-free for green passports for seven months.
+{
+  // a) No hand-typed rows: every variant map must come from a generated file that names its source.
+  const vsrc = fs.readFileSync(path.join(ROOT, "data", "passport-variants.js"), "utf8").replace(/\/\/.*$/gm, "");
+  const typed = vsrc.match(/\[\s*"[A-Z]{2}"\s*,\s*\d+\s*\]/g) || [];
+  check("passport types: no hand-typed visa rows in data/passport-variants.js", typed.slice(0, 12), "rows");
+  const noSource = [];
+  for (const [p, types] of Object.entries(ctx.PASSPORT_VARIANTS)) for (const [k, v] of Object.entries(types))
+    if (!/^https:\/\//.test(v.source || "")) noSource.push(`${p}/${k}`);
+  check("passport types: every map names its source", noSource, "maps without a source");
+  // b) The Turkish maps come from the ministry list and are re-read daily (backend/fetch-tr-mfa.js).
+  const T = ctx.TR_PASSPORT_TYPES || {};
+  const n = Object.keys(T.rows || {}).length, age = T.checked ? -days(T.checked) : 999;
+  if (n < 170) fail("turkish passport types (MFA list)", `only ${n} destinations`);
+  else if (age > 7) fail("turkish passport types (MFA list)", `last read ${T.checked}, ${age} days ago: backend/fetch-tr-mfa.js is failing`);
+  else if (age > 2) warn("turkish passport types (MFA list)", `last read ${T.checked}`);
+  else ok("turkish passport types (MFA list)", `${n} destinations, read ${T.checked}`);
+  // c) Known answers, each read on the official page.
+  const V = (p, d, k) => { const r = ctx.resolveVariantStatus(p, d, k) || {}; return r.status; };
+  const CASES = [
+    ["TR", "IE", "hususi", "vr", "Turkish MFA: green and grey passports need a visa for Ireland"],
+    ["TR", "IE", "hizmet", "vr", "Turkish MFA: green and grey passports need a visa for Ireland"],
+    ["TR", "IE", "diplomatik", "vf", "Turkish MFA: black passports 90 days in 180"],
+    ["TR", "CY", "hususi", "vr", "Turkish MFA: every Turkish passport needs a visa for Cyprus"],
+    ["TR", "CY", "diplomatik", "vr", "Turkish MFA: every Turkish passport needs a visa for Cyprus"],
+    ["TR", "DE", "hususi", "vf", "Turkish MFA: green passports 90 days in 180 in Germany"],
+    ["TR", "GB", "hususi", "vr", "Turkish MFA: all Turkish passports need a UK visa"],
+    ["TR", "US", "diplomatik", "vr", "Turkish MFA: all Turkish passports need a US visa"],
+    ["CN", "IE", "hizmet", "vr", "Ireland: service passports exempt only with a minister on an official visit"],
+  ];
+  const vBad = CASES.filter(([p, d, k, want]) => V(p, d, k) !== want).map(([p, d, k, want, why]) => `${p}/${k}>${d}=${V(p, d, k)} (want ${want}: ${why})`);
+  check("passport type answers", vBad, "wrong");
+  // d) Residence permits and Cyprus: Schengen documents count, except for TR and AZ citizens.
+  const permitBad = [];
+  const saved = ctx.ATLAS_RESIDENCE_PERMITS;
+  ctx.ATLAS_RESIDENCE_PERMITS = ["SCHENGEN"];
+  for (const [p, want] of [["TR", "vr"], ["AZ", "vr"], ["IN", "vf"], ["CN", "vf"]]) {
+    const got = (ctx.applyResidenceUpgrade(ctx.resolveStatus(p, "CY"), p, "CY") || {}).status;
+    if (got !== want) permitBad.push(`${p}>CY with a Schengen permit = ${got} (want ${want})`);
+  }
+  const ie = (ctx.applyResidenceUpgrade(ctx.resolveStatus("IN", "IE"), "IN", "IE") || {}).status;
+  if (ie !== "vr") permitBad.push(`IN>IE with a Schengen permit = ${ie} (want vr: Ireland accepts no Schengen document)`);
+  ctx.ATLAS_RESIDENCE_PERMITS = saved;
+  check("Schengen permit answers for Cyprus and Ireland", permitBad, "wrong");
+  // e) Turkish ordinary map against the ministry's own column. Rows where the site is MORE generous
+  // than the ministry are the dangerous kind. Known ones wait for the destination's own source
+  // (TODO.md); a new one fails the audit. The ministry often leaves e-visas out, and a free stamp
+  // at the border reads as visa-free, so those are not conflicts.
+  const OPEN = new Set(["DO", "FM", "GM", "GQ", "SR", "VC"]);
+  const FREE_STAMP = new Set(["SZ", "ZA"]); // MFA: "kaşe tatbiki şeklinde ve harçsız" (free stamp at the border)
+  const R = { idc: 0, vf: 1, eta: 2, ev: 3, voa: 4, vr: 5, ban: 6 };
+  const fresh = [], known = [];
+  for (const [d, row] of Object.entries(T.rows || {})) {
+    if (!row.O || !ctx.byIso2[d]) continue;
+    const r = ctx.resolveStatus("TR", d); if (!r) continue;
+    const site = r.status === "idc" ? "vf" : r.status, mfa = row.O[0];
+    if (R[site] >= R[mfa]) continue;
+    if (["ev", "voa", "eta"].includes(site)) continue;
+    if (site === "vf" && mfa === "voa" && FREE_STAMP.has(d)) continue;
+    (OPEN.has(d) ? known : fresh).push(`${d}: site ${site}, MFA ${mfa}`);
+  }
+  check("turkish ordinary map not more generous than the MFA list", fresh, "new conflicts");
+  if (known.length) warn("turkish ordinary map: open conflicts with the MFA list (need the destination's source)", known.join("; "));
+}
+
 {
   const { reconcile, loadResolver } = require(path.join(ROOT, "backend", "changelog.js"));
   const n = ctx.CHANGELOG.length, m = reconcile(ctx.CHANGELOG, SNAP, loadResolver()).length;

@@ -24,7 +24,7 @@ window.PASSPORT_VARIANTS_DATA = {
  },
  "AL": {
   "diplomatik": {"vf":[["AR",90],"AZ",["BB",28],"BO",["CN",90],["CU",90],["DZ",90],["EC",90],"EG","ID","IE","IL","IN","IR",["JP",90],"KR",["KW",90],["KZ",90],"MA",["MH",90],["MN",90],"MW",["MY",90],"OM",["PE",90],["PH",90],["QA",90],["RU",90],"SA","TH",["TN",90],["UY",90],["UZ",90],["VN",90],["ZA",90]],"voa":[],"source":"https://en.wikipedia.org/wiki/Visa_requirements_for_Albanian_citizens"},
-  "hizmet": {"vf":[["AR",90],"AZ",["BB",28],"BO",["CN",90],["CU",90],["DZ",90],["EC",90],"EG","ID","IE","IL","IN","IR",["JP",90],"KR",["KW",90],["KZ",90],"MA",["MH",90],["MN",90],"MW",["MY",90],"OM",["PE",90],["PH",90],["QA",90],["RU",90],"SA","TH",["TN",90],["UY",90],["UZ",90],["VN",90],["ZA",90]],"voa":[],"source":"https://en.wikipedia.org/wiki/Visa_requirements_for_Albanian_citizens"}
+  "hizmet": {"vf":[["AR",90],"AZ",["BB",28],"BO",["CN",90],["CU",90],["DZ",90],["EC",90],"EG","ID","IL","IN","IR",["JP",90],"KR",["KW",90],["KZ",90],"MA",["MH",90],["MN",90],"MW",["MY",90],"OM",["PE",90],["PH",90],["QA",90],["RU",90],"SA","TH",["TN",90],["UY",90],["UZ",90],["VN",90],["ZA",90]],"voa":[],"source":"https://en.wikipedia.org/wiki/Visa_requirements_for_Albanian_citizens"}
  },
  "AM": {
   "diplomatik": {"vf":["AE","AT","BA",["BB",28],"BE","BG","BO",["BY",90],"CH","CL",["CN",90],"CY","CZ","DE","DK","EE","EG","ES","FI","FR","GR","HR","HU","ID","IL","IN","IR","IT","KR","KW",["KZ",90],"LA","LI","LT","LU","LV","MT","MW","MX","MY","NL","NO","PH","PL","PT","RO",["RU",90],"SE","SI","SK","TM","VN"],"voa":[],"source":"https://en.wikipedia.org/wiki/Visa_requirements_for_Armenian_citizens"},
@@ -52,7 +52,7 @@ window.PASSPORT_VARIANTS_DATA = {
  },
  "BA": {
   "diplomatik": {"vf":["AM",["AZ",30],"BO",["BY",30],["CN",90],"CU",["EG",90],"ID","IE",["IL",90],"IR",["JP",90],"KR",["KZ",30],["LB",30],"MA","MW",["RU",90],"SA",["TH",30]],"voa":[],"source":"https://en.wikipedia.org/wiki/Visa_requirements_for_Bosnia_and_Herzegovina_citizens"},
-  "hizmet": {"vf":[["AZ",30],"BO",["BY",30],["CN",90],"CU",["EG",90],"ID","IE",["IL",90],"IR",["JP",90],"KR",["KZ",30],["LB",30],"MA","MW",["RU",90],"SA",["TH",30]],"voa":[],"source":"https://en.wikipedia.org/wiki/Visa_requirements_for_Bosnia_and_Herzegovina_citizens"}
+  "hizmet": {"vf":[["AZ",30],"BO",["BY",30],["CN",90],"CU",["EG",90],"ID",["IL",90],"IR",["JP",90],"KR",["KZ",30],["LB",30],"MA","MW",["RU",90],"SA",["TH",30]],"voa":[],"source":"https://en.wikipedia.org/wiki/Visa_requirements_for_Bosnia_and_Herzegovina_citizens"}
  },
  "BB": {
   "diplomatik": {"vf":["BO","CN","CU","IL","JP","KR","MW",["MY",90],"TR"],"voa":[],"source":"https://en.wikipedia.org/wiki/Visa_requirements_for_Barbadian_citizens"},
@@ -152,11 +152,11 @@ window.PASSPORT_VARIANTS_DATA = {
  },
  "CN": {
   "diplomatik": {"vf":["AE","AF","AL","AM","AO","AT",["AZ",30],"BA",["BB",30],"BD","BE","BF","BG","BH","BI","BN","BO","BR","BW",["BY",90],"CG","CH","CI","CL","CM","CO",["CR",30],"CU","CV","CY","CZ","DE","DK","DO","DZ","EC","EE","EG","ER","ES","FI","FR",["GA",30],"GB","GD","GE","GH","GM","GN","GQ","GR","GY","HN","HR","HU","ID","IE","IL",["IQ",30],"IR","IS","IT","KE","KG","KH","KM","KP","KR","KW",["KZ",30],"LA","LB","LI","LK","LR","LS","LT","LU","LV","MA","MD","ME","MG","MK","ML",["MM",30],"MN","MR","MT","MV","MW","MX","MY","MZ","NE","NG","NI","NL","NO","NP",["OM",30],"PA","PE","PH","PK","PL","PT","RO","RS","RU","RW","SA","SD","SE","SG","SI","SK","SL","SN","SR","SS","ST","SV","TD","TG",["TH",30],"TJ","TL","TM","TN","TO",["TR",30],"TT","TZ","UA","UY","UZ","VE","VN","XK","ZA","ZW"],"voa":[],"source":"https://en.wikipedia.org/wiki/Visa_requirements_for_Chinese_citizens"},
-  "hizmet": {"vf":["AE","AF","AL","AM","AO","AT",["AZ",30],"BA",["BB",30],"BD","BE","BF","BG","BH","BI","BN","BO","BR","BW",["BY",90],"CG","CH","CI","CL","CM","CO",["CR",30],"CU","CV","CY","CZ","DE","DO","DZ","EC","EE","EG","ER","ES","FI","FR",["GA",30],"GB","GD","GE","GH","GM","GN","GQ","GR","GY","HN","HR","HU","ID","IE","IL",["IQ",30],"IR","IS","IT","KE","KG","KH","KM","KP","KR","KW",["KZ",30],"LA","LB","LK","LR","LS","LT","LU","LV","MA","MD","ME","MG","MK","ML",["MM",30],"MN","MR","MT","MV","MW","MX","MY","MZ","NE","NG","NI","NL","NO","NP",["OM",30],"PA","PE","PH","PK","PL","RO","RS","RU","RW","SA","SD","SE","SG","SI","SK","SL","SN","SR","SS","ST","SV","TD","TG",["TH",30],"TJ","TL","TM","TN","TO",["TR",30],"TT","TZ","UA","UY","UZ","VE","VN","XK","ZA","ZW"],"voa":[],"source":"https://en.wikipedia.org/wiki/Visa_requirements_for_Chinese_citizens"}
+  "hizmet": {"vf":["AE","AF","AL","AM","AO","AT",["AZ",30],"BA",["BB",30],"BD","BE","BF","BG","BH","BI","BN","BO","BR","BW",["BY",90],"CG","CH","CI","CL","CM","CO",["CR",30],"CU","CV","CY","CZ","DE","DO","DZ","EC","EE","EG","ER","ES","FI","FR",["GA",30],"GB","GD","GE","GH","GM","GN","GQ","GR","GY","HN","HR","HU","ID","IL",["IQ",30],"IR","IS","IT","KE","KG","KH","KM","KP","KR","KW",["KZ",30],"LA","LB","LK","LR","LS","LT","LU","LV","MA","MD","ME","MG","MK","ML",["MM",30],"MN","MR","MT","MV","MW","MX","MY","MZ","NE","NG","NI","NL","NO","NP",["OM",30],"PA","PE","PH","PK","PL","RO","RS","RU","RW","SA","SD","SE","SG","SI","SK","SL","SN","SR","SS","ST","SV","TD","TG",["TH",30],"TJ","TL","TM","TN","TO",["TR",30],"TT","TZ","UA","UY","UZ","VE","VN","XK","ZA","ZW"],"voa":[],"source":"https://en.wikipedia.org/wiki/Visa_requirements_for_Chinese_citizens"}
  },
  "CO": {
   "diplomatik": {"vf":["AE","AZ","BO",["BY",90],"CN","CR",["CU",90],"DO","EG","ID","IE","IL","IN","IR","JP","KH","KR",["KZ",90],"MA",["MM",90],"MW",["OM",30],"QA","RU","TH","VE","VN"],"voa":[],"source":"https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens"},
-  "hizmet": {"vf":["AE","AZ","BO",["BY",90],"CN","CR","DO","EG","ID","IE","IL","IN","IR","JP","KH","KR",["KZ",90],"MA",["MM",90],"MW",["OM",30],"QA","RU","TH","VE","VN"],"voa":[],"source":"https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens"}
+  "hizmet": {"vf":["AE","AZ","BO",["BY",90],"CN","CR","DO","EG","ID","IL","IN","IR","JP","KH","KR",["KZ",90],"MA",["MM",90],"MW",["OM",30],"QA","RU","TH","VE","VN"],"voa":[],"source":"https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens"}
  },
  "CR": {
   "diplomatik": {"vf":["AZ",["BB",30],["BN",14],"BO","CN","CU","DO","ID","IL","IN","JP","KR","MA","MW","RU","SA","TH","VN"],"voa":[],"source":"https://en.wikipedia.org/wiki/Visa_requirements_for_Costa_Rican_citizens"},
@@ -312,7 +312,7 @@ window.PASSPORT_VARIANTS_DATA = {
  },
  "ID": {
   "diplomatik": {"vf":[["AE",30],"AG","AL","AM","AO","AR","AT",["AZ",30],"BA","BB","BD","BE","BG","BH","BI","BN","BO","BR","BY","CH","CL","CN","CO","CR","CU","CZ","DK","DZ","EC","EG","ET","FI","FJ","FR","GB","GE",["GM",30],"GQ","GR","GY","HR","HU","IE","IN",["IQ",30],"IR","IT","JO","JP","KG","KH","KN","KP","KR","KW",["KZ",30],["LA",14],"LC","LI","LK","LT","LU",["LY",90],"MA","MD","ME","MK",["MM",14],"MN","MT","MW","MX","MY","MZ","NA","NE","NI","NL","NO","NP","PA","PE","PG","PH","PK","PL","PT",["PY",30],"QA","RO","RS","RU","RW","SB","SE","SG","SI","SK","SN","SO","SR","SV","SZ",["TH",30],"TJ","TL","TN","TR","TZ","UA","UY","VE","VN","XK",["ZA",30]],"voa":[],"source":"https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens"},
-  "hizmet": {"vf":[["AE",30],"AG","AL","AM","AO","AR","AT",["AZ",30],"BA","BB","BD","BE","BG","BH","BI","BN","BO","BR","BY","CH","CL","CN","CO","CR","CU","CZ","DK","DZ","EC","EG","ET","FI","FJ","FR","GE",["GM",30],"GQ","GR","GY","HR","HU","IE","IN",["IQ",30],"IR","IT","JO","JP","KG","KH","KN","KP","KR","KW",["KZ",30],["LA",14],"LC","LI","LK","LT","LU",["LY",90],"MA","MD","ME","MK",["MM",14],"MN","MW","MX","MY","MZ","NA","NE","NI","NL","NO","NP","PA","PE","PG","PH","PK","PL","PT",["PY",30],"QA","RO","RS","RU","RW","SB","SE","SG","SI","SK","SN","SO","SR","SV","SZ",["TH",30],"TJ","TL","TN","TR","TZ","UA","UY","VE","VN","XK",["ZA",30]],"voa":[],"source":"https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens"}
+  "hizmet": {"vf":[["AE",30],"AG","AL","AM","AO","AR","AT",["AZ",30],"BA","BB","BD","BE","BG","BH","BI","BN","BO","BR","BY","CH","CL","CN","CO","CR","CU","CZ","DK","DZ","EC","EG","ET","FI","FJ","FR","GE",["GM",30],"GQ","GR","GY","HR","HU","IN",["IQ",30],"IR","IT","JO","JP","KG","KH","KN","KP","KR","KW",["KZ",30],["LA",14],"LC","LI","LK","LT","LU",["LY",90],"MA","MD","ME","MK",["MM",14],"MN","MW","MX","MY","MZ","NA","NE","NI","NL","NO","NP","PA","PE","PG","PH","PK","PL","PT",["PY",30],"QA","RO","RS","RU","RW","SB","SE","SG","SI","SK","SN","SO","SR","SV","SZ",["TH",30],"TJ","TL","TN","TR","TZ","UA","UY","VE","VN","XK",["ZA",30]],"voa":[],"source":"https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens"}
  },
  "IE": {
   "diplomatik": {"vf":[["BB",180],"BO",["BY",90],["CN",90],"CV","ET","ID","IL","JP","KR","KW",["KZ",90],"ML","MW","MY","RU","TR","ZW"],"voa":[],"source":"https://en.wikipedia.org/wiki/Visa_requirements_for_Irish_citizens"},
@@ -388,7 +388,7 @@ window.PASSPORT_VARIANTS_DATA = {
  },
  "KW": {
   "diplomatik": {"vf":["AM","AZ","BG","BN","BO","CH","CN",["CU",90],"CY","CZ","DZ","EE","ES","FR","GR","HR","HU","ID","IE","IN",["IQ",30],"IT","JP","KH",["KZ",90],"LA","LI","LR","LV","MA","MT","MW","MX","PE","PK","PL","PT","RO",["RU",90],"UZ","VN"],"voa":[],"source":"https://en.wikipedia.org/wiki/Visa_requirements_for_Kuwaiti_citizens"},
-  "hizmet": {"vf":["AM","AZ","BN","BO","CH","CN",["CU",90],"CY","DZ","GR","HU","ID","IE","IN",["IQ",30],"JP","KH",["KR",90],["KZ",90],"LA","LI","LV","MA","MT","MW","MX","PE","PK","PT","RO",["RU",90],"VN"],"voa":[],"source":"https://en.wikipedia.org/wiki/Visa_requirements_for_Kuwaiti_citizens"}
+  "hizmet": {"vf":["AM","AZ","BN","BO","CH","CN",["CU",90],"CY","DZ","GR","HU","ID","IN",["IQ",30],"JP","KH",["KR",90],["KZ",90],"LA","LI","LV","MA","MT","MW","MX","PE","PK","PT","RO",["RU",90],"VN"],"voa":[],"source":"https://en.wikipedia.org/wiki/Visa_requirements_for_Kuwaiti_citizens"}
  },
  "KZ": {
   "diplomatik": {"vf":["AZ","BA","BB","BE","BG","BH","BO",["BY",90],"CH","CN","CU","CY","CZ","DE","DK","EE","EG","ES","FI","FR","GR","HR","HU","ID","IL","IN","IR","IT","JP","KR","LA","LI","LK","LT","LU","LV","MA","MT","MW","MX","MY","NL","NO",["OM",30],"PK","PL","PT","PY","QA","RO",["RU",90],"SA","SI","SK",["TH",30],"TM","VN"],"voa":[],"source":"https://en.wikipedia.org/wiki/Visa_requirements_for_Kazakhstani_citizens"},
@@ -448,11 +448,11 @@ window.PASSPORT_VARIANTS_DATA = {
  },
  "MD": {
   "diplomatik": {"vf":["AZ","BA",["BB",28],"BO",["BY",90],"CN","HK","ID","IE","IL","IN","IR","JP","KR",["KZ",90],"LA","MW","MY","QA",["RU",90],"TM","VN"],"voa":[],"source":"https://en.wikipedia.org/wiki/Visa_requirements_for_Moldovan_citizens"},
-  "hizmet": {"vf":["AZ","BA",["BB",28],"BO",["BY",90],"CN","HK","ID","IE","IL","IN","IR","JP","KR",["KZ",90],"LA","MW","MY","QA",["RU",90],"TM","VN"],"voa":[],"source":"https://en.wikipedia.org/wiki/Visa_requirements_for_Moldovan_citizens"}
+  "hizmet": {"vf":["AZ","BA",["BB",28],"BO",["BY",90],"CN","HK","ID","IL","IN","IR","JP","KR",["KZ",90],"LA","MW","MY","QA",["RU",90],"TM","VN"],"voa":[],"source":"https://en.wikipedia.org/wiki/Visa_requirements_for_Moldovan_citizens"}
  },
  "ME": {
   "diplomatik": {"vf":["AZ","BO",["BY",90],"CN","CU","EG","GT","HN","ID","IE","IL","IR","JP","KP","KR",["KZ",90],"MA","MW","SV","TH","VN"],"voa":[],"source":"https://en.wikipedia.org/wiki/Visa_requirements_for_Montenegrin_citizens"},
-  "hizmet": {"vf":["AZ","BO",["BY",90],"CN","CU","EG","GT","HN","ID","IE","IL","IR","JP","KP","KR",["KZ",90],"MA","MW","SV","TH","VN"],"voa":[],"source":"https://en.wikipedia.org/wiki/Visa_requirements_for_Montenegrin_citizens"}
+  "hizmet": {"vf":["AZ","BO",["BY",90],"CN","CU","EG","GT","HN","ID","IL","IR","JP","KP","KR",["KZ",90],"MA","MW","SV","TH","VN"],"voa":[],"source":"https://en.wikipedia.org/wiki/Visa_requirements_for_Montenegrin_citizens"}
  },
  "MG": {
   "diplomatik": {"vf":["BO","CN","IL","IN","MW","NA",["ZA",30]],"voa":[],"source":"https://en.wikipedia.org/wiki/Visa_requirements_for_Malagasy_citizens"},
@@ -464,7 +464,7 @@ window.PASSPORT_VARIANTS_DATA = {
  },
  "MK": {
   "diplomatik": {"vf":["AZ","BO","CL","CN","CU","EG","ID","IE","IL","IN","IR","JP",["KZ",30],"MW","RU","VN"],"voa":[],"source":"https://en.wikipedia.org/wiki/Visa_requirements_for_North_Macedonian_citizens"},
-  "hizmet": {"vf":["AZ","BO","CL","CN","CU","EG","ID","IE","IL","IR","JP",["KZ",30],"MW","RU","VN"],"voa":[],"source":"https://en.wikipedia.org/wiki/Visa_requirements_for_North_Macedonian_citizens"}
+  "hizmet": {"vf":["AZ","BO","CL","CN","CU","EG","ID","IL","IR","JP",["KZ",30],"MW","RU","VN"],"voa":[],"source":"https://en.wikipedia.org/wiki/Visa_requirements_for_North_Macedonian_citizens"}
  },
  "ML": {
   "diplomatik": {"vf":["AE","BO","BR",["CN",60],"CU","GA","IR",["LY",30],"MA","MW","NA","RU","SD","TR","ZA"],"voa":[],"source":"https://en.wikipedia.org/wiki/Visa_requirements_for_Malian_citizens"},
@@ -560,7 +560,7 @@ window.PASSPORT_VARIANTS_DATA = {
  },
  "PE": {
   "diplomatik": {"vf":["AZ",["BB",28],["BN",14],"BO","BY","CN","CU",["DO",60],"DZ","EG","GY","HN","ID","IE","IL","IN","JP","KH","KR","KW",["LA",90],"MA","MK","MW","MX","PH","RU","SV","TH","UA","VN"],"voa":[],"source":"https://en.wikipedia.org/wiki/Visa_requirements_for_Peruvian_citizens"},
-  "hizmet": {"vf":["AZ",["BB",28],["BN",14],"BO","BY","CN",["DO",60],"DZ","EG","GY","HN","ID","IE","IL","IN","JP","KH","KR","KW",["LA",90],"MA","MK","MW","MX","PH","RU","SV","TH","UA","VN"],"voa":[],"source":"https://en.wikipedia.org/wiki/Visa_requirements_for_Peruvian_citizens"}
+  "hizmet": {"vf":["AZ",["BB",28],["BN",14],"BO","BY","CN",["DO",60],"DZ","EG","GY","HN","ID","IL","IN","JP","KH","KR","KW",["LA",90],"MA","MK","MW","MX","PH","RU","SV","TH","UA","VN"],"voa":[],"source":"https://en.wikipedia.org/wiki/Visa_requirements_for_Peruvian_citizens"}
  },
  "PG": {
   "diplomatik": {"vf":["BO","CN","GT","HN","ID","IL","JP","MW","SV"],"voa":[],"source":"https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens"},
@@ -596,7 +596,7 @@ window.PASSPORT_VARIANTS_DATA = {
  },
  "QA": {
   "diplomatik": {"vf":["AO",["AZ",30],"BG","BN","BO","BY","CH","CN",["CU",90],"CY","DZ","ES","FR","GR","HR","HU","ID","IE","IN","IT","JP",["KZ",30],"LI","LK","MA","MT","MW","NP","PL","PT","RO","RS",["RU",90],"VE"],"voa":[],"source":"https://en.wikipedia.org/wiki/Visa_requirements_for_Qatari_citizens"},
-  "hizmet": {"vf":["AO",["AZ",30],"BN","BO","BY","CH","CN",["CU",90],"DZ","GR","HR","ID","IE","IN","IT","JP","KR",["KZ",30],"LI","LK","MA","MW","NP","RO","RS",["RU",90],"VE"],"voa":[],"source":"https://en.wikipedia.org/wiki/Visa_requirements_for_Qatari_citizens"}
+  "hizmet": {"vf":["AO",["AZ",30],"BN","BO","BY","CH","CN",["CU",90],"DZ","GR","HR","ID","IN","IT","JP","KR",["KZ",30],"LI","LK","MA","MW","NP","RO","RS",["RU",90],"VE"],"voa":[],"source":"https://en.wikipedia.org/wiki/Visa_requirements_for_Qatari_citizens"}
  },
  "RO": {
   "diplomatik": {"vf":["AZ","BO",["BY",90],["CN",90],["CU",90],"CV","DZ","EG","ET","ID","IL","IN","IR","JP","KH",["KR",90],"KW",["KZ",90],"LK","MA","ML","MW","MY","OM","PH","PK",["QA",90],"RU","TH","TJ","TM","TR","UZ","VN","ZA","ZW"],"voa":[],"source":"https://en.wikipedia.org/wiki/Visa_requirements_for_Romanian_citizens"},
@@ -604,7 +604,7 @@ window.PASSPORT_VARIANTS_DATA = {
  },
  "RS": {
   "diplomatik": {"vf":[["AE",90],"AO",["AZ",90],["BD",30],["BO",90],["BY",90],["CN",90],"CU",["DO",60],"DZ","EG",["ET",90],"GA",["GT",90],["HN",90],"ID","IE","IL",["IN",90],["IQ",90],["IR",90],["JO",90],"JP",["KG",90],"KH",["KP",90],"KR",["KW",90],["KZ",30],["LA",90],["LB",90],["MA",90],["ML",30],["MM",90],"MW",["MX",180],["NI",90],["PK",30],"PY",["RU",90],["SV",90],["TH",90],"TJ",["UA",90],["UZ",90],["VN",90],["ZW",90]],"voa":[],"source":"https://en.wikipedia.org/wiki/Visa_requirements_for_Serbian_citizens"},
-  "hizmet": {"vf":[["AE",90],"AO",["AZ",90],["BD",30],["BO",90],["BY",90],["CN",90],"CU",["DO",60],"DZ",["ET",90],"GA",["GT",90],["HN",90],"ID","IE","IL",["IN",90],["IQ",90],["IR",90],["JO",90],"JP",["KG",90],"KH",["KP",90],"KR",["KW",90],["KZ",30],["LA",90],["LB",90],["MA",90],["ML",30],["MM",90],"MW",["MX",180],["NI",90],["PK",30],"PY",["RU",90],["SV",90],["TH",90],["UA",90],["VN",90],["ZW",90]],"voa":[],"source":"https://en.wikipedia.org/wiki/Visa_requirements_for_Serbian_citizens"}
+  "hizmet": {"vf":[["AE",90],"AO",["AZ",90],["BD",30],["BO",90],["BY",90],["CN",90],"CU",["DO",60],"DZ",["ET",90],"GA",["GT",90],["HN",90],"ID","IL",["IN",90],["IQ",90],["IR",90],["JO",90],"JP",["KG",90],"KH",["KP",90],"KR",["KW",90],["KZ",30],["LA",90],["LB",90],["MA",90],["ML",30],["MM",90],"MW",["MX",180],["NI",90],["PK",30],"PY",["RU",90],["SV",90],["TH",90],["UA",90],["VN",90],["ZW",90]],"voa":[],"source":"https://en.wikipedia.org/wiki/Visa_requirements_for_Serbian_citizens"}
  },
  "RU": {
   "diplomatik": {"vf":["AD","AE","AG","AL","AM","AO","AR","AZ","BA","BD","BF","BG","BH","BI","BJ",["BN",14],"BO","BR","BW","BY","BZ","CD","CF","CG","CL","CM","CN","CO","CR",["CU",90],"CV","DJ","DM","DO","DZ","EC","EG","ET","FJ","GA","GD","GE","GM","GN","GQ","GT","GW","GY","HN","HR","HU",["ID",14],"IL","IN",["IQ",90],"IR","JM","JO","KG","KH","KN","KP","KR","KW",["KZ",90],"LA","LK","MA","MD","ME","MK","ML",["MM",90],"MN","MR","MU","MV","MW","MX","MZ","NA","NE","NI","NP","NR","OM","PA","PE","PH","PK","PS","PW","PY","QA","RS","RW",["SA",90],"SC","SD","SG","SL","SN","SR","SV","SY","SZ","TG","TH","TJ","TM","TN",["TR",30],"UA","UY","UZ","VC","VE","VN","VU","WS","XK","ZA","ZM","ZW"],"voa":[],"source":"https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"},
@@ -720,7 +720,7 @@ window.PASSPORT_VARIANTS_DATA = {
  },
  "TR": {
   "diplomatik": {"vf":["AE","AT","AZ","BD","BE","BG","BI","BN","BO",["BY",90],"CH","CM","CN","CU","CZ","DE","DK","DZ","EE","EG","ES","FI","FR","GA","GB","GN","GR","GY","HR","HU","ID","IE","IL","IN",["IQ",45],"IR","IS","IT","JP","KH",["KR",90],"KW",["KZ",90],["LA",90],"LI","LR","LT","LU","LV",["LY",90],"MA","MT","MW","MX","MZ","NA","NL","NO","PK","PL","PT","QA","RO","RU","SA","SD","SE","SI","SK","TH","TJ","TM","UZ","VE","VN","YE"],"voa":[],"source":"https://en.wikipedia.org/wiki/Visa_requirements_for_Turkish_citizens"},
-  "hizmet": {"vf":["AE","AT","AZ","BE","BG","BN","BO",["BY",90],"CH","CM","CN","CU","CZ","DE","DK","DZ","EE","EG","ES","FI","FR","GA","GN","GR","GY","HR","HU","ID","IE","IL",["IQ",45],"IR","IS","IT","JP","KH",["KR",90],"KW",["KZ",90],"LI","LT","LU","LV",["LY",90],"MA","MT","MW","MX","MZ","NA","NL","NO","PK","PL","PT","QA","RO",["RU",90],"SA","SD","SE","SI","SK","TH","TM","VE","VN","YE"],"voa":[],"source":"https://en.wikipedia.org/wiki/Visa_requirements_for_Turkish_citizens"}
+  "hizmet": {"vf":["AE","AT","AZ","BE","BG","BN","BO",["BY",90],"CH","CM","CN","CU","CZ","DE","DK","DZ","EE","EG","ES","FI","FR","GA","GN","GR","GY","HR","HU","ID","IL",["IQ",45],"IR","IS","IT","JP","KH",["KR",90],"KW",["KZ",90],"LI","LT","LU","LV",["LY",90],"MA","MT","MW","MX","MZ","NA","NL","NO","PK","PL","PT","QA","RO",["RU",90],"SA","SD","SE","SI","SK","TH","TM","VE","VN","YE"],"voa":[],"source":"https://en.wikipedia.org/wiki/Visa_requirements_for_Turkish_citizens"}
  },
  "TT": {
   "diplomatik": {"vf":["BO","CL","CN","CU","DO","IL","MW"],"voa":[],"source":"https://en.wikipedia.org/wiki/Visa_requirements_for_Trinidad_and_Tobago_citizens"},
@@ -784,7 +784,7 @@ window.PASSPORT_VARIANTS_DATA = {
  },
  "XK": {
   "diplomatik": {"vf":["BO","IE","IL",["JP",90],"MW","SA","TH"],"voa":[],"source":"https://en.wikipedia.org/wiki/Visa_requirements_for_Kosovan_citizens"},
-  "hizmet": {"vf":["BO","IE","IL",["JP",90],"MW","SA","TH"],"voa":[],"source":"https://en.wikipedia.org/wiki/Visa_requirements_for_Kosovan_citizens"}
+  "hizmet": {"vf":["BO","IL",["JP",90],"MW","SA","TH"],"voa":[],"source":"https://en.wikipedia.org/wiki/Visa_requirements_for_Kosovan_citizens"}
  },
  "XN": {
   "diplomatik": {"vf":["BO","MW","TR"],"voa":[],"source":"https://en.wikipedia.org/wiki/Visa_requirements_for_Northern_Cypriot_citizens"},
@@ -796,7 +796,7 @@ window.PASSPORT_VARIANTS_DATA = {
  },
  "ZA": {
   "diplomatik": {"vf":["AL","AO","AT","BE","BG","BO",["BY",90],"CH","CL","CN","CU","CZ","DE","DZ","EG","ES","FR","GB","GR","HR","HU","ID","IE","IL","IN","IS","IT","KR","LI","LR","LT","LU","MT","MW","MX","MZ","NL","NO","PL","PT","RO","RU","SK","TH",["TR",30],"VN"],"voa":[],"source":"https://en.wikipedia.org/wiki/Visa_requirements_for_South_African_citizens"},
-  "hizmet": {"vf":["AL","AO","AT","BE","BG","BO",["BY",90],"CH","CL","CN","CU","CZ","EG","FR","GR","HR","HU","ID","IE","IL","IN","IS","IT","KR","LI","LR","LT","LU","MT","MW","MX","MZ","NL","NO","PL","PT","RO","RU","SK","TH",["TR",30],"VN"],"voa":[],"source":"https://en.wikipedia.org/wiki/Visa_requirements_for_South_African_citizens"}
+  "hizmet": {"vf":["AL","AO","AT","BE","BG","BO",["BY",90],"CH","CL","CN","CU","CZ","EG","FR","GR","HR","HU","ID","IL","IN","IS","IT","KR","LI","LR","LT","LU","MT","MW","MX","MZ","NL","NO","PL","PT","RO","RU","SK","TH",["TR",30],"VN"],"voa":[],"source":"https://en.wikipedia.org/wiki/Visa_requirements_for_South_African_citizens"}
  },
  "ZM": {
   "diplomatik": {"vf":["AO","BO","BR","CU","EG","IN","MT","MW","MZ","RO",["RU",90],"TR"],"voa":[],"source":"https://en.wikipedia.org/wiki/Visa_requirements_for_Zambian_citizens"},
