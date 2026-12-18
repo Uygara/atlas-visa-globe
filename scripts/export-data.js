@@ -26,7 +26,7 @@ const DATA = (() => {
   const ctx = { console };
   ctx.window = ctx;
   vm.createContext(ctx);
-  for (const f of ["countries.js", "country-names.js", "passports.js", "visa-overrides.js", "mrz.js",
+  for (const f of ["countries.js", "country-names.js", "passports.js", "visa-overrides.js", "source-conflicts.js", "mrz.js",
                    "passport-validity-rules.js", "travel-advisories.js", "visa-fees.js", "etias-rules.js",
                    "esta-rules.js", "transit-visa-rules.js", "changelog.js"]) {
     vm.runInContext(fs.readFileSync(path.join(ROOT, "data", f), "utf8"), ctx, { filename: f });

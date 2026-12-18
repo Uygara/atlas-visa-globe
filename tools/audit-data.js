@@ -15,7 +15,7 @@ const ROOT = path.join(__dirname, "..");
 const ctx = { console };
 ctx.window = ctx;
 vm.createContext(ctx);
-for (const f of ["countries.js", "country-names.js", "passports.js", "visa-overrides.js", "visa-conditions.js",
+for (const f of ["countries.js", "country-names.js", "passports.js", "visa-overrides.js", "source-conflicts.js", "visa-conditions.js",
                  "visa-fees.js", "etias-rules.js", "esta-rules.js", "changelog.js", "official-sources.js",
                  "transit-visa-data.js", "transit-visa-rules.js", "passport-variants-data.js", "passport-variants-gb.js",
                  "tr-passport-types.js", "passport-variants.js"]) {
@@ -309,14 +309,13 @@ const EU = new Set(["AT","BE","BG","HR","CY","CZ","DK","EE","FI","FR","DE","GR",
   if (ie !== "vr") permitBad.push(`IN>IE with a Schengen permit = ${ie} (want vr: Ireland accepts no Schengen document)`);
   ctx.ATLAS_RESIDENCE_PERMITS = saved;
   check("Schengen permit answers for Cyprus and Ireland", permitBad, "wrong");
-  // e) Turkish ordinary map against the ministry's own column. Rows where the site is MORE generous
-  // than the ministry are the dangerous kind. Known ones wait for the destination's own source
-  // (TODO.md); a new one fails the audit. The ministry often leaves e-visas out, and a free stamp
-  // at the border reads as visa-free, so those are not conflicts.
-  const OPEN = new Set(["DO", "FM", "GM", "GQ", "SR", "VC"]);
+  // e) Turkish ordinary map against the ministry's own column. The site must never be MORE generous
+  // than the ministry: backend/source-conflicts.js shows the stricter answer until the pair is settled
+  // on the destination's own source. The ministry often leaves e-visas out, and a free stamp at the
+  // border reads as visa-free, so those are not conflicts.
   const FREE_STAMP = new Set(["SZ", "ZA"]); // MFA: "kaşe tatbiki şeklinde ve harçsız" (free stamp at the border)
   const R = { idc: 0, vf: 1, eta: 2, ev: 3, voa: 4, vr: 5, ban: 6 };
-  const fresh = [], known = [];
+  const fresh = [];
   for (const [d, row] of Object.entries(T.rows || {})) {
     if (!row.O || !ctx.byIso2[d]) continue;
     const r = ctx.resolveStatus("TR", d); if (!r) continue;
@@ -324,10 +323,15 @@ const EU = new Set(["AT","BE","BG","HR","CY","CZ","DK","EE","FI","FR","DE","GR",
     if (R[site] >= R[mfa]) continue;
     if (["ev", "voa", "eta"].includes(site)) continue;
     if (site === "vf" && mfa === "voa" && FREE_STAMP.has(d)) continue;
-    (OPEN.has(d) ? known : fresh).push(`${d}: site ${site}, MFA ${mfa}`);
+    fresh.push(`${d}: site ${site}, MFA ${mfa}`);
   }
-  check("turkish ordinary map not more generous than the MFA list", fresh, "new conflicts");
-  if (known.length) warn("turkish ordinary map: open conflicts with the MFA list (need the destination's source)", known.join("; "));
+  check("turkish ordinary map not more generous than the MFA list", fresh, "conflicts");
+  // f) The review queue (docs/RULE-WATCH.md): strong conflicts nobody has settled on an official source.
+  let cc = {}; try { cc = JSON.parse(fs.readFileSync(path.join(ROOT, "data", "cross-check.json"), "utf8")); } catch (e) {}
+  const openStrong = (cc.conflicts || []).filter((c) => c.strong && !c.reviewed);
+  const shown = Object.values((ctx.SOURCE_CONFLICTS || {}).rows || {}).reduce((a, m) => a + Object.keys(m).length, 0);
+  if (openStrong.length) warn("source conflicts waiting for review", `${openStrong.length} strong (rule-change issue lists the oldest ten daily); ${shown} shown at the stricter official answer`);
+  else ok("source conflicts", `none open; ${shown} shown at the stricter official answer`);
 }
 
 {

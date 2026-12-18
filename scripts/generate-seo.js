@@ -41,7 +41,7 @@ const DATA = (() => {
   ctx.window = ctx;
   vm.createContext(ctx);
   // The rule files below feed the "Before you go" block of the destination pages (/visa/<cc>/).
-  for (const f of ["countries.js", "country-names.js", "passports.js", "visa-overrides.js", "mrz.js",
+  for (const f of ["countries.js", "country-names.js", "passports.js", "visa-overrides.js", "source-conflicts.js", "mrz.js",
                    "passport-validity-rules.js", "travel-advisories.js", "visa-fees.js", "etias-rules.js",
                    "esta-rules.js", "transit-visa-data.js", "transit-visa-rules.js", "affiliates.js", "changelog.js", "official-sources.js", "destination-notes.js", "visa-conditions.js"]) {
     vm.runInContext(fs.readFileSync(path.join(ROOT, "data", f), "utf8"), ctx, { filename: f });

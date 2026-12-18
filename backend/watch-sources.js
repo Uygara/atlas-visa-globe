@@ -390,20 +390,39 @@ function rssItems(xml) {
   return out;
 }
 
-// Strong disagreements between sources (backend/cross-check.js, run by the daily refresh). Each one
-// is reported once; the triage checks the official source and fixes whichever side is wrong.
+// Strong disagreements between sources (backend/cross-check.js, run by the daily refresh). Until
+// 18 Dec 2026 each was reported once and then forgotten, so ~90 strong conflicts sat unresolved for
+// weeks. Now every run lists the backlog, oldest first, until each pair is settled: an override in
+// data/visa-overrides.js, or a verdict in data/conflict-reviews.json ("ours-right" with the source).
 function checkConflicts(st, out) {
   let cc;
   try { cc = JSON.parse(fs.readFileSync(path.join(ROOT, "data", "cross-check.json"), "utf8")); } catch (e) { return; }
-  const seen = new Set(st.conflictsSeen || []);
-  const fresh = (cc.conflicts || []).filter((c) => c.strong && !seen.has(`${c.p}>${c.d}>${c.other}`));
-  for (const c of fresh.slice(0, 20)) {
-    seen.add(`${c.p}>${c.d}>${c.other}`);
+  const first = st.conflictFirstSeen || {};
+  const today = new Date().toISOString().slice(0, 10);
+  const open = (cc.conflicts || []).filter((c) => c.strong && !c.reviewed);
+  // Pairs the map already shows at a stricter official answer (backend/source-conflicts.js) also need settling.
+  try {
+    const src = fs.readFileSync(path.join(ROOT, "data", "source-conflicts.js"), "utf8");
+    const sc = JSON.parse(/window\.SOURCE_CONFLICTS = (\{[\s\S]*?\});\n/.exec(src)[1]);
+    for (const [p, m] of Object.entries(sc.rows || {})) for (const [d, c] of Object.entries(m))
+      if (!open.some((x) => x.p === p && x.d === d)) open.push({ p, d, published: c.shown, other: c.status, passportPage: c.shown,
+        why: `${c.source === "tr-mfa" ? "Turkish MFA list" : "government page"} says ${c.status} (map shows ${c.status} until settled)`, officialUrl: c.url });
+  } catch (e) { /* no file yet */ }
+  const keys = new Set();
+  for (const c of open) { const k = `${c.p}>${c.d}>${c.other}`; keys.add(k); if (!first[k]) first[k] = today; }
+  for (const k of Object.keys(first)) if (!keys.has(k)) delete first[k]; // settled or gone
+  st.conflictFirstSeen = first;
+  // Once a day is enough: the issue gets one backlog list per day, not one per two-hour run.
+  if (!open.length || st.conflictsListedOn === today) return;
+  st.conflictsListedOn = today;
+  open.sort((a, b) => first[`${a.p}>${a.d}>${a.other}`].localeCompare(first[`${b.p}>${b.d}>${b.other}`]) || (!!b.officialUrl - !!a.officialUrl));
+  const age = (k) => Math.round((Date.parse(today) - Date.parse(first[k])) / 86400000);
+  out.conflicts.push(`${open.length} strong conflicts are not settled. Work the oldest ten in every run: read the official source, then add an override or a verdict in data/conflict-reviews.json.`);
+  for (const c of open.slice(0, 10)) {
+    const k = `${c.p}>${c.d}>${c.other}`;
     const where = c.officialUrl ? c.officialUrl : c.destPage ? `https://en.wikipedia.org/wiki/${c.destPage}` : "";
-    out.conflicts.push(`- **${c.p}→${c.d}**: we show ${c.published}${c.days ? " " + c.days + "d" : ""} (passport page ${c.passportPage}); ${c.why}${c.destNewer ? ", and that page was edited more recently" : ""}. ${where}`);
+    out.conflicts.push(`- **${c.p}→${c.d}** (open ${age(k)} d): we show ${c.published}${c.days ? " " + c.days + "d" : ""} (passport page ${c.passportPage}); ${c.why}${c.destNewer ? ", and that page was edited more recently" : ""}. ${where}`);
   }
-  st.conflictsSeen = [...seen].slice(-5000);
-  if (fresh.length > 20) out.conflicts.push(`- … ${fresh.length - 20} more in data/cross-check.json (next runs report them)`);
 }
 
 // ── main ───────────────────────────────────────────────────────────────────

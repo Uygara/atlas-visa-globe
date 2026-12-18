@@ -55,8 +55,17 @@ before Jordan's passport page did). More than 15 moves on one page is reported a
 
 `backend/cross-check.js` gives every pair a confidence (`official`, `agree`, `single`, `conflict`) and writes
 the disagreements to `data/cross-check.json`, strongest first, noting which page was edited last. The rule
-watch reports new strong conflicts in the issue ("Sources disagree"). For each: read the official source,
-fix the wrong side (override, or leave it if our answer is right and note it), never pick by majority alone.
+watch lists the unsettled strong conflicts once a day in the issue ("Sources disagree"), oldest first, until
+each is settled. Every triage run works the ten at the top. For each: read the official source, then either
+fix our side (override in `data/visa-overrides.js` plus a known answer in `tools/audit-data.js`) or, if our
+answer is right, add a verdict to `data/conflict-reviews.json`:
+`"TR>GM>vr": { "verdict": "ours-right", "source": "<official URL>", "date": "YYYY-MM-DD" }`.
+Never pick by majority alone and never mark a pair without reading an official source. If no official source
+can be read, leave the pair open and say why in the issue. A pair settled this way returns to the list only if
+the other source changes its answer.
+Where an OFFICIAL source (a government page or the Turkish MFA list) is stricter than what we publish, the map
+already shows the stricter answer with a "sources disagree" note (`backend/source-conflicts.js`); settling the
+pair removes that.
 To make a government page a list source: open it, find text just before and just after the list, set
 `status`/`start`/`end` in the registry and run `node backend/official-pages.js --only <id> --dry-run`.
 
