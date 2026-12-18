@@ -104,6 +104,9 @@ function decode(s) {
     .replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCodePoint(parseInt(n, 16)));
 }
 
+// Gambling/casino spam words in Indonesian and English pages that hijackers put on government domains.
+const SPAM_LINE = /\b(slot (gacor|thailand|online)|togel|gacor|judi online|situs slot|bandar slot|casino online)\b/i;
+
 // Site chrome that some loads render and others don't (GOV.UK feedback form and manual search box).
 // Issue #39 was only these lines; they are never rule text.
 const CHROME_LINES = [
@@ -180,6 +183,9 @@ async function checkPage(p, st, out) {
   try {
     lines = htmlToLines(await get(p.url)).filter(pageFilter(p));
     if (lines.length < 5) throw new Error(`only ${lines.length} text lines`);
+    // A hijacked or parked site (ics.gov.sc served a gambling page on 18 Dec 2026) is not a rule
+    // change: count it as unreadable and keep the stored baseline.
+    if (lines.filter((l) => SPAM_LINE.test(l)).length >= 3) throw new Error("page serves unrelated spam (hijacked or parked site)");
   } catch (e) {
     rec.fails = (rec.fails || 0) + 1;
     rec.lastError = String(e.message || e);

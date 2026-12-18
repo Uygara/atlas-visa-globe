@@ -316,11 +316,15 @@ const EU = new Set(["AT","BE","BG","HR","CY","CZ","DK","EE","FI","FR","DE","GR",
   const FREE_STAMP = new Set(["SZ", "ZA"]); // MFA: "kaşe tatbiki şeklinde ve harçsız" (free stamp at the border)
   const R = { idc: 0, vf: 1, eta: 2, ev: 3, voa: 4, vr: 5, ban: 6 };
   const fresh = [];
+  // A pair settled on the destination's own official source (data/conflict-reviews.json) is not a conflict.
+  let reviews = {};
+  try { reviews = JSON.parse(fs.readFileSync(path.join(__dirname, "..", "data", "conflict-reviews.json"), "utf8")).reviews || {}; } catch (e) { /* none */ }
   for (const [d, row] of Object.entries(T.rows || {})) {
     if (!row.O || !ctx.byIso2[d]) continue;
     const r = ctx.resolveStatus("TR", d); if (!r) continue;
     const site = r.status === "idc" ? "vf" : r.status, mfa = row.O[0];
     if (R[site] >= R[mfa]) continue;
+    if (reviews[`TR>${d}>${mfa}`]) continue;
     if (["ev", "voa", "eta"].includes(site)) continue;
     if (site === "vf" && mfa === "voa" && FREE_STAMP.has(d)) continue;
     fresh.push(`${d}: site ${site}, MFA ${mfa}`);
