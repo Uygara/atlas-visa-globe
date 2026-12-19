@@ -9,6 +9,14 @@
 window.CHANGELOG = [
   {
     date: "2026-12-19",
+    title: "KZ → IL: vr → ev",
+    affects: { dest: "IL", passports: ["KZ"] },
+    statusFrom: "vr", statusTo: "ev",
+    detectedAt: "2026-12-19T21:15:01Z",
+    source: {"page":"Visa_requirements_for_Kazakhstani_citizens","revid":1392413223,"editedAt":"2026-12-19T18:35:43Z"},
+  },
+  {
+    date: "2026-12-19",
     title: "ER → AF: vr → ev",
     affects: { dest: "AF", passports: ["ER"] },
     statusFrom: "vr", statusTo: "ev",
