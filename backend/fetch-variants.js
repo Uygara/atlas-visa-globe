@@ -500,6 +500,15 @@ async function main() {
     process.exit(1);
   }
 
+  // Destinations whose own law exempts official/service/special passports only under a condition
+  // the map cannot show. A passport page that lists them in a flat "diplomatic or service" list
+  // (China, Dominican Republic, Dec 2026) must not make them visa-free for service passports.
+  //   IE: Immigration Act 2004 (Visas) Order, art. 3(f) as substituted by S.I. 58/2024: only when
+  //       arriving with a minister of the issuing state on an official visit.
+  //       https://www.irishstatutebook.ie/eli/2024/si/58/made/en/print
+  const SERVICE_CONDITIONAL = ["IE"];
+  Object.values(agg).forEach((a) => SERVICE_CONDITIONAL.forEach((d) => { delete a.S[d]; }));
+
   // 3. write
   const valid = new Set(countries.map((c) => c.iso2));
   const out = { lastUpdated: new Date().toISOString().slice(0, 10) };
