@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T05:35:48Z",
+ "generated": "2026-12-19T16:23:12Z",
  "source": "Wikipedia, 'Future changes' sections of the 'Visa policy of …' pages",
  "pages": 56,
  "pairs": [
@@ -366,23 +366,23 @@
     "https://www.capmad.com/post/luanda-and-macao-sign-visa-waiver-deal-for-30-day-stays"
    ],
    "pages": [
-    "Visa_policy_of_Angola",
-    "Visa_policy_of_Macau"
+    "Visa_policy_of_Macau",
+    "Visa_policy_of_Angola"
    ]
   },
   {
    "a": "RS",
    "b": "SA",
    "passports": "non-ordinary",
-   "passportsText": "Diplomatic, special, service",
+   "passportsText": "Diplomatic,special,service",
    "signed": "2026-09-02",
    "refs": [
-    "https://saudigazette.com.sa/article/665059/SAUDI-ARABIA/Saudi-Arabia-Serbia-sign-mutual-visa-exemption-agreement-for-diplomatic-special-passports",
-    "https://mfa.gov.rs/mediji/saopstenja/djuric-sa-zamenikom-ministra-spoljnih-poslova-saudijske-arabije"
+    "https://mfa.gov.rs/mediji/saopstenja/djuric-sa-zamenikom-ministra-spoljnih-poslova-saudijske-arabije",
+    "https://saudigazette.com.sa/article/665059/SAUDI-ARABIA/Saudi-Arabia-Serbia-sign-mutual-visa-exemption-agreement-for-diplomatic-special-passports"
    ],
    "pages": [
-    "Visa_policy_of_Saudi_Arabia",
-    "Visa_policy_of_Serbia"
+    "Visa_policy_of_Serbia",
+    "Visa_policy_of_Saudi_Arabia"
    ]
   },
   {
