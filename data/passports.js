@@ -45850,6 +45850,7 @@ const RAW_PASSPORTS = {
       "PS"
     ],
     "ev": [
+      "AF",
       "AL",
       "AG",
       [

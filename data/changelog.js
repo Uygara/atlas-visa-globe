@@ -8,6 +8,14 @@
 
 window.CHANGELOG = [
   {
+    date: "2026-12-19",
+    title: "ER → AF: vr → ev",
+    affects: { dest: "AF", passports: ["ER"] },
+    statusFrom: "vr", statusTo: "ev",
+    detectedAt: "2026-12-19T13:14:09Z",
+    source: {"page":"Visa_requirements_for_Eritrean_citizens","revid":1392349409,"editedAt":"2026-12-19T06:18:38Z"},
+  },
+  {
     date: "2026-12-17",
     title: "VE → GH: vr → ev",
     affects: { dest: "GH", passports: ["VE"] },
