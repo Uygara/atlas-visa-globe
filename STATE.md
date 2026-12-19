@@ -74,6 +74,12 @@ EN in those four (engine ready — just add dict entries).
 
 ## What we did this arc, and how
 
+- **Round 49 (2026-12-19: rule watch triage #106):** 4 source conflicts settled as ours-right (CN/IN→CO on
+  Colombian resolution 12189/2026, DE→ZA on DIRCO, EE→RU on the Russian e-visa list). Daily refresh had put
+  Ireland back on the CN and DO service-passport maps through a flat "diplomatic or service" list on the
+  passport page; fetch-variants.js now drops IE from every service map (Irish Visas Order art. 3(f): only with
+  a minister). AZ↔CO/DO ratified by Azerbaijan, not yet in force; East Libya's waiver for Turks not applied.
+
 - **Round 48 (2026-12-18: passport-type data from the Turkish MFA):** owner found TR green passport → Ireland
   "visa-free". Cause: the TR green/grey/black maps were a hand-written list from 23 May 2026 ("Schengen + EU",
   source URL that does not exist), never checked; every audit covered ordinary passports only. Now

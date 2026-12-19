@@ -22,6 +22,9 @@
    işle; "Signed agreements in the news" bölümü önce. Zamanlanmış triage günde üç kez (08:13/13:13/19:13) çalışıyor.
    18 Aralık: Azerbaycan meclisi AZ↔CO ve AZ↔DO (umuma mahsus) ile AZ↔BJ (diplomatik) anlaşmalarını onayladı; yürürlük
    tarihi yok, nota teatisi bekleniyor. Yürürlüğe girdiğini bir devlet ajansı söyleyince uygula.
+   19 Aralık: Doğu Libya hükümeti (Hammad, karar 178, Bingazi Benina havalimanı genelgesi, 25 Kasım) Türk vatandaşlarına vize
+   muafiyeti getirdi; yalnız doğuyu kapsıyor, Dışişleri listesi hâlâ e-Vize diyor: TR→LY ev kalıyor. Kazakistan → Hong Kong/Makao
+   14 günden 30 güne çıkacak (haber, tarih yok); HK/MO resmî listeleri izleniyor, değişince uygula. KG→TN: Tunus resmî listesi bulunamadı.
    İlk günlerde çift haberleri gürültülü olursa `backend/pair-news.js` filtresini sıkılaştır. Gecikme: `node tools/latency-report.js`.
    Açık doğrulamalar (geriye dönük tarama, 30 Kasım): **Mısır ↔ Irak** vize kaldırma anlaşması (23 Kasım imza, yürürlük tarihi
    belirsiz; 1 Aralık: Mısır e-Vize portalı Irak'ı hâlâ e-Vize listesinde tutuyor, IQ→EG override `ev`; yürürlüğe girince kaldır); **Gana → Zambiya, Maldivler, Antigua ve Barbuda** vizesiz (Gana Dışişleri 8 Eylül duyurusu, "yürürlüğe girince"
