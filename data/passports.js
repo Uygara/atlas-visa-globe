@@ -43867,7 +43867,6 @@ const RAW_PASSPORTS = {
         "DM",
         21
       ],
-      "EG",
       [
         "HT",
         90
