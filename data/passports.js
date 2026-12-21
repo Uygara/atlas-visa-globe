@@ -63223,7 +63223,6 @@ const RAW_PASSPORTS = {
         "LK",
         30
       ],
-      "SY",
       [
         "TW",
         90

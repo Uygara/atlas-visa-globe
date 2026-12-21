@@ -8,6 +8,14 @@
 
 window.CHANGELOG = [
   {
+    date: "2026-12-21",
+    title: "PS → SY: ev → vr",
+    affects: { dest: "SY", passports: ["PS"] },
+    statusFrom: "ev", statusTo: "vr",
+    detectedAt: "2026-12-21T15:10:53Z",
+    source: {"page":"Visa_requirements_for_Palestinian_citizens","revid":1392661208,"editedAt":"2026-12-21T09:28:55Z"},
+  },
+  {
     date: "2026-12-19",
     title: "KZ → IL: vr → ev",
     affects: { dest: "IL", passports: ["KZ"] },
