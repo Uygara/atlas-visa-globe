@@ -74,6 +74,12 @@ EN in those four (engine ready — just add dict entries).
 
 ## What we did this arc, and how
 
+- **Round 50 (2026-12-22: rule watch triage #109):** VU→MW corrected to visa-free (visitmalawi.mw list plus
+  the High Commission reciprocity rule). Settled ours-right: LV/MK→RU (Russian e-visa list), KH→CO (resolution
+  12189/2026), TR→SR (icf.sr: entry fee, no visa). No rule change in force: Egypt↔Iraq still not in force,
+  KZ↔HK/MO 30 days signed without a date, Saudi↔Serbia covers diplomatic passports only, the Egypt/Qatar
+  headline is a 2017 story. Gotcha: run `npm ci` in tools/ on a fresh container before the rebuild order.
+
 - **Round 49 (2026-12-19: rule watch triage #106):** 4 source conflicts settled as ours-right (CN/IN→CO on
   Colombian resolution 12189/2026, DE→ZA on DIRCO, EE→RU on the Russian e-visa list). Daily refresh had put
   Ireland back on the CN and DO service-passport maps through a flat "diplomatic or service" list on the

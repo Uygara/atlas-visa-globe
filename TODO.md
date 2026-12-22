@@ -7,9 +7,8 @@
 ## ▶ Yeni oturumda buradan başla
 
 0000. **Kaynak çelişkileri kuyruğu (18 Aralık):** 93 güçlü çelişki + Dışişleri listesinin sitenin vizesiz dediği 4 ülke
-   (DO GM GQ SR; FM ve VC 18 Aralık'ta hedef ülkenin resmî sayfasıyla kapandı). Açık kalanlar: TR→SR (Surinam resmî listesi
-   bulunamadı, sadece giriş ücreti duyuruları var), TR→DO/GM/GQ (resmî liste okunamadı), VU→MW (Malawi Yüksek Komiserliği
-   listesinde Vanuatu yok), KG→TN ve LC→VE (22 Aralık: Tunus ve Venezuela'nın resmî listesi bulunamadı). Malawi: BJ/HT için site e-Vize diyor, Malawi Yüksek Komiserliği "kapıda vize veya temsilcilikte";
+   (DO GM GQ SR; FM ve VC 18 Aralık'ta hedef ülkenin resmî sayfasıyla kapandı). TR→SR ve VU→MW 22 Aralık'ta kapandı (#110). Açık kalanlar:
+   TR→DO/GM/GQ (resmî liste okunamadı), KG→TN ve LC→VE (22 Aralık: Tunus ve Venezuela'nın resmî listesi bulunamadı). Malawi: BJ/HT için site e-Vize diyor, Malawi Yüksek Komiserliği "kapıda vize veya temsilcilikte";
    hangisi doğru, kontrol et. Seychelles sayfası (ics.gov.sc) 18 Aralık'ta kumar spam'i gösterdi: izleyici artık bunu okunamadı sayıyor. Kural takibi issue'su her gün en eski 10'unu listeliyor; her triage o 10'u resmî kaynaktan okuyup
    ya override ekler ya `data/conflict-reviews.json`'a "ours-right" yazar (`docs/RULE-WATCH.md`). Resmî kaynak daha sıkıysa
    harita zaten sıkı cevabı gösteriyor. Hedef: Ocak başında güçlü çelişki sayısı 0. Sayı `tools/audit-data.js` çıktısında.
@@ -25,6 +24,8 @@
    19 Aralık: Doğu Libya hükümeti (Hammad, karar 178, Bingazi Benina havalimanı genelgesi, 25 Kasım) Türk vatandaşlarına vize
    muafiyeti getirdi; yalnız doğuyu kapsıyor, Dışişleri listesi hâlâ e-Vize diyor: TR→LY ev kalıyor. Kazakistan → Hong Kong/Makao
    14 günden 30 güne çıkacak (haber, tarih yok); HK/MO resmî listeleri izleniyor, değişince uygula. KG→TN: Tunus resmî listesi bulunamadı.
+   22 Aralık (#109): VU→MW düzeltildi, 5 çatışma kapandı. Açık kalanlar resmî kaynak okunamadığı için: TR→DO (DR Dışişleri
+   ülke aracı), TR→GM, TR→GQ, KG→TN, LC→VE. Mısır ↔ Irak hâlâ yürürlükte değil (arabi21, 20 Ara).
    İlk günlerde çift haberleri gürültülü olursa `backend/pair-news.js` filtresini sıkılaştır. Gecikme: `node tools/latency-report.js`.
    Açık doğrulamalar (geriye dönük tarama, 30 Kasım): **Mısır ↔ Irak** vize kaldırma anlaşması (23 Kasım imza, yürürlük tarihi
    belirsiz; 1 Aralık: Mısır e-Vize portalı Irak'ı hâlâ e-Vize listesinde tutuyor, IQ→EG override `ev`; yürürlüğe girince kaldır); **Gana → Zambiya, Maldivler, Antigua ve Barbuda** vizesiz (Gana Dışişleri 8 Eylül duyurusu, "yürürlüğe girince"

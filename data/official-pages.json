@@ -447,8 +447,10 @@
     "^(President|Prime Minister|Vice President|King|Queen|Crown Prince|Emir|Speaker|Political|Undersecretary|Secretary-General)\\b.{0,120}$",
     "^.{0,140}\\b(arrives in|arrives at|departs|concludes (a |an |his |her )?(official |state )?visit|holds talks|congratulates|condoles|condolences|sends (a )?message|welcomes)\\b.{0,140}$",
     "^.{0,140}\\bholds (a |its )?meeting\\b.{0,80}$",
-    "^(?!.*\\b(visas?|entry|citizens|nationals|passports?)\\b).{0,140}\\b(workshop|forum|conference|seminar|symposium|exhibition|concludes|launches)\\b.{0,80}$"
-   , "^Official (dinner|lunch|luncheon|banquet|reception|ceremony)\\b(?!.*\\b(visas?|entry|citizens|nationals|passports?)\\b).{0,140}$", "^(?!.*\\b(visas?|entry|citizens|nationals|passports?)\\b).{0,80}\\b(receives|received|meets|met with)\\b.{0,120}$"]
+    "^(?!.*\\b(visas?|entry|citizens|nationals|passports?)\\b).{0,140}\\b(workshop|forum|conference|seminar|symposium|exhibition|concludes|launches)\\b.{0,80}$",
+    "^Official (dinner|lunch|luncheon|banquet|reception|ceremony)\\b(?!.*\\b(visas?|entry|citizens|nationals|passports?)\\b).{0,140}$",
+    "^(?!.*\\b(visas?|entry|citizens|nationals|passports?)\\b).{0,80}\\b(receives|received|meets|met with)\\b.{0,120}$"
+   ]
   },
   {
    "id": "pk-1",
