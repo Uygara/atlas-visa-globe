@@ -117,6 +117,25 @@ Object.assign((window.STATUS_OVERRIDES["TR"] = window.STATUS_OVERRIDES["TR"] || 
   note: "Visa-free for up to 90 days in 6 months; an identity card is enough (Kosovo Ministry of Foreign Affairs).",
 };
 
+// Türkiye → Equatorial Guinea: the Turkish MFA notice "Ekvator Ginesi'ne Seyahat Edecek Türk Vatandaşlarının
+// Dikkatine" says the 2021 agreement (in force 18 Nov 2021) covers diplomatic, official, service and special
+// passports only; ordinary passports still need a visa from the Embassy in Ankara. The MFA country list agrees.
+// https://www.mfa.gov.tr/ekvator-ginesi-seyahat-edecek-turk-vatandaslarinin-dikkatine.tr.mfa, read 2026-12-22
+// (rule watch issue #109). The Turkish passport page on Wikipedia said visa-free.
+(window.STATUS_OVERRIDES["TR"] = window.STATUS_OVERRIDES["TR"] || {})["GQ"] = {
+  status: "vr", days: null,
+  note: "Visa required for ordinary passports; apply at the Embassy of Equatorial Guinea in Ankara. The visa waiver covers diplomatic, service and special passports only (Turkish MFA).",
+};
+
+// Türkiye → The Gambia: the Gambian government page "Immigration and Visa Information" exempts only UK, EU,
+// Commonwealth and ECOWAS citizens and nations with a reciprocal exemption agreement; others get a visa from a
+// Gambian mission (there is one in Ankara). The Turkish MFA list also says visa required.
+// https://gambia.gov.gm/?p=8640, read 2026-12-22 (rule watch issue #109). Wikipedia's Turkish page said visa-free.
+(window.STATUS_OVERRIDES["TR"] = window.STATUS_OVERRIDES["TR"] || {})["GM"] = {
+  status: "vr", days: null,
+  note: "Visa required; apply at the Embassy of The Gambia in Ankara (Gambian government page, Turkish MFA list).",
+};
+
 // Iraq → Egypt: Egypt's e-Visa portal (Ministry of Interior) lists Iraq among the nationalities that
 // "may be issued with an e-Visa" and says a foreign citizen "generally must first obtain an e-Visa".
 // https://www.visa2egypt.gov.eg/eVisa/FAQ ("Who requires a visa"), read 2026-12-01. Wikipedia's Iraqi
