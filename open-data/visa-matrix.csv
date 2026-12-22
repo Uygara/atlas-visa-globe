@@ -257,7 +257,7 @@ AE,United Arab Emirates,DO,Dominican Republic,vf,90,wikipedia,AE,,,,agree
 AE,United Arab Emirates,EC,Ecuador,vf,90,wikipedia,AE,,,,single
 AE,United Arab Emirates,EG,Egypt,vf,90,wikipedia,AE,,,,single
 AE,United Arab Emirates,SV,El Salvador,vf,90,wikipedia,AE,,,,single
-AE,United Arab Emirates,GQ,Equatorial Guinea,ev,,wikipedia,AE,,,,conflict
+AE,United Arab Emirates,GQ,Equatorial Guinea,ev,,wikipedia,AE,,,,single
 AE,United Arab Emirates,ER,Eritrea,vr,,wikipedia,AE,,,,single
 AE,United Arab Emirates,EE,Estonia,vf,90,wikipedia,AE,,,,official
 AE,United Arab Emirates,SZ,Eswatini,vf,30,wikipedia,AE,,,,agree
@@ -2511,7 +2511,7 @@ BB,Barbados,DO,Dominican Republic,vf,30,wikipedia,BB,,,,agree
 BB,Barbados,EC,Ecuador,vf,90,wikipedia,BB,,,,single
 BB,Barbados,EG,Egypt,voa,30,wikipedia,BB,,,,single
 BB,Barbados,SV,El Salvador,vf,180,wikipedia,BB,,,,single
-BB,Barbados,GQ,Equatorial Guinea,vf,90,wikipedia,BB,,,,agree
+BB,Barbados,GQ,Equatorial Guinea,vf,90,wikipedia,BB,,,,single
 BB,Barbados,ER,Eritrea,vr,,wikipedia,BB,,,,single
 BB,Barbados,EE,Estonia,vf,90,wikipedia,BB,,,,official
 BB,Barbados,SZ,Eswatini,vf,30,wikipedia,BB,,,,agree
@@ -6201,7 +6201,7 @@ CF,Central African Republic,DO,Dominican Republic,vr,,wikipedia,CF,,,,single
 CF,Central African Republic,EC,Ecuador,vf,90,wikipedia,CF,,,,single
 CF,Central African Republic,EG,Egypt,vr,,wikipedia,CF,,,,single
 CF,Central African Republic,SV,El Salvador,ev,,wikipedia,CF,,,,single
-CF,Central African Republic,GQ,Equatorial Guinea,vf,90,wikipedia,CF,,,,agree
+CF,Central African Republic,GQ,Equatorial Guinea,vf,90,wikipedia,CF,,,,single
 CF,Central African Republic,ER,Eritrea,vr,,wikipedia,CF,,,,single
 CF,Central African Republic,EE,Estonia,vr,,wikipedia,CF,,,,official
 CF,Central African Republic,SZ,Eswatini,vr,,wikipedia,CF,,,,single
@@ -6406,7 +6406,7 @@ CG,Republic of the Congo,DO,Dominican Republic,vr,,wikipedia,CG,,,,single
 CG,Republic of the Congo,EC,Ecuador,ev,,wikipedia,CG,,,,single
 CG,Republic of the Congo,EG,Egypt,vr,,wikipedia,CG,,,,single
 CG,Republic of the Congo,SV,El Salvador,ev,,wikipedia,CG,,,,single
-CG,Republic of the Congo,GQ,Equatorial Guinea,vf,90,wikipedia,CG,,,,agree
+CG,Republic of the Congo,GQ,Equatorial Guinea,vf,90,wikipedia,CG,,,,single
 CG,Republic of the Congo,ER,Eritrea,vr,,wikipedia,CG,,,,single
 CG,Republic of the Congo,EE,Estonia,vr,,wikipedia,CG,,,,official
 CG,Republic of the Congo,SZ,Eswatini,vr,,wikipedia,CG,,,,single
@@ -7226,7 +7226,7 @@ CM,Cameroon,DO,Dominican Republic,vr,,wikipedia,CM,,,,single
 CM,Cameroon,EC,Ecuador,ev,90,wikipedia,CM,,,,single
 CM,Cameroon,EG,Egypt,vr,,wikipedia,CM,,,,single
 CM,Cameroon,SV,El Salvador,ev,,wikipedia,CM,,,,single
-CM,Cameroon,GQ,Equatorial Guinea,vf,90,wikipedia,CM,,,,agree
+CM,Cameroon,GQ,Equatorial Guinea,vf,90,wikipedia,CM,,,,single
 CM,Cameroon,ER,Eritrea,vr,,wikipedia,CM,,,,single
 CM,Cameroon,EE,Estonia,vr,,wikipedia,CM,,,,official
 CM,Cameroon,SZ,Eswatini,vr,,wikipedia,CM,,,,single
@@ -12147,7 +12147,7 @@ GA,Gabon,DO,Dominican Republic,vr,,wikipedia,GA,,,,single
 GA,Gabon,EC,Ecuador,vf,90,wikipedia,GA,,,,single
 GA,Gabon,EG,Egypt,vr,,wikipedia,GA,,,,single
 GA,Gabon,SV,El Salvador,vr,,wikipedia,GA,,,,single
-GA,Gabon,GQ,Equatorial Guinea,vf,90,wikipedia,GA,,,,agree
+GA,Gabon,GQ,Equatorial Guinea,vf,90,wikipedia,GA,,,,single
 GA,Gabon,ER,Eritrea,vr,,wikipedia,GA,,,,single
 GA,Gabon,EE,Estonia,vr,,wikipedia,GA,,,,official
 GA,Gabon,SZ,Eswatini,vr,,wikipedia,GA,,,,single
@@ -34901,7 +34901,7 @@ TD,Chad,DO,Dominican Republic,vr,,wikipedia,TD,,,,single
 TD,Chad,EC,Ecuador,ev,,wikipedia,TD,,,,single
 TD,Chad,EG,Egypt,vr,,wikipedia,TD,,,,single
 TD,Chad,SV,El Salvador,ev,,wikipedia,TD,,,,single
-TD,Chad,GQ,Equatorial Guinea,vf,90,wikipedia,TD,,,,agree
+TD,Chad,GQ,Equatorial Guinea,vf,90,wikipedia,TD,,,,single
 TD,Chad,ER,Eritrea,vr,,wikipedia,TD,,,,single
 TD,Chad,EE,Estonia,vr,,wikipedia,TD,,,,official
 TD,Chad,SZ,Eswatini,vr,,wikipedia,TD,,,,single
@@ -36132,7 +36132,7 @@ TN,Tunisia,DO,Dominican Republic,vr,,wikipedia,TN,,,,single
 TN,Tunisia,EC,Ecuador,vf,90,wikipedia,TN,,,,single
 TN,Tunisia,EG,Egypt,vr,,wikipedia,TN,,,,single
 TN,Tunisia,SV,El Salvador,vr,,wikipedia,TN,,,,single
-TN,Tunisia,GQ,Equatorial Guinea,vf,30,wikipedia,TN,,,,agree
+TN,Tunisia,GQ,Equatorial Guinea,vf,30,wikipedia,TN,,,,single
 TN,Tunisia,ER,Eritrea,vr,,wikipedia,TN,,,,single
 TN,Tunisia,EE,Estonia,vr,,wikipedia,TN,,,,official
 TN,Tunisia,SZ,Eswatini,vr,,wikipedia,TN,,,,single
@@ -36538,11 +36538,11 @@ TR,Turkey,CZ,Czech Republic,vr,,wikipedia,TR,,,,official
 TR,Turkey,DK,Denmark,vr,,wikipedia,TR,,,,official
 TR,Turkey,DJ,Djibouti,ev,90,wikipedia,TR,,,,single
 TR,Turkey,DM,Dominica,vf,21,wikipedia,TR,,,,single
-TR,Turkey,DO,Dominican Republic,voa,,curated,TR,,,,agree
+TR,Turkey,DO,Dominican Republic,vf,90,wikipedia,TR,,,,agree
 TR,Turkey,EC,Ecuador,vf,90,wikipedia,TR,,,,single
 TR,Turkey,EG,Egypt,voa,,wikipedia,TR,,,,single
 TR,Turkey,SV,El Salvador,vf,90,wikipedia,TR,,,,single
-TR,Turkey,GQ,Equatorial Guinea,vr,,curated,TR,,,,agree
+TR,Turkey,GQ,Equatorial Guinea,vr,,curated,TR,,,,official
 TR,Turkey,ER,Eritrea,vr,,wikipedia,TR,,,,single
 TR,Turkey,EE,Estonia,vr,,wikipedia,TR,,,,official
 TR,Turkey,SZ,Eswatini,vf,30,wikipedia,TR,,,,agree
@@ -36551,7 +36551,7 @@ TR,Turkey,FJ,Fiji,vf,90,curated,TR,,,,official
 TR,Turkey,FI,Finland,vr,,wikipedia,TR,,,,official
 TR,Turkey,FR,France,vr,,wikipedia,TR,,,,official
 TR,Turkey,GA,Gabon,ev,90,wikipedia,TR,,,,single
-TR,Turkey,GM,Gambia,vr,,curated,TR,,,,single
+TR,Turkey,GM,Gambia,vr,,curated,TR,,,,official
 TR,Turkey,GE,Georgia,idc,365,curated,TR,,,,official
 TR,Turkey,DE,Germany,vr,,wikipedia,TR,,,,official
 TR,Turkey,GH,Ghana,ev,,wikipedia,TR,2026-12-13,,,single
@@ -36657,7 +36657,7 @@ TR,Turkey,SS,South Sudan,ev,,wikipedia,TR,,,,single
 TR,Turkey,ES,Spain,vr,,wikipedia,TR,,,,official
 TR,Turkey,LK,Sri Lanka,ev,30,wikipedia,TR,,,,single
 TR,Turkey,SD,Sudan,voa,30,wikipedia,TR,,,,single
-TR,Turkey,SR,Suriname,vr,,curated,TR,,,,single
+TR,Turkey,SR,Suriname,vf,90,wikipedia,TR,,,,single
 TR,Turkey,SE,Sweden,vr,,wikipedia,TR,,,,official
 TR,Turkey,CH,Switzerland,vr,,wikipedia,TR,,,,official
 TR,Turkey,SY,Syria,vf,90,wikipedia,TR,,,,single
@@ -39462,7 +39462,7 @@ VU,Vanuatu,LI,Liechtenstein,vr,,wikipedia,VU,,,,official
 VU,Vanuatu,LT,Lithuania,vr,,wikipedia,VU,,,,official
 VU,Vanuatu,LU,Luxembourg,vr,,wikipedia,VU,,,,official
 VU,Vanuatu,MG,Madagascar,ev,90,wikipedia,VU,,,,single
-VU,Vanuatu,MW,Malawi,ev,30,wikipedia,VU,,,,conflict
+VU,Vanuatu,MW,Malawi,vf,,curated,VU,,,,official
 VU,Vanuatu,MY,Malaysia,vf,30,wikipedia,VU,,,,agree
 VU,Vanuatu,MV,Maldives,voa,30,wikipedia,VU,,,,single
 VU,Vanuatu,ML,Mali,vr,,wikipedia,VU,,,,single
