@@ -46,6 +46,9 @@ const EXPIRING = [
   { what: "Malaysia 30-day visa exemption for Indian nationals (IN → MY)", ends: "2026-12-31" },
   // mfa.gov.by/en/visa/freemove/europe/ (read 13 Dec 2026): "until December 31, 2027 inclusive" (rule-change #86).
   { what: "Belarus visa-free entry for 38 European countries (scraped BY rows)", ends: "2027-12-31" },
+  // Russian embassy in Podgorica (t.me/ambasadarusije/2297), quoted by Mediazona on 1 Nov 2026: the 2008 agreement
+  // ends on 30 Dec 2026 and Montenegrins need a visa from that day. Then add an ME → RU "vr" override (issue #117).
+  { what: "Russia visa-free entry for Montenegrin citizens (ME → RU)", ends: "2026-12-29" },
 ];
 for (const e of EXPIRING) {
   const d = days(e.ends);

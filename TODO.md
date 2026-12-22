@@ -32,6 +32,11 @@
    süre ve tarih yok: SA→RS ev kalıyor. Sırp sayfası ya da Službeni glasnik kararı değişince uygula. HK ↔ KZ 30 gün protokolü
    17 Aralık'ta imzalandı (The Standard), yürürlük tarihi yok. **Suriye** politika sayfası 19 Aralık'ta yeniden yazıldı
    (20 değişiklik); diff okunamadı, çapraz kontrol çelişki çıkarırsa bak.
+   **30 Aralık 2026: Rusya, Karadağ vatandaşlarına vize getiriyor** (#117; Rusya'nın Podgoritsa Büyükelçiliği, Mediazona aktardı:
+   2008 anlaşması o gün bitiyor). Site bugün doğru olarak ME→RU vizesiz 30 gün diyor. O gün Rus Dışişleri ya da büyükelçilik metniyle
+   doğrula, ME→RU `vr` override ve denetim satırı ekle; diplomatik/hizmet pasaportlarını ayrıca kontrol et. Denetim uyarıyor.
+   22 Aralık (#117): Fas ↔ Ermenistan diplomatik ve özel pasaport anlaşması imzalandı (Armenpress), yürürlük tarihi yok. Vietnam'ın
+   Khanh Hoa muafiyeti (karar 325/NQ-CP, 31 Aralık 2027'ye kadar) yalnız en az 2 kişilik Çinli tur gruplarına: CN→VN `ev` kalıyor.
    İlk günlerde çift haberleri gürültülü olursa `backend/pair-news.js` filtresini sıkılaştır. Gecikme: `node tools/latency-report.js`.
    Açık doğrulamalar (geriye dönük tarama, 30 Kasım): **Mısır ↔ Irak** vize kaldırma anlaşması (23 Kasım imza, yürürlük tarihi
    belirsiz; 1 Aralık: Mısır e-Vize portalı Irak'ı hâlâ e-Vize listesinde tutuyor, IQ→EG override `ev`; yürürlüğe girince kaldır); **Gana → Zambiya, Maldivler, Antigua ve Barbuda** vizesiz (Gana Dışişleri 8 Eylül duyurusu, "yürürlüğe girince"
