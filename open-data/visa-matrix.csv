@@ -20446,7 +20446,7 @@ LC,Saint Lucia,SM,San Marino,vf,90,wikipedia,LC,,,,single
 LC,Saint Lucia,ST,São Tomé and Príncipe,ev,,wikipedia,LC,,,,single
 LC,Saint Lucia,SA,Saudi Arabia,vr,,wikipedia,LC,,,,single
 LC,Saint Lucia,SN,Senegal,voa,90,wikipedia,LC,,,,agree
-LC,Saint Lucia,RS,Serbia,vr,,wikipedia,LC,,,,conflict
+LC,Saint Lucia,RS,Serbia,vf,90,curated,LC,,,,official
 LC,Saint Lucia,XK,Kosovo,vf,90,wikipedia,LC,,,,agree
 LC,Saint Lucia,XN,Northern Cyprus,vf,90,wikipedia,LC,,,,single
 LC,Saint Lucia,SC,Seychelles,voa,90,wikipedia,LC,,,,single
@@ -28236,7 +28236,7 @@ PA,Panama,SM,San Marino,vf,90,wikipedia,PA,,,,single
 PA,Panama,ST,São Tomé and Príncipe,ev,,wikipedia,PA,,,,single
 PA,Panama,SA,Saudi Arabia,ev,90,wikipedia,PA,,,,single
 PA,Panama,SN,Senegal,vr,,wikipedia,PA,,,,single
-PA,Panama,RS,Serbia,vr,,wikipedia,PA,,,,conflict
+PA,Panama,RS,Serbia,vf,90,curated,PA,,,,official
 PA,Panama,XK,Kosovo,vf,90,wikipedia,PA,,,,agree
 PA,Panama,XN,Northern Cyprus,voa,,wikipedia,PA,,,,single
 PA,Panama,SC,Seychelles,ev,90,wikipedia,PA,,,,single

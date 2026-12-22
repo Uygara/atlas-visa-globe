@@ -65,11 +65,11 @@ rank,passport_iso2,passport_name,no_advance_visa_count,easy_access_count,idc_cou
 64,VA,Vatican City,114,171,0,99,4,57,11,34,0
 65,MU,Mauritius,114,162,0,97,3,48,14,43,0
 66,DM,Dominica,113,167,0,97,0,54,16,38,0
-67,LC,Saint Lucia,109,161,0,93,0,52,16,44,0
-68,GT,Guatemala,109,151,0,84,2,42,23,54,0
-69,UA,Ukraine,108,177,1,89,0,69,18,28,0
-70,RS,Serbia,108,171,5,86,0,63,17,34,0
-71,PA,Panama,108,167,0,92,2,59,14,38,0
+67,LC,Saint Lucia,110,162,0,94,0,52,16,43,0
+68,PA,Panama,109,168,0,93,2,59,14,37,0
+69,GT,Guatemala,109,151,0,84,2,42,23,54,0
+70,UA,Ukraine,108,177,1,89,0,69,18,28,0
+71,RS,Serbia,108,171,5,86,0,63,17,34,0
 72,SB,Solomon Islands,108,164,0,89,3,56,16,41,0
 73,PY,Paraguay,106,174,8,84,2,68,12,31,0
 74,GE,Georgia,105,161,1,89,0,56,15,44,0
