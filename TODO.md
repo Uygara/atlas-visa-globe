@@ -1,6 +1,6 @@
 # travelnow.info: açık işler
 
-> Güncelleme: 2026-12-18 · **Yalnızca açık işler.** Biten iş silinir; ne yapıldığı `STATE.md`'de. Öncelik: **P1**
+> Güncelleme: 2026-12-21 · **Yalnızca açık işler.** Biten iş silinir; ne yapıldığı `STATE.md`'de. Öncelik: **P1**
 > sıradaki, **P2** yakında, **P3** sonra. Kurallar ve oturum rutini `CLAUDE.md`'de. Mobil: `MOBILE-SETUP.md`.
 > Oturum başında: `node tools/analytics-report.js` (GA4 + Search Console, ~40 satır).
 
@@ -73,6 +73,12 @@
 2. **Google Play hesabı** açıldıysa: yükleme anahtarını üretip imzalı AAB'yi CI'dan alırım, kapalı test kanalını kurarız.
 
 ## Senin yapacakların (hesap, ödeme, onay; benim yapamadıklarım)
+
+- [ ] **P1 · 27 Aralık gelir testi kararı**: 21 Aralık'ta iki bekleme listesi de 0 kayıt, AXA tıklaması ölçülmedi, sayfa trafiği
+      300 görüntülemenin altında. `docs/revenue-test.md` kuralı: trafik düşükse sonuç anlamsız, önce trafik sorunu.
+      Öneri: testi bir ay uzat ya da bekleme listesi yerine Plus (Gumroad) testine odaklan. Karar sende.
+- [ ] **P2 · Instagram kuyruğu onayı**: `social/queue/2026-12-21-week` ve `2026-12-28-week` onay bekliyor
+      (`post.json` içinde `"approved": true`).
 
 - [ ] **P2 · Acente pilot talepleri**: /for-agencies/ yayında, ama acentelerin ödeyeceği zayıf (VisaHQ kutusu ücretsiz ve
       komisyon ödüyor). 40 acente görüşmesi yapılmayacak. Gelen talebe iki iş günü içinde dön: `node tools/usage-report.js`

@@ -9,6 +9,16 @@ Newest run first. Each entry 10 lines or fewer. Playbook: `docs/AUTOPILOT.md`.
 
 ## Runs
 
+### 2026-12-21 · weekly run 7 (revenue test on; light run, no subagents)
+- Numbers (7 days to 12-20): GA users 9.0k (2.8k), engaged 1%: Iran 4.3k, US 3.9k, SG 764, all direct and desktop, so bots. Cloudflare without
+  bots: 353 visits (432), TR 141, US 107. SC 28 days to 12-19: 215 clicks (168), 134.9k impr, CTR 0.2%, pos 14.8.
+- Revenue test, 27 Dec: Appointment-alert and Travel Pass waiting lists both 0 sign-ups, agency pilot 1 request (talk). Far below every "Bırak" bar,
+  and traffic is far under the 300-view floor, so the doc's rule applies: the result is a traffic problem, not a verdict on the products. Owner decides.
+- Walk 56 visits, 0 errors (known 3p-err on 4 pages). audit-data 0 failed, 81 strong source conflicts left (93 on 12-18). experiences: 0.
+- Shipped: nothing in code (freeze: accuracy and bug fixes only, none found). Queued social/queue/2026-12-28-week.
+- Left: 15 unused tr-strings (build-tr --check warns, not fails); 24 passports to KR unverified; conflicts queue handled by the rule-watch triage.
+- Owner: approve social/queue/2026-12-21-week and 2026-12-28-week; decide the revenue test on 27 Dec.
+
 ### 2026-12-14 · weekly run 6 (revenue test on: accuracy and bug fixes only; 3 subagents)
 - Numbers (7 days to 12-13): GA users 2.8k (1.2k last run), engaged 2% (6%): US 1.8k and SG 722, direct, so bots. Cloudflare without
   bots: 432 visits (413), TR 129, US 91. SC 28 days to 12-11: 168 clicks (113), 118.2k impr, CTR 0.1%, pos 14.3.
