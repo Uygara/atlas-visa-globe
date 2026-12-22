@@ -157,6 +157,26 @@ Object.assign((window.STATUS_OVERRIDES["TR"] = window.STATUS_OVERRIDES["TR"] || 
   note: "Visa-free: Malawi's official tourism page lists Vanuatu among visa-exempt countries (subject to reciprocity).",
 };
 
+// Panama → Serbia: the Serbian Ministry of Foreign Affairs page for Panama says of ordinary passports "No visas
+// required for visits of up to 90 days within period of 180 days"
+// (https://mfa.gov.rs/en/citizens/travel-serbia/visa-regime/panama, read 2026-12-22). The two countries signed a
+// visa-free travel agreement, reported by the same ministry on 24 Jun 2026:
+// https://mfa.gov.rs/en/press-service/statements/djuric-successful-visit-panama-serbia-continues-strengthen-its-global-network-partnerships
+// Neither page gives the date it took effect. The passport page still said "visa required" (rule watch issue #115).
+(window.STATUS_OVERRIDES["PA"] = window.STATUS_OVERRIDES["PA"] || {})["RS"] = {
+  status: "vf", days: 90,
+  note: "Visa-free for up to 90 days within 180 days (Serbian Ministry of Foreign Affairs).",
+};
+
+// Saint Lucia → Serbia: same ministry, page for Saint Lucia, ordinary passports: "No visas required for visits up
+// to 90 days within period of 180 days" (https://mfa.gov.rs/en/citizens/travel-serbia/visa-regime/sveta-lucija,
+// read 2026-12-22). Agreement signed 27 Jun 2025:
+// https://mfa.gov.rs/en/press-service/statements/serbia-and-saint-lucia-sign-visa-liberalization-agreement
+(window.STATUS_OVERRIDES["LC"] = window.STATUS_OVERRIDES["LC"] || {})["RS"] = {
+  status: "vf", days: 90,
+  note: "Visa-free for up to 90 days within 180 days (Serbian Ministry of Foreign Affairs).",
+};
+
 // Czechia, Luxembourg, Slovakia → Vietnam: Government Resolution 229/NQ-CP (8 Aug 2025) exempts citizens
 // of 12 countries (Belgium, Bulgaria, Croatia, Czechia, Hungary, Luxembourg, Netherlands, Poland, Romania,
 // Slovakia, Slovenia, Switzerland) for up to 45 days, any passport type, 15 Aug 2025 to 14 Aug 2028.

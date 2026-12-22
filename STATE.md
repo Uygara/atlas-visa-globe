@@ -74,6 +74,12 @@ EN in those four (engine ready — just add dict entries).
 
 ## What we did this arc, and how
 
+- **Round 51 (2026-12-22: rule watch triage #115):** PA→RS and LC→RS corrected to visa-free, 90 days in 180 (Serbian
+  MFA per-country visa regime pages, which are readable at mfa.gov.rs/en/citizens/travel-serbia/visa-regime/<slug>).
+  Settled ours-right: GT/HN/MX→GY (Guyana MFA list), MM→CO (resolution 12189/2026), MO→TN (groups of five only),
+  NI→CU (Cuban MFA list of agreements). Left open: KG→TN, LC→VE, ML→MA (no readable official page).
+  Gotcha: a changelog entry for an override-only pair fails the audit; playbook step 5 corrected.
+
 - **Round 50 (2026-12-22: rule watch triage #109):** VU→MW corrected to visa-free (visitmalawi.mw list plus
   the High Commission reciprocity rule). Settled ours-right: LV/MK→RU (Russian e-visa list), KH→CO (resolution
   12189/2026), TR→SR (icf.sr: entry fee, no visa). No rule change in force: Egypt↔Iraq still not in force,

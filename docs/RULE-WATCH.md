@@ -100,7 +100,9 @@ Order: "Signed agreements in the news" first, then "Pending-agreement list chang
 4. Run `node tools/audit-data.js` and the rebuild order from `CLAUDE.md`.
 5. Timing: on the pair's changelog entry in `data/changelog.js` add `effective` (date in force),
    `announced` (first public report), `leadAt` (time of the issue comment that reported it) and a short
-   `ref`. For an override that has no changelog entry yet, add one with `detectedAt` set to now.
+   `ref`. An override that the scraped snapshot does not show yet gets no entry:
+   `reconcile()` in `backend/changelog.js` removes it and the audit fails. Keep the dates in the override comment and
+   add the timing when the scrape catches up and writes the entry.
    These feed the latency report and the open dataset.
 6. Commit with the source in the message, `git pull --rebase`, push. Comment on the issue with what was
    applied (commit hash) and what was dismissed and why, then close it. Close it too when nothing in it
