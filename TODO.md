@@ -27,6 +27,11 @@
    14 günden 30 güne çıkacak (haber, tarih yok); HK/MO resmî listeleri izleniyor, değişince uygula. KG→TN: Tunus resmî listesi bulunamadı.
    22 Aralık (#109): VU→MW düzeltildi, 5 çatışma kapandı. Açık kalanlar resmî kaynak okunamadığı için: TR→DO (DR Dışişleri
    ülke aracı), TR→GM, TR→GQ, KG→TN, LC→VE. Mısır ↔ Irak hâlâ yürürlükte değil (arabi21, 20 Ara).
+   22 Aralık (#109): **Suudi Arabistan → Sırbistan** umuma mahsus pasaport vizesiz (Suudi Dışişleri, 20 Aralık; Saudi Gazette,
+   Sabq). Sırp Dışişleri sayfası (mfa.gov.rs/en/citizens/travel-serbia/visa-regime/saudijska-arabija) hâlâ "visa required",
+   süre ve tarih yok: SA→RS ev kalıyor. Sırp sayfası ya da Službeni glasnik kararı değişince uygula. HK ↔ KZ 30 gün protokolü
+   17 Aralık'ta imzalandı (The Standard), yürürlük tarihi yok. **Suriye** politika sayfası 19 Aralık'ta yeniden yazıldı
+   (20 değişiklik); diff okunamadı, çapraz kontrol çelişki çıkarırsa bak.
    İlk günlerde çift haberleri gürültülü olursa `backend/pair-news.js` filtresini sıkılaştır. Gecikme: `node tools/latency-report.js`.
    Açık doğrulamalar (geriye dönük tarama, 30 Kasım): **Mısır ↔ Irak** vize kaldırma anlaşması (23 Kasım imza, yürürlük tarihi
    belirsiz; 1 Aralık: Mısır e-Vize portalı Irak'ı hâlâ e-Vize listesinde tutuyor, IQ→EG override `ev`; yürürlüğe girince kaldır); **Gana → Zambiya, Maldivler, Antigua ve Barbuda** vizesiz (Gana Dışişleri 8 Eylül duyurusu, "yürürlüğe girince"
