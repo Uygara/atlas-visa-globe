@@ -127,6 +127,17 @@ Object.assign((window.STATUS_OVERRIDES["TR"] = window.STATUS_OVERRIDES["TR"] || 
   note: "e-Visa required: Egypt's official e-Visa portal lists Iraq among eligible nationalities.",
 };
 
+// Vanuatu → Malawi: the Malawi government tourism page lists Vanuatu among visa-exempt countries
+// ("VISA Free", https://visitmalawi.mw/?p=2119, read 2026-12-22). The Malawi High Commission in London
+// (https://malawihighcommission.co.uk/index.php/visa, read 2026-12-22) does not list Vanuatu and exempts
+// nationals of countries that charge Malawians no visa fee; Malawians are visa-free in Vanuatu. Our table
+// said eVisa from the passport page. Not a rule change: our answer was wrong (rule watch issue #109).
+// Neither page gives a length of stay, so days stay empty.
+(window.STATUS_OVERRIDES["VU"] = window.STATUS_OVERRIDES["VU"] || {})["MW"] = {
+  status: "vf", days: null,
+  note: "Visa-free: Malawi's official tourism page lists Vanuatu among visa-exempt countries (subject to reciprocity).",
+};
+
 // Czechia, Luxembourg, Slovakia → Vietnam: Government Resolution 229/NQ-CP (8 Aug 2025) exempts citizens
 // of 12 countries (Belgium, Bulgaria, Croatia, Czechia, Hungary, Luxembourg, Netherlands, Poland, Romania,
 // Slovakia, Slovenia, Switzerland) for up to 45 days, any passport type, 15 Aug 2025 to 14 Aug 2028.

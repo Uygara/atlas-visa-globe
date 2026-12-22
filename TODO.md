@@ -25,6 +25,8 @@
    19 Aralık: Doğu Libya hükümeti (Hammad, karar 178, Bingazi Benina havalimanı genelgesi, 25 Kasım) Türk vatandaşlarına vize
    muafiyeti getirdi; yalnız doğuyu kapsıyor, Dışişleri listesi hâlâ e-Vize diyor: TR→LY ev kalıyor. Kazakistan → Hong Kong/Makao
    14 günden 30 güne çıkacak (haber, tarih yok); HK/MO resmî listeleri izleniyor, değişince uygula. KG→TN: Tunus resmî listesi bulunamadı.
+   22 Aralık (#109): VU→MW düzeltildi, 5 çatışma kapandı. Açık kalanlar resmî kaynak okunamadığı için: TR→DO (DR Dışişleri
+   ülke aracı), TR→GM, TR→GQ, KG→TN, LC→VE. Mısır ↔ Irak hâlâ yürürlükte değil (arabi21, 20 Ara).
    İlk günlerde çift haberleri gürültülü olursa `backend/pair-news.js` filtresini sıkılaştır. Gecikme: `node tools/latency-report.js`.
    Açık doğrulamalar (geriye dönük tarama, 30 Kasım): **Mısır ↔ Irak** vize kaldırma anlaşması (23 Kasım imza, yürürlük tarihi
    belirsiz; 1 Aralık: Mısır e-Vize portalı Irak'ı hâlâ e-Vize listesinde tutuyor, IQ→EG override `ev`; yürürlüğe girince kaldır); **Gana → Zambiya, Maldivler, Antigua ve Barbuda** vizesiz (Gana Dışişleri 8 Eylül duyurusu, "yürürlüğe girince"
