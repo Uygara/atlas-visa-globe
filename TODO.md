@@ -8,7 +8,8 @@
 
 0000. **Kaynak çelişkileri kuyruğu (18 Aralık):** 93 güçlü çelişki + Dışişleri listesinin sitenin vizesiz dediği 4 ülke
    (DO GM GQ SR; FM ve VC 18 Aralık'ta hedef ülkenin resmî sayfasıyla kapandı). TR→SR ve VU→MW 22 Aralık'ta kapandı (#110). Açık kalanlar:
-   TR→DO/GM/GQ (resmî liste okunamadı), KG→TN ve LC→VE (22 Aralık: Tunus ve Venezuela'nın resmî listesi bulunamadı). Malawi: BJ/HT için site e-Vize diyor, Malawi Yüksek Komiserliği "kapıda vize veya temsilcilikte";
+   TR→DO/GM/GQ (resmî liste okunamadı), KG→TN ve LC→VE (22 Aralık: Tunus ve Venezuela'nın resmî listesi okunamadı), ML→MA (Mali Dışişleri 27 Nisan 2026'dan beri
+   AEVM gerekmediğini duyurdu, haberler aktarıyor; Fas büyükelçiliği duyurusunun metni okunamadı, okununca vizesiz yap). Malawi: BJ/HT için site e-Vize diyor, Malawi Yüksek Komiserliği "kapıda vize veya temsilcilikte";
    hangisi doğru, kontrol et. Seychelles sayfası (ics.gov.sc) 18 Aralık'ta kumar spam'i gösterdi: izleyici artık bunu okunamadı sayıyor. Kural takibi issue'su her gün en eski 10'unu listeliyor; her triage o 10'u resmî kaynaktan okuyup
    ya override ekler ya `data/conflict-reviews.json`'a "ours-right" yazar (`docs/RULE-WATCH.md`). Resmî kaynak daha sıkıysa
    harita zaten sıkı cevabı gösteriyor. Hedef: Ocak başında güçlü çelişki sayısı 0. Sayı `tools/audit-data.js` çıktısında.
