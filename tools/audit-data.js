@@ -249,6 +249,8 @@ const EU = new Set(["AT","BE","BG","HR","CY","CZ","DK","EE","FI","FR","DE","GR",
     ["IN", "HK", "eta", "Hong Kong: Indian nationals register online (PAR) first"],
     ["BZ", "UZ", "vf", "Uzbek MFA visa-free list (up to 30 days), read 1 Dec 2026"],
     ["IQ", "EG", "ev", "Egypt e-Visa portal lists Iraq as e-Visa eligible, read 1 Dec 2026"],
+    ["TR", "GQ", "vr", "Turkish MFA notice: waiver covers non-ordinary passports only, read 22 Dec 2026"],
+    ["TR", "GM", "vr", "Gambian government page: Turkey not in an exempt group, read 22 Dec 2026"],
     ["VU", "MW", "vf", "visitmalawi.mw lists Vanuatu as visa-exempt; High Commission reciprocity rule, read 22 Dec 2026"],
     ["AL", "XK", "idc","Kosovo MFA 'who needs a visa' page lists Albania (90 days, ID card), read 5 Dec 2026"],
     ...["BE", "BG", "HR", "CZ", "HU", "LU", "NL", "PL", "RO", "SK", "SI", "CH"].map((p) =>
