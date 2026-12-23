@@ -74,6 +74,11 @@ EN in those four (engine ready — just add dict entries).
 
 ## What we did this arc, and how
 
+- **Round 52 (2026-12-23: rule watch triage #119):** four corrections from official pages: BA→AZ visa-free 30 days (until
+  1 Aug 2027), ME→AZ eVisa (was wrongly visa-free), SR→CL and LC→VE visa-free 90 days. Three conflicts settled as
+  ours-right (KN→GE, RO→ZA, SL→BR). Open: KG/SB→TN (Tunisian list is a scanned PDF) and CH→LA (list loads by script);
+  both need the owner's Chrome, which was offline. The Azerbaijani MFA page lists both directions: group III is for
+  Azerbaijanis travelling out, group IV for foreigners coming in.
 - **Round 51 (2026-12-22: rule watch triage #115):** PA→RS and LC→RS corrected to visa-free, 90 days in 180 (Serbian
   MFA per-country visa regime pages, which are readable at mfa.gov.rs/en/citizens/travel-serbia/visa-regime/<slug>).
   Settled ours-right: GT/HN/MX→GY (Guyana MFA list), MM→CO (resolution 12189/2026), MO→TN (groups of five only),
