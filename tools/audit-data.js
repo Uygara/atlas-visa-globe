@@ -46,6 +46,8 @@ const EXPIRING = [
   { what: "Malaysia 30-day visa exemption for Indian nationals (IN → MY)", ends: "2026-12-31" },
   // mfa.gov.by/en/visa/freemove/europe/ (read 13 Dec 2026): "until December 31, 2027 inclusive" (rule-change #86).
   { what: "Belarus visa-free entry for 38 European countries (scraped BY rows)", ends: "2027-12-31" },
+  // mfa.gov.az/en/category/visa/visa-free-countries, group IV (read 23 Dec 2026, rule-change #119).
+  { what: "Azerbaijan visa-free entry for Bosnia and Herzegovina and Singapore (BA, SG → AZ)", ends: "2027-08-01" },
   // Russian embassy in Podgorica (t.me/ambasadarusije/2297), quoted by Mediazona on 1 Nov 2026: the 2008 agreement
   // ends on 30 Dec 2026 and Montenegrins need a visa from that day. Then add an ME → RU "vr" override (issue #117).
   { what: "Russia visa-free entry for Montenegrin citizens (ME → RU)", ends: "2026-12-29" },
@@ -256,6 +258,10 @@ const EU = new Set(["AT","BE","BG","HR","CY","CZ","DK","EE","FI","FR","DE","GR",
     ["TR", "GM", "vr", "Gambian government page: Turkey not in an exempt group, read 22 Dec 2026"],
     ["PA", "RS", "vf", "Serbian MFA visa regime page for Panama: no visa up to 90 days in 180, read 22 Dec 2026"],
     ["LC", "RS", "vf", "Serbian MFA visa regime page for Saint Lucia: no visa up to 90 days in 180, read 22 Dec 2026"],
+    ["BA", "AZ", "vf", "Azerbaijani MFA group IV: visa-free 1 Aug 2026 to 1 Aug 2027, read 23 Dec 2026"],
+    ["ME", "AZ", "ev", "Azerbaijani MFA: Montenegro not visa-free for ordinary passports, on the e-visa list, read 23 Dec 2026"],
+    ["SR", "CL", "vf", "Chilean consular visa table 2025: no visa, agreement in force since 20 May 2022, read 23 Dec 2026"],
+    ["LC", "VE", "vf", "Venezuelan Consulate General in Bilbao: no tourist visa up to 90 days, read 23 Dec 2026"],
     ["VU", "MW", "vf", "visitmalawi.mw lists Vanuatu as visa-exempt; High Commission reciprocity rule, read 22 Dec 2026"],
     ["AL", "XK", "idc","Kosovo MFA 'who needs a visa' page lists Albania (90 days, ID card), read 5 Dec 2026"],
     ...["BE", "BG", "HR", "CZ", "HU", "LU", "NL", "PL", "RO", "SK", "SI", "CH"].map((p) =>

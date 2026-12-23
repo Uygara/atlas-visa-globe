@@ -8,7 +8,7 @@
 
 0000. **Kaynak çelişkileri kuyruğu (18 Aralık):** 93 güçlü çelişki + Dışişleri listesinin sitenin vizesiz dediği 4 ülke
    (DO GM GQ SR; FM ve VC 18 Aralık'ta hedef ülkenin resmî sayfasıyla kapandı). TR→SR ve VU→MW 22 Aralık'ta kapandı (#110). Açık kalanlar:
-   TR→DO/GM/GQ (resmî liste okunamadı), KG→TN ve LC→VE (22 Aralık: Tunus ve Venezuela'nın resmî listesi okunamadı), ML→MA (Mali Dışişleri 27 Nisan 2026'dan beri
+   TR→DO/GM/GQ (resmî liste okunamadı), KG→TN ve SB→TN (Tunus Dışişleri'nin listesi taranmış PDF, metni okunamadı: back.diplomatie.gov.tn/storage/files/P5nMb6XXgrCwfKkpTn1HGTz6gglY8yKxRzvDd2Fp.pdf, Chrome'da gözle oku), CH→LA (Laos göçmenlik sayfasının listesi betikle yükleniyor: immigration.gov.la/visa-exemption/, Chrome gerekir), ML→MA (Mali Dışişleri 27 Nisan 2026'dan beri
    AEVM gerekmediğini duyurdu, haberler aktarıyor; Fas büyükelçiliği duyurusunun metni okunamadı, okununca vizesiz yap). Malawi: BJ/HT için site e-Vize diyor, Malawi Yüksek Komiserliği "kapıda vize veya temsilcilikte";
    hangisi doğru, kontrol et. Seychelles sayfası (ics.gov.sc) 18 Aralık'ta kumar spam'i gösterdi: izleyici artık bunu okunamadı sayıyor. Kural takibi issue'su her gün en eski 10'unu listeliyor; her triage o 10'u resmî kaynaktan okuyup
    ya override ekler ya `data/conflict-reviews.json`'a "ours-right" yazar (`docs/RULE-WATCH.md`). Resmî kaynak daha sıkıysa
@@ -26,7 +26,7 @@
    muafiyeti getirdi; yalnız doğuyu kapsıyor, Dışişleri listesi hâlâ e-Vize diyor: TR→LY ev kalıyor. Kazakistan → Hong Kong/Makao
    14 günden 30 güne çıkacak (haber, tarih yok); HK/MO resmî listeleri izleniyor, değişince uygula. KG→TN: Tunus resmî listesi bulunamadı.
    22 Aralık (#109): VU→MW düzeltildi, 5 çatışma kapandı. Açık kalanlar resmî kaynak okunamadığı için: TR→DO (DR Dışişleri
-   ülke aracı), TR→GM, TR→GQ, KG→TN, LC→VE. Mısır ↔ Irak hâlâ yürürlükte değil (arabi21, 20 Ara).
+   ülke aracı), TR→GM, TR→GQ, KG→TN. LC→VE 23 Aralık'ta kapandı (#119). Mısır ↔ Irak hâlâ yürürlükte değil (arabi21, 20 Ara).
    22 Aralık (#109): **Suudi Arabistan → Sırbistan** umuma mahsus pasaport vizesiz (Suudi Dışişleri, 20 Aralık; Saudi Gazette,
    Sabq). Sırp Dışişleri sayfası (mfa.gov.rs/en/citizens/travel-serbia/visa-regime/saudijska-arabija) hâlâ "visa required",
    süre ve tarih yok: SA→RS ev kalıyor. Sırp sayfası ya da Službeni glasnik kararı değişince uygula. HK ↔ KZ 30 gün protokolü

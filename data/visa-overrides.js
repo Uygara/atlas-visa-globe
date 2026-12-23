@@ -177,6 +177,42 @@ Object.assign((window.STATUS_OVERRIDES["TR"] = window.STATUS_OVERRIDES["TR"] || 
   note: "Visa-free for up to 90 days within 180 days (Serbian Ministry of Foreign Affairs).",
 };
 
+// Bosnia and Herzegovina → Azerbaijan: ordinary passports are visa-free from 1 Aug 2026 to 1 Aug 2027, up to three
+// entries of up to 30 days each (one-sided Azerbaijani decision, together with Singapore). Sources: Azerbaijani MFA,
+// group IV of https://mfa.gov.az/en/category/visa/visa-free-countries (read 2026-12-23), and APA, 1 Aug 2026:
+// https://en.apa.az/foreign-policy/azerbaijan-introduces-visa-free-regime-for-citizens-of-bosnia-and-herzegovina-singapore-from-today-518587
+// The passport page still said eVisa (rule watch issue #119).
+(window.STATUS_OVERRIDES["BA"] = window.STATUS_OVERRIDES["BA"] || {})["AZ"] = {
+  status: "vf", days: 30,
+  note: "Visa-free until 1 Aug 2027: up to three entries of up to 30 days each (Azerbaijani Ministry of Foreign Affairs).",
+};
+
+// Montenegro → Azerbaijan: the same ministry page names Montenegro only for Azerbaijanis travelling there, and its
+// visa-free list for foreigners covers Montenegrin diplomatic and service passports only. Montenegro is on the e-visa
+// list, stay up to 30 days (https://riga.mfa.gov.az/en/content/59/asan-viza-e-visa, read 2026-12-23). Our table said
+// visa-free from the passport page. Not a dated rule change: our answer was wrong (rule watch issue #119).
+(window.STATUS_OVERRIDES["ME"] = window.STATUS_OVERRIDES["ME"] || {})["AZ"] = {
+  status: "ev", days: 30,
+  note: "eVisa for ordinary passports, stay of up to 30 days (Azerbaijani Ministry of Foreign Affairs).",
+};
+
+// Suriname → Chile: the Chilean consular visa table (2025 edition) says no visa, 90 days, and that the agreement for
+// ordinary passports has been in force since 20 May 2022. Read 2026-12-23 (rule watch issue #119):
+// https://www.consulado.gob.cl/consulados/site/docs/20190220/20190220161313/cuadro_de_visas_resumido_2025.pdf
+(window.STATUS_OVERRIDES["SR"] = window.STATUS_OVERRIDES["SR"] || {})["CL"] = {
+  status: "vf", days: 90,
+  note: "Visa-free for up to 90 days (Chilean consular visa table).",
+};
+
+// Saint Lucia → Venezuela: the Venezuelan Consulate General in Bilbao lists Saint Lucia among ordinary passports that
+// need no tourist visa, up to 90 days (https://www.consulvenbilbao.org/tramites_viajar_venezuela.html, undated, read
+// 2026-12-23). El Diario quotes the same entry from the embassy in Madrid (6 Mar 2026). The ministry's own list
+// (mppre.gob.ve) could not be opened. The passport page said eVisa (rule watch issue #119).
+(window.STATUS_OVERRIDES["LC"] = window.STATUS_OVERRIDES["LC"] || {})["VE"] = {
+  status: "vf", days: 90,
+  note: "Visa-free for tourist stays of up to 90 days (Venezuelan Consulate General in Bilbao).",
+};
+
 // Czechia, Luxembourg, Slovakia → Vietnam: Government Resolution 229/NQ-CP (8 Aug 2025) exempts citizens
 // of 12 countries (Belgium, Bulgaria, Croatia, Czechia, Hungary, Luxembourg, Netherlands, Poland, Romania,
 // Slovakia, Slovenia, Switzerland) for up to 45 days, any passport type, 15 Aug 2025 to 14 Aug 2028.
