@@ -65,7 +65,7 @@ rank,passport_iso2,passport_name,no_advance_visa_count,easy_access_count,idc_cou
 64,VA,Vatican City,114,171,0,99,4,57,11,34,0
 65,MU,Mauritius,114,162,0,97,3,48,14,43,0
 66,DM,Dominica,113,167,0,97,0,54,16,38,0
-67,LC,Saint Lucia,110,162,0,94,0,52,16,43,0
+67,LC,Saint Lucia,111,162,0,95,0,51,16,43,0
 68,PA,Panama,109,168,0,93,2,59,14,37,0
 69,GT,Guatemala,109,151,0,84,2,42,23,54,0
 70,UA,Ukraine,108,177,1,89,0,69,18,28,0
@@ -83,10 +83,10 @@ rank,passport_iso2,passport_name,no_advance_visa_count,easy_access_count,idc_cou
 82,MH,Marshall Islands,99,161,0,80,2,62,17,44,0
 83,MK,North Macedonia,96,163,5,77,0,67,14,42,0
 84,MD,Moldova,96,160,0,80,0,64,16,45,0
-85,ME,Montenegro,95,164,5,78,0,69,12,41,0
+85,ME,Montenegro,94,164,5,77,0,70,12,41,0
 86,NI,Nicaragua,93,160,0,80,0,67,13,45,0
-87,RU,Russia,93,152,0,81,0,59,12,46,7
-88,BA,Bosnia and Herzegovina,92,158,5,74,0,66,13,47,0
+87,BA,Bosnia and Herzegovina,93,158,5,75,0,65,13,47,0
+88,RU,Russia,93,152,0,81,0,59,12,46,7
 89,FM,Micronesia,92,157,0,73,2,65,17,48,0
 90,AL,Albania,91,166,5,74,0,75,12,39,0
 91,QA,Qatar,90,141,5,66,6,51,13,64,0
@@ -126,10 +126,10 @@ rank,passport_iso2,passport_name,no_advance_visa_count,easy_access_count,idc_cou
 125,ZM,Zambia,53,98,0,41,0,45,12,107,0
 126,MW,Malawi,52,104,0,39,0,52,13,101,0
 127,TH,Thailand,51,119,0,37,0,68,14,86,0
-128,SZ,Eswatini,51,107,0,39,0,56,12,98,0
-129,UZ,Uzbekistan,51,104,0,29,0,53,22,101,0
-130,BJ,Benin,51,103,0,38,0,52,13,102,0
-131,SR,Suriname,50,113,0,37,0,63,13,92,0
+128,SR,Suriname,51,114,0,38,0,63,13,91,0
+129,SZ,Eswatini,51,107,0,39,0,56,12,98,0
+130,UZ,Uzbekistan,51,104,0,29,0,53,22,101,0
+131,BJ,Benin,51,103,0,38,0,52,13,102,0
 132,AM,Armenia,50,109,0,36,0,59,14,95,1
 133,UG,Uganda,50,105,0,36,0,55,14,100,0
 134,CV,Cabo Verde,50,100,0,39,0,50,11,105,0

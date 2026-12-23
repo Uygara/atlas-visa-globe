@@ -2264,7 +2264,7 @@ BA,Bosnia and Herzegovina,AR,Argentina,vf,90,wikipedia,BA,,,,single
 BA,Bosnia and Herzegovina,AM,Armenia,ev,120,wikipedia,BA,,,,single
 BA,Bosnia and Herzegovina,AU,Australia,ev,,wikipedia,BA,,,,official
 BA,Bosnia and Herzegovina,AT,Austria,vf,90,wikipedia,BA,,,,official
-BA,Bosnia and Herzegovina,AZ,Azerbaijan,ev,90,wikipedia,BA,,,,conflict
+BA,Bosnia and Herzegovina,AZ,Azerbaijan,vf,30,curated,BA,,,,official
 BA,Bosnia and Herzegovina,BS,Bahamas,ev,90,wikipedia,BA,,,,single
 BA,Bosnia and Herzegovina,BH,Bahrain,ev,14,wikipedia,BA,,,,single
 BA,Bosnia and Herzegovina,BD,Bangladesh,voa,30,wikipedia,BA,,,,single
@@ -20486,7 +20486,7 @@ LC,Saint Lucia,UY,Uruguay,vr,,wikipedia,LC,,,,single
 LC,Saint Lucia,UZ,Uzbekistan,vf,30,wikipedia,LC,,,,official
 LC,Saint Lucia,VU,Vanuatu,vf,120,wikipedia,LC,,,,agree
 LC,Saint Lucia,VA,Vatican City,vf,90,wikipedia,LC,,,,single
-LC,Saint Lucia,VE,Venezuela,ev,,wikipedia,LC,,,,conflict
+LC,Saint Lucia,VE,Venezuela,vf,90,curated,LC,,,,official
 LC,Saint Lucia,VN,Vietnam,ev,90,wikipedia,LC,,,,single
 LC,Saint Lucia,YE,Yemen,vr,,wikipedia,LC,,,,single
 LC,Saint Lucia,ZM,Zambia,vf,90,wikipedia,LC,,,,single
@@ -22764,7 +22764,7 @@ ME,Montenegro,AR,Argentina,vf,90,wikipedia,ME,,,,single
 ME,Montenegro,AM,Armenia,vf,180,wikipedia,ME,,,,single
 ME,Montenegro,AU,Australia,ev,,wikipedia,ME,,,,official
 ME,Montenegro,AT,Austria,vf,90,wikipedia,ME,,,,official
-ME,Montenegro,AZ,Azerbaijan,vf,90,wikipedia,ME,,,,conflict
+ME,Montenegro,AZ,Azerbaijan,ev,30,curated,ME,,,,official
 ME,Montenegro,BS,Bahamas,ev,,wikipedia,ME,,,,single
 ME,Montenegro,BH,Bahrain,ev,14,wikipedia,ME,,,,single
 ME,Montenegro,BD,Bangladesh,voa,30,wikipedia,ME,,,,single
@@ -33653,7 +33653,7 @@ SR,Suriname,CM,Cameroon,ev,30,wikipedia,SR,,,,single
 SR,Suriname,CA,Canada,vr,,wikipedia,SR,,,,official
 SR,Suriname,CF,Central African Republic,vr,,wikipedia,SR,,,,single
 SR,Suriname,TD,Chad,ev,90,wikipedia,SR,,,,single
-SR,Suriname,CL,Chile,vr,,wikipedia,SR,,,,conflict
+SR,Suriname,CL,Chile,vf,90,curated,SR,,,,official
 SR,Suriname,CN,China,vf,30,wikipedia,SR,,,,single
 SR,Suriname,CO,Colombia,vf,90,wikipedia,SR,,,,agree
 SR,Suriname,KM,Comoros,voa,45,wikipedia,SR,,,,single
