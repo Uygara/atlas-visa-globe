@@ -8,6 +8,14 @@
 
 window.CHANGELOG = [
   {
+    date: "2026-12-24",
+    title: "CN → UY: vr → vf",
+    affects: { dest: "UY", passports: ["CN"] },
+    statusFrom: "vr", statusTo: "vf",
+    detectedAt: "2026-12-24T01:26:59Z",
+    source: {"page":"Visa_requirements_for_Chinese_citizens","revid":1393038282,"editedAt":"2026-12-23T21:40:02Z"},
+  },
+  {
     date: "2026-12-21",
     title: "PS → SY: ev → vr",
     affects: { dest: "SY", passports: ["PS"] },
