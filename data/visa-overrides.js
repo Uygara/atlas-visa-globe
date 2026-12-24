@@ -213,6 +213,47 @@ Object.assign((window.STATUS_OVERRIDES["TR"] = window.STATUS_OVERRIDES["TR"] || 
   note: "Visa-free for tourist stays of up to 90 days (Venezuelan Consulate General in Bilbao).",
 };
 
+// China → Uruguay: visa-free only from 1 Jan 2027 (government resolution announced 23 Dec 2026). Chip-enabled ordinary
+// passports, tourism or business, 90 days renewable for another 90, entry only at Carrasco and Laguna del Sauce
+// airports and the ports of Montevideo, Colonia and Carmelo. Source: Xinhua, 24 Dec 2026,
+// https://www.news.cn/world/20261224/fb286180ecf540b790e809cf2609303e/c.html (rule watch issue #122). Wikipedia switched
+// to visa-free on 23 Dec, nine days early, so the date is checked here and the answer changes by itself.
+(window.STATUS_OVERRIDES["CN"] = window.STATUS_OVERRIDES["CN"] || {})["UY"] =
+  Date.now() < Date.parse("2027-01-01T03:00:00Z") // midnight in Uruguay (UTC-3)
+    ? { status: "vr", days: null,
+        note: "Visa required until 31 Dec 2026. Visa-free from 1 Jan 2027 for ordinary passports with a chip, tourism or business, up to 90 days." }
+    : { status: "vf", days: 90,
+        note: "Ordinary passports with a chip, tourism or business. Entry only at Carrasco and Laguna del Sauce airports and the ports of Montevideo, Colonia and Carmelo." };
+
+// São Tomé and Príncipe, Djibouti, Micronesia → Barbados: no visa, maximum 90 days. Source: Barbados Ministry of Foreign
+// Affairs visa list, August 2022 (still the ministry's current list, read 2026-12-24, rule watch issue #122):
+// https://www.foreign.gov.bb/wp-content/uploads/2022/08/Updated-visa-list-August-2022.pdf
+// The passport pages said visa required.
+for (const p of ["ST", "DJ", "FM"]) {
+  (window.STATUS_OVERRIDES[p] = window.STATUS_OVERRIDES[p] || {})["BB"] = {
+    status: "vf", days: 90,
+    note: "Visa-free for up to 90 days (Barbados Ministry of Foreign Affairs).",
+  };
+}
+
+// São Tomé and Príncipe → Angola: agreement signed 22 Dec 2020 covers ordinary passports, up to 90 days, in force
+// provisionally 30 days after signature, five years with automatic renewal. Source: Angolan Presidential Decree 153/21,
+// https://lex.ao/docs/presidente-da-republica/2021/decreto-presidencial-n-o-153-21-de-11-de-junho/ (read 2026-12-24, #122).
+(window.STATUS_OVERRIDES["ST"] = window.STATUS_OVERRIDES["ST"] || {})["AO"] = {
+  status: "vf", days: 90,
+  note: "Visa-free for up to 90 days (Angolan Presidential Decree 153/21).",
+};
+
+// Ukraine → Russia: Presidential Decree 734 of 29 Sep 2023 lets Ukrainian citizens enter without a visa. Government
+// Order 2723-r limits arrivals from third countries to Sheremetyevo airport and the Ludonka road crossing. Source:
+// prosecutor's explanation on a Russian municipal government site (read 2026-12-24, #122; the decree itself did not open):
+// https://zavolgia73.gosuslugi.ru/deyatelnost/prokuratura-razyasnyaet/novosti_687.html
+// The Russian foreign ministry's consular director confirmed in June 2026 that this stays. No stay limit was found.
+(window.STATUS_OVERRIDES["UA"] = window.STATUS_OVERRIDES["UA"] || {})["RU"] = {
+  status: "vf", days: null,
+  note: "No visa needed (Russian Decree 734 of 2023). Arrivals from third countries are let in only at Sheremetyevo airport and the Ludonka road crossing.",
+};
+
 // Czechia, Luxembourg, Slovakia → Vietnam: Government Resolution 229/NQ-CP (8 Aug 2025) exempts citizens
 // of 12 countries (Belgium, Bulgaria, Croatia, Czechia, Hungary, Luxembourg, Netherlands, Poland, Romania,
 // Slovakia, Slovenia, Switzerland) for up to 45 days, any passport type, 15 Aug 2025 to 14 Aug 2028.

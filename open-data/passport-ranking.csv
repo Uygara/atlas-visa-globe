@@ -66,9 +66,9 @@ rank,passport_iso2,passport_name,no_advance_visa_count,easy_access_count,idc_cou
 65,MU,Mauritius,114,162,0,97,3,48,14,43,0
 66,DM,Dominica,113,167,0,97,0,54,16,38,0
 67,LC,Saint Lucia,111,162,0,95,0,51,16,43,0
-68,PA,Panama,109,168,0,93,2,59,14,37,0
-69,GT,Guatemala,109,151,0,84,2,42,23,54,0
-70,UA,Ukraine,108,177,1,89,0,69,18,28,0
+68,UA,Ukraine,109,178,1,90,0,69,18,27,0
+69,PA,Panama,109,168,0,93,2,59,14,37,0
+70,GT,Guatemala,109,151,0,84,2,42,23,54,0
 71,RS,Serbia,108,171,5,86,0,63,17,34,0
 72,SB,Solomon Islands,108,164,0,89,3,56,16,41,0
 73,PY,Paraguay,106,174,8,84,2,68,12,31,0
@@ -86,8 +86,8 @@ rank,passport_iso2,passport_name,no_advance_visa_count,easy_access_count,idc_cou
 85,ME,Montenegro,94,164,5,77,0,70,12,41,0
 86,NI,Nicaragua,93,160,0,80,0,67,13,45,0
 87,BA,Bosnia and Herzegovina,93,158,5,75,0,65,13,47,0
-88,RU,Russia,93,152,0,81,0,59,12,46,7
-89,FM,Micronesia,92,157,0,73,2,65,17,48,0
+87,FM,Micronesia,93,158,0,74,2,65,17,47,0
+89,RU,Russia,93,152,0,81,0,59,12,46,7
 90,AL,Albania,91,166,5,74,0,75,12,39,0
 91,QA,Qatar,90,141,5,66,6,51,13,64,0
 92,TR,Turkey,90,137,3,73,1,47,13,68,0
@@ -106,8 +106,8 @@ rank,passport_iso2,passport_name,no_advance_visa_count,easy_access_count,idc_cou
 105,BH,Bahrain,65,119,5,42,3,54,15,86,0
 106,EC,Ecuador,64,125,8,40,0,61,16,80,0
 107,OM,Oman,64,118,5,43,3,54,13,87,0
-108,CN,China,63,129,0,52,0,66,11,76,0
-109,VU,Vanuatu,63,121,0,46,0,58,17,84,0
+108,VU,Vanuatu,63,121,0,46,0,58,17,84,0
+109,CN,China,62,128,0,51,0,66,11,77,0
 110,BW,Botswana,61,108,0,50,0,47,11,97,0
 111,KZ,Kazakhstan,59,118,0,46,0,59,13,87,0
 112,GM,Gambia,59,87,0,43,0,28,16,118,0
@@ -142,13 +142,13 @@ rank,passport_iso2,passport_name,no_advance_visa_count,easy_access_count,idc_cou
 141,MN,Mongolia,47,115,0,34,0,68,13,90,0
 142,NE,Niger,47,104,0,33,0,57,14,99,2
 143,GA,Gabon,47,93,0,31,0,46,16,112,0
-144,TG,Togo,45,98,0,30,0,53,15,107,0
-145,BO,Bolivia,44,116,8,25,0,72,11,89,0
-146,BF,Burkina Faso,44,98,0,32,0,54,12,107,0
-147,MZ,Mozambique,44,97,0,31,0,53,13,108,0
-148,CI,Côte d'Ivoire,43,101,0,31,0,58,12,104,0
-148,RW,Rwanda,43,101,0,29,0,58,14,104,0
-148,ST,São Tomé and Príncipe,43,101,0,26,0,58,17,104,0
+144,ST,São Tomé and Príncipe,45,102,0,28,0,57,17,103,0
+145,TG,Togo,45,98,0,30,0,53,15,107,0
+146,BO,Bolivia,44,116,8,25,0,72,11,89,0
+147,BF,Burkina Faso,44,98,0,32,0,54,12,107,0
+148,MZ,Mozambique,44,97,0,31,0,53,13,108,0
+149,CI,Côte d'Ivoire,43,101,0,31,0,58,12,104,0
+149,RW,Rwanda,43,101,0,29,0,58,14,104,0
 151,GN,Guinea,42,100,0,29,0,58,13,105,0
 152,KG,Kyrgyzstan,41,101,0,27,0,60,14,104,0
 153,MG,Madagascar,41,100,0,28,0,59,13,105,0
@@ -175,8 +175,8 @@ rank,passport_iso2,passport_name,no_advance_visa_count,easy_access_count,idc_cou
 174,SS,South Sudan,33,73,0,19,0,40,14,130,2
 175,BT,Bhutan,32,102,0,18,0,70,14,103,0
 176,CG,Republic of the Congo,32,91,0,22,0,59,10,112,2
-177,ET,Ethiopia,31,89,0,13,0,58,18,116,0
-178,DJ,Djibouti,30,94,0,15,0,64,15,111,0
+177,DJ,Djibouti,31,95,0,16,0,64,15,110,0
+178,ET,Ethiopia,31,89,0,13,0,58,18,116,0
 179,LA,Laos,30,87,0,21,0,57,9,118,0
 180,SD,Sudan,29,92,0,14,0,63,15,112,1
 181,CD,Democratic Republic of the Congo,29,86,0,19,0,57,10,119,0

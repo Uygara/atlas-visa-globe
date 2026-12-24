@@ -32,6 +32,11 @@
    süre ve tarih yok: SA→RS ev kalıyor. Sırp sayfası ya da Službeni glasnik kararı değişince uygula. HK ↔ KZ 30 gün protokolü
    17 Aralık'ta imzalandı (The Standard), yürürlük tarihi yok. **Suriye** politika sayfası 19 Aralık'ta yeniden yazıldı
    (20 değişiklik); diff okunamadı, çapraz kontrol çelişki çıkarırsa bak.
+   **1 Ocak 2027: Uruguay, Çin vatandaşlarına vizesiz** (#122; Xinhua, 24 Aralık; çipli umuma mahsus pasaport, 90 gün, 5 giriş kapısı).
+   CN→UY override'ı tarihi kendisi kontrol ediyor, 1 Ocak'ta `vf` olur. O gün `data/changelog.js`'e tarihli kaydı ekle
+   (effective 2027-01-01, announced 2026-12-23, leadAt 2026-12-24T00:17:54Z).
+   24 Aralık (#122): TJ→TN de KG/SB→TN gibi taranmış Tunus PDF'ini bekliyor. AB, Gürcistan'ın diplomatik/hizmet/resmî pasaport
+   askısını 24 ay uzatıyor (Komisyon); umuma mahsus pasaport etkilenmiyor.
    **30 Aralık 2026: Rusya, Karadağ vatandaşlarına vize getiriyor** (#117; Rusya'nın Podgoritsa Büyükelçiliği, Mediazona aktardı:
    2008 anlaşması o gün bitiyor). Site bugün doğru olarak ME→RU vizesiz 30 gün diyor. O gün Rus Dışişleri ya da büyükelçilik metniyle
    doğrula, ME→RU `vr` override ve denetim satırı ekle; diplomatik/hizmet pasaportlarını ayrıca kontrol et. Denetim uyarıyor.

@@ -74,6 +74,9 @@ EN in those four (engine ready — just add dict entries).
 
 ## What we did this arc, and how
 
+- **Round 53 (2026-12-24: rule watch triage #122):** CN→UY had gone visa-free from Wikipedia nine days early; the override
+  now checks the date itself and switches on 1 Jan 2027. ST/DJ/FM→BB, ST→AO and UA→RU corrected to visa-free. TH/TW→CO and
+  TG→KI settled as ours-right. Open: KG/SB/TJ→TN and CH→LA (both need the owner's Chrome, which was offline).
 - **Round 52 (2026-12-23: rule watch triage #119):** four corrections from official pages: BA→AZ visa-free 30 days (until
   1 Aug 2027), ME→AZ eVisa (was wrongly visa-free), SR→CL and LC→VE visa-free 90 days. Three conflicts settled as
   ours-right (KN→GE, RO→ZA, SL→BR). Open: KG/SB→TN (Tunisian list is a scanned PDF) and CH→LA (list loads by script);
