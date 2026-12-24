@@ -8,6 +8,14 @@
 
 window.CHANGELOG = [
   {
+    date: "2026-12-24",
+    title: "KN → NI: vf → ev",
+    affects: { dest: "NI", passports: ["KN"] },
+    statusFrom: "vf", statusTo: "ev",
+    detectedAt: "2026-12-24T08:49:16Z",
+    source: {"page":"Visa_requirements_for_Saint_Kitts_and_Nevis_citizens","revid":1393100213,"editedAt":"2026-12-24T06:44:21Z"},
+  },
+  {
     date: "2026-12-21",
     title: "PS → SY: ev → vr",
     affects: { dest: "SY", passports: ["PS"] },

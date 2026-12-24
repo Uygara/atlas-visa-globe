@@ -29015,6 +29015,10 @@ const RAW_PASSPORTS = {
         "NP",
         90
       ],
+      [
+        "NI",
+        90
+      ],
       "OM",
       [
         "PK",

@@ -51,9 +51,9 @@ rank,passport_iso2,passport_name,no_advance_visa_count,easy_access_count,idc_cou
 50,BN,Brunei,128,178,0,107,7,50,14,27,0
 51,AD,Andorra,127,183,0,105,7,56,15,22,0
 52,BS,Bahamas,126,173,0,107,3,47,16,32,0
-53,KN,Saint Kitts and Nevis,125,174,0,108,2,49,15,31,0
-54,IL,Israel,124,176,0,109,6,52,9,16,13
-55,UY,Uruguay,124,175,8,95,3,51,18,30,0
+53,IL,Israel,124,176,0,109,6,52,9,16,13
+54,UY,Uruguay,124,175,8,95,3,51,18,30,0
+55,KN,Saint Kitts and Nevis,124,174,0,107,2,50,15,31,0
 56,VC,Saint Vincent and the Grenadines,124,168,0,103,2,44,19,37,0
 57,AG,Antigua and Barbuda,122,170,0,104,2,48,16,35,0
 58,MO,Macao,122,164,0,107,1,42,14,41,0
