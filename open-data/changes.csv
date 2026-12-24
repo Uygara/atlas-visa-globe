@@ -1,5 +1,4 @@
 date,passport_iso2,destination_iso2,from,to,detected_at,effective_date,announced,source_url,source_edited_at
-2026-12-24,CN,UY,vr,vf,2026-12-24T01:26:59Z,,,https://en.wikipedia.org/w/index.php?title=Visa_requirements_for_Chinese_citizens&oldid=1393038282,2026-12-23T21:40:02Z
 2026-12-21,PS,SY,ev,vr,2026-12-21T15:10:53Z,,,https://en.wikipedia.org/w/index.php?title=Visa_requirements_for_Palestinian_citizens&oldid=1392661208,2026-12-21T09:28:55Z
 2026-12-19,KZ,IL,vr,ev,2026-12-19T21:15:01Z,,,https://en.wikipedia.org/w/index.php?title=Visa_requirements_for_Kazakhstani_citizens&oldid=1392413223,2026-12-19T18:35:43Z
 2026-12-19,ER,AF,vr,ev,2026-12-19T13:14:09Z,,,https://en.wikipedia.org/w/index.php?title=Visa_requirements_for_Eritrean_citizens&oldid=1392349409,2026-12-19T06:18:38Z
@@ -346,7 +345,6 @@ date,passport_iso2,destination_iso2,from,to,detected_at,effective_date,announced
 2026-08-23,BD,SA,vf,vr,,,,,
 2026-08-21,TW,LK,voa,vr,,,,,
 2026-08-21,MA,GB,ev,vr,,,,,
-2026-08-20,CN,UY,vf,vr,,,,,
 2026-08-18,MA,LY,vr,ev,,,,,
 2026-08-17,LT,NI,vr,ev,,,,,
 2026-08-11,SG,AZ,ev,vf,,,,,
@@ -465,7 +463,6 @@ date,passport_iso2,destination_iso2,from,to,detected_at,effective_date,announced
 2026-06-08,LY,LR,vr,voa,,,,,
 2026-06-07,TW,LK,vr,voa,,,,,
 2026-06-06,CN,NI,vr,ev,,,,,
-2026-06-05,CN,UY,vr,vf,,,,,
 2026-06-05,UZ,HK,vr,vf,,,,,
 2026-06-05,IR,SC,vr,ev,,,,,
 2026-06-05,UZ,MO,vr,voa,,,,,

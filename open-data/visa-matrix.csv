@@ -7567,7 +7567,7 @@ CN,China,UA,Ukraine,ev,30,wikipedia,CN,,,,agree
 CN,China,AE,United Arab Emirates,vf,90,wikipedia,CN,,,,agree
 CN,China,GB,United Kingdom,vr,,wikipedia,CN,,,,official
 CN,China,US,United States,vr,,wikipedia,CN,,,,official
-CN,China,UY,Uruguay,vf,,wikipedia,CN,2026-12-24,,,single
+CN,China,UY,Uruguay,vr,,curated,CN,,,,official
 CN,China,UZ,Uzbekistan,vf,30,wikipedia,CN,,,,agree
 CN,China,VU,Vanuatu,vf,30,wikipedia,CN,,,,agree
 CN,China,VA,Vatican City,vr,,wikipedia,CN,,,,single
@@ -9033,7 +9033,7 @@ DJ,Djibouti,AZ,Azerbaijan,ev,30,wikipedia,DJ,,,,agree
 DJ,Djibouti,BS,Bahamas,ev,90,wikipedia,DJ,,,,single
 DJ,Djibouti,BH,Bahrain,ev,14,wikipedia,DJ,,,,single
 DJ,Djibouti,BD,Bangladesh,voa,30,wikipedia,DJ,,,,single
-DJ,Djibouti,BB,Barbados,vr,,wikipedia,DJ,,,,conflict
+DJ,Djibouti,BB,Barbados,vf,90,curated,DJ,,,,official
 DJ,Djibouti,BY,Belarus,vr,,wikipedia,DJ,,,,single
 DJ,Djibouti,BE,Belgium,vr,,wikipedia,DJ,,,,official
 DJ,Djibouti,BZ,Belize,vr,,wikipedia,DJ,,,,single
@@ -11698,7 +11698,7 @@ FM,Micronesia,AZ,Azerbaijan,vr,,wikipedia,FM,,,,single
 FM,Micronesia,BS,Bahamas,vr,,wikipedia,FM,,,,single
 FM,Micronesia,BH,Bahrain,ev,14,wikipedia,FM,,,,single
 FM,Micronesia,BD,Bangladesh,voa,30,wikipedia,FM,,,,single
-FM,Micronesia,BB,Barbados,vr,90,wikipedia,FM,,,,conflict
+FM,Micronesia,BB,Barbados,vf,90,curated,FM,,,,official
 FM,Micronesia,BY,Belarus,vf,30,wikipedia,FM,,,,single
 FM,Micronesia,BE,Belgium,vf,90,wikipedia,FM,,,,official
 FM,Micronesia,BZ,Belize,vf,90,wikipedia,FM,,,,agree
@@ -34033,7 +34033,7 @@ ST,São Tomé and Príncipe,AF,Afghanistan,ev,30,wikipedia,ST,,,,single
 ST,São Tomé and Príncipe,AL,Albania,ev,,wikipedia,ST,,,,single
 ST,São Tomé and Príncipe,DZ,Algeria,vr,,wikipedia,ST,,,,single
 ST,São Tomé and Príncipe,AD,Andorra,vr,,wikipedia,ST,,,,single
-ST,São Tomé and Príncipe,AO,Angola,ev,30,wikipedia,ST,,,,conflict
+ST,São Tomé and Príncipe,AO,Angola,vf,90,curated,ST,,,,official
 ST,São Tomé and Príncipe,AG,Antigua and Barbuda,ev,,wikipedia,ST,,,,single
 ST,São Tomé and Príncipe,AR,Argentina,vr,,wikipedia,ST,,,,single
 ST,São Tomé and Príncipe,AM,Armenia,vr,,wikipedia,ST,,,,single
@@ -34043,7 +34043,7 @@ ST,São Tomé and Príncipe,AZ,Azerbaijan,vr,,wikipedia,ST,,,,single
 ST,São Tomé and Príncipe,BS,Bahamas,vf,90,wikipedia,ST,,,,agree
 ST,São Tomé and Príncipe,BH,Bahrain,ev,,wikipedia,ST,,,,single
 ST,São Tomé and Príncipe,BD,Bangladesh,voa,30,wikipedia,ST,,,,single
-ST,São Tomé and Príncipe,BB,Barbados,vr,,wikipedia,ST,,,,conflict
+ST,São Tomé and Príncipe,BB,Barbados,vf,90,curated,ST,,,,official
 ST,São Tomé and Príncipe,BY,Belarus,vr,,wikipedia,ST,,,,single
 ST,São Tomé and Príncipe,BE,Belgium,vr,,wikipedia,ST,,,,official
 ST,São Tomé and Príncipe,BZ,Belize,vr,,wikipedia,ST,,,,single
@@ -37657,7 +37657,7 @@ UA,Ukraine,PL,Poland,vf,90,wikipedia,UA,,,,official
 UA,Ukraine,PT,Portugal,vf,90,wikipedia,UA,,,,official
 UA,Ukraine,QA,Qatar,ev,90,wikipedia,UA,2026-08-23,,,single
 UA,Ukraine,RO,Romania,vf,90,wikipedia,UA,,,,official
-UA,Ukraine,RU,Russia,vr,90,wikipedia,UA,,,,conflict
+UA,Ukraine,RU,Russia,vf,,curated,UA,,,,official
 UA,Ukraine,RW,Rwanda,ev,30,wikipedia,UA,,,,single
 UA,Ukraine,KN,Saint Kitts and Nevis,ev,90,wikipedia,UA,,,,single
 UA,Ukraine,LC,Saint Lucia,vr,,wikipedia,UA,,,,single
