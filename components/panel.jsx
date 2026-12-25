@@ -76,6 +76,9 @@ function Panel({
       onChange={setResidencePermits}
     />
   );
+  const permitNotice = passport && setResidencePermits && direction !== "incoming" && (residencePermits || []).length > 0 && (
+    <PermitNotice value={residencePermits} onClear={() => setResidencePermits([])} />
+  );
   const directionToggle = passport && !groupMode && tallyData && (
     <DirectionToggle value={direction} onChange={setDirection} passport={passport} />
   );
@@ -160,6 +163,7 @@ function Panel({
       {/* Phones: the answer right after the picker, then one "Details" row, then the ledger. */}
       {isPhone && tallyData && (
         <section className="p-sec p-answer">
+          {permitNotice}
           <Tally tally={tallyData} filter={filter} setFilter={setFilter} groupActive={groupActive} direction={direction} part="head" />
           {(typeSelector || permitPicker || directionToggle) && (
             <PanelDetails>
@@ -195,6 +199,7 @@ function Panel({
         <section className={"p-sec p-dir" + (groupActive ? " is-group" : "")}>
           <Caption n={2}>{groupActive ? window.t("tally.group_label") : window.t("panel.direction")}</Caption>
           {directionToggle}
+          {permitNotice}
           <Tally tally={tallyData} filter={filter} setFilter={setFilter} groupActive={groupActive} direction={direction} />
           {filter !== "all" && (
             <FilterList
@@ -382,12 +387,10 @@ function PassportTypeSelector({ passport, value, onChange }) {
   );
 }
 
-// Residence-permit picker — six well-documented blocs. Selecting any of them
-// applies the matching upgrades and the whole map repaints.
-function ResidencePermitPicker({ value, onChange }) {
-  const [open, setOpen] = useState(false);
-  const T = (k, fallback) => { const v = window.t ? window.t(k) : k; return v === k ? fallback : v; };
-  const blocs = [
+const _permitT = (k, fallback) => { const v = window.t ? window.t(k) : k; return v === k ? fallback : v; };
+function _permitBlocs() {
+  const T = _permitT;
+  return [
     { key: "SCHENGEN", flag: "🇪🇺", label: T("permits.schengen", "Schengen residence") },
     { key: "US",       flag: "🇺🇸", label: T("permits.us",       "US Green Card / visa") },
     { key: "GB",       flag: "🇬🇧", label: T("permits.gb",       "UK ILR / visa") },
@@ -395,6 +398,33 @@ function ResidencePermitPicker({ value, onChange }) {
     { key: "AU",       flag: "🇦🇺", label: T("permits.au",       "Australia / NZ PR") },
     { key: "GCC",      flag: "🇸🇦", label: T("permits.gcc",      "GCC residence") },
   ];
+}
+// "🇪🇺 Schengen residence, 🇺🇸 US Green Card / visa" for the permits that are switched on.
+function _permitNames(value) {
+  const blocs = _permitBlocs();
+  return value.map(v => {
+    const b = blocs.find(x => x.key === (/^GCC-/.test(v) ? "GCC" : v));
+    return b ? b.flag + " " + b.label : v;
+  }).join(", ");
+}
+
+// The choice is remembered between visits, so say next to the count that the colours depend on
+// it, and let people drop it there: otherwise a forgotten tick reads as "the visa was lifted".
+function PermitNotice({ value, onClear }) {
+  return (
+    <p className="permit-note" role="status">
+      <span>{_permitT("permits.notice", "The map assumes you hold: {which}.").replace("{which}", () => _permitNames(value))}</span>{" "}
+      <button type="button" className="link-quiet" onClick={onClear}>{_permitT("permits.remove", "I don't have it, remove")}</button>
+    </p>
+  );
+}
+
+// Residence-permit picker — six well-documented blocs. Selecting any of them
+// applies the matching upgrades and the whole map repaints.
+function ResidencePermitPicker({ value, onChange }) {
+  const [open, setOpen] = useState(false);
+  const T = _permitT;
+  const blocs = _permitBlocs();
   // The Gulf entry is stored as "GCC-<member>" once the user names the issuing state (only that
   // state counts as home; see applyResidenceUpgrade). A plain "GCC" means "not chosen yet".
   const gccValue = value.find(v => v === "GCC" || /^GCC-/.test(v)) || null;
@@ -417,7 +447,7 @@ function ResidencePermitPicker({ value, onChange }) {
       <button type="button" className={"row-btn" + (active ? " is-on" : "")} onClick={() => setOpen(o => !o)} aria-expanded={open}>
         <span className="row-btn-label">
           {active
-            ? <>{T("permits.active", "Holding")} <span className="flag">{value.map(v => { const b = blocs.find(x => x.key === (/^GCC-/.test(v) ? "GCC" : v)); return b ? b.flag : v; }).join(" ")}</span></>
+            ? <>{T("permits.active", "Holding")} {_permitNames(value)}</>
             : T("permits.add", "Also have a residence permit? Add it →").replace(/\s*→\s*$/, "")}
         </span>
         <IconCaret className={open ? "is-flipped" : ""} />

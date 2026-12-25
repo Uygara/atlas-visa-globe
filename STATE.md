@@ -74,6 +74,10 @@ EN in those four (engine ready — just add dict entries).
 
 ## What we did this arc, and how
 
+- **Round 54 (2026-12-25: saved permit notice):** owner saw Europe green for a TR passport and feared a data error. The
+  data was right; a Schengen permit saved in the browser had repainted the map. The panel now names the saved permit next
+  to the count with a one-click remove. Also fixed: on load the count ignored saved permits (90) while the map used them
+  (125), because the global was filled in an effect after the first render.
 - **Round 53 (2026-12-24: rule watch triage #122):** CN→UY had gone visa-free from Wikipedia nine days early; the override
   now checks the date itself and switches on 1 Jan 2027. ST/DJ/FM→BB, ST→AO and UA→RU corrected to visa-free. TH/TW→CO and
   TG→KI settled as ours-right. Open: KG/SB/TJ→TN and CH→LA (both need the owner's Chrome, which was offline).
