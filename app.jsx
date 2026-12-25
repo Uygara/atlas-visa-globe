@@ -182,8 +182,13 @@ function App() {
   // the resolveStatus chain in frontend-tail.js can read it from any caller
   // (globe paint, tally, detail card) without prop drilling everywhere.
   const [residencePermits, setResidencePermitsState] = useState(() => {
-    try { return JSON.parse(localStorage.getItem("atlas.permits") || "[]"); }
-    catch (e) { return []; }
+    let saved = [];
+    try { saved = JSON.parse(localStorage.getItem("atlas.permits") || "[]"); } catch (e) {}
+    if (!Array.isArray(saved)) saved = [];
+    // Set the global before the first render: the count reads it while rendering, so filling it
+    // in an effect left the count without the permits while the map already had them.
+    window.ATLAS_RESIDENCE_PERMITS = saved;
+    return saved;
   });
   const setResidencePermits = useCallback((next) => {
     const arr = Array.isArray(next) ? next : [];
@@ -194,9 +199,6 @@ function App() {
     setResidencePermitsState(arr);
     try { localStorage.setItem("atlas.permits", JSON.stringify(arr)); } catch (e) {}
   }, []);
-  // Hydrate the global from initial state on first mount (in case localStorage
-  // had permits set from a previous session).
-  useEffect(() => { window.ATLAS_RESIDENCE_PERMITS = residencePermits; }, []); // eslint-disable-line
 
   // Persist the chosen passport so sibling pages (e.g. /transit-map/) can open
   // on the same passport. Write-only — the home page still re-detects on load.

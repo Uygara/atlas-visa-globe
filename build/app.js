@@ -317,11 +317,13 @@ function App() {
     updatePassportVariant("ordinary");
   }, [passport, updatePassportVariant]);
   var _useState25 = useState(function () {
+      var saved = [];
       try {
-        return JSON.parse(localStorage.getItem("atlas.permits") || "[]");
-      } catch (e) {
-        return [];
-      }
+        saved = JSON.parse(localStorage.getItem("atlas.permits") || "[]");
+      } catch (e) {}
+      if (!Array.isArray(saved)) saved = [];
+      window.ATLAS_RESIDENCE_PERMITS = saved;
+      return saved;
     }),
     _useState26 = _slicedToArray(_useState25, 2),
     residencePermits = _useState26[0],
@@ -333,9 +335,6 @@ function App() {
     try {
       localStorage.setItem("atlas.permits", JSON.stringify(arr));
     } catch (e) {}
-  }, []);
-  useEffect(function () {
-    window.ATLAS_RESIDENCE_PERMITS = residencePermits;
   }, []);
   useEffect(function () {
     try {

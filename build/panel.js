@@ -91,6 +91,12 @@ function Panel(_ref) {
     value: residencePermits || [],
     onChange: setResidencePermits
   });
+  var permitNotice = passport && setResidencePermits && direction !== "incoming" && (residencePermits || []).length > 0 && React.createElement(PermitNotice, {
+    value: residencePermits,
+    onClear: function onClear() {
+      return setResidencePermits([]);
+    }
+  });
   var directionToggle = passport && !groupMode && tallyData && React.createElement(DirectionToggle, {
     value: direction,
     onChange: setDirection,
@@ -164,7 +170,7 @@ function Panel(_ref) {
     onChange: setGroupPassports
   })), isPhone && tallyData && React.createElement("section", {
     className: "p-sec p-answer"
-  }, React.createElement(Tally, {
+  }, permitNotice, React.createElement(Tally, {
     tally: tallyData,
     filter: filter,
     setFilter: setFilter,
@@ -193,7 +199,7 @@ function Panel(_ref) {
     className: "p-sec p-dir" + (groupActive ? " is-group" : "")
   }, React.createElement(Caption, {
     n: 2
-  }, groupActive ? window.t("tally.group_label") : window.t("panel.direction")), directionToggle, React.createElement(Tally, {
+  }, groupActive ? window.t("tally.group_label") : window.t("panel.direction")), directionToggle, permitNotice, React.createElement(Tally, {
     tally: tallyData,
     filter: filter,
     setFilter: setFilter,
@@ -437,18 +443,13 @@ function PassportTypeSelector(_ref4) {
     }
   }, window.t("panel.variant_disclaimer")));
 }
-function ResidencePermitPicker(_ref5) {
-  var value = _ref5.value,
-    onChange = _ref5.onChange;
-  var _useState1 = useState(false),
-    _useState10 = _slicedToArray(_useState1, 2),
-    open = _useState10[0],
-    setOpen = _useState10[1];
-  var T = function T(k, fallback) {
-    var v = window.t ? window.t(k) : k;
-    return v === k ? fallback : v;
-  };
-  var blocs = [{
+var _permitT = function _permitT(k, fallback) {
+  var v = window.t ? window.t(k) : k;
+  return v === k ? fallback : v;
+};
+function _permitBlocs() {
+  var T = _permitT;
+  return [{
     key: "SCHENGEN",
     flag: "🇪🇺",
     label: T("permits.schengen", "Schengen residence")
@@ -473,6 +474,39 @@ function ResidencePermitPicker(_ref5) {
     flag: "🇸🇦",
     label: T("permits.gcc", "GCC residence")
   }];
+}
+function _permitNames(value) {
+  var blocs = _permitBlocs();
+  return value.map(function (v) {
+    var b = blocs.find(function (x) {
+      return x.key === (/^GCC-/.test(v) ? "GCC" : v);
+    });
+    return b ? b.flag + " " + b.label : v;
+  }).join(", ");
+}
+function PermitNotice(_ref5) {
+  var value = _ref5.value,
+    onClear = _ref5.onClear;
+  return React.createElement("p", {
+    className: "permit-note",
+    role: "status"
+  }, React.createElement("span", null, _permitT("permits.notice", "The map assumes you hold: {which}.").replace("{which}", function () {
+    return _permitNames(value);
+  })), " ", React.createElement("button", {
+    type: "button",
+    className: "link-quiet",
+    onClick: onClear
+  }, _permitT("permits.remove", "I don't have it, remove")));
+}
+function ResidencePermitPicker(_ref6) {
+  var value = _ref6.value,
+    onChange = _ref6.onChange;
+  var _useState1 = useState(false),
+    _useState10 = _slicedToArray(_useState1, 2),
+    open = _useState10[0],
+    setOpen = _useState10[1];
+  var T = _permitT;
+  var blocs = _permitBlocs();
   var gccValue = value.find(function (v) {
     return v === "GCC" || /^GCC-/.test(v);
   }) || null;
@@ -507,14 +541,7 @@ function ResidencePermitPicker(_ref5) {
     "aria-expanded": open
   }, React.createElement("span", {
     className: "row-btn-label"
-  }, active ? React.createElement(React.Fragment, null, T("permits.active", "Holding"), " ", React.createElement("span", {
-    className: "flag"
-  }, value.map(function (v) {
-    var b = blocs.find(function (x) {
-      return x.key === (/^GCC-/.test(v) ? "GCC" : v);
-    });
-    return b ? b.flag : v;
-  }).join(" "))) : T("permits.add", "Also have a residence permit? Add it →").replace(/\s*→\s*$/, "")), React.createElement(IconCaret, {
+  }, active ? React.createElement(React.Fragment, null, T("permits.active", "Holding"), " ", _permitNames(value)) : T("permits.add", "Also have a residence permit? Add it →").replace(/\s*→\s*$/, "")), React.createElement(IconCaret, {
     className: open ? "is-flipped" : ""
   })), open && React.createElement("div", {
     className: "box",
@@ -565,9 +592,9 @@ function ResidencePermitPicker(_ref5) {
 var _POPULAR_DESTS = {
   US: ["MX", "CA", "GB", "FR", "IT", "DO", "JP", "ES"]
 };
-function PopularDestinations(_ref6) {
-  var passport = _ref6.passport,
-    onPick = _ref6.onPick;
+function PopularDestinations(_ref7) {
+  var passport = _ref7.passport,
+    onPick = _ref7.onPick;
   var dests = _POPULAR_DESTS[passport];
   if (!dests) return null;
   var T = function T(k, fallback) {
@@ -608,9 +635,9 @@ function PopularDestinations(_ref6) {
     }));
   })));
 }
-function DualCitizenshipHint(_ref7) {
-  var primary = _ref7.primary,
-    onAccept = _ref7.onAccept;
+function DualCitizenshipHint(_ref8) {
+  var primary = _ref8.primary,
+    onAccept = _ref8.onAccept;
   var hints = window.DUAL_CITIZENSHIP_HINTS;
   if (!hints || !hints[primary]) return null;
   var hint = hints[primary];
@@ -656,12 +683,12 @@ function DualCitizenshipHint(_ref7) {
     className: "note-s"
   }, hint.reason));
 }
-function ModeBar(_ref8) {
-  var compareMode = _ref8.compareMode,
-    setCompareMode = _ref8.setCompareMode,
-    groupMode = _ref8.groupMode,
-    setGroupMode = _ref8.setGroupMode,
-    needPassport = _ref8.needPassport;
+function ModeBar(_ref9) {
+  var compareMode = _ref9.compareMode,
+    setCompareMode = _ref9.setCompareMode,
+    groupMode = _ref9.groupMode,
+    setGroupMode = _ref9.setGroupMode,
+    needPassport = _ref9.needPassport;
   var toggleCompare = function toggleCompare() {
     if (needPassport && !compareMode) needPassport();
     var next = !compareMode;
@@ -709,10 +736,10 @@ function ModeBar(_ref8) {
     "aria-label": "travelnow Plus"
   }, "Plus"))));
 }
-function DirectionToggle(_ref9) {
-  var value = _ref9.value,
-    onChange = _ref9.onChange,
-    passport = _ref9.passport;
+function DirectionToggle(_ref0) {
+  var value = _ref0.value,
+    onChange = _ref0.onChange,
+    passport = _ref0.passport;
   var cur = value || "outgoing";
   var opts = [{
     v: "outgoing",
@@ -753,10 +780,10 @@ function DirectionToggle(_ref9) {
     className: "p-hint"
   }, active === null || active === void 0 ? void 0 : active.hint));
 }
-function GroupPicker(_ref0) {
-  var primary = _ref0.primary,
-    values = _ref0.values,
-    onChange = _ref0.onChange;
+function GroupPicker(_ref1) {
+  var primary = _ref1.primary,
+    values = _ref1.values,
+    onChange = _ref1.onChange;
   var _useState11 = useState(false),
     _useState12 = _slicedToArray(_useState11, 2),
     pickerOpen = _useState12[0],
@@ -839,9 +866,9 @@ function GroupPicker(_ref0) {
     }
   }));
 }
-function GroupAddDropdown(_ref1) {
-  var existing = _ref1.existing,
-    onPick = _ref1.onPick;
+function GroupAddDropdown(_ref10) {
+  var existing = _ref10.existing,
+    onPick = _ref10.onPick;
   var _useState13 = useState(""),
     _useState14 = _slicedToArray(_useState13, 2),
     q = _useState14[0],
@@ -885,14 +912,14 @@ function GroupAddDropdown(_ref1) {
     className: "dd-empty"
   }, window.t("picker.no_matches_short"))));
 }
-function PassportPicker(_ref10) {
-  var value = _ref10.value,
-    open = _ref10.open,
-    setOpen = _ref10.setOpen,
-    onChange = _ref10.onChange,
-    isCompare = _ref10.isCompare,
-    placeholder = _ref10.placeholder,
-    allowClear = _ref10.allowClear;
+function PassportPicker(_ref11) {
+  var value = _ref11.value,
+    open = _ref11.open,
+    setOpen = _ref11.setOpen,
+    onChange = _ref11.onChange,
+    isCompare = _ref11.isCompare,
+    placeholder = _ref11.placeholder,
+    allowClear = _ref11.allowClear;
   var current = value ? window.PASSPORTS[value] : null;
   var country = value ? window.byIso2[value] : null;
   var rank = value && window.passportRank(value);
@@ -944,11 +971,11 @@ function PassportPicker(_ref10) {
     }
   }));
 }
-function PassportDropdown(_ref11) {
-  var value = _ref11.value,
-    onChange = _ref11.onChange,
-    allowClear = _ref11.allowClear,
-    onClear = _ref11.onClear;
+function PassportDropdown(_ref12) {
+  var value = _ref12.value,
+    onChange = _ref12.onChange,
+    allowClear = _ref12.allowClear,
+    onClear = _ref12.onClear;
   var _useState15 = useState(""),
     _useState16 = _slicedToArray(_useState15, 2),
     q = _useState16[0],
@@ -1013,13 +1040,13 @@ function PassportDropdown(_ref11) {
     className: "dd-empty"
   }, window.t("picker.no_matches"))));
 }
-function Tally(_ref12) {
-  var tally = _ref12.tally,
-    filter = _ref12.filter,
-    setFilter = _ref12.setFilter,
-    groupActive = _ref12.groupActive,
-    direction = _ref12.direction,
-    part = _ref12.part;
+function Tally(_ref13) {
+  var tally = _ref13.tally,
+    filter = _ref13.filter,
+    setFilter = _ref13.setFilter,
+    groupActive = _ref13.groupActive,
+    direction = _ref13.direction,
+    part = _ref13.part;
   var total = (tally.idc || 0) + tally.vf + (tally.eta || 0) + tally.ev + tally.voa + tally.vr + (tally.ban || 0);
   var rows = [].concat(_toConsumableArray((tally.idc || 0) > 0 ? [{
     k: "idc",
@@ -1112,13 +1139,13 @@ function Tally(_ref12) {
   })));
 }
 var FILTER_LIST_PREVIEW = 12;
-function FilterList(_ref13) {
-  var filter = _ref13.filter,
-    passport = _ref13.passport,
-    direction = _ref13.direction,
-    variant = _ref13.variant,
-    groupPassports = _ref13.groupPassports,
-    onOpen = _ref13.onOpen;
+function FilterList(_ref14) {
+  var filter = _ref14.filter,
+    passport = _ref14.passport,
+    direction = _ref14.direction,
+    variant = _ref14.variant,
+    groupPassports = _ref14.groupPassports,
+    onOpen = _ref14.onOpen;
   var _useState17 = useState(false),
     _useState18 = _slicedToArray(_useState17, 2),
     showAll = _useState18[0],
@@ -1181,11 +1208,11 @@ function FilterList(_ref13) {
     n: rows.length
   })));
 }
-function CountrySearch(_ref14) {
-  var passport = _ref14.passport,
-    search = _ref14.search,
-    setSearch = _ref14.setSearch,
-    onPick = _ref14.onPick;
+function CountrySearch(_ref15) {
+  var passport = _ref15.passport,
+    search = _ref15.search,
+    setSearch = _ref15.setSearch,
+    onPick = _ref15.onPick;
   var results = useMemo(function () {
     if (!window.searchFold(search)) return [];
     return window.searchCountries(window.COUNTRIES, search).slice(0, 6);
@@ -1230,15 +1257,15 @@ function CountrySearch(_ref14) {
 function stampVar(s) {
   return ["idc", "vf", "eta", "ev", "voa", "vr", "ban"].includes(s) ? "var(--".concat(s, ")") : "var(--ink-3)";
 }
-function DetailCard(_ref15) {
+function DetailCard(_ref16) {
   var _window$byIso2$compar2;
-  var passport = _ref15.passport,
-    compare = _ref15.compare,
-    iso2 = _ref15.iso2,
-    onClose = _ref15.onClose,
-    direction = _ref15.direction,
-    groupPassports = _ref15.groupPassports,
-    variant = _ref15.variant;
+  var passport = _ref16.passport,
+    compare = _ref16.compare,
+    iso2 = _ref16.iso2,
+    onClose = _ref16.onClose,
+    direction = _ref16.direction,
+    groupPassports = _ref16.groupPassports,
+    variant = _ref16.variant;
   var ref = useRef(null);
   useEffect(function () {
     if (ref.current && ref.current.scrollIntoView) {
@@ -1475,9 +1502,9 @@ function DetailCard(_ref15) {
       fontWeight: 600,
       color: "var(--ink-2)"
     }
-  }, window.t("detail.per_group_member")), groupRows.map(function (_ref16) {
-    var p = _ref16.p,
-      rr = _ref16.r;
+  }, window.t("detail.per_group_member")), groupRows.map(function (_ref17) {
+    var p = _ref17.p,
+      rr = _ref17.r;
     var c = window.byIso2[p];
     var isBest = r.via === p;
     return React.createElement("div", {
@@ -1504,10 +1531,10 @@ function DetailCard(_ref15) {
     }, rr.days, "d"));
   })));
 }
-function ConditionsBox(_ref17) {
-  var passport = _ref17.passport,
-    destIso2 = _ref17.destIso2,
-    baseStatus = _ref17.baseStatus;
+function ConditionsBox(_ref18) {
+  var passport = _ref18.passport,
+    destIso2 = _ref18.destIso2,
+    baseStatus = _ref18.baseStatus;
   if (!passport || !destIso2) return null;
   if (baseStatus === "self" || baseStatus === "vf") return null;
   var rows = window.visaCondition && window.visaCondition(passport, destIso2);
@@ -1608,10 +1635,10 @@ function ConditionsBox(_ref17) {
     }, window.t("cond.source")));
   }));
 }
-function TripNotesGroup(_ref18) {
+function TripNotesGroup(_ref19) {
   var _window$etiasStatus;
-  var passport = _ref18.passport,
-    destIso2 = _ref18.destIso2;
+  var passport = _ref19.passport,
+    destIso2 = _ref19.destIso2;
   if (!passport || !destIso2) return null;
   var transitWouldRender = !!transitNoteFor(passport, destIso2);
   var estaWouldRender = destIso2 === "US" && !!window.estaEligible;
@@ -1669,9 +1696,9 @@ function transitNoteFor(passport, destIso2) {
   };
   return null;
 }
-function TransitVisaHint(_ref19) {
-  var passport = _ref19.passport,
-    destIso2 = _ref19.destIso2;
+function TransitVisaHint(_ref20) {
+  var passport = _ref20.passport,
+    destIso2 = _ref20.destIso2;
   var note = transitNoteFor(passport, destIso2);
   if (!note) return null;
   var vars = {
@@ -1703,9 +1730,9 @@ function schengenHelpFor(passport, destIso2) {
     checklist: checklist
   };
 }
-function SchengenHelp(_ref20) {
-  var passport = _ref20.passport,
-    destIso2 = _ref20.destIso2;
+function SchengenHelp(_ref21) {
+  var passport = _ref21.passport,
+    destIso2 = _ref21.destIso2;
   var help = schengenHelpFor(passport, destIso2);
   if (!help) return null;
   return React.createElement("div", {
@@ -1720,8 +1747,8 @@ function SchengenHelp(_ref20) {
     href: help.checklist
   }, tr("detail.schengen_checklist", "Visa document checklist")))));
 }
-function EstaHint(_ref21) {
-  var passport = _ref21.passport;
+function EstaHint(_ref22) {
+  var passport = _ref22.passport;
   if (!passport || !window.estaEligible) return null;
   var eligible = window.estaEligible(passport);
   return React.createElement("a", {
@@ -1736,8 +1763,8 @@ function EstaHint(_ref21) {
     "aria-hidden": "true"
   }, "\u2192"));
 }
-function IsraelStampHint(_ref22) {
-  var destIso2 = _ref22.destIso2;
+function IsraelStampHint(_ref23) {
+  var destIso2 = _ref23.destIso2;
   if (!destIso2 || !window.israelStampWarning) return null;
   var r = window.israelStampWarning(destIso2);
   if (!r) return null;
@@ -1751,8 +1778,8 @@ function IsraelStampHint(_ref22) {
     className: "note-s"
   }, r.note));
 }
-function LoiHint(_ref23) {
-  var destIso2 = _ref23.destIso2;
+function LoiHint(_ref24) {
+  var destIso2 = _ref24.destIso2;
   if (!destIso2 || !window.loiRule) return null;
   var r = window.loiRule(destIso2);
   if (!r) return null;
@@ -1768,8 +1795,8 @@ function LoiHint(_ref23) {
     cost: r.typicalCost
   })));
 }
-function ValidityHint(_ref24) {
-  var destIso2 = _ref24.destIso2;
+function ValidityHint(_ref25) {
+  var destIso2 = _ref25.destIso2;
   if (!destIso2 || !window.passportValidityCheck) return null;
   var res = window.passportValidityCheck(destIso2, {});
   if (!res) return null;
@@ -1788,9 +1815,9 @@ function ValidityHint(_ref24) {
     "aria-hidden": "true"
   }, "\u2192"));
 }
-function EtiasHint(_ref25) {
-  var passport = _ref25.passport,
-    destIso2 = _ref25.destIso2;
+function EtiasHint(_ref26) {
+  var passport = _ref26.passport,
+    destIso2 = _ref26.destIso2;
   if (!passport || !destIso2 || !window.etiasStatus) return null;
   var res = window.etiasStatus(passport, destIso2);
   if (!res || res.kind !== "required") return null;
@@ -1812,10 +1839,10 @@ function EtiasHint(_ref25) {
 var feeLabel = function feeLabel(s) {
   return window.translateFeeText ? window.translateFeeText(s) : s;
 };
-function VisaFeeBox(_ref26) {
-  var passport = _ref26.passport,
-    destIso2 = _ref26.destIso2,
-    status = _ref26.status;
+function VisaFeeBox(_ref27) {
+  var passport = _ref27.passport,
+    destIso2 = _ref27.destIso2,
+    status = _ref27.status;
   if (!passport || !destIso2) return null;
   if (status === "vf" || status === "self" || status === "ban") return null;
   var data = window.visaFee && window.visaFee(passport, destIso2);
@@ -1877,9 +1904,9 @@ function VisaFeeBox(_ref26) {
     date: data.lastReviewed
   })));
 }
-function AlertsCTA(_ref27) {
-  var iso2 = _ref27.iso2,
-    destName = _ref27.destName;
+function AlertsCTA(_ref28) {
+  var iso2 = _ref28.iso2,
+    destName = _ref28.destName;
   var href = "/alerts/?country=".concat(encodeURIComponent(iso2));
   return React.createElement("a", {
     className: "note note-accent",
@@ -1895,8 +1922,8 @@ function AlertsCTA(_ref27) {
     "aria-hidden": "true"
   }, "\u2192"));
 }
-function AdSlot(_ref28) {
-  var slotKey = _ref28.slotKey;
+function AdSlot(_ref29) {
+  var slotKey = _ref29.slotKey;
   var ref = React.useRef(null);
   var pushed = React.useRef(false);
   var ads = window.ADSENSE || {};
@@ -1927,9 +1954,9 @@ function AdSlot(_ref28) {
     className: "ad-label"
   }, "Ad"));
 }
-function AffiliatePartners(_ref29) {
-  var status = _ref29.status,
-    iso2 = _ref29.iso2;
+function AffiliatePartners(_ref30) {
+  var status = _ref30.status,
+    iso2 = _ref30.iso2;
   var partners = window.affiliatesFor && window.affiliatesFor(status, iso2) || [];
   if (partners.length === 0) return null;
   return React.createElement("div", {
@@ -2004,9 +2031,9 @@ function fmtDay(iso, withYear) {
     month: "short"
   });
 }
-function NewsItem(_ref30) {
-  var item = _ref30.item,
-    compact = _ref30.compact;
+function NewsItem(_ref31) {
+  var item = _ref31.item,
+    compact = _ref31.compact;
   var tone = SEVERITY_TONE[item.severity] || SEVERITY_TONE.neutral;
   var hasLink = !!item.sourceUrl;
   var Wrapper = hasLink ? "a" : "div";
@@ -2072,8 +2099,8 @@ function weeklyDigest(passport) {
     mine: mine
   };
 }
-function WeeklyDigest(_ref31) {
-  var passport = _ref31.passport;
+function WeeklyDigest(_ref32) {
+  var passport = _ref32.passport;
   var stats = useMemo(function () {
     return weeklyDigest(passport);
   }, [passport]);
@@ -2245,8 +2272,8 @@ function watchlistAlerts(list) {
   }
   return alerted;
 }
-function WatchlistCard(_ref32) {
-  var onOpen = _ref32.onOpen;
+function WatchlistCard(_ref33) {
+  var onOpen = _ref33.onOpen;
   var list = useWatchlist();
   var alerts = useMemo(function () {
     return watchlistAlerts(list, 14);
@@ -2318,8 +2345,8 @@ function WatchlistCard(_ref32) {
     href: window.ATLAS_LANG === "tr" ? "/tr/panel/" : "/panel/"
   }, window.t("watchlist.open_panel")));
 }
-function WatchToggle(_ref33) {
-  var iso2 = _ref33.iso2;
+function WatchToggle(_ref34) {
+  var iso2 = _ref34.iso2;
   var list = useWatchlist();
   var on = list.includes(iso2);
   return React.createElement("button", {
@@ -2379,8 +2406,8 @@ function passportPulse(passport) {
     items: items
   };
 }
-function PassportPulse(_ref34) {
-  var passport = _ref34.passport;
+function PassportPulse(_ref35) {
+  var passport = _ref35.passport;
   var _useState23 = useState(30),
     _useState24 = _slicedToArray(_useState23, 2),
     days = _useState24[0],
@@ -2500,8 +2527,8 @@ function passportFeed(passport) {
   });
   return [].concat(_toConsumableArray(changes), _toConsumableArray(news)).sort(sortNewsDesc);
 }
-function PassportNewsFeed(_ref35) {
-  var passport = _ref35.passport;
+function PassportNewsFeed(_ref36) {
+  var passport = _ref36.passport;
   var _useState25 = useState(false),
     _useState26 = _slicedToArray(_useState25, 2),
     expanded = _useState26[0],
@@ -2607,9 +2634,9 @@ function recentChangesFor(passport, destIso2) {
   });
   return out.slice(0, RC_MAX);
 }
-function RecentChangeRow(_ref36) {
-  var it = _ref36.it,
-    destIso2 = _ref36.destIso2;
+function RecentChangeRow(_ref37) {
+  var it = _ref37.it,
+    destIso2 = _ref37.destIso2;
   var text;
   if (it.kind === "adv") {
     text = tr("recent.advisory", "{issuer} advisory level {from} → {to}", {
@@ -2652,9 +2679,9 @@ function RecentChangeRow(_ref36) {
     }
   }, text));
 }
-function RecentChanges(_ref37) {
-  var passport = _ref37.passport,
-    destIso2 = _ref37.destIso2;
+function RecentChanges(_ref38) {
+  var passport = _ref38.passport,
+    destIso2 = _ref38.destIso2;
   useLangTick();
   var list = useMemo(function () {
     return recentChangesFor(passport, destIso2);
@@ -2709,9 +2736,9 @@ function RecentChanges(_ref37) {
     href: "".concat(lang, "/reports/")
   }, tr("recent.report", "Monthly report"))));
 }
-function NewsBox(_ref38) {
-  var passport = _ref38.passport,
-    destIso2 = _ref38.destIso2;
+function NewsBox(_ref39) {
+  var passport = _ref39.passport,
+    destIso2 = _ref39.destIso2;
   var list = useMemo(function () {
     if (!window.VISA_NEWS) return [];
     return window.VISA_NEWS.filter(function (it) {
@@ -2771,8 +2798,8 @@ function ChangelogFloater() {
     embedded: true
   })));
 }
-function Changelog(_ref39) {
-  var embedded = _ref39.embedded;
+function Changelog(_ref40) {
+  var embedded = _ref40.embedded;
   var _useState29 = useState(false),
     _useState30 = _slicedToArray(_useState29, 2),
     expanded = _useState30[0],
@@ -2813,9 +2840,9 @@ function describeStatusChange(from, to) {
   if (specific && specific !== key) return specific;
   return window.t("change.now_".concat(to)) || window.t("change.rules_updated");
 }
-function ChangelogItem(_ref40) {
+function ChangelogItem(_ref41) {
   var _entry$affects$passpo;
-  var entry = _ref40.entry;
+  var entry = _ref41.entry;
   var passportIso = (_entry$affects$passpo = entry.affects.passports) === null || _entry$affects$passpo === void 0 ? void 0 : _entry$affects$passpo[0];
   var passport = passportIso ? window.byIso2[passportIso] : null;
   var dest = window.byIso2[entry.affects.dest];
@@ -2907,11 +2934,11 @@ function expMonthLabel(m) {
     return m;
   }
 }
-function ExperienceForm(_ref41) {
-  var passport = _ref41.passport,
-    destIso2 = _ref41.destIso2,
-    onDone = _ref41.onDone,
-    onCancel = _ref41.onCancel;
+function ExperienceForm(_ref42) {
+  var passport = _ref42.passport,
+    destIso2 = _ref42.destIso2,
+    onDone = _ref42.onDone,
+    onCancel = _ref42.onCancel;
   var X = window.ATLAS_EXPERIENCES;
   var now = new Date();
   var thisMonth = now.getUTCFullYear() + "-" + String(now.getUTCMonth() + 1).padStart(2, "0");
@@ -3051,9 +3078,9 @@ function ExperienceForm(_ref41) {
     onClick: onCancel
   }, window.t("exp.f_cancel"))));
 }
-function ExperienceRow(_ref42) {
-  var e = _ref42.e,
-    onChanged = _ref42.onChanged;
+function ExperienceRow(_ref43) {
+  var e = _ref43.e,
+    onChanged = _ref43.onChanged;
   var X = window.ATLAS_EXPERIENCES;
   var _useStateC11 = useStateC(false),
     _useStateC12 = _slicedToArray(_useStateC11, 2),
@@ -3098,9 +3125,9 @@ function ExperienceRow(_ref42) {
     onClick: rep
   }, window.t("exp.report")))));
 }
-function ExperiencesBox(_ref43) {
-  var passport = _ref43.passport,
-    destIso2 = _ref43.destIso2;
+function ExperiencesBox(_ref44) {
+  var passport = _ref44.passport,
+    destIso2 = _ref44.destIso2;
   useLangTick();
   var X = window.ATLAS_EXPERIENCES;
   var _useStateC13 = useStateC(false),
