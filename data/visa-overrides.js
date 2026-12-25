@@ -254,6 +254,26 @@ for (const p of ["ST", "DJ", "FM"]) {
   note: "No visa needed (Russian Decree 734 of 2023). Arrivals from third countries are let in only at Sheremetyevo airport and the Ludonka road crossing.",
 };
 
+// Angola, Tunisia, Zambia → Suriname: all three are on the "e-VISA required" list of Suriname's official entry fee site; every
+// other nationality buys the entry fee instead. Source: https://icf.sr/icf-requirements/ (read 2026-12-25, rule watch
+// issue #126). The passport pages said visa-free. The page gives no stay limit.
+for (const p of ["AO", "TN", "ZM"]) {
+  (window.STATUS_OVERRIDES[p] = window.STATUS_OVERRIDES[p] || {})["SR"] = {
+    status: "ev", days: null,
+    note: "eVisa required (Suriname's official entry fee site).",
+  };
+}
+
+// Solomon Islands → Tunisia: the Tunisian foreign ministry's table "Régime de visas avec les pays tiers" says no entry
+// visa ("NON"). Undated scan, older than June 2024 (it still asks Iraqis for a visa), read by eye on 2026-12-25 (rule
+// watch issue #126). Wikipedia's Tunisia page, edited 21 Dec 2026, agrees. The table gives no stay limit:
+// https://back.diplomatie.gov.tn/storage/files/P5nMb6XXgrCwfKkpTn1HGTz6gglY8yKxRzvDd2Fp.pdf
+// The passport page said visa required.
+(window.STATUS_OVERRIDES["SB"] = window.STATUS_OVERRIDES["SB"] || {})["TN"] = {
+  status: "vf", days: null,
+  note: "No visa needed (Tunisian Ministry of Foreign Affairs).",
+};
+
 // Czechia, Luxembourg, Slovakia → Vietnam: Government Resolution 229/NQ-CP (8 Aug 2025) exempts citizens
 // of 12 countries (Belgium, Bulgaria, Croatia, Czechia, Hungary, Luxembourg, Netherlands, Poland, Romania,
 // Slovakia, Slovenia, Switzerland) for up to 45 days, any passport type, 15 Aug 2025 to 14 Aug 2028.
