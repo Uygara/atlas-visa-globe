@@ -1396,7 +1396,7 @@ AO,Angola,SS,South Sudan,ev,,wikipedia,AO,,,,single
 AO,Angola,ES,Spain,vr,,wikipedia,AO,,,,official
 AO,Angola,LK,Sri Lanka,ev,30,wikipedia,AO,,,,single
 AO,Angola,SD,Sudan,vr,,wikipedia,AO,,,,single
-AO,Angola,SR,Suriname,vf,90,wikipedia,AO,,,,conflict
+AO,Angola,SR,Suriname,ev,,curated,AO,,,,official
 AO,Angola,SE,Sweden,vr,,wikipedia,AO,,,,official
 AO,Angola,CH,Switzerland,vr,,wikipedia,AO,,,,official
 AO,Angola,SY,Syria,ev,,wikipedia,AO,,,,single
@@ -5421,7 +5421,7 @@ BY,Belarus,KP,North Korea,vr,,wikipedia,BY,,,,single
 BY,Belarus,KR,South Korea,vr,,wikipedia,BY,,,,single
 BY,Belarus,KW,Kuwait,vr,,wikipedia,BY,,,,single
 BY,Belarus,KG,Kyrgyzstan,vf,,wikipedia,BY,,,,agree
-BY,Belarus,LA,Laos,vf,30,wikipedia,BY,2026-09-30,,,agree
+BY,Belarus,LA,Laos,vf,30,wikipedia,BY,2026-09-30,,,single
 BY,Belarus,LV,Latvia,vr,,wikipedia,BY,,,,official
 BY,Belarus,LB,Lebanon,voa,30,wikipedia,BY,,,,agree
 BY,Belarus,LS,Lesotho,vr,,wikipedia,BY,,,,single
@@ -6652,7 +6652,7 @@ CH,Switzerland,KP,North Korea,vr,,wikipedia,CH,,,,single
 CH,Switzerland,KR,South Korea,vf,90,wikipedia,CH,,,,single
 CH,Switzerland,KW,Kuwait,ev,90,wikipedia,CH,,,,single
 CH,Switzerland,KG,Kyrgyzstan,vf,30,wikipedia,CH,,,,agree
-CH,Switzerland,LA,Laos,ev,15,wikipedia,CH,,,,conflict
+CH,Switzerland,LA,Laos,ev,15,wikipedia,CH,,,,single
 CH,Switzerland,LV,Latvia,idc,,wikipedia,CH,,,,official
 CH,Switzerland,LB,Lebanon,voa,30,wikipedia,CH,,,,agree
 CH,Switzerland,LS,Lesotho,vf,14,wikipedia,CH,,,,agree
@@ -17721,7 +17721,7 @@ JP,Japan,KP,North Korea,vr,,wikipedia,JP,,,,single
 JP,Japan,KR,South Korea,vf,90,curated,JP,,,,official
 JP,Japan,KW,Kuwait,ev,90,wikipedia,JP,,,,single
 JP,Japan,KG,Kyrgyzstan,vf,30,wikipedia,JP,,,,agree
-JP,Japan,LA,Laos,vf,30,wikipedia,JP,,,,agree
+JP,Japan,LA,Laos,vf,30,wikipedia,JP,,,,single
 JP,Japan,LV,Latvia,vf,90,wikipedia,JP,,,,official
 JP,Japan,LB,Lebanon,voa,30,wikipedia,JP,,,,agree
 JP,Japan,LS,Lesotho,vf,90,wikipedia,JP,,,,agree
@@ -19361,7 +19361,7 @@ KR,South Korea,KI,Kiribati,vf,90,wikipedia,KR,,,,agree
 KR,South Korea,KP,North Korea,vr,,wikipedia,KR,,,,single
 KR,South Korea,KW,Kuwait,ev,90,wikipedia,KR,,,,single
 KR,South Korea,KG,Kyrgyzstan,vf,30,wikipedia,KR,,,,agree
-KR,South Korea,LA,Laos,vf,30,wikipedia,KR,,,,agree
+KR,South Korea,LA,Laos,vf,30,wikipedia,KR,,,,single
 KR,South Korea,LV,Latvia,vf,90,wikipedia,KR,,,,official
 KR,South Korea,LB,Lebanon,voa,30,wikipedia,KR,,,,agree
 KR,South Korea,LS,Lesotho,vf,60,wikipedia,KR,,,,agree
@@ -21617,7 +21617,7 @@ LU,Luxembourg,KP,North Korea,vr,,wikipedia,LU,,,,single
 LU,Luxembourg,KR,South Korea,ev,90,wikipedia,LU,,,,single
 LU,Luxembourg,KW,Kuwait,ev,90,wikipedia,LU,,,,single
 LU,Luxembourg,KG,Kyrgyzstan,vf,60,wikipedia,LU,,,,single
-LU,Luxembourg,LA,Laos,vf,15,wikipedia,LU,,,,agree
+LU,Luxembourg,LA,Laos,vf,15,wikipedia,LU,,,,single
 LU,Luxembourg,LV,Latvia,idc,,wikipedia,LU,,,,official
 LU,Luxembourg,LB,Lebanon,voa,30,wikipedia,LU,,,,single
 LU,Luxembourg,LS,Lesotho,vf,14,wikipedia,LU,,,,single
@@ -23872,7 +23872,7 @@ MM,Myanmar,KP,North Korea,vr,,wikipedia,MM,,,,single
 MM,Myanmar,KR,South Korea,vr,,wikipedia,MM,,,,single
 MM,Myanmar,KW,Kuwait,vr,,wikipedia,MM,,,,single
 MM,Myanmar,KG,Kyrgyzstan,ev,60,wikipedia,MM,,,,single
-MM,Myanmar,LA,Laos,vf,14,wikipedia,MM,,,,agree
+MM,Myanmar,LA,Laos,vf,14,wikipedia,MM,,,,single
 MM,Myanmar,LV,Latvia,vr,,wikipedia,MM,,,,official
 MM,Myanmar,LB,Lebanon,vr,,wikipedia,MM,,,,single
 MM,Myanmar,LS,Lesotho,ev,,wikipedia,MM,,,,single
@@ -24077,7 +24077,7 @@ MN,Mongolia,KP,North Korea,vr,,wikipedia,MN,,,,single
 MN,Mongolia,KR,South Korea,vr,,wikipedia,MN,,,,single
 MN,Mongolia,KW,Kuwait,vr,,wikipedia,MN,,,,single
 MN,Mongolia,KG,Kyrgyzstan,vf,90,wikipedia,MN,,,,agree
-MN,Mongolia,LA,Laos,vf,30,wikipedia,MN,,,,agree
+MN,Mongolia,LA,Laos,vf,30,wikipedia,MN,,,,single
 MN,Mongolia,LV,Latvia,vr,,wikipedia,MN,,,,official
 MN,Mongolia,LB,Lebanon,vr,,wikipedia,MN,,,,single
 MN,Mongolia,LS,Lesotho,vr,,wikipedia,MN,,,,single
@@ -30842,7 +30842,7 @@ RU,Russia,KP,North Korea,vr,,wikipedia,RU,,,,single
 RU,Russia,KR,South Korea,ev,60,wikipedia,RU,,,,single
 RU,Russia,KW,Kuwait,ev,,wikipedia,RU,2026-11-24,,,single
 RU,Russia,KG,Kyrgyzstan,vf,90,wikipedia,RU,,,,agree
-RU,Russia,LA,Laos,vf,30,wikipedia,RU,,,,agree
+RU,Russia,LA,Laos,vf,30,wikipedia,RU,,,,single
 RU,Russia,LV,Latvia,ban,,wikipedia,RU,,,,official
 RU,Russia,LB,Lebanon,voa,30,wikipedia,RU,,,,agree
 RU,Russia,LS,Lesotho,ev,,wikipedia,RU,2026-11-29,,,single
@@ -31543,7 +31543,7 @@ SB,Solomon Islands,TL,Timor-Leste,voa,30,wikipedia,SB,,,,single
 SB,Solomon Islands,TG,Togo,ev,15,wikipedia,SB,,,,single
 SB,Solomon Islands,TO,Tonga,voa,31,wikipedia,SB,,,,agree
 SB,Solomon Islands,TT,Trinidad and Tobago,vf,90,wikipedia,SB,,,,single
-SB,Solomon Islands,TN,Tunisia,vr,,wikipedia,SB,,,,conflict
+SB,Solomon Islands,TN,Tunisia,vf,,curated,SB,,,,official
 SB,Solomon Islands,TR,Turkey,vr,90,wikipedia,SB,,,,single
 SB,Solomon Islands,TM,Turkmenistan,vr,,wikipedia,SB,,,,single
 SB,Solomon Islands,TV,Tuvalu,voa,30,wikipedia,SB,,,,single
@@ -36247,7 +36247,7 @@ TN,Tunisia,SS,South Sudan,ev,,wikipedia,TN,,,,single
 TN,Tunisia,ES,Spain,vr,,wikipedia,TN,,,,official
 TN,Tunisia,LK,Sri Lanka,ev,630,wikipedia,TN,,,,single
 TN,Tunisia,SD,Sudan,vr,,wikipedia,TN,,,,single
-TN,Tunisia,SR,Suriname,vf,90,wikipedia,TN,,,,conflict
+TN,Tunisia,SR,Suriname,ev,,curated,TN,,,,official
 TN,Tunisia,SE,Sweden,vr,,wikipedia,TN,,,,official
 TN,Tunisia,CH,Switzerland,vr,,wikipedia,TN,,,,official
 TN,Tunisia,SY,Syria,vf,,wikipedia,TN,,,,single
@@ -40757,7 +40757,7 @@ ZM,Zambia,SS,South Sudan,ev,,wikipedia,ZM,,,,single
 ZM,Zambia,ES,Spain,vr,,wikipedia,ZM,,,,official
 ZM,Zambia,LK,Sri Lanka,ev,30,wikipedia,ZM,,,,single
 ZM,Zambia,SD,Sudan,vr,,wikipedia,ZM,,,,single
-ZM,Zambia,SR,Suriname,vf,90,wikipedia,ZM,,,,conflict
+ZM,Zambia,SR,Suriname,ev,,curated,ZM,,,,official
 ZM,Zambia,SE,Sweden,vr,,wikipedia,ZM,,,,official
 ZM,Zambia,CH,Switzerland,vr,,wikipedia,ZM,,,,official
 ZM,Zambia,SY,Syria,ev,,wikipedia,ZM,,,,single
