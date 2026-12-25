@@ -20,8 +20,9 @@
    Google'dan tık almaya başladıysa (en erken 5 Ocak). Gelir açığı ve tarihler: proje hafızası `revenue-gap`.
 00. **Kural takibi (30 Kasım'da genişledi):** GitHub'da açık `rule-change` issue varsa önce onu `docs/RULE-WATCH.md`'ye göre
    işle; "Signed agreements in the news" bölümü önce. Zamanlanmış triage günde üç kez (08:13/13:13/19:13) çalışıyor.
-   18 Aralık: Azerbaycan meclisi AZ↔CO ve AZ↔DO (umuma mahsus) ile AZ↔BJ (diplomatik) anlaşmalarını onayladı; yürürlük
-   tarihi yok, nota teatisi bekleniyor. Yürürlüğe girdiğini bir devlet ajansı söyleyince uygula.
+   Azerbaycan'ın Kolombiya, Dominik C., Antigua ve St Kitts anlaşmaları onaylandı ama yürürlükte değil: aşağıdaki "İzle" satırına bak.
+   25 Aralık (#129): **Laos** politika sayfası IQ, LB, SS ve SD için yalnız üç havalimanında (Vientiane, Luang Prabang, Pakse), otel rezervasyonuyla
+   kapıda vize yazdı. Kaynak yalnız Timatic atfı, Laos'un resmî sitelerinde ülke listesi yok; veri değişmedi. Resmî liste okununca karar ver.
    19 Aralık: Doğu Libya hükümeti (Hammad, karar 178, Bingazi Benina havalimanı genelgesi, 25 Kasım) Türk vatandaşlarına vize
    muafiyeti getirdi; yalnız doğuyu kapsıyor, Dışişleri listesi hâlâ e-Vize diyor: TR→LY ev kalıyor. Kazakistan → Hong Kong/Makao
    14 günden 30 güne çıkacak (haber, tarih yok); HK/MO resmî listeleri izleniyor, değişince uygula.
@@ -57,8 +58,6 @@
    DHA resmî listesi okunamadı, bizde CG→ZA `ev` duruyor. DHA ETA/e-Vize listesinden doğrula.
    **Uganda → BAE diplomatik/hizmet pasaportu vizesiz (10 Şubat 2026'dan beri, #86):** Uganda Dışişleri açıklaması (UBC, 18 Şubat).
    Diplomatik veri Wikipedia'dan geliyor ve override yolu yok; Wikipedia güncellenince kendiliğinden düzelir (P3).
-   **Azerbaycan ↔ Kolombiya (#98):** 23 Eylül imza, nota değişiminden sonra yürürlüğe girecek. 14 Aralık haberleri gelecek
-   zamanlı, AZ Dışişleri vizesiz listesinde Kolombiya yok (17 Aralık). Yürürlük tarihi Azertac/AZ Dışişleri'nde çıkınca CO→AZ `vf` uygula.
    **Tayland turist giriş ücreti 450 THB (#98):** Bakanlar Kurulu 15 Aralık'ta taslağı onayladı; Resmî Gazete yayımından 180 gün
    sonra havadan girişte başlar (kara/deniz bir yıl sonra). Yayım tarihini ratchakitcha.soc.go.th'den doğrula; vize durumu değişmiyor, TH notuna eklenir.
    **Çapraz kontrol:** `node backend/cross-check.js --print 20`. Resmî sayfa çelişkileri ilk sırada (BZ→UZ, BJ/HT/VU→MW, PS→ZA).
@@ -193,7 +192,7 @@
 
 - [ ] **1 Oca 2027 · IN → MY vize**: Malezya'nın Hintlilere 30 günlük muafiyeti bitiyor (Bernama, 7 Ara 2026, İçişleri Bakan Yardımcısı; resmî: Malezya Yeni Delhi Yüksek Komiserliği "Notice on visa facility for Indian nationals", 25 Kas 2026, kln.gov.my/web/ind_new-delhi; başvuru MyVISA, 1 Ara'dan beri). O gün MyVISA sayfasından türü (eVisa/vize) oku, `STATUS_OVERRIDES` satırı + changelog. audit-data.js EXPIRING satırı hatırlatır.
 - [ ] **1 Oca 2027 · Afrikalılar → Kongo (CG) vizesiz**: Cumhurbaşkanı duyurusu (Mayıs 2026, APA/Africanews); e-Vize/ETA şartı kalabilir. O gün Kongo resmî metnini/e-Vize portalını oku, türü (vf/eta) belirle, override + changelog. Resmî metin yoksa uygulama.
-- [ ] **İzle · Azerbaycan ↔ Kolombiya, Dominik C., Antigua, St Kitts (normal pasaport)**: 14 Ara 2026 Milli Meclis komisyonunda onay tasarısı (APA, Operativ); yürürlük nota değişiminden sonra, tarih yok. Azertac/Dışişleri "yürürlükte" deyince uygula (#90).
+- [ ] **İzle · Azerbaycan ↔ Kolombiya, Dominik C., Antigua, St Kitts (normal pasaport)**: Meclis 18 Aralık'ta onayladı, Cumhurbaşkanı Aliyev'in imzaladığı onay yasaları 25 Aralık 2026'da duyuruldu (Report, APA, Trend; #129). Hiçbiri yürürlük tarihi vermiyor; AZ Dışişleri vizesiz listesinde (24 Aralık) dört ülke de yok. Nota değişimi bekleniyor: Azertac ya da Dışişleri "yürürlükte" deyince iki yönü de `vf` yap (#90, #98). AZ↔BJ ve AZ↔BD yalnız diplomatik/hizmet pasaportu.
 - [ ] **İzle · Gabon (PA, ST, MY, SG vizesiz?)**: Wikipedia 14 Ara'da ekledi; DGDI e-Vize muafiyet listesi (evisa.dgdi.ga/#/exemptions) buluttan okunamadı, Temmuz 2026 listesinde bu ülkeler yok. Chrome ile oku (#90).
 - [ ] **İzle · UZ → OM 30 gün (şu an 14)**: anlaşma 17 Kas 2026 imzalandı (Özbek Dışişleri sözcüsü); yürürlük son nota değişiminden 30 gün sonra, tarih yok (gazeta.uz 19 Kas, spot.uz 15 Ara). ONA/UzA "yürürlükte" deyince override + changelog.
 - [ ] **İzle · KZ ↔ HK, MO 30 gün (şu an 14)**: GOV.KZ ve Macau GCS 17 Ara 2026'da süre "uzatılacak" dedi, yürürlük tarihi yok (#100). HK Güvenlik Sekreteri Chris Tang protokolü 17 Ara'da imzaladı (The Standard), tarih yine yok (#109). Resmî metin tarih verince override + changelog.
