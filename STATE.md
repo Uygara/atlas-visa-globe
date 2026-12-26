@@ -78,6 +78,9 @@ EN in those four (engine ready — just add dict entries).
   data was right; a Schengen permit saved in the browser had repainted the map. The panel now names the saved permit next
   to the count with a one-click remove. Also fixed: on load the count ignored saved permits (90) while the map used them
   (125), because the global was filled in an effect after the first render.
+- **Round 54 (2026-12-26: rule watch triage #132):** 13 conflicts corrected to visa-free (BZ/GY/WS→TZ, BH/KW/OM/GY/TL→XK,
+  GQ/MC/VA/WS→AO, BF→MR) plus GW→MR from the same ministry list; 8 settled as ours-right (VN/NI→CO, BG/HR/LT/SK→ZA, CN→MO,
+  CN→TG). One official list often settles several queue pairs, so check the whole destination. Open: AG→BJ, AZ→SZ.
 - **Round 53 (2026-12-24: rule watch triage #122):** CN→UY had gone visa-free from Wikipedia nine days early; the override
   now checks the date itself and switches on 1 Jan 2027. ST/DJ/FM→BB, ST→AO and UA→RU corrected to visa-free. TH/TW→CO and
   TG→KI settled as ours-right. Open: KG/SB/TJ→TN and CH→LA (both need the owner's Chrome, which was offline).

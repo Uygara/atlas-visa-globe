@@ -21,6 +21,8 @@
 00. **Kural takibi (30 Kasım'da genişledi):** GitHub'da açık `rule-change` issue varsa önce onu `docs/RULE-WATCH.md`'ye göre
    işle; "Signed agreements in the news" bölümü önce. Zamanlanmış triage günde üç kez (08:13/13:13/19:13) çalışıyor.
    Azerbaycan'ın Kolombiya, Dominik C., Antigua ve St Kitts anlaşmaları onaylandı ama yürürlükte değil: aşağıdaki "İzle" satırına bak.
+   26 Aralık (#132): kuyruktan 21 çelişki kapandı. Açık kalan iki eski çift: **AG→BJ** (anlaşma Eylül 2025'te imzalandı, yürürlükte olduğunu
+   söyleyen resmî metin yok) ve **AZ→SZ** (Esvatini'nin resmî sayfalarında ülke listesi yok; LI, MW, NR→SZ de aynı kaynağı bekliyor).
    25 Aralık (#129): **Laos** politika sayfası IQ, LB, SS ve SD için yalnız üç havalimanında (Vientiane, Luang Prabang, Pakse), otel rezervasyonuyla
    kapıda vize yazdı. Kaynak yalnız Timatic atfı, Laos'un resmî sitelerinde ülke listesi yok; veri değişmedi. Resmî liste okununca karar ver.
    19 Aralık: Doğu Libya hükümeti (Hammad, karar 178, Bingazi Benina havalimanı genelgesi, 25 Kasım) Türk vatandaşlarına vize
