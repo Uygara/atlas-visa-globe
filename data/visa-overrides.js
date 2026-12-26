@@ -244,6 +244,48 @@ for (const p of ["ST", "DJ", "FM"]) {
   note: "Visa-free for up to 90 days (Angolan Presidential Decree 153/21).",
 };
 
+// Belize, Guyana, Samoa → Tanzania: on the list "Countries which their nationals do not require visa" of the Tanzanian
+// Embassy in the USA, https://www.us.tzembassy.go.tz/services/type-of-visa (read 2026-12-26, rule watch issue #132). The
+// Embassy in Saudi Arabia's eligibility table says "No Visa Requirements" for Belize too. No stay limit is stated there.
+for (const p of ["BZ", "GY", "WS"]) {
+  (window.STATUS_OVERRIDES[p] = window.STATUS_OVERRIDES[p] || {})["TZ"] = {
+    status: "vf", days: null,
+    note: "No visa needed (Embassy of Tanzania in the USA). The embassy does not state a stay limit.",
+  };
+}
+
+// Bahrain, Kuwait, Oman, Guyana, Timor-Leste → Kosovo: on the foreign ministry's current list of countries that need no
+// visa, https://ambasadat.net/visas (read 2026-12-26, #132). The ministry's archived page gives 90 days within 6 months
+// for Kuwait and Oman; for the other three no stay limit was found, so none is shown. The archived page still asked
+// Guyanese for a visa; the current list replaces it.
+for (const [p, days] of [["KW", 90], ["OM", 90], ["BH", null], ["GY", null], ["TL", null]]) {
+  (window.STATUS_OVERRIDES[p] = window.STATUS_OVERRIDES[p] || {})["XK"] = {
+    status: "vf", days,
+    note: days ? "Visa-free for up to 90 days within 6 months (Kosovo Ministry of Foreign Affairs)."
+      : "No visa needed (Kosovo Ministry of Foreign Affairs). The ministry's list does not state a stay limit.",
+  };
+}
+
+// Equatorial Guinea, Monaco, Vatican City, Samoa → Angola: tourist visa exemption for 98 countries, up to 30 days per
+// entry and 90 days a year. Source: Angolan Presidential Decree 189/23 of 29 Sep 2023, annex items 1.4, 3.8, 3.2, 5.10,
+// https://lex.ao/docs/presidente-da-republica/2023/decreto-presidencial-n-o-189-23-de-29-de-setembro/ (read 2026-12-26, #132).
+for (const p of ["GQ", "MC", "VA", "WS"]) {
+  (window.STATUS_OVERRIDES[p] = window.STATUS_OVERRIDES[p] || {})["AO"] = {
+    status: "vf", days: 30,
+    note: "Tourism only: up to 30 days per entry and 90 days a year (Angolan Presidential Decree 189/23).",
+  };
+}
+
+// Burkina Faso, Guinea-Bissau → Mauritania: on the Mauritanian foreign ministry's list of countries with a mutual visa waiver, with no
+// passport-type limit, https://www.diplomatie.gov.mr/fr/node/50 (read 2026-12-26, #132). For Burkina Faso, entry visas were
+// dropped by a decision of 5 Jan 2018 (ministry communiqué quoted by burkina24.com, 17 Jan 2018). No stay limit is stated.
+for (const p of ["BF", "GW"]) {
+  (window.STATUS_OVERRIDES[p] = window.STATUS_OVERRIDES[p] || {})["MR"] = {
+    status: "vf", days: null,
+    note: "No visa needed (Mauritanian Ministry of Foreign Affairs). The ministry does not state a stay limit.",
+  };
+}
+
 // Ukraine → Russia: Presidential Decree 734 of 29 Sep 2023 lets Ukrainian citizens enter without a visa. Government
 // Order 2723-r limits arrivals from third countries to Sheremetyevo airport and the Ludonka road crossing. Source:
 // prosecutor's explanation on a Russian municipal government site (read 2026-12-24, #122; the decree itself did not open):
