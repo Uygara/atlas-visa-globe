@@ -3182,7 +3182,7 @@ BF,Burkina Faso,MV,Maldives,voa,30,wikipedia,BF,,,,single
 BF,Burkina Faso,ML,Mali,vf,,wikipedia,BF,,,,agree
 BF,Burkina Faso,MT,Malta,vr,,wikipedia,BF,,,,official
 BF,Burkina Faso,MH,Marshall Islands,vr,,wikipedia,BF,,,,single
-BF,Burkina Faso,MR,Mauritania,ev,,wikipedia,BF,,,,conflict
+BF,Burkina Faso,MR,Mauritania,vf,,curated,BF,,,,official
 BF,Burkina Faso,MU,Mauritius,voa,60,wikipedia,BF,,,,agree
 BF,Burkina Faso,MX,Mexico,vr,,wikipedia,BF,,,,single
 BF,Burkina Faso,FM,Micronesia,vf,30,wikipedia,BF,,,,single
@@ -3637,7 +3637,7 @@ BH,Bahrain,ST,São Tomé and Príncipe,ev,,wikipedia,BH,,,,single
 BH,Bahrain,SA,Saudi Arabia,idc,,wikipedia,BH,,,,single
 BH,Bahrain,SN,Senegal,voa,90,wikipedia,BH,,,,agree
 BH,Bahrain,RS,Serbia,vf,90,wikipedia,BH,,,,agree
-BH,Bahrain,XK,Kosovo,vr,,wikipedia,BH,,,,conflict
+BH,Bahrain,XK,Kosovo,vf,,curated,BH,,,,official
 BH,Bahrain,XN,Northern Cyprus,vr,,wikipedia,BH,,,,single
 BH,Bahrain,SC,Seychelles,voa,90,wikipedia,BH,,,,single
 BH,Bahrain,SL,Sierra Leone,ev,,wikipedia,BH,,,,single
@@ -5707,7 +5707,7 @@ BZ,Belize,CH,Switzerland,vr,,wikipedia,BZ,,,,official
 BZ,Belize,SY,Syria,ev,,wikipedia,BZ,,,,single
 BZ,Belize,TW,Taiwan,vr,,wikipedia,BZ,,,,single
 BZ,Belize,TJ,Tajikistan,ev,45,wikipedia,BZ,,,,single
-BZ,Belize,TZ,Tanzania,ev,90,wikipedia,BZ,,,,conflict
+BZ,Belize,TZ,Tanzania,vf,,curated,BZ,,,,official
 BZ,Belize,TH,Thailand,ev,,wikipedia,BZ,,,,official
 BZ,Belize,TL,Timor-Leste,voa,30,wikipedia,BZ,,,,single
 BZ,Belize,TG,Togo,ev,7,wikipedia,BZ,,,,single
@@ -13533,7 +13533,7 @@ GQ,Equatorial Guinea,AF,Afghanistan,ev,,wikipedia,GQ,,,,single
 GQ,Equatorial Guinea,AL,Albania,ev,,wikipedia,GQ,,,,single
 GQ,Equatorial Guinea,DZ,Algeria,vr,,wikipedia,GQ,,,,single
 GQ,Equatorial Guinea,AD,Andorra,vr,,wikipedia,GQ,,,,single
-GQ,Equatorial Guinea,AO,Angola,ev,30,wikipedia,GQ,,,,conflict
+GQ,Equatorial Guinea,AO,Angola,vf,30,curated,GQ,,,,official
 GQ,Equatorial Guinea,AG,Antigua and Barbuda,ev,,wikipedia,GQ,,,,single
 GQ,Equatorial Guinea,AR,Argentina,vr,,wikipedia,GQ,,,,single
 GQ,Equatorial Guinea,AM,Armenia,vr,,wikipedia,GQ,,,,single
@@ -14252,7 +14252,7 @@ GW,Guinea-Bissau,MV,Maldives,voa,30,wikipedia,GW,,,,single
 GW,Guinea-Bissau,ML,Mali,vf,,wikipedia,GW,,,,single
 GW,Guinea-Bissau,MT,Malta,vr,,wikipedia,GW,,,,official
 GW,Guinea-Bissau,MH,Marshall Islands,vr,,wikipedia,GW,,,,single
-GW,Guinea-Bissau,MR,Mauritania,ev,,wikipedia,GW,,,,single
+GW,Guinea-Bissau,MR,Mauritania,vf,,curated,GW,,,,official
 GW,Guinea-Bissau,MU,Mauritius,voa,60,wikipedia,GW,,,,agree
 GW,Guinea-Bissau,MX,Mexico,vr,,wikipedia,GW,,,,single
 GW,Guinea-Bissau,FM,Micronesia,vf,30,wikipedia,GW,,,,single
@@ -14502,7 +14502,7 @@ GY,Guyana,ST,São Tomé and Príncipe,ev,,wikipedia,GY,,,,single
 GY,Guyana,SA,Saudi Arabia,ev,,wikipedia,GY,2026-11-21,,,single
 GY,Guyana,SN,Senegal,vr,,wikipedia,GY,,,,single
 GY,Guyana,RS,Serbia,vr,,wikipedia,GY,,,,single
-GY,Guyana,XK,Kosovo,vr,,wikipedia,GY,,,,conflict
+GY,Guyana,XK,Kosovo,vf,,curated,GY,,,,official
 GY,Guyana,XN,Northern Cyprus,vr,,wikipedia,GY,,,,single
 GY,Guyana,SC,Seychelles,ev,90,wikipedia,GY,,,,single
 GY,Guyana,SL,Sierra Leone,ev,90,wikipedia,GY,,,,single
@@ -14522,7 +14522,7 @@ GY,Guyana,CH,Switzerland,vr,,wikipedia,GY,,,,official
 GY,Guyana,SY,Syria,ev,,wikipedia,GY,,,,single
 GY,Guyana,TW,Taiwan,vr,,wikipedia,GY,,,,single
 GY,Guyana,TJ,Tajikistan,ev,60,wikipedia,GY,,,,single
-GY,Guyana,TZ,Tanzania,ev,90,wikipedia,GY,,,,conflict
+GY,Guyana,TZ,Tanzania,vf,,curated,GY,,,,official
 GY,Guyana,TH,Thailand,ev,,wikipedia,GY,,,,official
 GY,Guyana,TL,Timor-Leste,voa,30,wikipedia,GY,,,,single
 GY,Guyana,TG,Togo,ev,15,wikipedia,GY,,,,single
@@ -19627,7 +19627,7 @@ KW,Kuwait,ST,São Tomé and Príncipe,vf,15,wikipedia,KW,,,,agree
 KW,Kuwait,SA,Saudi Arabia,idc,,wikipedia,KW,,,,single
 KW,Kuwait,SN,Senegal,voa,90,wikipedia,KW,,,,agree
 KW,Kuwait,RS,Serbia,vf,90,wikipedia,KW,2026-11-04,,,single
-KW,Kuwait,XK,Kosovo,vr,,wikipedia,KW,,,,conflict
+KW,Kuwait,XK,Kosovo,vf,90,curated,KW,,,,official
 KW,Kuwait,XN,Northern Cyprus,vr,,wikipedia,KW,,,,single
 KW,Kuwait,SC,Seychelles,voa,90,wikipedia,KW,,,,single
 KW,Kuwait,SL,Sierra Leone,ev,,wikipedia,KW,,,,single
@@ -22348,7 +22348,7 @@ MC,Monaco,AF,Afghanistan,ev,30,wikipedia,MC,,,,single
 MC,Monaco,AL,Albania,vf,90,wikipedia,MC,,,,agree
 MC,Monaco,DZ,Algeria,vr,,wikipedia,MC,,,,single
 MC,Monaco,AD,Andorra,vf,90,wikipedia,MC,,,,single
-MC,Monaco,AO,Angola,ev,30,wikipedia,MC,,,,conflict
+MC,Monaco,AO,Angola,vf,30,curated,MC,,,,official
 MC,Monaco,AG,Antigua and Barbuda,vf,30,wikipedia,MC,,,,agree
 MC,Monaco,AR,Argentina,vf,90,wikipedia,MC,,,,single
 MC,Monaco,AM,Armenia,vf,180,wikipedia,MC,,,,single
@@ -28032,7 +28032,7 @@ OM,Oman,ST,São Tomé and Príncipe,ev,,wikipedia,OM,,,,single
 OM,Oman,SA,Saudi Arabia,idc,,wikipedia,OM,,,,single
 OM,Oman,SN,Senegal,voa,90,wikipedia,OM,,,,agree
 OM,Oman,RS,Serbia,vf,90,wikipedia,OM,,,,single
-OM,Oman,XK,Kosovo,vr,,wikipedia,OM,,,,conflict
+OM,Oman,XK,Kosovo,vf,90,curated,OM,,,,official
 OM,Oman,XN,Northern Cyprus,vr,,wikipedia,OM,,,,single
 OM,Oman,SC,Seychelles,ev,90,wikipedia,OM,,,,single
 OM,Oman,SL,Sierra Leone,ev,90,wikipedia,OM,,,,single
@@ -35823,7 +35823,7 @@ TL,Timor-Leste,ST,São Tomé and Príncipe,vf,15,wikipedia,TL,,,,agree
 TL,Timor-Leste,SA,Saudi Arabia,vr,,wikipedia,TL,,,,single
 TL,Timor-Leste,SN,Senegal,voa,,wikipedia,TL,,,,single
 TL,Timor-Leste,RS,Serbia,vr,,wikipedia,TL,,,,single
-TL,Timor-Leste,XK,Kosovo,ev,,wikipedia,TL,,,,conflict
+TL,Timor-Leste,XK,Kosovo,vf,,curated,TL,,,,official
 TL,Timor-Leste,XN,Northern Cyprus,ev,,wikipedia,TL,,,,single
 TL,Timor-Leste,SC,Seychelles,ev,,wikipedia,TL,,,,single
 TL,Timor-Leste,SL,Sierra Leone,ev,,wikipedia,TL,,,,single
@@ -38543,7 +38543,7 @@ VA,Vatican City,AF,Afghanistan,ev,30,wikipedia,VA,,,,single
 VA,Vatican City,AL,Albania,vf,90,wikipedia,VA,,,,agree
 VA,Vatican City,DZ,Algeria,vr,,wikipedia,VA,,,,single
 VA,Vatican City,AD,Andorra,vf,90,wikipedia,VA,,,,single
-VA,Vatican City,AO,Angola,ev,30,wikipedia,VA,,,,conflict
+VA,Vatican City,AO,Angola,vf,30,curated,VA,,,,official
 VA,Vatican City,AG,Antigua and Barbuda,vf,180,wikipedia,VA,,,,agree
 VA,Vatican City,AR,Argentina,vf,90,wikipedia,VA,,,,single
 VA,Vatican City,AM,Armenia,ev,120,wikipedia,VA,,,,single
@@ -39568,7 +39568,7 @@ WS,Samoa,AF,Afghanistan,ev,30,wikipedia,WS,,,,single
 WS,Samoa,AL,Albania,ev,,wikipedia,WS,,,,single
 WS,Samoa,DZ,Algeria,vr,,wikipedia,WS,,,,single
 WS,Samoa,AD,Andorra,vf,90,wikipedia,WS,,,,single
-WS,Samoa,AO,Angola,ev,,wikipedia,WS,,,,conflict
+WS,Samoa,AO,Angola,vf,30,curated,WS,,,,official
 WS,Samoa,AG,Antigua and Barbuda,vf,30,wikipedia,WS,,,,agree
 WS,Samoa,AR,Argentina,vr,,wikipedia,WS,,,,single
 WS,Samoa,AM,Armenia,ev,120,wikipedia,WS,,,,single
@@ -39737,7 +39737,7 @@ WS,Samoa,CH,Switzerland,vf,90,wikipedia,WS,,,,official
 WS,Samoa,SY,Syria,ev,,wikipedia,WS,,,,single
 WS,Samoa,TW,Taiwan,vr,,wikipedia,WS,,,,single
 WS,Samoa,TJ,Tajikistan,vr,,wikipedia,WS,,,,single
-WS,Samoa,TZ,Tanzania,ev,90,wikipedia,WS,,,,conflict
+WS,Samoa,TZ,Tanzania,vf,,curated,WS,,,,official
 WS,Samoa,TH,Thailand,ev,,wikipedia,WS,,,,official
 WS,Samoa,TL,Timor-Leste,voa,30,wikipedia,WS,,,,single
 WS,Samoa,TG,Togo,ev,15,wikipedia,WS,,,,single

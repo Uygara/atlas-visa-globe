@@ -30389,7 +30389,10 @@ const RAW_PASSPORTS = {
         "AE",
         90
       ],
-      "UY",
+      [
+        "UY",
+        90
+      ],
       [
         "UZ",
         30
