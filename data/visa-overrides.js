@@ -244,6 +244,21 @@ for (const p of ["ST", "DJ", "FM"]) {
   note: "Visa-free for up to 90 days (Angolan Presidential Decree 153/21).",
 };
 
+// Nauru, Kiribati → Belize: "Visa Required: NO"; Zimbabwe → Belize: "Visa Required: YES" in the Belize Immigration
+// Department's country table, https://immigration.gov.bz/visa/visa-who-qualify/ (read 2026-12-27, rule watch issue #135;
+// Nauru is listed as "Republic of Naoero"). The table states no stay limit for Nauru and Kiribati, so none is shown.
+// These correct older errors in the scraped tables; no start date is known.
+for (const p of ["NR", "KI"]) {
+  (window.STATUS_OVERRIDES[p] = window.STATUS_OVERRIDES[p] || {})["BZ"] = {
+    status: "vf", days: null,
+    note: "No visa needed (Belize Immigration Department). The table does not state a stay limit.",
+  };
+}
+(window.STATUS_OVERRIDES["ZW"] = window.STATUS_OVERRIDES["ZW"] || {})["BZ"] = {
+  status: "vr", days: null,
+  note: "Visa required (Belize Immigration Department country table).",
+};
+
 // Belize, Guyana, Samoa → Tanzania: on the list "Countries which their nationals do not require visa" of the Tanzanian
 // Embassy in the USA, https://www.us.tzembassy.go.tz/services/type-of-visa (read 2026-12-26, rule watch issue #132). The
 // Embassy in Saudi Arabia's eligibility table says "No Visa Requirements" for Belize too. No stay limit is stated there.
