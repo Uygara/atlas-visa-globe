@@ -18466,7 +18466,7 @@ KI,Kiribati,BD,Bangladesh,voa,,wikipedia,KI,,,,single
 KI,Kiribati,BB,Barbados,vf,90,wikipedia,KI,,,,agree
 KI,Kiribati,BY,Belarus,vr,,wikipedia,KI,,,,single
 KI,Kiribati,BE,Belgium,vf,90,wikipedia,KI,,,,official
-KI,Kiribati,BZ,Belize,vr,,wikipedia,KI,,,,conflict
+KI,Kiribati,BZ,Belize,vf,,curated,KI,,,,official
 KI,Kiribati,BJ,Benin,ev,30,wikipedia,KI,,,,single
 KI,Kiribati,BT,Bhutan,ev,90,wikipedia,KI,,,,single
 KI,Kiribati,BO,Bolivia,ev,90,wikipedia,KI,,,,single
@@ -27486,7 +27486,7 @@ NR,Nauru,BD,Bangladesh,voa,,wikipedia,NR,,,,single
 NR,Nauru,BB,Barbados,vf,90,wikipedia,NR,,,,agree
 NR,Nauru,BY,Belarus,vr,,wikipedia,NR,,,,single
 NR,Nauru,BE,Belgium,vr,,wikipedia,NR,,,,official
-NR,Nauru,BZ,Belize,vr,,wikipedia,NR,,,,conflict
+NR,Nauru,BZ,Belize,vf,,curated,NR,,,,official
 NR,Nauru,BJ,Benin,ev,30,wikipedia,NR,,,,single
 NR,Nauru,BT,Bhutan,ev,,wikipedia,NR,,,,single
 NR,Nauru,BO,Bolivia,ev,90,wikipedia,NR,,,,single
@@ -40811,7 +40811,7 @@ ZW,Zimbabwe,BD,Bangladesh,voa,30,wikipedia,ZW,,,,single
 ZW,Zimbabwe,BB,Barbados,vf,180,wikipedia,ZW,,,,agree
 ZW,Zimbabwe,BY,Belarus,vr,,wikipedia,ZW,,,,single
 ZW,Zimbabwe,BE,Belgium,vr,,wikipedia,ZW,,,,official
-ZW,Zimbabwe,BZ,Belize,vf,,wikipedia,ZW,,,,agree
+ZW,Zimbabwe,BZ,Belize,vr,,curated,ZW,,,,official
 ZW,Zimbabwe,BJ,Benin,vf,90,wikipedia,ZW,,,,single
 ZW,Zimbabwe,BT,Bhutan,ev,,wikipedia,ZW,,,,single
 ZW,Zimbabwe,BO,Bolivia,ev,90,wikipedia,ZW,,,,single
