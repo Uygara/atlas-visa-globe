@@ -244,6 +244,44 @@ for (const p of ["ST", "DJ", "FM"]) {
   note: "Visa-free for up to 90 days (Angolan Presidential Decree 153/21).",
 };
 
+// Everyone → Cape Verde: the government publishes both lists, read 2026-12-27 (rule watch issue #137).
+//   No visa, with the days per country: https://www.gov.cv/en/paises-isentos-de-visto-para-cabo-verde
+//   Visa before travel (91 countries): https://www.gov.cv/en/paises-com-visto-obrigatorio-para-cabo-verde, the same list as
+//   Despacho 244/GMAI, in force since 1 Jan 2026, corrected on 23 Jan 2026 (https://boe.incv.cv/Bulletins/DownloadAct?id=89461).
+// EASE is a pre-registration, not a visa. Cuba is left out: its row says "duration of mission". A country on neither list
+// keeps the scraped answer. Puerto Rico and Tokelau are on the visa list but have no passport of their own here.
+for (const [days, list] of [
+  [180, "AO GW MZ UA"],
+  [90, "BJ BF GM GH GN CI LR MO ML NE NG SN SL KR TG"],
+  [60, "RU ST"],
+  [30, "AD AT BE BR BG CA CN HR CY CZ DK EE FI FR DE GR HK HU IS IE IT LV LI LT LU MT MC MA NL NO PL PT RO SM SG SK SI ZA ES SE CH TL GB US VA"],
+]) {
+  for (const p of list.split(" ")) {
+    (window.STATUS_OVERRIDES[p] = window.STATUS_OVERRIDES[p] || {})["CV"] = {
+      status: "vf", days,
+      note: `Visa-free for up to ${days} days (Government of Cape Verde). Pre-register on the EASE portal before travel.`,
+    };
+  }
+}
+for (const p of ("AF DZ AM AZ BH BD BY BO BW BN BI BT KH KZ TD CL CO KM CG KP CR DJ DM EG SV EC ER SZ ET PH GA GT GY HT HN YE " +
+  "ID IR IQ JM JO KI LA LS LB LY MG MW MR MX MN MM NA NR NP NI OM PS PW PA PG PK PY PE KG CF CD DO WS SY SO LK SD SS SR TJ TZ " +
+  "TO TT TN TM TV UG UZ VU VE VN ZM ZW").split(" ")) {
+  (window.STATUS_OVERRIDES[p] = window.STATUS_OVERRIDES[p] || {})["CV"] = {
+    status: "vr", days: null,
+    note: "Visa needed before travel, no visa on arrival (Government of Cape Verde, since 1 January 2026).",
+  };
+}
+
+// Mauritius, Marshall Islands → Ukraine: visa waiver agreements cover ordinary passports, up to 90 days in any 180.
+// Mauritius: in force 19 Apr 2025, https://iplex.com.ua/doc.php?code=480_001-24. Marshall Islands: in force 7 May 2020,
+// https://iplex.com.ua/doc.php?code=584_001-19 (treaty texts with entry-into-force dates, read 2026-12-27, #137).
+for (const p of ["MU", "MH"]) {
+  (window.STATUS_OVERRIDES[p] = window.STATUS_OVERRIDES[p] || {})["UA"] = {
+    status: "vf", days: 90,
+    note: "Visa-free for up to 90 days in any 180 (visa waiver agreement with Ukraine).",
+  };
+}
+
 // Nauru, Kiribati → Belize: "Visa Required: NO"; Zimbabwe → Belize: "Visa Required: YES" in the Belize Immigration
 // Department's country table, https://immigration.gov.bz/visa/visa-who-qualify/ (read 2026-12-27, rule watch issue #135;
 // Nauru is listed as "Republic of Naoero"). The table states no stay limit for Nauru and Kiribati, so none is shown.

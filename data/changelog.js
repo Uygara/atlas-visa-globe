@@ -1444,12 +1444,6 @@ window.CHANGELOG = [
   },
   {
     date: "2026-11-19",
-    title: "IR → CV: vr → ev",
-    affects: { dest: "CV", passports: ["IR"] },
-    statusFrom: "vr", statusTo: "ev",
-  },
-  {
-    date: "2026-11-19",
     title: "TL → MV: vr → voa",
     affects: { dest: "MV", passports: ["TL"] },
     statusFrom: "vr", statusTo: "voa",
@@ -2878,12 +2872,6 @@ window.CHANGELOG = [
   },
   {
     date: "2026-06-11",
-    title: "FR → CV: vr → ev",
-    affects: { dest: "CV", passports: ["FR"] },
-    statusFrom: "vr", statusTo: "ev",
-  },
-  {
-    date: "2026-06-11",
     title: "FR → IL: vr → ev",
     affects: { dest: "IL", passports: ["FR"] },
     statusFrom: "vr", statusTo: "ev",
@@ -2926,12 +2914,6 @@ window.CHANGELOG = [
   },
   {
     date: "2026-06-11",
-    title: "DK → CV: vr → ev",
-    affects: { dest: "CV", passports: ["DK"] },
-    statusFrom: "vr", statusTo: "ev",
-  },
-  {
-    date: "2026-06-11",
     title: "DK → IL: vr → ev",
     affects: { dest: "IL", passports: ["DK"] },
     statusFrom: "vr", statusTo: "ev",
@@ -2959,12 +2941,6 @@ window.CHANGELOG = [
     title: "LU → WS: vr → voa",
     affects: { dest: "WS", passports: ["LU"] },
     statusFrom: "vr", statusTo: "voa",
-  },
-  {
-    date: "2026-06-11",
-    title: "NO → CV: vr → ev",
-    affects: { dest: "CV", passports: ["NO"] },
-    statusFrom: "vr", statusTo: "ev",
   },
   {
     date: "2026-06-11",
@@ -3043,12 +3019,6 @@ window.CHANGELOG = [
     title: "MY → SB: vr → voa",
     affects: { dest: "SB", passports: ["MY"] },
     statusFrom: "vr", statusTo: "voa",
-  },
-  {
-    date: "2026-06-11",
-    title: "PL → CV: vr → ev",
-    affects: { dest: "CV", passports: ["PL"] },
-    statusFrom: "vr", statusTo: "ev",
   },
   {
     date: "2026-06-11",
