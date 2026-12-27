@@ -273,6 +273,8 @@ const EU = new Set(["AT","BE","BG","HR","CY","CZ","DK","EE","FI","FR","DE","GR",
     ...["BH", "KW", "OM", "GY", "TL"].map((p) => [p, "XK", "vf", "Kosovo MFA list of countries that need no visa (ambasadat.net), read 26 Dec 2026"]),
     ...["GQ", "MC", "VA", "WS"].map((p) => [p, "AO", "vf", "Angolan Presidential Decree 189/23: tourism, 30 days per entry, read 26 Dec 2026"]),
     ...["BF", "GW"].map((p) => [p, "MR", "vf", "Mauritanian MFA: mutual visa waiver list, read 26 Dec 2026"]),
+    ...["NR", "KI"].map((p) => [p, "BZ", "vf", "Belize Immigration Department country table: visa not required, read 27 Dec 2026"]),
+    ["ZW", "BZ", "vr", "Belize Immigration Department country table: visa required, read 27 Dec 2026"],
     ["VU", "MW", "vf", "visitmalawi.mw lists Vanuatu as visa-exempt; High Commission reciprocity rule, read 22 Dec 2026"],
     ["AL", "XK", "idc","Kosovo MFA 'who needs a visa' page lists Albania (90 days, ID card), read 5 Dec 2026"],
     ...["BE", "BG", "HR", "CZ", "HU", "LU", "NL", "PL", "RO", "SK", "SI", "CH"].map((p) =>
