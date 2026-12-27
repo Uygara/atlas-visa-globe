@@ -21,6 +21,10 @@
 00. **Kural takibi (30 Kasım'da genişledi):** GitHub'da açık `rule-change` issue varsa önce onu `docs/RULE-WATCH.md`'ye göre
    işle; "Signed agreements in the news" bölümü önce. Zamanlanmış triage günde üç kez (08:13/13:13/19:13) çalışıyor.
    Azerbaycan'ın Kolombiya, Dominik C., Antigua ve St Kitts anlaşmaları onaylandı ama yürürlükte değil: aşağıdaki "İzle" satırına bak.
+   27 Aralık (#137): Yeşil Burun Adaları'nın iki resmî listesi (gov.cv) tümüyle işlendi; iki listede de olmayan ülkelerde
+   (IN, TR, CM, RW, TW vb.) eski cevap duruyor. MU ve MH→UA vizesiz oldu, IN→UZ e-Vize olarak doğrulandı. AB, İngiltere, ABD, Kanada
+   veya Brezilya oturum izni olanlar Yeşil Burun vizesinden muaf (Despacho 244/GMAI, III.3 b); oturum izni katmanına henüz eklenmedi.
+   Açık kalan: ML→MA, AG→BJ ve Esvatini satırları (AZ, LI, MW, NR). gouvernement.ml'deki AEVM duyurusu araçla açılamadı, Chrome ile oku.
    26 Aralık (#132): kuyruktan 21 çelişki kapandı. Açık kalan iki eski çift: **AG→BJ** (anlaşma Eylül 2025'te imzalandı, yürürlükte olduğunu
    söyleyen resmî metin yok) ve **AZ→SZ** (Esvatini'nin resmî sayfalarında ülke listesi yok; LI, MW, NR→SZ de aynı kaynağı bekliyor).
    25 Aralık (#129): **Laos** politika sayfası IQ, LB, SS ve SD için yalnız üç havalimanında (Vientiane, Luang Prabang, Pakse), otel rezervasyonuyla
