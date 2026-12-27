@@ -8,6 +8,14 @@
 
 window.CHANGELOG = [
   {
+    date: "2026-12-27",
+    title: "RW → SB: vr → ev",
+    affects: { dest: "SB", passports: ["RW"] },
+    statusFrom: "vr", statusTo: "ev",
+    detectedAt: "2026-12-27T14:31:39Z",
+    source: {"page":"Visa_requirements_for_Rwandan_citizens","revid":1393501643,"editedAt":"2026-12-27T07:19:38Z"},
+  },
+  {
     date: "2026-12-24",
     title: "KN → NI: vf → ev",
     affects: { dest: "NI", passports: ["KN"] },
