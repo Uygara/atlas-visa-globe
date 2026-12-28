@@ -24,7 +24,9 @@
    27 Aralık (#137): Yeşil Burun Adaları'nın iki resmî listesi (gov.cv) tümüyle işlendi; iki listede de olmayan ülkelerde
    (IN, TR, CM, RW, TW vb.) eski cevap duruyor. MU ve MH→UA vizesiz oldu, IN→UZ e-Vize olarak doğrulandı. AB, İngiltere, ABD, Kanada
    veya Brezilya oturum izni olanlar Yeşil Burun vizesinden muaf (Despacho 244/GMAI, III.3 b); oturum izni katmanına henüz eklenmedi.
-   Açık kalan: ML→MA, AG→BJ ve Esvatini satırları (AZ, LI, MW, NR). gouvernement.ml'deki AEVM duyurusu araçla açılamadı, Chrome ile oku.
+   28 Aralık (#142): en eski 10 çiftten 6'sı resmî kaynakla kapandı. Açık kalan: **ML→MA** (Mali Dışişleri duyurusunu haberler aktarıyor,
+   resmî metin araçla açılamıyor; Chrome ile gouvernement.ml'yi oku), **AG→BJ** (yürürlük metni yok), **AZ, NR→SZ** (Brüksel Büyükelçiliği
+   listesinde yoklar, ama o liste eksik: Almanya ve Fransa da yok). Aynı liste IS ve NG'yi vizesiz sayıyor, bizde vr: ikinci kaynak bekliyor.
    26 Aralık (#132): kuyruktan 21 çelişki kapandı. Açık kalan iki eski çift: **AG→BJ** (anlaşma Eylül 2025'te imzalandı, yürürlükte olduğunu
    söyleyen resmî metin yok) ve **AZ→SZ** (Esvatini'nin resmî sayfalarında ülke listesi yok; LI, MW, NR→SZ de aynı kaynağı bekliyor).
    25 Aralık (#129): **Laos** politika sayfası IQ, LB, SS ve SD için yalnız üç havalimanında (Vientiane, Luang Prabang, Pakse), otel rezervasyonuyla
@@ -199,6 +201,7 @@
 
 - [ ] **1 Oca 2027 · IN → MY vize**: Malezya'nın Hintlilere 30 günlük muafiyeti bitiyor (Bernama, 7 Ara 2026, İçişleri Bakan Yardımcısı; resmî: Malezya Yeni Delhi Yüksek Komiserliği "Notice on visa facility for Indian nationals", 25 Kas 2026, kln.gov.my/web/ind_new-delhi; başvuru MyVISA, 1 Ara'dan beri). O gün MyVISA sayfasından türü (eVisa/vize) oku, `STATUS_OVERRIDES` satırı + changelog. audit-data.js EXPIRING satırı hatırlatır.
 - [ ] **1 Oca 2027 · Afrikalılar → Kongo (CG) vizesiz**: Cumhurbaşkanı duyurusu (Mayıs 2026, APA/Africanews); e-Vize/ETA şartı kalabilir. O gün Kongo resmî metnini/e-Vize portalını oku, türü (vf/eta) belirle, override + changelog. Resmî metin yoksa uygulama.
+- [ ] **1 Oca 2027 · KKTC'ye kimlikle giriş**: T.C. kimlik kartının girişte en az 60 gün geçerliliği olmalı, yoksa pasaport gerekiyor (haberler KKTC Muhaceret Dairesi duyurusuna dayandırıyor; resmî metin okunamadı). Vize durumu değişmiyor. Resmî metin okununca TR→XN notuna ekle.
 - [ ] **1 Tem 2027 · Kazakistan QazETA**: vizesiz 85 ülkenin vatandaşlarına ücretsiz elektronik izin zorunlu olacak (varıştan en az 72 saat önce, 180 gün geçerli; 30 Haziran'a kadar izinsiz gelen geri çevrilmiyor). 16 yaş altı, 65 yaş üstü ve başka gruplar muaf. Kaynak: Kazakistan Dışişleri, gov.kz/org/mfa/press/news/details/1341399 (2 Ara 2026) ve gov.kz/org/mfa-oslo/press/news/details/1324786. TR→KZ notunda var. O gün resmî ülke listesini oku, bu pasaportları KZ için `eta` yap (AEB vatandaşlarının durumunu ayrıca doğrula) + changelog + audit (#140).
 - [ ] **İzle · Azerbaycan ↔ Kolombiya, Dominik C., Antigua, St Kitts (normal pasaport)**: Meclis 18 Aralık'ta onayladı, Cumhurbaşkanı Aliyev'in imzaladığı onay yasaları 25 Aralık 2026'da duyuruldu (Report, APA, Trend; #129). Hiçbiri yürürlük tarihi vermiyor; AZ Dışişleri vizesiz listesinde (24 Aralık) dört ülke de yok. Nota değişimi bekleniyor: Azertac ya da Dışişleri "yürürlükte" deyince iki yönü de `vf` yap (#90, #98). AZ↔BJ ve AZ↔BD yalnız diplomatik/hizmet pasaportu.
 - [ ] **İzle · Gabon (PA, ST, MY, SG vizesiz?)**: Wikipedia 14 Ara'da ekledi; DGDI e-Vize muafiyet listesi (evisa.dgdi.ga/#/exemptions) buluttan okunamadı, Temmuz 2026 listesinde bu ülkeler yok. Chrome ile oku (#90).
