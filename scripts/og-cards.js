@@ -203,8 +203,11 @@ async function main() {
   } finally { await browser.close(); }
 
   // Palette-PNG squeeze: flat colours + text quantise to ~30 KB with no visible loss.
-  const q = spawnSync(process.env.PYTHON || "python", [path.join(__dirname, "quantize-og.py"), ...written], { stdio: "inherit" });
-  if (q.status !== 0) console.warn("! quantize-og.py did not run (Python + Pillow missing?) — cards are valid but larger");
+  // 60 paths at a time: 400 absolute paths are longer than a Windows command line may be.
+  for (let i = 0; i < written.length; i += 60) {
+    const q = spawnSync(process.env.PYTHON || "python", [path.join(__dirname, "quantize-og.py"), ...written.slice(i, i + 60)], { stdio: "inherit" });
+    if (q.status !== 0) { console.warn("! quantize-og.py did not run (Python + Pillow missing?): cards are valid but larger"); break; }
+  }
 
   // The generic image every page without its own card points at.
   if (written.some((f) => path.basename(f) === "home-en.png")) fs.copyFileSync(path.join(OUT, "home-en.png"), path.join(ROOT, "assets", "og.png"));
