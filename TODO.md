@@ -1,6 +1,6 @@
 # travelnow.info: açık işler
 
-> Güncelleme: 2026-12-21 · **Yalnızca açık işler.** Biten iş silinir; ne yapıldığı `STATE.md`'de. Öncelik: **P1**
+> Güncelleme: 2026-12-28 · **Yalnızca açık işler.** Biten iş silinir; ne yapıldığı `STATE.md`'de. Öncelik: **P1**
 > sıradaki, **P2** yakında, **P3** sonra. Kurallar ve oturum rutini `CLAUDE.md`'de. Mobil: `MOBILE-SETUP.md`.
 > Oturum başında: `node tools/analytics-report.js` (GA4 + Search Console, ~40 satır).
 
@@ -70,6 +70,9 @@
    Resmî sayfa listesi büyütme: `data/official-pages.json`te `blocked` olmayan, çok ülke adı geçen sayfalara (AE, QA, OM, TW, IN,
    MY tablo biçiminde) `status/start/end` ekle; HK tablosu gibi satır satır olanlar için `DEST_ENTRY` deseni (visa-overrides).
    36 `blocked` sayfanın yeni adresini bul (404'ler taşınmış). Tarih ve kuralı: `docs/RULE-WATCH.md` "Cross-check".
+00a. **Google tıklaması artmıyor (28 Aralık):** haftalık tık 59, 59, 53, 33 (son hafta 6 gün, Noel). Ocak hedefi 80. Pasaport
+   sayfaları 28 Aralık'ta yeniden düzenlendi (liste üstte, her ülke bağlantılı, son değişiklikler sayfada); 25 Ocak'ta
+   `/tr/passport/` (84 tık/28 gün) ve `/visa/` (69) ile karşılaştır.
 0. **Gelir testi (27 Kasım – 27 Aralık, yeni özellik yok):** `docs/revenue-test.md`. Her oturumda
    `node tools/analytics-report.js` "revenue test" satırı ve `node tools/usage-report.js` iki bekleme listesi satırı (randevu alarmı TR, Travel Pass global).
    27 Aralık'ta tablodaki ölçütlere göre karar ver. Tradedoubler bağlantısı gelince `_redirects` ve `go/axa-schengen*/index.html`'i değiştir.
@@ -92,10 +95,10 @@
 
 ## Senin yapacakların (hesap, ödeme, onay; benim yapamadıklarım)
 
-- [ ] **P1 · 27 Aralık gelir testi kararı**: 21 Aralık'ta iki bekleme listesi de 0 kayıt, AXA tıklaması ölçülmedi, sayfa trafiği
+- [ ] **P1 · 27 Aralık gelir testi kararı (süresi doldu)**: 28 Aralık'ta iki bekleme listesi de 0 kayıt, AXA tıklaması ölçülmedi, sayfa trafiği
       300 görüntülemenin altında. `docs/revenue-test.md` kuralı: trafik düşükse sonuç anlamsız, önce trafik sorunu.
       Öneri: testi bir ay uzat ya da bekleme listesi yerine Plus (Gumroad) testine odaklan. Karar sende.
-- [ ] **P2 · Instagram kuyruğu onayı**: `social/queue/2026-12-21-week` ve `2026-12-28-week` onay bekliyor
+- [ ] **P2 · Instagram kuyruğu onayı**: `social/queue/2026-12-21-week`, `2026-12-28-week` ve `2027-01-04-week` onay bekliyor
       (`post.json` içinde `"approved": true`).
 
 - [ ] **P2 · Acente pilot talepleri**: /for-agencies/ yayında, ama acentelerin ödeyeceği zayıf (VisaHQ kutusu ücretsiz ve
@@ -187,8 +190,6 @@
 - [ ] **P2 · Kütüphaneleri kendi sunucuna al**: d3, react, topojson `unpkg`'den, bayrak yazı tipi jsDelivr'den geliyor.
       Uygulama paketi bunları zaten yerel kopyalıyor (`app/build-www.js`); sitede de aynısı hız, kesintiye dayanıklılık
       ve ziyaretçi IP'sinin üçüncü tarafa gitmemesi için iyi olur. Babel/SRI kullanımına dikkat.
-- [ ] **P2 · Search Console'da site haritası "hiç okunmadı"**: günlük raporda `read never`. Birkaç gün sonra hâlâ öyleyse
-      yeniden gönder ve kapsam raporuna bak.
 - [ ] **P2 · Trafik**: GA4'te 413 kullanıcı ama %10 etkileşim (ABD + Singapur doğrudan, büyük olasılıkla bot). Cloudflare'de bot hariç 350 ziyaret,
       241'i Türkiye. Gerçek kitle Türkiye: `/tr/visa/` sayfalarında "... vize istiyor mu" aramaları 7-9. sırada.
 - [ ] **P3 · Uygulama cilası (cihazda test sonrası)**: dokunma alanı ≥44 px taraması, klavye açılınca alan örtülmesi,

@@ -6,8 +6,24 @@ Newest run first. Each entry 10 lines or fewer. Playbook: `docs/AUTOPILOT.md`.
 
 | Date | Change | Target metric | Result after 4 weeks |
 |------|--------|---------------|----------------------|
+| 11-19 | /visa/<cc>/ destination pages | Google clicks | Weak: 14 clicks EN + 5 TR in 28 days on 65.9k impressions, mostly bot-like queries |
+| 11-19 | Passport titles (EN + TR) | Google clicks | TR yes: 18 to 84 in 28 days. EN no: 18 to 14 |
+| 11-23 | Embeddable checker + snippet | Sessions with utm_source=embed | No: 0 sessions |
+| 12-01, 12-04 | Passport + destination pages (1.8k) | Google clicks | Some: 50 clicks in 28 days, 78% of the sample indexed; weekly 10, 23, 9, 7 |
 
 ## Runs
+
+### 2026-12-28 · weekly run 8 (no subagents, ux-walker not run)
+- Numbers (7 days to 12-27): GA users 4.7k (9.0k), engaged 2% (1%): Iran 2.4k, US 1.5k, direct, so bots. Cloudflare without bots: 472 visits
+  (353), US 141, SG 70, TR 46. SC 28 days to 12-25: 223 clicks (215), 140.7k impr, pos 16.5. Weekly clicks are flat: 59, 59, 53, 33 (6 days).
+- Walk 56 visits, after push 36: 0 errors. audit-data 0 failed, 20 strong source conflicts (81). experiences: 0. Waiting lists: 0.
+- Shipped: ed036a8bd3 passport pages: list first, every country linked, dated changes (metric: clicks on /tr/passport/ 84 and /visa/ 69 per
+  28 days) · cdae91a0f9 alerts link in 12 guides (R6 done; metric: /alerts/ visits) · 5986d8317c daily jobs now commit sitemap-pages.xml. Google
+  reads only that sitemap, and the jobs updated only sitemap.xml, so it lagged between manual commits.
+- Tools: 49a52205b5 audit-pages 13 s (was minutes), index-check 49 s, user-walk about 100 s (was 4 min; slow-looking pages are timed again alone).
+- Worktree fix: `backend/node_modules` was a broken symlink; now a junction, so backend/test-changelog.js runs (9 passed).
+- Left: 15 unused tr-strings; plus pages have no h1. ME→RU changes 30 Dec and several rules on 1 Jan (TODO): the rule-watch triage handles them.
+- Owner: revenue-test decision is overdue; approve three Instagram posts (12-21, 12-28, 01-04).
 
 ### 2026-12-21 · weekly run 7 (revenue test on; light run, no subagents)
 - Numbers (7 days to 12-20): GA users 9.0k (2.8k), engaged 1%: Iran 4.3k, US 3.9k, SG 764, all direct and desktop, so bots. Cloudflare without

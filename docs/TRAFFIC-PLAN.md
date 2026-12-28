@@ -69,3 +69,7 @@ otorite (pasaport sorgularında 37-50. sıra, Schengen hesaplayıcıda 50-58).
 |---|---|---|---|---|---|
 | 2026-11-23 | 50 | 40 | - | - | başlangıç |
 | 2026-11-30 | 60 | 14 (2 gün) | - | %90 (36/40) | 4 Ara: Karar 1 erken, 2. parti (PK BD EG GH KE VN, +1.221 sayfa) |
+| 2026-11-30 (tam hafta) | - | 59 | 10 | - | |
+| 2026-12-07 | - | 59 | 23 | - | |
+| 2026-12-14 | 50 | 53 | 9 | - | |
+| 2026-12-21 | 67 | 33 (6 gün) | 7 | %78 (31/40) | Artış durdu, Noel haftası. 3. parti şartı (dizinde %40+) tutuyor, tık artışı tutmuyor; karar 5 Ocak |

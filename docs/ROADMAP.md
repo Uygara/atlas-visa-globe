@@ -22,7 +22,7 @@
 
 > **27 Kasım – 27 Aralık 2026: gelir testi, yeni özellik yok.** Schengen sigortası (AXA Schengen) ve randevu alarmı
 > bekleme listesi canlıda; karar ölçütleri `docs/revenue-test.md`. Bu sürede aşağıdaki işlerden yalnızca veri doğruluğu
-> (D10) ve hata düzeltmeleri yapılır.
+> (D10) ve hata düzeltmeleri yapılır. Süre 27 Aralık'ta doldu; devam kararı sahibinde (`TODO.md`).
 
 Durum: `açık` · `sürüyor` · `bekliyor: <neyi>` · `bitti <hash>`
 
@@ -40,9 +40,9 @@ Durum: `açık` · `sürüyor` · `bekliyor: <neyi>` · `bitti <hash>`
 - **D3 · Schengen hesaplayıcı: "ne zaman tekrar girebilirim"** · bitti (2026-11-19) · Tek tık cevap, paylaşılabilir bağlantı,
   EES ve ETIAS açıklaması (resmi kaynaklı). Yapıldı: "ne zaman tekrar gidebilirim" kartı, #trips= paylaşım bağlantısı,
   EES bölümü (travel-europe.europa.eu). Ölç: GA `schengen_share` olayı.
-- **D6 · Gömülebilir vize denetleyicisi** · sürüyor · `<iframe>` veya küçük betik, altında bağlantı.
+- **D6 · Gömülebilir vize denetleyicisi** · bitti, sonuç yok (2026-12-28) · `<iframe>` veya küçük betik, altında bağlantı.
   Adım 1 (2026-11-20): `/embed/?to=&from=&lang=` sayfası, `_headers` ile çerçeveye izin, `/open-data/` üzerinde kod
-  parçası. Adım 2 (2026-11-23): `/visa/<kod>/` sayfalarında (EN + TR) "bu kutuyu sitene ekle" bloğu. Sıradaki: GA4te `utm_source=embed` ölçümü (4 hafta sonra).
+  parçası. Adım 2 (2026-11-23): `/visa/<kod>/` sayfalarında (EN + TR) "bu kutuyu sitene ekle" bloğu. Ölçüm (2026-12-28): `utm_source=embed` ile 0 oturum. Kutuyu kullanan site yok; yeni adım atılmaz.
 - **D8 · Veri kalitesi: varış formu eVisa sanılıyor** · kısmen bitti 5d853b274 · Maldivler'de ücretsiz IMUGA beyanı eVisa
   sayılıyordu; 140 pasaport yanlış görünüyordu (bc897c2c9 ile düzeldi). Aynı kalıp Tayland (TDAC), Kolombiya
   (Check-MIG) ve başkalarında olabilir; kaynaklı denetim `visa-data-auditor` ile. Kalıcı çözüm: scraper'da
@@ -78,9 +78,9 @@ Durum: `açık` · `sürüyor` · `bekliyor: <neyi>` · `bitti <hash>`
   süzmek, girişsiz e-posta aboneliği (çift onaylı), her e-postada tek tık abonelikten çıkma. Tercih: aboneleri
   Cloudflare KV yerine Firestore'da tutmak; böylece sahibinden yalnızca `RESEND_API_KEY` ve
   `FIREBASE_SERVICE_ACCOUNT` gizli anahtarları istenir (ikisi de `TODO.md`de).
-- **R6 · "Takip et" düğmeleri** · kısmen bitti (2026-11-27) · Harita ülke kartında izleme yıldızı zaten vardı. `/visa/<kod>/` ve
+- **R6 · "Takip et" düğmeleri** · bitti (2026-12-28, rehberler cdae91a0f9) · Harita ülke kartında izleme yıldızı zaten vardı. `/visa/<kod>/` ve
   `/passport/<kod>/` (EN + TR) artık `/alerts/?watch=` ve `?p=` bağlantısı veriyor; sayfa ülkeyi listeye ekler, pasaportu yalnızca boşsa
-  doldurur. Kalan: rehberler. Ölç: `/alerts/` girişleri (GA4).
+  doldurur. 12 rehberin (EN + TR) "kontrol et" kutusunda bildirim bağlantısı var. Ölç: `/alerts/` girişleri (GA4).
 - **R4 · Haftalık güvenlik özeti** · R1 + R3'e bağlı · Pasaportu veren devletin yayımladığı uyarılardan o hafta
   değişenler: "Bu hafta Birleşik Krallık, Türkiye'nin şu bölgelerine seyahati önermemeye başladı". Kapsanan
   kaynaklar: Birleşik Krallık FCDO, ABD, Kanada, Türkiye Dışişleri. Diğer pasaportlar için bu kaynakların

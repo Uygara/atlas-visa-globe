@@ -74,6 +74,9 @@ EN in those four (engine ready — just add dict entries).
 
 ## What we did this arc, and how
 
+- **Round 57 (2026-12-28: autopilot run 8):** passport pages show the country list right after the numbers, each country links to its
+  page, and the last rule changes appear with dates. Guides link to alerts. The daily jobs committed only sitemap.xml while Google
+  reads only sitemap-pages.xml; both are committed now. Generated passport pages need the pair list first (scripts/pair-pages.js pairList).
 - **Round 54 (2026-12-25: saved permit notice):** owner saw Europe green for a TR passport and feared a data error. The
   data was right; a Schengen permit saved in the browser had repainted the map. The panel now names the saved permit next
   to the count with a one-click remove. Also fixed: on load the count ignored saved permits (90) while the map used them
