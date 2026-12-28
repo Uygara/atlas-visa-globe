@@ -6325,7 +6325,7 @@ CF,Central African Republic,TJ,Tajikistan,ev,,wikipedia,CF,,,,single
 CF,Central African Republic,TZ,Tanzania,ev,90,wikipedia,CF,,,,single
 CF,Central African Republic,TH,Thailand,ev,,wikipedia,CF,,,,official
 CF,Central African Republic,TL,Timor-Leste,voa,30,wikipedia,CF,,,,single
-CF,Central African Republic,TG,Togo,ev,15,wikipedia,CF,,,2018-07-29,single
+CF,Central African Republic,TG,Togo,ev,15,wikipedia,CF,,,,single
 CF,Central African Republic,TO,Tonga,vr,,wikipedia,CF,,,,single
 CF,Central African Republic,TT,Trinidad and Tobago,vr,,wikipedia,CF,,,,single
 CF,Central African Republic,TN,Tunisia,vr,,wikipedia,CF,,,,single
@@ -30976,7 +30976,7 @@ RW,Rwanda,BJ,Benin,vf,90,wikipedia,RW,,,,single
 RW,Rwanda,BT,Bhutan,ev,90,wikipedia,RW,,,,single
 RW,Rwanda,BO,Bolivia,ev,90,wikipedia,RW,,,,single
 RW,Rwanda,BA,Bosnia and Herzegovina,ev,,wikipedia,RW,,,,single
-RW,Rwanda,BW,Botswana,ev,,wikipedia,RW,,,,single
+RW,Rwanda,BW,Botswana,ev,,wikipedia,RW,,,,conflict
 RW,Rwanda,BR,Brazil,vr,,wikipedia,RW,,,,single
 RW,Rwanda,BN,Brunei,vr,,wikipedia,RW,,,,single
 RW,Rwanda,BG,Bulgaria,vr,,wikipedia,RW,,,,official
@@ -31130,7 +31130,7 @@ RW,Rwanda,TJ,Tajikistan,vr,,wikipedia,RW,,,,single
 RW,Rwanda,TZ,Tanzania,vf,90,wikipedia,RW,,,,agree
 RW,Rwanda,TH,Thailand,ev,,wikipedia,RW,,,,official
 RW,Rwanda,TL,Timor-Leste,voa,30,wikipedia,RW,,,,single
-RW,Rwanda,TG,Togo,ev,15,wikipedia,RW,,,2026-01-17,single
+RW,Rwanda,TG,Togo,ev,15,wikipedia,RW,,,,single
 RW,Rwanda,TO,Tonga,vr,,wikipedia,RW,,,,single
 RW,Rwanda,TT,Trinidad and Tobago,ev,,wikipedia,RW,,,,single
 RW,Rwanda,TN,Tunisia,vr,,wikipedia,RW,,,,single
@@ -34205,7 +34205,7 @@ ST,São Tomé and Príncipe,TJ,Tajikistan,vr,,wikipedia,ST,,,,single
 ST,São Tomé and Príncipe,TZ,Tanzania,ev,,wikipedia,ST,,,,single
 ST,São Tomé and Príncipe,TH,Thailand,ev,,wikipedia,ST,,,,official
 ST,São Tomé and Príncipe,TL,Timor-Leste,voa,30,wikipedia,ST,,,,single
-ST,São Tomé and Príncipe,TG,Togo,ev,15,wikipedia,ST,,,2024-06-23,single
+ST,São Tomé and Príncipe,TG,Togo,ev,15,wikipedia,ST,,,,single
 ST,São Tomé and Príncipe,TO,Tonga,vr,,wikipedia,ST,,,,single
 ST,São Tomé and Príncipe,TT,Trinidad and Tobago,ev,,wikipedia,ST,,,,single
 ST,São Tomé and Príncipe,TN,Tunisia,vr,,wikipedia,ST,,,,single
@@ -35086,7 +35086,7 @@ TG,Togo,CV,Cabo Verde,vf,90,curated,TG,,,,official
 TG,Togo,KH,Cambodia,ev,30,wikipedia,TG,,,,single
 TG,Togo,CM,Cameroon,ev,,wikipedia,TG,,,,single
 TG,Togo,CA,Canada,vr,,wikipedia,TG,,,,official
-TG,Togo,CF,Central African Republic,vr,,wikipedia,TG,,,2018-07-29,single
+TG,Togo,CF,Central African Republic,vr,,wikipedia,TG,,,,single
 TG,Togo,TD,Chad,vf,90,wikipedia,TG,,,,single
 TG,Togo,CL,Chile,vr,,wikipedia,TG,,,,single
 TG,Togo,CN,China,vr,,wikipedia,TG,,,,single
@@ -35198,13 +35198,13 @@ TG,Togo,PT,Portugal,vr,,wikipedia,TG,,,,official
 TG,Togo,QA,Qatar,ev,,wikipedia,TG,,,,single
 TG,Togo,RO,Romania,vr,,wikipedia,TG,,,,official
 TG,Togo,RU,Russia,vr,,wikipedia,TG,,,,single
-TG,Togo,RW,Rwanda,vf,30,wikipedia,TG,,,2026-01-17,single
+TG,Togo,RW,Rwanda,vf,30,wikipedia,TG,,,,single
 TG,Togo,KN,Saint Kitts and Nevis,ev,,wikipedia,TG,,,2019-03-24,single
 TG,Togo,LC,Saint Lucia,voa,,wikipedia,TG,,,,agree
 TG,Togo,VC,Saint Vincent and the Grenadines,vf,30,wikipedia,TG,,,,single
 TG,Togo,WS,Samoa,vf,60,wikipedia,TG,,,,single
 TG,Togo,SM,San Marino,vr,,wikipedia,TG,,,,single
-TG,Togo,ST,São Tomé and Príncipe,vf,90,wikipedia,TG,,,2024-06-23,agree
+TG,Togo,ST,São Tomé and Príncipe,vf,90,wikipedia,TG,,,,agree
 TG,Togo,SA,Saudi Arabia,vr,,wikipedia,TG,,,,single
 TG,Togo,SN,Senegal,vf,90,wikipedia,TG,,,,single
 TG,Togo,RS,Serbia,vr,,wikipedia,TG,,,,single
@@ -37187,7 +37187,7 @@ TW,Taiwan,IQ,Iraq,ev,,wikipedia,TW,,,,single
 TW,Taiwan,IE,Ireland,vf,90,wikipedia,TW,,,,single
 TW,Taiwan,IL,Israel,ev,,wikipedia,TW,,,,single
 TW,Taiwan,IT,Italy,vf,90,wikipedia,TW,,,,official
-TW,Taiwan,JM,Jamaica,vr,,wikipedia,TW,,,,single
+TW,Taiwan,JM,Jamaica,vr,,wikipedia,TW,,,,conflict
 TW,Taiwan,JP,Japan,vf,90,wikipedia,TW,,,,official
 TW,Taiwan,JO,Jordan,ev,,wikipedia,TW,,,,single
 TW,Taiwan,KZ,Kazakhstan,vr,,wikipedia,TW,,,,single
@@ -39852,7 +39852,7 @@ XK,Kosovo,IQ,Iraq,ev,,wikipedia,XK,,,,single
 XK,Kosovo,IE,Ireland,vr,,wikipedia,XK,,,,single
 XK,Kosovo,IL,Israel,ev,90,wikipedia,XK,,,,single
 XK,Kosovo,IT,Italy,vf,90,wikipedia,XK,,,,official
-XK,Kosovo,JM,Jamaica,vr,,wikipedia,XK,,,,conflict
+XK,Kosovo,JM,Jamaica,vr,,wikipedia,XK,,,,single
 XK,Kosovo,JP,Japan,vr,,wikipedia,XK,,,,official
 XK,Kosovo,JO,Jordan,ev,,wikipedia,XK,,,,single
 XK,Kosovo,KZ,Kazakhstan,vr,,wikipedia,XK,,,,single

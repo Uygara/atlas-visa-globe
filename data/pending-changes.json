@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T07:07:48Z",
+ "generated": "2026-12-28T21:46:21Z",
  "source": "Wikipedia, 'Future changes' sections of the 'Visa policy of …' pages",
  "pages": 57,
  "pairs": [
@@ -462,20 +462,6 @@
    ]
   },
   {
-   "a": "RW",
-   "b": "TG",
-   "passports": "ordinary",
-   "passportsText": "All",
-   "signed": "2026-01-17",
-   "refs": [
-    "https://www.togofirst.com/en/politics/1901-18006-togo-rwanda-sign-reciprocal-visa-waiver-agreement",
-    "https://www.newtimes.co.rw/article/32663/news/tourism/rwanda-togo-sign-visa-free-travel-deal-for-all-passport-holders"
-   ],
-   "pages": [
-    "Visa_policy_of_Togo"
-   ]
-  },
-  {
    "a": "ID",
    "b": "LY",
    "passports": "non-ordinary",
@@ -809,6 +795,7 @@
    "passports": "non-ordinary",
    "passportsText": "Diplomatic, service and official",
    "signed": "2024-07-03",
+   "note": "All; 17 January 2026",
    "refs": [
     "https://www.togofirst.com/en/politics/0307-14383-togo-and-india-seal-visa-exemption-deal-for-diplomatic-passport-holders"
    ],
@@ -827,19 +814,6 @@
    ],
    "pages": [
     "Visa_policy_of_the_Democratic_Republic_of_the_Congo"
-   ]
-  },
-  {
-   "a": "ST",
-   "b": "TG",
-   "passports": "ordinary",
-   "passportsText": "All",
-   "signed": "2024-06-23",
-   "refs": [
-    "https://pac9-lome2024.com/2024/06/18/visa-exemption-agreement-between-togo-and-sao-tome-and-principe/"
-   ],
-   "pages": [
-    "Visa_policy_of_Togo"
    ]
   },
   {
@@ -1603,19 +1577,6 @@
    ],
    "pages": [
     "Visa_policy_of_Vietnam"
-   ]
-  },
-  {
-   "a": "CF",
-   "b": "TG",
-   "passports": "ordinary",
-   "passportsText": "All",
-   "signed": "2018-07-29",
-   "refs": [
-    "http://www.republicoftogo.com/Toutes-les-rubriques/Diplomatie/Plus-besoin-de-visa-pour-se-rendre-a-Bangui"
-   ],
-   "pages": [
-    "Visa_policy_of_Togo"
    ]
   },
   {
