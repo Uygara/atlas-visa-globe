@@ -230,7 +230,7 @@ ${h.footer({ lang: "en" })}
 // Writes the pages, removes pages of pairs that dropped out (a new conflict, a passport taken out of the batch),
 // and returns the English paths for the sitemap.
 function writePairPages(h) {
-  const list = pairList(h);
+  const list = h.pairs || pairList(h);
   const all = new Set(list.map(x => x.p + ">" + x.d));
   const keep = new Set();
   for (const x of list) {
@@ -251,4 +251,4 @@ function writePairPages(h) {
   return list.map(x => ({ path: `/visa/${x.d.toLowerCase()}/${x.p.toLowerCase()}/`, p: x.p, d: x.d }));
 }
 
-module.exports = { writePairPages, PAIR_PASSPORTS, DEMONYM };
+module.exports = { writePairPages, pairList, PAIR_PASSPORTS, DEMONYM };

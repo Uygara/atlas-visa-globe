@@ -101,8 +101,8 @@ const LOC = {
     title: (name, c) => `${name} passport visa-free countries 2026: ${(c.vf || 0) + (c.idc || 0)} visa-free${c.voa ? ` + ${c.voa} visa on arrival` : ""}`,
     description: (name, c, rank) => `${article(name)} ${name} passport gets you into ${(c.vf || 0) + (c.idc || 0)} countries visa-free in 2026${c.idc ? ` (${c.idc} with just an ID card)` : ""}; ${[c.voa ? `${c.voa} more give a visa on arrival` : "", c.eta ? `${c.eta} need a short online permit` : "", c.ev ? `${c.ev} an eVisa` : ""].filter(Boolean).join(", ") || "no others are open without a visa"}. World rank #${rank}, updated daily.`,
     h1: (name) => `${name} passport: visa-free countries`,
-    idLine: (name, rank) => `${name} passport${rank ? ` · world rank ${rank}` : ""}`,
-    metaLine: (n, date) => `${n} destinations · Checked ${date} · Public visa-policy records and official sources`,
+    idLine: (name, rank) => `${name} passport${rank ? `, world rank ${rank}` : ""}`,
+    metaLine: (n, date) => `${n} destinations, checked ${date}. From public visa-policy records and official sources.`,
     relatedLinks: "Related",
     feedShort: "Follow changes (RSS)",
     alertsShort: "Get a notification when a rule for this passport changes",
@@ -124,7 +124,11 @@ const LOC = {
       ["/guides/how-we-count/", "How to read a passport's visa-free number"],
       ["/guides/", "All travel guides"],
     ],
-    allHead: (name) => `All destinations for ${article(name).toLowerCase()} ${name} passport`,
+    allHead: (name) => `Where can ${name} passport holders travel without a visa?`,
+    changesHead: (name) => `Recent rule changes for the ${name} passport`,
+    changeLine: (from, to, date) => `${from} before, ${to} now. Seen on ${date}.`,
+    lastChange: (dest, date) => `Last rule change: ${dest}, ${date}`,
+    changesNote: "The date is the day our check of public visa-policy records found the change.",
     relatedHead: "Compare related passports",
     browseAll: (n) => `Or <a href="%ALL%">browse all ${n} passports</a>.`,
     faqHead: (name) => `${name} passport: frequently asked questions`,
@@ -148,7 +152,7 @@ const LOC = {
       if (ev.length) parts.push(`an eVisa for ${strong(LOC.en.join(ev))}`);
       return `You should plan ahead for ${LOC.en.join(parts)}. Sort these out before you book non-refundable travel.`;
     },
-    howTo: `If a destination shows <em>eVisa</em> or <em>visa on arrival</em> below, you usually don't need to visit an embassy: an eVisa is applied for on the destination's official portal and arrives by email, while a visa on arrival is issued at the airport or land border (carry the fee and a passport valid for at least six months). Our <a href="%SHORTCUTS%">Visa Shortcuts</a> tool also shows when a visa or residence permit you already hold can unlock easier entry elsewhere.`,
+    howTo: `If a destination shows <em>eVisa</em> or <em>visa on arrival</em> in the list, you usually don't need to visit an embassy: an eVisa is applied for on the destination's official portal and arrives by email, while a visa on arrival is issued at the airport or land border (carry the fee and a passport valid for at least six months). Our <a href="%SHORTCUTS%">Visa Shortcuts</a> tool also shows when a visa or residence permit you already hold can unlock easier entry elsewhere.`,
     dest: { US: "the United States", DE: "Germany" },
     entry: (name, dest, r, key) => {
       const d = LOC.en.dest[key];
@@ -212,8 +216,8 @@ const LOC = {
     title: (name, c) => `${name} pasaportu ile vizesiz gidilen ülkeler 2026: ${(c.vf || 0) + (c.idc || 0)} ülke${c.voa ? ` + ${c.voa} kapıda vize` : ""}`,
     description: (name, c, rank) => `${name} pasaportuyla 2026'da ${(c.vf || 0) + (c.idc || 0)} ülkeye vizesiz gidebilirsin${c.idc ? ` (${c.idc} ülkeye kimlik kartıyla)` : ""}; ${[c.voa ? `${c.voa} ülkede vize kapıda verilir` : "", c.eta ? `${c.eta} ülke kısa bir çevrimiçi izin ister` : "", c.ev ? `${c.ev} ülke e-Vize ister` : ""].filter(Boolean).join(", ") || "diğer ülkeler önceden vize ister"}. Dünya sıralamasında ${rank}., liste her gün güncellenir.`,
     h1: (name) => `${name} pasaportu ile vizesiz gidilen ülkeler`,
-    idLine: (name, rank) => `${name} pasaportu${rank ? ` · dünya sıralaması ${rank}` : ""}`,
-    metaLine: (n, date) => `${n} ülke · Son kontrol ${date} · Kamuya açık vize kayıtları ve resmî kaynaklar`,
+    idLine: (name, rank) => `${name} pasaportu${rank ? `, dünya sıralaması ${rank}` : ""}`,
+    metaLine: (n, date) => `${n} ülke, son kontrol ${date}. Kamuya açık vize kayıtlarından ve resmî kaynaklardan.`,
     relatedLinks: "İlgili",
     feedShort: "Değişiklikleri takip et (RSS)",
     alertsShort: "Bu pasaportun bir kuralı değişince bildirim al",
@@ -235,7 +239,11 @@ const LOC = {
       ["/guides/how-we-count/", "Pasaportun vizesiz sayısı nasıl okunur?"],
       ["/guides/", "Tüm seyahat rehberleri"],
     ],
-    allHead: (name) => `${name} pasaportuyla gidilecek tüm ülkeler`,
+    allHead: (name) => `${name} vatandaşları hangi ülkelere vizesiz gidebilir?`,
+    changesHead: (name) => `${name} pasaportu için son kural değişiklikleri`,
+    changeLine: (from, to, date) => `önce ${from}, şimdi ${to}. ${date} tarihinde görüldü.`,
+    lastChange: (dest, date) => `Son kural değişikliği: ${dest}, ${date}`,
+    changesNote: "Tarih, kamuya açık vize kayıtlarını kontrol ederken değişikliği gördüğümüz gündür.",
     relatedHead: "İlgili pasaportları karşılaştır",
     browseAll: (n) => `Ya da <a href="%ALL%">tüm ${n} pasaporta göz at</a>.`,
     faqHead: (name) => `${name} pasaportu: sık sorulan sorular`,
@@ -243,7 +251,7 @@ const LOC = {
       const easy = [
         `${c.vf} vizesiz`,
         c.idc ? `yalnızca ulusal kimlik kartıyla ${c.idc}` : "",
-        c.eta ? `çevrimiçi seyahat iziniyle ${c.eta}` : "",
+        c.eta ? `çevrimiçi seyahat izniyle ${c.eta}` : "",
         `varışta vizeyle ${c.voa}`,
       ].filter(Boolean);
       let h = `${strong(`${c.name} pasaportu`)}, takip ettiğimiz ${c.total} ülkeden yaklaşık ${strong(`${c.mob} tanesine`)} önceden vize almadan giriş sağlıyor: ${LOC.tr.join(easy)}.`;
@@ -259,13 +267,13 @@ const LOC = {
       if (ev.length) parts.push(`${strong(LOC.tr.join(ev))} için e-Vize`);
       return `Şunlar için önceden plan yap: ${LOC.tr.join(parts)}. İade edilmeyen bilet almadan önce bunları hallet.`;
     },
-    howTo: `Aşağıda <em>e-Vize</em> ya da <em>varışta vize</em> yazan ülkelerde genellikle büyükelçiliğe gitmen gerekmez: e-Vize, ülkenin resmî portalından başvurulur ve e-postayla gelir; varışta vize ise havalimanı veya kara sınırında verilir (ücreti ve en az altı ay geçerli pasaportunu yanında bulundur). <a href="%SHORTCUTS%">Vize kısayolları</a> aracımız, elindeki bir vize ya da oturum izninin başka ülkelerde girişi nasıl kolaylaştırdığını da gösterir.`,
+    howTo: `Listede <em>e-Vize</em> ya da <em>varışta vize</em> yazan ülkelerde genellikle büyükelçiliğe gitmen gerekmez: e-Vize, ülkenin resmî portalından başvurulur ve e-postayla gelir; varışta vize ise havalimanı veya kara sınırında verilir (ücreti ve en az altı ay geçerli pasaportunu yanında bulundur). <a href="%SHORTCUTS%">Vize kısayolları</a> aracımız, elindeki bir vize ya da oturum izninin başka ülkelerde girişi nasıl kolaylaştırdığını da gösterir.`,
     dest: { US: { dat: "ABD'ye", nom: "ABD" }, DE: { dat: "Almanya'ya", nom: "Almanya" } },
     entry: (name, dest, r, key) => {
       const d = LOC.tr.dest[key];
       const phrase = {
         idc: `${d.dat} yalnızca ulusal kimlik kartıyla girebilir`,
-        eta: `${d.dat} vize gerekmeden, yalnızca çevrimiçi seyahat iziniyle girebilir`,
+        eta: `${d.dat} vize gerekmeden, yalnızca çevrimiçi seyahat izniyle girebilir`,
         vf: `${d.dat} vizesiz girebilir${r.days ? ` (en fazla ${r.days} gün)` : ""}`,
         voa: `${d.dat} girişte, varışta vize alabilir`,
         ev: `${d.dat} girmek için önceden çevrimiçi e-Vize almalı`,
@@ -284,12 +292,12 @@ const LOC = {
       { q: `${c.name} pasaportuyla Amerika Birleşik Devletleri için vize gerekir mi?`, a: LOC.tr.entry(c.name, "US", c.usR, "US") },
       { q: `${c.name} pasaportuyla Avrupa'ya (Schengen Bölgesi) gidilebilir mi?`, a: LOC.tr.entry(c.name, "DE", c.deR, "DE") },
       { q: `Sıralama nasıl yapılıyor, veriler ne kadar güncel?`,
-        a: `Pasaportlar, vize başvurusu yapmadan girebildikleri ülke sayısına göre sıralanır: vizesiz, ulusal kimlik kartıyla, çevrimiçi seyahat iziniyle ya da varışta vizeyle (pasaport endekslerinin de kullandığı ölçüt bu); eşitlikte e-Vize erişimi belirleyici olur. Etkileşimli haritanın gösterdiği sayı ve sıralamayla aynıdır. Rakamlar her 24 saatte bir kamuya açık vize politikası kaynaklarından yeniden oluşturulur; yani bu sayfa kaydettiğimiz en son değişikliği yansıtır. Rezervasyondan önce mutlaka gideceğin ülkenin büyükelçiliğinden doğrula.` },
+        a: `Pasaportlar, vize başvurusu yapmadan girebildikleri ülke sayısına göre sıralanır: vizesiz, ulusal kimlik kartıyla, çevrimiçi seyahat izniyle ya da varışta vizeyle (pasaport endekslerinin de kullandığı ölçüt bu); eşitlikte e-Vize erişimi belirleyici olur. Etkileşimli haritanın gösterdiği sayı ve sıralamayla aynıdır. Rakamlar her 24 saatte bir kamuya açık vize politikası kaynaklarından yeniden oluşturulur; yani bu sayfa kaydettiğimiz en son değişikliği yansıtır. Rezervasyondan önce mutlaka gideceğin ülkenin büyükelçiliğinden doğrula.` },
     ],
     easyParts: (c) => [
       `${c.vf} vizesiz`,
       c.idc ? `yalnızca ulusal kimlik kartıyla ${c.idc}` : "",
-      c.eta ? `çevrimiçi seyahat iziniyle ${c.eta}` : "",
+      c.eta ? `çevrimiçi seyahat izniyle ${c.eta}` : "",
       `varışta vizeyle ${c.voa}`,
     ].filter(Boolean),
     dirTitle: (y) => `Pasaport vize şartları rehberi ${y} · travelnow.info`,
@@ -374,8 +382,8 @@ function buildProse(L, passport, name, rows, counts, ranks, lang) {
     .replace("%SHORTCUTS%", lang === "tr" ? "/tr/visa-shortcuts/" : "/visa-shortcuts/")
     .replace("%TYPES%", lang === "tr" ? "/tr/guides/visa-types-explained/" : "/guides/visa-types-explained/");
 
+  const leadHtml = `<section class="analysis"><p class="lead">${L.lead(c)}</p></section>`;
   let html = `<section class="analysis">`;
-  html += `<p class="lead">${L.lead(c)}</p>`;
   if (S && W && S.k !== W.k) {
     html += `<p>${L.regional({
       name, S: L.cont[S.k] || S.k, Se: S.easy, St: S.total, W: L.cont[W.k] || W.k, We: W.easy, Wt: W.total,
@@ -397,7 +405,7 @@ function buildProse(L, passport, name, rows, counts, ranks, lang) {
     "@context": "https://schema.org", "@type": "FAQPage", "inLanguage": lang,
     "mainEntity": faqs.map(f => ({ "@type": "Question", "name": f.q, "acceptedAnswer": { "@type": "Answer", "text": f.a } })),
   };
-  return { proseHtml: html, faqHtml, faqSchema, mob, acc, rank: c.rank };
+  return { leadHtml, proseHtml: html, faqHtml, faqSchema, mob, acc, rank: c.rank };
 }
 
 // ── Ads: rendered only when the slot id exists (data/ads.js) ─────────────────
@@ -416,6 +424,9 @@ function adConfig() {
 }
 
 // ── One passport page ───────────────────────────────────────────────────────
+// "IN>GE" for every passport + destination page this run writes; filled in main().
+let PAIR_KEYS = new Set();
+
 function renderPage(passport, allPassports, ranks, lang, ads) {
   const L = LOC[lang];
   const pp = SNAPSHOT[passport];
@@ -433,7 +444,7 @@ function renderPage(passport, allPassports, ranks, lang, ads) {
   const collator = sortCollator(lang);
   rows.sort((a, b) => collator.compare(a.label, b.label));
 
-  const { proseHtml, faqHtml, faqSchema, mob, acc, rank } = buildProse(L, passport, name, rows, counts, ranks, lang);
+  const { leadHtml, proseHtml, faqHtml, faqSchema, mob, acc, rank } = buildProse(L, passport, name, rows, counts, ranks, lang);
   const total = rows.length;
   const titleText = L.title(name, counts);
   const description = L.description(name, counts, rank || "?");
@@ -459,13 +470,27 @@ function renderPage(passport, allPassports, ranks, lang, ads) {
     <ul class="ledger">${ledger}</ul>
   </section>`;
 
-  // Destinations, grouped by status in compact columns.
+  // Destinations, grouped by status in compact columns. Each name links to the page of this passport and
+  // that destination where one exists (English only), otherwise to the destination's own page.
+  const destHref = (iso) => {
+    const d = iso.toLowerCase();
+    return lang === "en" && PAIR_KEYS.has(passport + ">" + iso) ? `/visa/${d}/${slug}/` : `${L.prefix}/visa/${d}/`;
+  };
   const groups = present.map(s => {
     const items = rows.filter(r => r.status === s).map(r =>
-      `<li><span class="flag" aria-hidden="true">${r.flag}</span> ${escapeHtml(r.label)}${r.days ? ` <span class="days">${escapeHtml(L.upTo(r.days))}</span>` : ""}</li>`
+      `<li><span class="flag" aria-hidden="true">${r.flag}</span> <a href="${destHref(r.iso2)}">${escapeHtml(r.label)}</a>${r.days ? ` <span class="days">${escapeHtml(L.upTo(r.days))}</span>` : ""}</li>`
     ).join("");
     return `<section class="grp" id="g-${s}"><h3 class="grp-h">${swatch(s)}${escapeHtml(L.status[s])} <span class="n">${counts[s]}</span></h3><ul class="cols">${items}</ul></section>`;
   }).join("");
+
+  const changes = changesFor(passport, L).slice(0, 5);
+  const changesHtml = changes.length ? `<section class="pp-changes" id="changes"><h2>${escapeHtml(L.changesHead(name))}</h2><ul>${changes.map((e) =>
+    `<li><a href="${destHref(e.affects.dest)}">${escapeHtml(cn(e.affects.dest, lang))}</a>: ${escapeHtml(L.changeLine(midSentence(L.status[e.statusFrom], lang), midSentence(L.status[e.statusTo], lang), fmtDate(e.date, lang)))}</li>`
+  ).join("")}</ul><p class="fine">${escapeHtml(L.changesNote)}</p></section>` : "";
+
+  // The list is long on a phone, so the newest change is also named near the top.
+  const lastChange = changes.length ? `
+    <p class="pp-visitor"><a href="#changes">${escapeHtml(L.lastChange(cn(changes[0].affects.dest, lang), fmtDate(changes[0].date, lang)))}</a></p>` : "";
 
   // Related passports: same region + high-traffic anchors.
   const sameRegion = nearest(country, 6, c => !!SNAPSHOT[c.iso2]).map(c => c.iso2);
@@ -530,7 +555,7 @@ ${ads.loader}
 })}</script>
 <script type="application/ld+json">${JSON.stringify(faqSchema)}</script>
 ${headAssets({ enPath, lang })}
-<style>.wrap{max-width:820px}</style>
+<style>.wrap{max-width:820px}#changes{scroll-margin-top:64px}</style>
 </head>
 <body>
 ${masthead({ path: enPath, i18n: false, lang })}
@@ -541,8 +566,19 @@ ${masthead({ path: enPath, i18n: false, lang })}
     <p class="pp-id"><span class="flag" aria-hidden="true">${country.flag}</span>${escapeHtml(L.idLine(name, rank))}</p>
     <h1>${escapeHtml(L.h1(name))}</h1>
     <p class="subtitle">${escapeHtml(L.metaLine(total, fmtDate(today, lang)))}</p>
-    <p class="pp-visitor">${L.visitorLine({ iso: passport, label: name }, `<a href="${P(`/visa/${slug}/`)}">${escapeHtml(L.visitorLink({ iso: passport, label: name }))}</a>`)}</p>
+    <p class="pp-visitor">${L.visitorLine({ iso: passport, label: name }, `<a href="${P(`/visa/${slug}/`)}">${escapeHtml(L.visitorLink({ iso: passport, label: name }))}</a>`)}</p>${lastChange}
   </header>
+
+  ${tally}
+
+  <p class="pp-map"><a class="btn btn-primary" href="${mapHref}">${escapeHtml(L.ctaBarBtn)}</a></p>
+
+  ${leadHtml}
+
+  <h2>${escapeHtml(L.allHead(name))}</h2>
+  ${groups}
+
+  ${changesHtml}
 
   <nav class="pp-related" aria-label="${escapeHtml(L.relatedLinks)}">
     <h2>${escapeHtml(L.relatedLinks)}</h2>
@@ -554,10 +590,6 @@ ${masthead({ path: enPath, i18n: false, lang })}
     </ul>
   </nav>
 
-  ${tally}
-
-  <p class="pp-map"><a class="btn btn-primary" href="${mapHref}">${escapeHtml(L.ctaBarBtn)}</a></p>
-
   ${proseHtml}
 
   <p class="cta-row"><a class="primary" href="${mapHref}">${escapeHtml(L.ctaTop)}</a></p>
@@ -568,9 +600,6 @@ ${masthead({ path: enPath, i18n: false, lang })}
     <h2>${escapeHtml(L.guidesHead)}</h2>
     <ul>${guides}</ul>
   </div>
-
-  <h2>${escapeHtml(L.allHead(name))}</h2>
-  ${groups}
 
   ${faqHtml}
 
@@ -700,7 +729,7 @@ const VLOC = {
     subtitle: (n, date) => `${n} pasaport karşılaştırıldı. Son kontrol ${date}.`,
     parts: {
       vf: (n) => `${n} vizesiz`, idc: (n) => `${n} kimlikle`,
-      eta: (n) => `${n} seyahat iziniyle`, ev: (n) => `${n} e-Vize ile`,
+      eta: (n) => `${n} seyahat izniyle`, ev: (n) => `${n} e-Vize ile`,
       voa: (n) => `${n} varışta vizeyle`, vr: (n) => `${n} önceden vizeyle`,
       ban: (n) => `${n} girişe kapalı`,
     },
@@ -1300,25 +1329,32 @@ function computeRanks(allPassports) {
 
 // RSS 2.0 feed of this passport's changelog entries (roadmap A5): /passport/<cc>/feed.xml, /tr/passport/<cc>/feed.xml.
 // Items come only from data/changelog.js (real day-over-day diffs); nothing is written by hand.
+function changesFor(passport, L) {
+  return (DATA.CHANGELOG || [])
+    .filter((e) => e.affects && (e.affects.passports || []).includes(passport) && L.status[e.statusFrom] && L.status[e.statusTo])
+    // Only changes the map still shows: a later flip back to the default status is not logged, and
+    // overrides (ETA, floors) can differ from the raw scrape. 21 of 322 entries failed this on 2026-11-21.
+    .filter((e) => resolveStatus(passport, e.affects.dest).status === e.statusTo)
+    .sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0));
+}
+
+// Mid-sentence labels in lower case ("Visa required" -> "visa required"); "eVisa" / "e-Vize" stay as they are.
+function midSentence(t, lang) {
+  return /^[A-ZÇĞİÖŞÜ][a-zçğıöşü]/.test(t) ? t[0].toLocaleLowerCase(lang) + t.slice(1) : t;
+}
+
 function renderFeed(passport, lang) {
   const L = LOC[lang];
   const name = passportName(passport, lang);
   const slug = passport.toLowerCase();
   const pageUrl = `${SITE_URL}${L.prefix}/passport/${slug}/`;
   const x = escapeHtml;
-  const items = (DATA.CHANGELOG || [])
-    .filter((e) => e.affects && (e.affects.passports || []).includes(passport) && L.status[e.statusFrom] && L.status[e.statusTo])
-    // Only changes the map still shows: a later flip back to the default status is not logged, and
-    // overrides (ETA, floors) can differ from the raw scrape. 21 of 322 entries failed this on 2026-11-21.
-    .filter((e) => resolveStatus(passport, e.affects.dest).status === e.statusTo)
-    .sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0))
-    .slice(0, 50);
+  const items = changesFor(passport, L).slice(0, 50);
   const rfc = (d) => new Date(d + "T00:00:00Z").toUTCString();
   const body = items.map((e) => {
     const dest = cn(e.affects.dest, lang);
     const from = L.status[e.statusFrom], to = L.status[e.statusTo];
-    // Mid-sentence labels in lower case ("Visa required" -> "visa required"); "eVisa" / "e-Vize" stay as they are.
-    const lc = (t) => (/^[A-ZÇĞİÖŞÜ][a-zçğıöşü]/.test(t) ? t[0].toLocaleLowerCase(lang) + t.slice(1) : t);
+    const lc = (t) => midSentence(t, lang);
     const link = `${SITE_URL}${L.prefix}/visa/${e.affects.dest.toLowerCase()}/`;
     return [
       "  <item>",
@@ -1352,6 +1388,9 @@ function main() {
   const ads = adConfig();
   let written = 0, destWritten = 0;
   const destinations = COUNTRIES.filter(c => c.continent !== "AN");
+  const pairPages = require("./pair-pages");
+  const pairSet = pairPages.pairList({ ROOT, SNAPSHOT, COUNTRIES, resolveStatus });
+  PAIR_KEYS = new Set(pairSet.map((x) => x.p + ">" + x.d));
 
   for (const lang of ["en", "tr"]) {
     const L = LOC[lang];
@@ -1381,7 +1420,7 @@ function main() {
   }
 
   // Passport + destination pages (/visa/<dest>/<passport>/), English only, in batches: scripts/pair-pages.js.
-  const pairs = require("./pair-pages").writePairPages({ ROOT, DATA, SNAPSHOT, COUNTRIES, SITE_URL, resolveStatus, escapeHtml, fmtDate, fmtMonth,
+  const pairs = pairPages.writePairPages({ pairs: pairSet, ROOT, DATA, SNAPSHOT, COUNTRIES, SITE_URL, resolveStatus, escapeHtml, fmtDate, fmtMonth,
     theEn, cn, passportName, nearest, VLOC, LOC, ads, headAssets, masthead, footer });
   console.log(`✓ wrote ${pairs.length} passport + destination pages`);
   const sitemapXml = renderSitemap(allPassports, destinations, pairs);
