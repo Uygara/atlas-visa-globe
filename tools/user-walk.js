@@ -97,8 +97,8 @@ async function visit(browser, p, device) {
   const pages = [...KEY_PAGES, ...(await sitemapSample(SAMPLE))];
   const browser = await puppeteer.launch({ executablePath: chromePath(), headless: "new", args: ["--disable-gpu", "--no-first-run", "--lang=" + LANG], env: { ...process.env, LANG: LANG.replace("-", "_") } });
   const results = [];
-  for (const p of pages) for (const device of ["desktop", "phone"]) {
-    const r = await visit(browser, p, device);
+  const report = (r) => {
+    const { path: p, device } = r;
     results.push(r);
     const flags = [];
     if (r.status >= 400 || r.status === 0) flags.push("HTTP " + r.status);
@@ -110,7 +110,19 @@ async function visit(browser, p, device) {
     if (!r.h1) flags.push("no-h1");
     if (device === "phone" && r.smallTargets > 15) flags.push(r.smallTargets + " small-taps");
     console.log((flags.length ? "WARN " : "ok   ") + device.padEnd(7) + p.padEnd(42) + " " + r.ms + "ms " + r.kb + "kB " + flags.join(", "));
-  }
+  };
+  // Three visitors at once, each with its own storage. The tabs share one CPU, so a page that looks slow is
+  // visited again on its own at the end and only that time is reported.
+  const jobs = pages.flatMap((p) => ["desktop", "phone"].map((device) => ({ p, device })));
+  const again = [];
+  await Promise.all(Array.from({ length: 3 }, async () => {
+    const visitor = await browser.createBrowserContext();
+    for (let job; (job = jobs.shift());) {
+      const r = await visit(visitor, job.p, job.device);
+      if (r.ms > 5000) again.push(job); else report(r);
+    }
+  }));
+  for (const job of again) report(await visit(await browser.createBrowserContext(), job.p, job.device));
   await browser.close();
   fs.writeFileSync(path.join(OUT, "walk.json"), JSON.stringify({ base: BASE, at: new Date().toISOString(), results }, null, 1));
   const warn = results.filter((r) => r.status >= 400 || r.errors.length || r.failed.length || (r.device === "phone" && r.hscroll));
