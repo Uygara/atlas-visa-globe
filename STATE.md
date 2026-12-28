@@ -81,6 +81,9 @@ EN in those four (engine ready — just add dict entries).
   data was right; a Schengen permit saved in the browser had repainted the map. The panel now names the saved permit next
   to the count with a one-click remove. Also fixed: on load the count ignored saved permits (90) while the map used them
   (125), because the global was filled in an effect after the first render.
+- **Round 57 (2026-12-28: rule watch triage #142):** 13 answers corrected from official lists. Grenada (embassy in Washington, April
+  2024): NI, PW visa-free; AZ, BA, EG, KG, KZ, TM visa on arrival; BJ visa required. LI, MW→SZ and TW→XK visa-free (Kosovo wants
+  two weeks' notice from Taiwanese). CM→VU eVisa. MZ→VU confirmed. Grenada's London list (2019) is older and disagrees.
 - **Round 56 (2026-12-27: rule watch triage #137):** Cape Verde rebuilt from the government's two lists (gov.cv: 67 visa-free
   countries with their days, 91 that need a visa before travel since 1 Jan 2026). 73 answers changed, 60 of them from visa on
   arrival to visa required. MU and MH→UA visa-free (treaty texts), IN→UZ confirmed as eVisa. Wikipedia's Cape Verde page

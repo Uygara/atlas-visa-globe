@@ -319,6 +319,41 @@ for (const [p, days] of [["KW", 90], ["OM", 90], ["BH", null], ["GY", null], ["T
   };
 }
 
+// Taiwan → Kosovo: the foreign ministry exempts holders of Taiwanese travel documents from the visa, provided they notify
+// a Kosovo mission at least two weeks ahead. https://ambasadat.net/visas (read 2026-12-28, rule watch issue #142).
+(window.STATUS_OVERRIDES["TW"] = window.STATUS_OVERRIDES["TW"] || {})["XK"] = {
+  status: "vf", days: null,
+  note: "No visa needed, but you must notify a Kosovo embassy or consulate at least 2 weeks before travel (Kosovo Ministry of Foreign Affairs).",
+};
+
+// Grenada: "Visa Requirements for Traveling to Grenada", Embassy of Grenada in the USA, updated April 2024 (read 2026-12-28,
+// #142): https://grenadaembassyusa.org/wp-content/uploads/2024/07/Visa-Requirements-for-Grenada-final-UPDATED-April-2024-Approved1.pdf
+// The London High Commission's list still says a visa is needed for Nicaragua and Palau, but it dates from June 2019;
+// the embassy in Beijing (2021) agrees with the newer one. "Port of Entry" = visa granted on arrival.
+for (const [codes, status, note] of [
+  [["NI", "PW"], "vf", "No visa needed (Embassy of Grenada in the USA, list of April 2024). The list does not state a stay limit."],
+  [["AZ", "BA", "EG", "KG", "KZ", "TM"], "voa", "Visa granted on arrival (Embassy of Grenada in the USA, list of April 2024). Check with a Grenadian mission before you travel: its London office asks for a pre-clearance letter."],
+  [["BJ"], "vr", "Visa needed before arrival (Embassy of Grenada in the USA, list of April 2024)."],
+]) for (const p of codes) (window.STATUS_OVERRIDES[p] = window.STATUS_OVERRIDES[p] || {})["GD"] = { status, days: null, note };
+
+// Liechtenstein, Malawi → Eswatini: named under "Nationals of the following countries do not require visas" by the Embassy of
+// Eswatini in Brussels, https://www.eswatini-embassy.eu/practical-information/ (undated, read 2026-12-28, #142). That list is
+// incomplete (no Germany or France), so a country missing from it proves nothing.
+for (const p of ["LI", "MW"]) {
+  (window.STATUS_OVERRIDES[p] = window.STATUS_OVERRIDES[p] || {})["SZ"] = {
+    status: "vf", days: null,
+    note: "No visa needed (Embassy of Eswatini in Brussels). The embassy does not state a stay limit.",
+  };
+}
+
+// Cameroon → Vanuatu: under "Countries that need a visitor visa" on the immigration department's page,
+// https://immigration.gov.vu/visa-exempted-countries/ (read 2026-12-28, #142). We showed visa-free. Same answer as the other
+// countries on that list: apply online and be approved before travel.
+(window.STATUS_OVERRIDES["CM"] = window.STATUS_OVERRIDES["CM"] || {})["VU"] = {
+  status: "ev", days: null,
+  note: "Visitor visa needed: apply and be approved before you travel (Vanuatu Department of Immigration).",
+};
+
 // Equatorial Guinea, Monaco, Vatican City, Samoa → Angola: tourist visa exemption for 98 countries, up to 30 days per
 // entry and 90 days a year. Source: Angolan Presidential Decree 189/23 of 29 Sep 2023, annex items 1.4, 3.8, 3.2, 5.10,
 // https://lex.ao/docs/presidente-da-republica/2023/decreto-presidencial-n-o-189-23-de-29-de-setembro/ (read 2026-12-26, #132).
