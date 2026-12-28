@@ -2115,7 +2115,7 @@ AZ,Azerbaijan,GE,Georgia,vf,365,wikipedia,AZ,,,,agree
 AZ,Azerbaijan,DE,Germany,vr,,wikipedia,AZ,,,,official
 AZ,Azerbaijan,GH,Ghana,ev,,wikipedia,AZ,2026-12-14,,,single
 AZ,Azerbaijan,GR,Greece,vr,,wikipedia,AZ,,,,official
-AZ,Azerbaijan,GD,Grenada,vr,,wikipedia,AZ,,,,conflict
+AZ,Azerbaijan,GD,Grenada,voa,,curated,AZ,,,,official
 AZ,Azerbaijan,GT,Guatemala,vr,,wikipedia,AZ,,,,single
 AZ,Azerbaijan,GN,Guinea,ev,90,wikipedia,AZ,,,,single
 AZ,Azerbaijan,GW,Guinea-Bissau,voa,90,wikipedia,AZ,,,,single
@@ -2320,7 +2320,7 @@ BA,Bosnia and Herzegovina,GE,Georgia,vf,365,wikipedia,BA,,,,agree
 BA,Bosnia and Herzegovina,DE,Germany,vf,90,wikipedia,BA,,,,official
 BA,Bosnia and Herzegovina,GH,Ghana,ev,,wikipedia,BA,2026-12-14,,,single
 BA,Bosnia and Herzegovina,GR,Greece,vf,90,wikipedia,BA,,,,official
-BA,Bosnia and Herzegovina,GD,Grenada,vr,,wikipedia,BA,,,,conflict
+BA,Bosnia and Herzegovina,GD,Grenada,voa,,curated,BA,,,,official
 BA,Bosnia and Herzegovina,GT,Guatemala,vr,,wikipedia,BA,,,,single
 BA,Bosnia and Herzegovina,GN,Guinea,ev,90,wikipedia,BA,,,,single
 BA,Bosnia and Herzegovina,GW,Guinea-Bissau,voa,90,wikipedia,BA,,,,single
@@ -3960,7 +3960,7 @@ BJ,Benin,GE,Georgia,ev,30,wikipedia,BJ,,,,agree
 BJ,Benin,DE,Germany,vr,,wikipedia,BJ,,,,official
 BJ,Benin,GH,Ghana,vf,,wikipedia,BJ,,,,single
 BJ,Benin,GR,Greece,vr,,wikipedia,BJ,,,,official
-BJ,Benin,GD,Grenada,vf,90,wikipedia,BJ,,,,agree
+BJ,Benin,GD,Grenada,vr,,curated,BJ,,,,official
 BJ,Benin,GT,Guatemala,vr,,wikipedia,BJ,,,,single
 BJ,Benin,GN,Guinea,vf,,wikipedia,BJ,,,,single
 BJ,Benin,GW,Guinea-Bissau,vf,,wikipedia,BJ,,,,single
@@ -7364,7 +7364,7 @@ CM,Cameroon,GB,United Kingdom,vr,,wikipedia,CM,,,,official
 CM,Cameroon,US,United States,vr,,wikipedia,CM,,,,official
 CM,Cameroon,UY,Uruguay,vr,,wikipedia,CM,,,,single
 CM,Cameroon,UZ,Uzbekistan,ev,30,wikipedia,CM,,,,single
-CM,Cameroon,VU,Vanuatu,vf,120,wikipedia,CM,,,,agree
+CM,Cameroon,VU,Vanuatu,ev,,curated,CM,,,,official
 CM,Cameroon,VA,Vatican City,vr,,wikipedia,CM,,,,single
 CM,Cameroon,VE,Venezuela,vr,,wikipedia,CM,,,,single
 CM,Cameroon,VN,Vietnam,ev,90,wikipedia,CM,,,,single
@@ -10520,7 +10520,7 @@ EG,Egypt,GE,Georgia,ev,30,wikipedia,EG,,,,agree
 EG,Egypt,DE,Germany,vr,,wikipedia,EG,,,,official
 EG,Egypt,GH,Ghana,ev,60,wikipedia,EG,2026-12-14,,,single
 EG,Egypt,GR,Greece,vr,,wikipedia,EG,,,,official
-EG,Egypt,GD,Grenada,vr,,wikipedia,EG,,,,conflict
+EG,Egypt,GD,Grenada,voa,,curated,EG,,,,official
 EG,Egypt,GT,Guatemala,vr,,wikipedia,EG,,,,single
 EG,Egypt,GN,Guinea,vf,,wikipedia,EG,,,,agree
 EG,Egypt,GW,Guinea-Bissau,voa,90,wikipedia,EG,,,,single
@@ -18106,7 +18106,7 @@ KG,Kyrgyzstan,GE,Georgia,vf,365,wikipedia,KG,,,,agree
 KG,Kyrgyzstan,DE,Germany,vr,,wikipedia,KG,,,,official
 KG,Kyrgyzstan,GH,Ghana,ev,,wikipedia,KG,2026-12-14,,,single
 KG,Kyrgyzstan,GR,Greece,vr,,wikipedia,KG,,,,official
-KG,Kyrgyzstan,GD,Grenada,vf,,wikipedia,KG,,,,conflict
+KG,Kyrgyzstan,GD,Grenada,voa,,curated,KG,,,,official
 KG,Kyrgyzstan,GT,Guatemala,vr,,wikipedia,KG,,,,single
 KG,Kyrgyzstan,GN,Guinea,ev,,wikipedia,KG,,,,single
 KG,Kyrgyzstan,GW,Guinea-Bissau,ev,90,wikipedia,KG,,,,single
@@ -19039,7 +19039,7 @@ KN,Saint Kitts and Nevis,TG,Togo,ev,7,wikipedia,KN,,,2019-03-24,single
 KN,Saint Kitts and Nevis,TO,Tonga,voa,31,wikipedia,KN,,,,agree
 KN,Saint Kitts and Nevis,TT,Trinidad and Tobago,vf,180,wikipedia,KN,,,,single
 KN,Saint Kitts and Nevis,TN,Tunisia,vf,90,wikipedia,KN,,,,agree
-KN,Saint Kitts and Nevis,TR,Turkey,vr,,wikipedia,KN,,,,single
+KN,Saint Kitts and Nevis,TR,Turkey,ev,,wikipedia,KN,2026-12-28,,,single
 KN,Saint Kitts and Nevis,TM,Turkmenistan,vr,,wikipedia,KN,,,,single
 KN,Saint Kitts and Nevis,TV,Tuvalu,vf,90,wikipedia,KN,,,2022-03-04,conflict
 KN,Saint Kitts and Nevis,UG,Uganda,ev,,wikipedia,KN,,,,single
@@ -19746,7 +19746,7 @@ KZ,Kazakhstan,GE,Georgia,vf,365,wikipedia,KZ,,,,agree
 KZ,Kazakhstan,DE,Germany,vr,,wikipedia,KZ,,,,official
 KZ,Kazakhstan,GH,Ghana,ev,,wikipedia,KZ,2026-12-14,,,single
 KZ,Kazakhstan,GR,Greece,vr,,wikipedia,KZ,,,,official
-KZ,Kazakhstan,GD,Grenada,vr,,wikipedia,KZ,,,,conflict
+KZ,Kazakhstan,GD,Grenada,voa,,curated,KZ,,,,official
 KZ,Kazakhstan,GT,Guatemala,vr,,wikipedia,KZ,,,,single
 KZ,Kazakhstan,GN,Guinea,ev,90,wikipedia,KZ,,,,single
 KZ,Kazakhstan,GW,Guinea-Bissau,voa,90,wikipedia,KZ,,,,single
@@ -20555,7 +20555,7 @@ LI,Liechtenstein,SV,El Salvador,vf,90,wikipedia,LI,,,,single
 LI,Liechtenstein,GQ,Equatorial Guinea,ev,,wikipedia,LI,,,,single
 LI,Liechtenstein,ER,Eritrea,vr,,wikipedia,LI,,,,single
 LI,Liechtenstein,EE,Estonia,idc,,wikipedia,LI,,,,official
-LI,Liechtenstein,SZ,Eswatini,vr,,wikipedia,LI,,,,conflict
+LI,Liechtenstein,SZ,Eswatini,vf,,curated,LI,,,,official
 LI,Liechtenstein,ET,Ethiopia,ev,90,wikipedia,LI,,,,single
 LI,Liechtenstein,FJ,Fiji,vf,120,wikipedia,LI,,,,official
 LI,Liechtenstein,FI,Finland,idc,,wikipedia,LI,,,,official
@@ -25270,7 +25270,7 @@ MW,Malawi,SV,El Salvador,ev,,wikipedia,MW,,,,single
 MW,Malawi,GQ,Equatorial Guinea,ev,,wikipedia,MW,,,,single
 MW,Malawi,ER,Eritrea,vr,,wikipedia,MW,,,,single
 MW,Malawi,EE,Estonia,vr,,wikipedia,MW,,,,official
-MW,Malawi,SZ,Eswatini,vr,,wikipedia,MW,,,,conflict
+MW,Malawi,SZ,Eswatini,vf,,curated,MW,,,,official
 MW,Malawi,ET,Ethiopia,ev,90,wikipedia,MW,,,,single
 MW,Malawi,FJ,Fiji,vf,120,wikipedia,MW,,,,official
 MW,Malawi,FI,Finland,vr,,wikipedia,MW,,,,official
@@ -26716,7 +26716,7 @@ NI,Nicaragua,GE,Georgia,ev,,wikipedia,NI,,,,single
 NI,Nicaragua,DE,Germany,vf,90,wikipedia,NI,,,,official
 NI,Nicaragua,GH,Ghana,ev,,wikipedia,NI,2026-12-13,,,single
 NI,Nicaragua,GR,Greece,vf,90,wikipedia,NI,,,,official
-NI,Nicaragua,GD,Grenada,vr,,wikipedia,NI,,,,conflict
+NI,Nicaragua,GD,Grenada,vf,,curated,NI,,,,official
 NI,Nicaragua,GT,Guatemala,vf,90,wikipedia,NI,,,,single
 NI,Nicaragua,GN,Guinea,ev,,wikipedia,NI,,,,single
 NI,Nicaragua,GW,Guinea-Bissau,ev,90,wikipedia,NI,,,,single
@@ -29791,7 +29791,7 @@ PW,Palau,GE,Georgia,ev,90,wikipedia,PW,,,,agree
 PW,Palau,DE,Germany,vf,90,wikipedia,PW,,,,official
 PW,Palau,GH,Ghana,ev,90,wikipedia,PW,,,,single
 PW,Palau,GR,Greece,vf,90,wikipedia,PW,,,,official
-PW,Palau,GD,Grenada,vr,90,wikipedia,PW,,,,conflict
+PW,Palau,GD,Grenada,vf,,curated,PW,,,,official
 PW,Palau,GT,Guatemala,vr,,wikipedia,PW,,,,single
 PW,Palau,GN,Guinea,ev,90,wikipedia,PW,,,,single
 PW,Palau,GW,Guinea-Bissau,voa,90,wikipedia,PW,,,,single
@@ -35941,7 +35941,7 @@ TM,Turkmenistan,GE,Georgia,vf,365,wikipedia,TM,,,,agree
 TM,Turkmenistan,DE,Germany,vr,,wikipedia,TM,,,,official
 TM,Turkmenistan,GH,Ghana,ev,,wikipedia,TM,2026-07-17,,,single
 TM,Turkmenistan,GR,Greece,vr,,wikipedia,TM,,,,official
-TM,Turkmenistan,GD,Grenada,vf,90,wikipedia,TM,,,,conflict
+TM,Turkmenistan,GD,Grenada,voa,,curated,TM,,,,official
 TM,Turkmenistan,GT,Guatemala,vr,,wikipedia,TM,,,,single
 TM,Turkmenistan,GN,Guinea,ev,,wikipedia,TM,,,,single
 TM,Turkmenistan,GW,Guinea-Bissau,voa,90,wikipedia,TM,,,,single
@@ -37258,7 +37258,7 @@ TW,Taiwan,ST,São Tomé and Príncipe,ev,,wikipedia,TW,,,,single
 TW,Taiwan,SA,Saudi Arabia,ev,,wikipedia,TW,,,,single
 TW,Taiwan,SN,Senegal,vr,,wikipedia,TW,,,,single
 TW,Taiwan,RS,Serbia,vr,,wikipedia,TW,,,,single
-TW,Taiwan,XK,Kosovo,ev,,wikipedia,TW,,,,conflict
+TW,Taiwan,XK,Kosovo,vf,,curated,TW,,,,official
 TW,Taiwan,XN,Northern Cyprus,ev,,wikipedia,TW,,,,single
 TW,Taiwan,SC,Seychelles,ev,,wikipedia,TW,,,,single
 TW,Taiwan,SL,Sierra Leone,ev,,wikipedia,TW,,,,single

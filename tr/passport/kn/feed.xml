@@ -5,8 +5,15 @@
   <link>https://travelnow.info/tr/passport/kn/</link>
   <description>Saint Kitts ve Nevis pasaportuyla giriş kuralı değişen ülkeler. Kamuya açık vize politikası kaynaklarının (çoğunlukla Wikipedia) günlük karşılaştırmasından. Yola çıkmadan önce resmî kaynağa bak.</description>
   <language>tr</language>
-  <lastBuildDate>Thu, 24 Dec 2026 00:00:00 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 28 Dec 2026 00:00:00 GMT</lastBuildDate>
   <atom:link href="https://travelnow.info/tr/passport/kn/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Türkiye: Vize gerekli → e-Vize</title>
+    <link>https://travelnow.info/tr/visa/tr/</link>
+    <guid isPermaLink="false">travelnow-KN-TR-2026-12-28-ev</guid>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+    <description>Saint Kitts ve Nevis pasaportu için Türkiye: önce vize gerekli, şimdi e-Vize. 28 Aralık 2026 tarihli günlük veri kontrolünde görüldü.</description>
+  </item>
   <item>
     <title>Nikaragua: Vizesiz → e-Vize</title>
     <link>https://travelnow.info/tr/visa/ni/</link>

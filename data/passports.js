@@ -29046,6 +29046,7 @@ const RAW_PASSPORTS = {
         "TG",
         7
       ],
+      "TR",
       "UG",
       "AE",
       [
@@ -29142,7 +29143,6 @@ const RAW_PASSPORTS = {
       "NE",
       "ZA",
       "SD",
-      "TR",
       "TM",
       "US",
       "YE",
