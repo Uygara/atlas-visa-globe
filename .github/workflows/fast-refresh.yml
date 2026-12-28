@@ -109,7 +109,7 @@ jobs:
         run: |
           git config user.name "atlas-bot"
           git config user.email "bot@users.noreply.github.com"
-          git add data/passports.js data/passports-snapshot.json data/changelog.js data/source-revisions.json passport/ tr/passport/ visa/ tr/visa/ open-data/ sitemap.xml
+          git add data/passports.js data/passports-snapshot.json data/changelog.js data/source-revisions.json passport/ tr/passport/ visa/ tr/visa/ open-data/ sitemap.xml sitemap-pages.xml
           if git diff --staged --quiet; then echo "No changes."; exit 0; fi
           git commit -m "data: fast refresh $(date -u +%Y-%m-%dT%H:%MZ) (${{ steps.watch.outputs.names }})"
           git stash push --include-untracked -q || true
