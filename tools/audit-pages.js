@@ -17,7 +17,15 @@ function walk(dir, out) {
   return out;
 }
 
+// The same few hundred URLs repeat on every page, so each path is checked on disk once.
+const existsCache = new Map();
 function exists(urlPath) {
+  const key = urlPath.split("#")[0].split("?")[0];
+  if (!existsCache.has(key)) existsCache.set(key, onDisk(key));
+  return existsCache.get(key);
+}
+
+function onDisk(urlPath) {
   const clean = decodeURIComponent(urlPath.split("#")[0].split("?")[0]);
   if (!clean || clean === "/") return true;
   const abs = path.join(ROOT, clean);

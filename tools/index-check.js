@@ -51,17 +51,22 @@ function sample(urls, n) {
   };
   const tok = await token();
   console.log(`index check ${new Date().toISOString().slice(0, 10)} (sample; "Submitted and indexed" = in Google):`);
-  for (const [name, urls] of Object.entries(groups)) {
-    if (!urls.length) continue;
+  const lines = await Promise.all(Object.entries(groups).map(async ([name, urls]) => {
+    if (!urls.length) return "";
     const pick = sample(urls, name.startsWith("pair") ? N : Math.ceil(N / 2));
     const states = {};
-    for (const u of pick) {
-      let st;
-      try { st = await inspect(tok, u); } catch (e) { st = "error"; }
-      states[st] = (states[st] || 0) + 1;
-    }
+    // Six at a time per group: one by one the 80 lookups took minutes; the quota is 600 a minute.
+    const queue = [...pick];
+    await Promise.all(Array.from({ length: 6 }, async () => {
+      for (let u; (u = queue.shift());) {
+        let st;
+        try { st = await inspect(tok, u); } catch (e) { st = "error"; }
+        states[st] = (states[st] || 0) + 1;
+      }
+    }));
     const ok = states["Submitted and indexed"] || 0;
-    console.log(`  ${name}: ${ok}/${pick.length} indexed (${Math.round((100 * ok) / pick.length)}%) of ${urls.length} · ` +
-      Object.entries(states).sort((a, b) => b[1] - a[1]).map(([k, v]) => `${k} ${v}`).join(" · "));
-  }
+    return `  ${name}: ${ok}/${pick.length} indexed (${Math.round((100 * ok) / pick.length)}%) of ${urls.length} · ` +
+      Object.entries(states).sort((a, b) => b[1] - a[1]).map(([k, v]) => `${k} ${v}`).join(" · ");
+  }));
+  lines.filter(Boolean).forEach((l) => console.log(l));
 })().catch((e) => { console.error("index-check failed:", e.message); process.exit(1); });
