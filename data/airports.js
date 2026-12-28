@@ -3707,6 +3707,7 @@ window.AIRPORTS = {
  "XTL":["CA","Tadoule Lake"],
  "XUZ":["CN","Xuzhou"],
  "XWA":["US","Williston"],
+ "XXX":["GL","North Pole"],
  "XYA":["SB","Yandina"],
  "YAA":["CA","Anahim Lake"],
  "YAB":["CA","Arctic Bay"],
