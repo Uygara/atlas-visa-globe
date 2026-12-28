@@ -19,4 +19,6 @@ module.exports = {
   "a09e5000": `6 dk okuma`,
   "4b777feb": `7 dk okuma`,
   "aed747aa": `5 dk okuma`,
+  // alerts link in the "Check it" box of every guide
+  "07df271e": `<a href="/alerts/">Bildirimler</a>: pasaportunla ilgili bir vize kuralı değişince ücretsiz bildirim.`,
 };
