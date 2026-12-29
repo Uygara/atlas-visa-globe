@@ -336,6 +336,39 @@ for (const [codes, status, note] of [
   [["BJ"], "vr", "Visa needed before arrival (Embassy of Grenada in the USA, list of April 2024)."],
 ]) for (const p of codes) (window.STATUS_OVERRIDES[p] = window.STATUS_OVERRIDES[p] || {})["GD"] = { status, days: null, note };
 
+// African passports → Togo: no visa for stays of up to 30 days since 18 May 2026 (Ministry of Security), confirmed by the
+// decree adopted in the Council of Ministers of 26 May 2026. A travel declaration on voyage.gouv.tg is still needed at least
+// 24 hours before arrival. Source: the government's own site, read 2026-12-29 (rule watch issue #144):
+// https://www.republiquetogolaise.tg/gestion-publique/2705-11936-conseil-des-ministres-du-26-mai-2026
+// Left out: passports that were already visa-free (the ECOWAS and AES states, BW, TN and MA).
+for (const p of ("DZ AO BI CF TD KM CG CD DJ EG GQ ER SZ GA KE LS LY MG MR MU MZ NA RW ST SO ZA SS SD TZ UG ZM " +
+  "CM ET MW SC ZW").split(" ")) {
+  (window.STATUS_OVERRIDES[p] = window.STATUS_OVERRIDES[p] || {})["TG"] = {
+    status: "vf", days: 30,
+    note: "Visa-free for up to 30 days (Government of Togo, since 18 May 2026). File the travel declaration on voyage.gouv.tg at least 24 hours before arrival.",
+  };
+}
+
+// Rwanda → Botswana: visa abolition for ordinary passports, signed during the state visit of 6 May 2026. The Botswana
+// government says it takes immediate effect: https://www.gov.bw/botswana-and-rwanda-sign-six-bilateral-agreements
+// Rwanda's foreign ministry confirms that ordinary passports are covered:
+// https://minaffet.gov.rw/updates/news-details/minister-nduhungirehe-co-chairs-2nd-jpcc-between-rwanda-and-botswana
+// Neither page states a stay limit (read 2026-12-29, #144).
+(window.STATUS_OVERRIDES["RW"] = window.STATUS_OVERRIDES["RW"] || {})["BW"] = {
+  status: "vf", days: null,
+  note: "No visa needed since May 2026 (Government of Botswana). The announcement does not state a stay limit.",
+};
+
+// Kosovo, Palestine, Taiwan → Jamaica: "YES - poe, Affidavit of Identity required", poe = visa issued at the port of entry.
+// Foreign ministry country listing, March 2025: https://embwashington.mfaft.gov.jm/pdf/Country-Listing-March-3-2025.pdf
+// (read 2026-12-29, #144). We showed visa required.
+for (const p of ["XK", "PS", "TW"]) {
+  (window.STATUS_OVERRIDES[p] = window.STATUS_OVERRIDES[p] || {})["JM"] = {
+    status: "voa", days: null,
+    note: "Visa issued at the port of entry, with an Affidavit of Identity (Jamaican Ministry of Foreign Affairs, March 2025).",
+  };
+}
+
 // Liechtenstein, Malawi → Eswatini: named under "Nationals of the following countries do not require visas" by the Embassy of
 // Eswatini in Brussels, https://www.eswatini-embassy.eu/practical-information/ (undated, read 2026-12-28, #142). That list is
 // incomplete (no Germany or France), so a country missing from it proves nothing.
