@@ -8,6 +8,30 @@
 
 window.CHANGELOG = [
   {
+    date: "2026-12-29",
+    title: "AU → RU: vr → ev",
+    affects: { dest: "RU", passports: ["AU"] },
+    statusFrom: "vr", statusTo: "ev",
+    detectedAt: "2026-12-29T01:51:46Z",
+    source: {"page":"Visa_requirements_for_Australian_citizens","revid":1393777652,"editedAt":"2026-12-29T01:36:06Z"},
+  },
+  {
+    date: "2026-12-29",
+    title: "MD → ML: vr → ev",
+    affects: { dest: "ML", passports: ["MD"] },
+    statusFrom: "vr", statusTo: "ev",
+    detectedAt: "2026-12-29T01:51:46Z",
+    source: {"page":"Visa_requirements_for_Moldovan_citizens","revid":1393763800,"editedAt":"2026-12-29T00:07:12Z"},
+  },
+  {
+    date: "2026-12-29",
+    title: "UA → ML: vr → ev",
+    affects: { dest: "ML", passports: ["UA"] },
+    statusFrom: "vr", statusTo: "ev",
+    detectedAt: "2026-12-29T01:51:46Z",
+    source: {"page":"Visa_requirements_for_Ukrainian_citizens","revid":1393758720,"editedAt":"2026-12-28T23:16:22Z"},
+  },
+  {
     date: "2026-12-28",
     title: "KN → TR: vr → ev",
     affects: { dest: "TR", passports: ["KN"] },

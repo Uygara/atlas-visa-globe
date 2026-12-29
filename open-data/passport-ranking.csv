@@ -37,7 +37,7 @@ rank,passport_iso2,passport_name,no_advance_visa_count,easy_access_count,idc_cou
 36,CA,Canada,136,194,0,117,4,58,15,11,0
 37,LV,Latvia,136,191,30,91,7,55,8,14,0
 38,IS,Iceland,136,188,30,89,7,52,10,17,0
-39,AU,Australia,135,194,0,113,5,59,17,11,0
+39,AU,Australia,135,195,0,113,5,60,17,10,0
 40,NZ,New Zealand,135,192,0,114,5,57,16,13,0
 41,LI,Liechtenstein,134,190,30,85,7,56,12,15,0
 42,US,United States,132,187,0,117,4,55,11,12,6
@@ -66,7 +66,7 @@ rank,passport_iso2,passport_name,no_advance_visa_count,easy_access_count,idc_cou
 65,TT,Trinidad and Tobago,114,168,0,98,0,54,16,37,0
 66,DM,Dominica,112,166,0,97,0,54,15,39,0
 67,LC,Saint Lucia,111,162,0,95,0,51,16,43,0
-68,UA,Ukraine,109,178,1,91,0,69,17,27,0
+68,UA,Ukraine,109,179,1,91,0,70,17,26,0
 69,SB,Solomon Islands,109,165,0,90,3,56,16,40,0
 70,RS,Serbia,108,171,5,86,0,63,17,34,0
 71,PA,Panama,108,167,0,93,2,59,13,38,0
@@ -82,7 +82,7 @@ rank,passport_iso2,passport_name,no_advance_visa_count,easy_access_count,idc_cou
 81,MH,Marshall Islands,100,161,0,81,2,61,17,44,0
 82,TO,Tonga,99,157,0,83,2,58,14,48,0
 83,MK,North Macedonia,96,163,5,77,0,67,14,42,0
-84,MD,Moldova,96,160,0,80,0,64,16,45,0
+84,MD,Moldova,96,161,0,80,0,65,16,44,0
 85,ME,Montenegro,94,164,5,77,0,70,12,41,0
 86,BA,Bosnia and Herzegovina,94,159,5,75,0,65,14,46,0
 87,NI,Nicaragua,93,160,0,81,0,67,12,45,0
