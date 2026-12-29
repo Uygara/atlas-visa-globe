@@ -74,6 +74,8 @@ EN in those four (engine ready — just add dict entries).
 
 ## What we did this arc, and how
 
+- **Round 59 (2026-12-29: rule watch triage #146):** no data change. Mali and Niger edits match what we publish. Congo (law 23-2026, ETA for
+  Africans) and Chad (visa waiver for Africans) both start on 1 Jan 2027 and wait in TODO.md for an official text.
 - **Round 58 (2026-12-29: rule watch triage #144):** Togo is visa-free for all African passports since 18 May 2026 (decree of 26 May,
   republiquetogolaise.tg): 36 answers moved from eVisa or on arrival to visa-free, 30 days, with a travel declaration 24 hours ahead. We had
   missed it for seven months because most of Wikipedia's passport pages were not updated. RW→BW visa-free (gov.bw). XK, PS, TW→JM on arrival.
