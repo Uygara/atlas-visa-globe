@@ -247,7 +247,7 @@ AE,United Arab Emirates,CD,Democratic Republic of the Congo,ev,7,wikipedia,AE,,,
 AE,United Arab Emirates,CR,Costa Rica,vf,90,wikipedia,AE,,,,agree
 AE,United Arab Emirates,CI,Côte d'Ivoire,ev,90,wikipedia,AE,,,,single
 AE,United Arab Emirates,HR,Croatia,vf,90,wikipedia,AE,,,,official
-AE,United Arab Emirates,CU,Cuba,vf,90,wikipedia,AE,,,,agree
+AE,United Arab Emirates,CU,Cuba,vf,90,wikipedia,AE,,,,single
 AE,United Arab Emirates,CY,Cyprus,vf,90,wikipedia,AE,,,,single
 AE,United Arab Emirates,CZ,Czech Republic,vf,90,wikipedia,AE,,,,official
 AE,United Arab Emirates,DK,Denmark,vf,90,wikipedia,AE,,,,official
@@ -330,7 +330,7 @@ AE,United Arab Emirates,NP,Nepal,ev,90,wikipedia,AE,,,,single
 AE,United Arab Emirates,NL,Netherlands,vf,90,wikipedia,AE,,,,official
 AE,United Arab Emirates,NZ,New Zealand,eta,90,wikipedia,AE,,,,official
 AE,United Arab Emirates,NI,Nicaragua,ev,,wikipedia,AE,,,,single
-AE,United Arab Emirates,NE,Niger,voa,,wikipedia,AE,,,,single
+AE,United Arab Emirates,NE,Niger,voa,,wikipedia,AE,,,,agree
 AE,United Arab Emirates,NG,Nigeria,ev,30,wikipedia,AE,,,,single
 AE,United Arab Emirates,MK,North Macedonia,vf,90,wikipedia,AE,,,,agree
 AE,United Arab Emirates,NO,Norway,vf,90,wikipedia,AE,,,,official
@@ -24027,7 +24027,7 @@ MN,Mongolia,CD,Democratic Republic of the Congo,ev,7,wikipedia,MN,,,,single
 MN,Mongolia,CR,Costa Rica,vr,,wikipedia,MN,,,,single
 MN,Mongolia,CI,Côte d'Ivoire,ev,90,wikipedia,MN,,,,single
 MN,Mongolia,HR,Croatia,vr,,wikipedia,MN,,,,official
-MN,Mongolia,CU,Cuba,vf,30,wikipedia,MN,,,,single
+MN,Mongolia,CU,Cuba,vf,30,wikipedia,MN,,,,agree
 MN,Mongolia,CY,Cyprus,vr,,wikipedia,MN,,,,single
 MN,Mongolia,CZ,Czech Republic,vr,,wikipedia,MN,,,,official
 MN,Mongolia,DK,Denmark,vr,,wikipedia,MN,,,,official
@@ -31060,7 +31060,7 @@ RW,Rwanda,MG,Madagascar,ev,90,wikipedia,RW,,,,single
 RW,Rwanda,MW,Malawi,ev,30,wikipedia,RW,,,,single
 RW,Rwanda,MY,Malaysia,ev,14,wikipedia,RW,,,,single
 RW,Rwanda,MV,Maldives,voa,30,wikipedia,RW,,,2023-05-05,single
-RW,Rwanda,ML,Mali,voa,90,wikipedia,RW,,,,single
+RW,Rwanda,ML,Mali,voa,90,wikipedia,RW,,,,agree
 RW,Rwanda,MT,Malta,vr,,wikipedia,RW,,,,official
 RW,Rwanda,MH,Marshall Islands,vr,,wikipedia,RW,,,,single
 RW,Rwanda,MR,Mauritania,ev,,wikipedia,RW,,,,single
