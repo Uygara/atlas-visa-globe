@@ -74,6 +74,9 @@ EN in those four (engine ready — just add dict entries).
 
 ## What we did this arc, and how
 
+- **Round 58 (2026-12-29: rule watch triage #144):** Togo is visa-free for all African passports since 18 May 2026 (decree of 26 May,
+  republiquetogolaise.tg): 36 answers moved from eVisa or on arrival to visa-free, 30 days, with a travel declaration 24 hours ahead. We had
+  missed it for seven months because most of Wikipedia's passport pages were not updated. RW→BW visa-free (gov.bw). XK, PS, TW→JM on arrival.
 - **Round 57 (2026-12-28: autopilot run 8):** passport pages show the country list right after the numbers, each country links to its
   page, and the last rule changes appear with dates. Guides link to alerts. The daily jobs committed only sitemap.xml while Google
   reads only sitemap-pages.xml; both are committed now. Generated passport pages need the pair list first (scripts/pair-pages.js pairList).
