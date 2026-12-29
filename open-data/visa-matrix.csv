@@ -257,7 +257,7 @@ AE,United Arab Emirates,DO,Dominican Republic,vf,90,wikipedia,AE,,,,agree
 AE,United Arab Emirates,EC,Ecuador,vf,90,wikipedia,AE,,,,single
 AE,United Arab Emirates,EG,Egypt,vf,90,wikipedia,AE,,,,single
 AE,United Arab Emirates,SV,El Salvador,vf,90,wikipedia,AE,,,,single
-AE,United Arab Emirates,GQ,Equatorial Guinea,ev,,wikipedia,AE,,,,single
+AE,United Arab Emirates,GQ,Equatorial Guinea,ev,,wikipedia,AE,,,,conflict
 AE,United Arab Emirates,ER,Eritrea,vr,,wikipedia,AE,,,,single
 AE,United Arab Emirates,EE,Estonia,vf,90,wikipedia,AE,,,,official
 AE,United Arab Emirates,SZ,Eswatini,vf,30,wikipedia,AE,,,,agree
@@ -1405,7 +1405,7 @@ AO,Angola,TJ,Tajikistan,ev,45,wikipedia,AO,,,,single
 AO,Angola,TZ,Tanzania,vf,90,wikipedia,AO,,,,agree
 AO,Angola,TH,Thailand,ev,,wikipedia,AO,,,,official
 AO,Angola,TL,Timor-Leste,voa,30,wikipedia,AO,,,,single
-AO,Angola,TG,Togo,ev,15,wikipedia,AO,,,,single
+AO,Angola,TG,Togo,vf,30,curated,AO,,,,official
 AO,Angola,TO,Tonga,vr,,wikipedia,AO,,,,single
 AO,Angola,TT,Trinidad and Tobago,vr,,wikipedia,AO,,,,single
 AO,Angola,TN,Tunisia,vf,90,wikipedia,AO,,,,agree
@@ -2511,7 +2511,7 @@ BB,Barbados,DO,Dominican Republic,vf,30,wikipedia,BB,,,,agree
 BB,Barbados,EC,Ecuador,vf,90,wikipedia,BB,,,,single
 BB,Barbados,EG,Egypt,voa,30,wikipedia,BB,,,,single
 BB,Barbados,SV,El Salvador,vf,180,wikipedia,BB,,,,single
-BB,Barbados,GQ,Equatorial Guinea,vf,90,wikipedia,BB,,,,single
+BB,Barbados,GQ,Equatorial Guinea,vf,90,wikipedia,BB,,,,agree
 BB,Barbados,ER,Eritrea,vr,,wikipedia,BB,,,,single
 BB,Barbados,EE,Estonia,vf,90,wikipedia,BB,,,,official
 BB,Barbados,SZ,Eswatini,vf,30,wikipedia,BB,,,,agree
@@ -3865,7 +3865,7 @@ BI,Burundi,TJ,Tajikistan,ev,,wikipedia,BI,,,,single
 BI,Burundi,TZ,Tanzania,vf,90,wikipedia,BI,,,,agree
 BI,Burundi,TH,Thailand,ev,,wikipedia,BI,,,,official
 BI,Burundi,TL,Timor-Leste,voa,30,wikipedia,BI,,,,single
-BI,Burundi,TG,Togo,ev,15,wikipedia,BI,,,,single
+BI,Burundi,TG,Togo,vf,30,curated,BI,,,,official
 BI,Burundi,TO,Tonga,vr,,wikipedia,BI,,,,single
 BI,Burundi,TT,Trinidad and Tobago,vr,,wikipedia,BI,,,,single
 BI,Burundi,TN,Tunisia,vr,,wikipedia,BI,,,,single
@@ -6120,7 +6120,7 @@ CD,Democratic Republic of the Congo,TJ,Tajikistan,vr,,wikipedia,CD,,,,single
 CD,Democratic Republic of the Congo,TZ,Tanzania,vf,,wikipedia,CD,,,,single
 CD,Democratic Republic of the Congo,TH,Thailand,vr,,wikipedia,CD,,,,official
 CD,Democratic Republic of the Congo,TL,Timor-Leste,voa,30,wikipedia,CD,,,,single
-CD,Democratic Republic of the Congo,TG,Togo,ev,15,wikipedia,CD,,,,single
+CD,Democratic Republic of the Congo,TG,Togo,vf,30,curated,CD,,,,official
 CD,Democratic Republic of the Congo,TO,Tonga,vr,,wikipedia,CD,,,,single
 CD,Democratic Republic of the Congo,TT,Trinidad and Tobago,ev,90,wikipedia,CD,,,,single
 CD,Democratic Republic of the Congo,TN,Tunisia,vr,,wikipedia,CD,,,,single
@@ -6201,7 +6201,7 @@ CF,Central African Republic,DO,Dominican Republic,vr,,wikipedia,CF,,,,single
 CF,Central African Republic,EC,Ecuador,vf,90,wikipedia,CF,,,,single
 CF,Central African Republic,EG,Egypt,vr,,wikipedia,CF,,,,single
 CF,Central African Republic,SV,El Salvador,ev,,wikipedia,CF,,,,single
-CF,Central African Republic,GQ,Equatorial Guinea,vf,90,wikipedia,CF,,,,single
+CF,Central African Republic,GQ,Equatorial Guinea,vf,90,wikipedia,CF,,,,agree
 CF,Central African Republic,ER,Eritrea,vr,,wikipedia,CF,,,,single
 CF,Central African Republic,EE,Estonia,vr,,wikipedia,CF,,,,official
 CF,Central African Republic,SZ,Eswatini,vr,,wikipedia,CF,,,,single
@@ -6325,7 +6325,7 @@ CF,Central African Republic,TJ,Tajikistan,ev,,wikipedia,CF,,,,single
 CF,Central African Republic,TZ,Tanzania,ev,90,wikipedia,CF,,,,single
 CF,Central African Republic,TH,Thailand,ev,,wikipedia,CF,,,,official
 CF,Central African Republic,TL,Timor-Leste,voa,30,wikipedia,CF,,,,single
-CF,Central African Republic,TG,Togo,ev,15,wikipedia,CF,,,,single
+CF,Central African Republic,TG,Togo,vf,30,curated,CF,,,,official
 CF,Central African Republic,TO,Tonga,vr,,wikipedia,CF,,,,single
 CF,Central African Republic,TT,Trinidad and Tobago,vr,,wikipedia,CF,,,,single
 CF,Central African Republic,TN,Tunisia,vr,,wikipedia,CF,,,,single
@@ -6406,7 +6406,7 @@ CG,Republic of the Congo,DO,Dominican Republic,vr,,wikipedia,CG,,,,single
 CG,Republic of the Congo,EC,Ecuador,ev,,wikipedia,CG,,,,single
 CG,Republic of the Congo,EG,Egypt,vr,,wikipedia,CG,,,,single
 CG,Republic of the Congo,SV,El Salvador,ev,,wikipedia,CG,,,,single
-CG,Republic of the Congo,GQ,Equatorial Guinea,vf,90,wikipedia,CG,,,,single
+CG,Republic of the Congo,GQ,Equatorial Guinea,vf,90,wikipedia,CG,,,,agree
 CG,Republic of the Congo,ER,Eritrea,vr,,wikipedia,CG,,,,single
 CG,Republic of the Congo,EE,Estonia,vr,,wikipedia,CG,,,,official
 CG,Republic of the Congo,SZ,Eswatini,vr,,wikipedia,CG,,,,single
@@ -6530,7 +6530,7 @@ CG,Republic of the Congo,TJ,Tajikistan,ev,,wikipedia,CG,,,,single
 CG,Republic of the Congo,TZ,Tanzania,ev,90,wikipedia,CG,,,,single
 CG,Republic of the Congo,TH,Thailand,ev,,wikipedia,CG,,,,official
 CG,Republic of the Congo,TL,Timor-Leste,voa,30,wikipedia,CG,,,,single
-CG,Republic of the Congo,TG,Togo,ev,15,wikipedia,CG,,,,single
+CG,Republic of the Congo,TG,Togo,vf,30,curated,CG,,,,official
 CG,Republic of the Congo,TO,Tonga,vr,,wikipedia,CG,,,,single
 CG,Republic of the Congo,TT,Trinidad and Tobago,vr,,wikipedia,CG,,,,single
 CG,Republic of the Congo,TN,Tunisia,vr,,wikipedia,CG,,,,single
@@ -7226,7 +7226,7 @@ CM,Cameroon,DO,Dominican Republic,vr,,wikipedia,CM,,,,single
 CM,Cameroon,EC,Ecuador,ev,90,wikipedia,CM,,,,single
 CM,Cameroon,EG,Egypt,vr,,wikipedia,CM,,,,single
 CM,Cameroon,SV,El Salvador,ev,,wikipedia,CM,,,,single
-CM,Cameroon,GQ,Equatorial Guinea,vf,90,wikipedia,CM,,,,single
+CM,Cameroon,GQ,Equatorial Guinea,vf,90,wikipedia,CM,,,,agree
 CM,Cameroon,ER,Eritrea,vr,,wikipedia,CM,,,,single
 CM,Cameroon,EE,Estonia,vr,,wikipedia,CM,,,,official
 CM,Cameroon,SZ,Eswatini,vr,,wikipedia,CM,,,,single
@@ -7279,7 +7279,7 @@ CM,Cameroon,MG,Madagascar,ev,90,wikipedia,CM,,,,single
 CM,Cameroon,MW,Malawi,ev,90,wikipedia,CM,,,,single
 CM,Cameroon,MY,Malaysia,ev,14,wikipedia,CM,,,,single
 CM,Cameroon,MV,Maldives,voa,30,wikipedia,CM,,,,single
-CM,Cameroon,ML,Mali,vf,90,wikipedia,CM,,,,single
+CM,Cameroon,ML,Mali,vf,90,wikipedia,CM,,,,agree
 CM,Cameroon,MT,Malta,vr,,wikipedia,CM,,,,official
 CM,Cameroon,MH,Marshall Islands,vr,,wikipedia,CM,,,,single
 CM,Cameroon,MR,Mauritania,ev,,wikipedia,CM,,,,single
@@ -7350,7 +7350,7 @@ CM,Cameroon,TJ,Tajikistan,ev,45,wikipedia,CM,,,,single
 CM,Cameroon,TZ,Tanzania,ev,90,wikipedia,CM,,,,single
 CM,Cameroon,TH,Thailand,ev,60,wikipedia,CM,,,,official
 CM,Cameroon,TL,Timor-Leste,voa,30,wikipedia,CM,,,,single
-CM,Cameroon,TG,Togo,voa,15,wikipedia,CM,,,,single
+CM,Cameroon,TG,Togo,vf,30,curated,CM,,,,official
 CM,Cameroon,TO,Tonga,vr,,wikipedia,CM,,,,single
 CM,Cameroon,TT,Trinidad and Tobago,vr,,wikipedia,CM,,,,single
 CM,Cameroon,TN,Tunisia,vr,,wikipedia,CM,,,,single
@@ -9195,7 +9195,7 @@ DJ,Djibouti,TJ,Tajikistan,ev,45,wikipedia,DJ,,,,single
 DJ,Djibouti,TZ,Tanzania,vf,,wikipedia,DJ,,,,single
 DJ,Djibouti,TH,Thailand,ev,,wikipedia,DJ,,,,official
 DJ,Djibouti,TL,Timor-Leste,voa,30,wikipedia,DJ,,,,single
-DJ,Djibouti,TG,Togo,ev,15,wikipedia,DJ,,,,single
+DJ,Djibouti,TG,Togo,vf,30,curated,DJ,,,,official
 DJ,Djibouti,TO,Tonga,vr,,wikipedia,DJ,,,,single
 DJ,Djibouti,TT,Trinidad and Tobago,ev,,wikipedia,DJ,,,,single
 DJ,Djibouti,TN,Tunisia,vr,,wikipedia,DJ,,,,single
@@ -10015,7 +10015,7 @@ DZ,Algeria,TJ,Tajikistan,ev,60,wikipedia,DZ,,,,single
 DZ,Algeria,TZ,Tanzania,ev,90,wikipedia,DZ,,,,single
 DZ,Algeria,TH,Thailand,ev,60,wikipedia,DZ,,,,official
 DZ,Algeria,TL,Timor-Leste,voa,30,wikipedia,DZ,,,,single
-DZ,Algeria,TG,Togo,ev,15,wikipedia,DZ,,,,single
+DZ,Algeria,TG,Togo,vf,30,curated,DZ,,,,official
 DZ,Algeria,TO,Tonga,vr,,wikipedia,DZ,,,,single
 DZ,Algeria,TT,Trinidad and Tobago,ev,,wikipedia,DZ,,,,single
 DZ,Algeria,TN,Tunisia,vf,90,wikipedia,DZ,,,,agree
@@ -10630,7 +10630,7 @@ EG,Egypt,TJ,Tajikistan,ev,60,wikipedia,EG,,,,single
 EG,Egypt,TZ,Tanzania,ev,90,wikipedia,EG,,,,single
 EG,Egypt,TH,Thailand,ev,60,wikipedia,EG,,,,official
 EG,Egypt,TL,Timor-Leste,voa,30,wikipedia,EG,,,,single
-EG,Egypt,TG,Togo,ev,15,wikipedia,EG,,,,single
+EG,Egypt,TG,Togo,vf,30,curated,EG,,,,official
 EG,Egypt,TO,Tonga,vr,,wikipedia,EG,,,,single
 EG,Egypt,TT,Trinidad and Tobago,ev,90,wikipedia,EG,,,,single
 EG,Egypt,TN,Tunisia,voa,,wikipedia,EG,,,,single
@@ -10835,7 +10835,7 @@ ER,Eritrea,TJ,Tajikistan,ev,,wikipedia,ER,,,,single
 ER,Eritrea,TZ,Tanzania,ev,,wikipedia,ER,,,,single
 ER,Eritrea,TH,Thailand,ev,,wikipedia,ER,,,,official
 ER,Eritrea,TL,Timor-Leste,voa,30,wikipedia,ER,,,,single
-ER,Eritrea,TG,Togo,ev,15,wikipedia,ER,,,,single
+ER,Eritrea,TG,Togo,vf,30,curated,ER,,,,official
 ER,Eritrea,TO,Tonga,vr,,wikipedia,ER,,,,single
 ER,Eritrea,TT,Trinidad and Tobago,vr,,wikipedia,ER,,,,single
 ER,Eritrea,TN,Tunisia,vr,,wikipedia,ER,,,,single
@@ -11245,7 +11245,7 @@ ET,Ethiopia,TJ,Tajikistan,ev,,wikipedia,ET,,,,single
 ET,Ethiopia,TZ,Tanzania,ev,,wikipedia,ET,,,,single
 ET,Ethiopia,TH,Thailand,ev,,wikipedia,ET,,,,official
 ET,Ethiopia,TL,Timor-Leste,voa,30,wikipedia,ET,,,,single
-ET,Ethiopia,TG,Togo,voa,15,wikipedia,ET,,,,single
+ET,Ethiopia,TG,Togo,vf,30,curated,ET,,,,official
 ET,Ethiopia,TO,Tonga,vr,,wikipedia,ET,,,,single
 ET,Ethiopia,TT,Trinidad and Tobago,vr,,wikipedia,ET,,,,single
 ET,Ethiopia,TN,Tunisia,vr,,wikipedia,ET,,,,single
@@ -12147,7 +12147,7 @@ GA,Gabon,DO,Dominican Republic,vr,,wikipedia,GA,,,,single
 GA,Gabon,EC,Ecuador,vf,90,wikipedia,GA,,,,single
 GA,Gabon,EG,Egypt,vr,,wikipedia,GA,,,,single
 GA,Gabon,SV,El Salvador,vr,,wikipedia,GA,,,,single
-GA,Gabon,GQ,Equatorial Guinea,vf,90,wikipedia,GA,,,,single
+GA,Gabon,GQ,Equatorial Guinea,vf,90,wikipedia,GA,,,,agree
 GA,Gabon,ER,Eritrea,vr,,wikipedia,GA,,,,single
 GA,Gabon,EE,Estonia,vr,,wikipedia,GA,,,,official
 GA,Gabon,SZ,Eswatini,vr,,wikipedia,GA,,,,single
@@ -12270,7 +12270,7 @@ GA,Gabon,TJ,Tajikistan,vr,,wikipedia,GA,,,,single
 GA,Gabon,TZ,Tanzania,ev,90,wikipedia,GA,,,,single
 GA,Gabon,TH,Thailand,vr,,wikipedia,GA,,,,official
 GA,Gabon,TL,Timor-Leste,voa,30,wikipedia,GA,,,,single
-GA,Gabon,TG,Togo,ev,15,wikipedia,GA,,,,single
+GA,Gabon,TG,Togo,vf,30,curated,GA,,,,official
 GA,Gabon,TO,Tonga,vr,,wikipedia,GA,,,,single
 GA,Gabon,TT,Trinidad and Tobago,vr,,wikipedia,GA,,,,single
 GA,Gabon,TN,Tunisia,vf,90,wikipedia,GA,,,,agree
@@ -13705,7 +13705,7 @@ GQ,Equatorial Guinea,TJ,Tajikistan,ev,,wikipedia,GQ,,,,single
 GQ,Equatorial Guinea,TZ,Tanzania,vf,90,wikipedia,GQ,,,,single
 GQ,Equatorial Guinea,TH,Thailand,ev,,wikipedia,GQ,,,,official
 GQ,Equatorial Guinea,TL,Timor-Leste,voa,30,wikipedia,GQ,,,,single
-GQ,Equatorial Guinea,TG,Togo,ev,15,wikipedia,GQ,,,,single
+GQ,Equatorial Guinea,TG,Togo,vf,30,curated,GQ,,,,official
 GQ,Equatorial Guinea,TO,Tonga,vr,,wikipedia,GQ,,,,single
 GQ,Equatorial Guinea,TT,Trinidad and Tobago,vr,,wikipedia,GQ,,,,single
 GQ,Equatorial Guinea,TN,Tunisia,vf,90,wikipedia,GQ,,,,agree
@@ -18010,7 +18010,7 @@ KE,Kenya,TJ,Tajikistan,ev,,wikipedia,KE,,,,single
 KE,Kenya,TZ,Tanzania,vf,90,wikipedia,KE,,,,agree
 KE,Kenya,TH,Thailand,ev,,wikipedia,KE,,,,official
 KE,Kenya,TL,Timor-Leste,voa,30,wikipedia,KE,,,,single
-KE,Kenya,TG,Togo,ev,15,wikipedia,KE,,,,single
+KE,Kenya,TG,Togo,vf,30,curated,KE,,,,official
 KE,Kenya,TO,Tonga,vr,,wikipedia,KE,,,,single
 KE,Kenya,TT,Trinidad and Tobago,vf,,wikipedia,KE,,,,single
 KE,Kenya,TN,Tunisia,vr,,wikipedia,KE,,,,single
@@ -18830,7 +18830,7 @@ KM,Comoros,TJ,Tajikistan,vr,,wikipedia,KM,,,,single
 KM,Comoros,TZ,Tanzania,ev,90,wikipedia,KM,,,,single
 KM,Comoros,TH,Thailand,ev,,wikipedia,KM,,,,official
 KM,Comoros,TL,Timor-Leste,voa,30,wikipedia,KM,,,,single
-KM,Comoros,TG,Togo,ev,15,wikipedia,KM,,,,single
+KM,Comoros,TG,Togo,vf,30,curated,KM,,,,official
 KM,Comoros,TO,Tonga,vr,,wikipedia,KM,,,,single
 KM,Comoros,TT,Trinidad and Tobago,vr,,wikipedia,KM,,,,single
 KM,Comoros,TN,Tunisia,vf,90,wikipedia,KM,,,,single
@@ -21290,7 +21290,7 @@ LS,Lesotho,TJ,Tajikistan,ev,45,wikipedia,LS,,,,single
 LS,Lesotho,TZ,Tanzania,vf,90,wikipedia,LS,,,,agree
 LS,Lesotho,TH,Thailand,ev,60,wikipedia,LS,,,,official
 LS,Lesotho,TL,Timor-Leste,voa,30,wikipedia,LS,,,,single
-LS,Lesotho,TG,Togo,ev,15,wikipedia,LS,,,,single
+LS,Lesotho,TG,Togo,vf,30,curated,LS,,,,official
 LS,Lesotho,TO,Tonga,vr,,wikipedia,LS,,,,single
 LS,Lesotho,TT,Trinidad and Tobago,vf,,wikipedia,LS,,,,single
 LS,Lesotho,TN,Tunisia,vr,,wikipedia,LS,,,,single
@@ -22110,7 +22110,7 @@ LY,Libya,TJ,Tajikistan,ev,,wikipedia,LY,,,,single
 LY,Libya,TZ,Tanzania,ev,90,wikipedia,LY,,,,single
 LY,Libya,TH,Thailand,ev,60,wikipedia,LY,,,,official
 LY,Libya,TL,Timor-Leste,voa,30,wikipedia,LY,,,,single
-LY,Libya,TG,Togo,ev,15,wikipedia,LY,,,,single
+LY,Libya,TG,Togo,vf,30,curated,LY,,,,official
 LY,Libya,TO,Tonga,vr,,wikipedia,LY,,,,single
 LY,Libya,TT,Trinidad and Tobago,ev,,wikipedia,LY,,,,single
 LY,Libya,TN,Tunisia,vf,90,wikipedia,LY,,,,agree
@@ -23135,7 +23135,7 @@ MG,Madagascar,TJ,Tajikistan,ev,14,wikipedia,MG,,,,single
 MG,Madagascar,TZ,Tanzania,vf,90,wikipedia,MG,,,,agree
 MG,Madagascar,TH,Thailand,ev,60,wikipedia,MG,,,,official
 MG,Madagascar,TL,Timor-Leste,voa,30,wikipedia,MG,,,,single
-MG,Madagascar,TG,Togo,ev,15,wikipedia,MG,,,,single
+MG,Madagascar,TG,Togo,vf,30,curated,MG,,,,official
 MG,Madagascar,TO,Tonga,vr,,wikipedia,MG,,,,single
 MG,Madagascar,TT,Trinidad and Tobago,ev,90,wikipedia,MG,,,,single
 MG,Madagascar,TN,Tunisia,vr,,wikipedia,MG,,,,single
@@ -24570,7 +24570,7 @@ MR,Mauritania,TJ,Tajikistan,ev,45,wikipedia,MR,,,,single
 MR,Mauritania,TZ,Tanzania,ev,,wikipedia,MR,,,,single
 MR,Mauritania,TH,Thailand,ev,,wikipedia,MR,,,,official
 MR,Mauritania,TL,Timor-Leste,voa,30,wikipedia,MR,,,,single
-MR,Mauritania,TG,Togo,ev,15,wikipedia,MR,,,,single
+MR,Mauritania,TG,Togo,vf,30,curated,MR,,,,official
 MR,Mauritania,TO,Tonga,vr,,wikipedia,MR,,,,single
 MR,Mauritania,TT,Trinidad and Tobago,vr,,wikipedia,MR,,,,single
 MR,Mauritania,TN,Tunisia,vf,,wikipedia,MR,,,,agree
@@ -24980,7 +24980,7 @@ MU,Mauritius,TJ,Tajikistan,ev,45,wikipedia,MU,,,,single
 MU,Mauritius,TZ,Tanzania,vf,90,wikipedia,MU,,,,agree
 MU,Mauritius,TH,Thailand,vf,15,wikipedia,MU,,,,official
 MU,Mauritius,TL,Timor-Leste,voa,30,wikipedia,MU,,,,single
-MU,Mauritius,TG,Togo,ev,15,wikipedia,MU,,,,single
+MU,Mauritius,TG,Togo,vf,30,curated,MU,,,,official
 MU,Mauritius,TO,Tonga,vr,,wikipedia,MU,,,,single
 MU,Mauritius,TT,Trinidad and Tobago,vf,90,wikipedia,MU,,,,single
 MU,Mauritius,TN,Tunisia,vf,90,wikipedia,MU,,,,agree
@@ -25390,7 +25390,7 @@ MW,Malawi,TJ,Tajikistan,ev,,wikipedia,MW,,,,single
 MW,Malawi,TZ,Tanzania,vf,90,wikipedia,MW,,,,agree
 MW,Malawi,TH,Thailand,ev,,wikipedia,MW,,,,official
 MW,Malawi,TL,Timor-Leste,voa,30,wikipedia,MW,,,,single
-MW,Malawi,TG,Togo,voa,7,wikipedia,MW,,,,single
+MW,Malawi,TG,Togo,vf,30,curated,MW,,,,official
 MW,Malawi,TO,Tonga,vr,,wikipedia,MW,,,,single
 MW,Malawi,TT,Trinidad and Tobago,vf,,wikipedia,MW,,,,single
 MW,Malawi,TN,Tunisia,vr,,wikipedia,MW,,,,single
@@ -26005,7 +26005,7 @@ MZ,Mozambique,TJ,Tajikistan,ev,60,wikipedia,MZ,,,,single
 MZ,Mozambique,TZ,Tanzania,vf,90,wikipedia,MZ,,,,agree
 MZ,Mozambique,TH,Thailand,ev,60,wikipedia,MZ,,,,official
 MZ,Mozambique,TL,Timor-Leste,voa,30,wikipedia,MZ,,,,single
-MZ,Mozambique,TG,Togo,ev,15,wikipedia,MZ,,,,single
+MZ,Mozambique,TG,Togo,vf,30,curated,MZ,,,,official
 MZ,Mozambique,TO,Tonga,vr,,wikipedia,MZ,,,,single
 MZ,Mozambique,TT,Trinidad and Tobago,ev,90,wikipedia,MZ,,,,single
 MZ,Mozambique,TN,Tunisia,vr,,wikipedia,MZ,,,,single
@@ -26210,7 +26210,7 @@ NA,Namibia,TJ,Tajikistan,ev,,wikipedia,NA,,,,single
 NA,Namibia,TZ,Tanzania,vf,90,wikipedia,NA,,,,agree
 NA,Namibia,TH,Thailand,ev,15,wikipedia,NA,,,,official
 NA,Namibia,TL,Timor-Leste,voa,30,wikipedia,NA,,,,single
-NA,Namibia,TG,Togo,ev,15,wikipedia,NA,,,,single
+NA,Namibia,TG,Togo,vf,30,curated,NA,,,,official
 NA,Namibia,TO,Tonga,vr,,wikipedia,NA,,,,single
 NA,Namibia,TT,Trinidad and Tobago,vf,,wikipedia,NA,,,,single
 NA,Namibia,TN,Tunisia,vf,90,wikipedia,NA,,,,agree
@@ -29397,7 +29397,7 @@ PS,Palestine,IQ,Iraq,ev,30,wikipedia,PS,,,,single
 PS,Palestine,IE,Ireland,vr,,wikipedia,PS,,,,single
 PS,Palestine,IL,Israel,vr,,wikipedia,PS,,,,single
 PS,Palestine,IT,Italy,vr,,wikipedia,PS,,,,official
-PS,Palestine,JM,Jamaica,vr,,wikipedia,PS,,,,single
+PS,Palestine,JM,Jamaica,voa,,curated,PS,,,,official
 PS,Palestine,JP,Japan,vr,,wikipedia,PS,,,,official
 PS,Palestine,JO,Jordan,vf,30,wikipedia,PS,,,,agree
 PS,Palestine,KZ,Kazakhstan,ev,,wikipedia,PS,,,,single
@@ -30976,7 +30976,7 @@ RW,Rwanda,BJ,Benin,vf,90,wikipedia,RW,,,,single
 RW,Rwanda,BT,Bhutan,ev,90,wikipedia,RW,,,,single
 RW,Rwanda,BO,Bolivia,ev,90,wikipedia,RW,,,,single
 RW,Rwanda,BA,Bosnia and Herzegovina,ev,,wikipedia,RW,,,,single
-RW,Rwanda,BW,Botswana,ev,,wikipedia,RW,,,,conflict
+RW,Rwanda,BW,Botswana,vf,,curated,RW,,,,official
 RW,Rwanda,BR,Brazil,vr,,wikipedia,RW,,,,single
 RW,Rwanda,BN,Brunei,vr,,wikipedia,RW,,,,single
 RW,Rwanda,BG,Bulgaria,vr,,wikipedia,RW,,,,official
@@ -31130,7 +31130,7 @@ RW,Rwanda,TJ,Tajikistan,vr,,wikipedia,RW,,,,single
 RW,Rwanda,TZ,Tanzania,vf,90,wikipedia,RW,,,,agree
 RW,Rwanda,TH,Thailand,ev,,wikipedia,RW,,,,official
 RW,Rwanda,TL,Timor-Leste,voa,30,wikipedia,RW,,,,single
-RW,Rwanda,TG,Togo,ev,15,wikipedia,RW,,,,single
+RW,Rwanda,TG,Togo,vf,30,curated,RW,,,,official
 RW,Rwanda,TO,Tonga,vr,,wikipedia,RW,,,,single
 RW,Rwanda,TT,Trinidad and Tobago,ev,,wikipedia,RW,,,,single
 RW,Rwanda,TN,Tunisia,vr,,wikipedia,RW,,,,single
@@ -31745,7 +31745,7 @@ SC,Seychelles,TJ,Tajikistan,ev,45,wikipedia,SC,,,2026-09,single
 SC,Seychelles,TZ,Tanzania,vf,90,wikipedia,SC,,,,agree
 SC,Seychelles,TH,Thailand,vf,15,curated,SC,,,,official
 SC,Seychelles,TL,Timor-Leste,voa,30,wikipedia,SC,,,,single
-SC,Seychelles,TG,Togo,voa,7,wikipedia,SC,,,,single
+SC,Seychelles,TG,Togo,vf,30,curated,SC,,,,official
 SC,Seychelles,TO,Tonga,voa,31,wikipedia,SC,,,,agree
 SC,Seychelles,TT,Trinidad and Tobago,vf,90,wikipedia,SC,,,,single
 SC,Seychelles,TN,Tunisia,vf,90,wikipedia,SC,,,,agree
@@ -31950,7 +31950,7 @@ SD,Sudan,TJ,Tajikistan,vr,,wikipedia,SD,,,,single
 SD,Sudan,TZ,Tanzania,ev,,wikipedia,SD,,,,single
 SD,Sudan,TH,Thailand,ev,,wikipedia,SD,,,,official
 SD,Sudan,TL,Timor-Leste,voa,30,wikipedia,SD,,,,single
-SD,Sudan,TG,Togo,ev,15,wikipedia,SD,,,,single
+SD,Sudan,TG,Togo,vf,30,curated,SD,,,,official
 SD,Sudan,TO,Tonga,vr,,wikipedia,SD,,,,single
 SD,Sudan,TT,Trinidad and Tobago,ev,,wikipedia,SD,,,,single
 SD,Sudan,TN,Tunisia,vr,,wikipedia,SD,,,,single
@@ -33590,7 +33590,7 @@ SO,Somalia,TJ,Tajikistan,vr,,wikipedia,SO,,,,single
 SO,Somalia,TZ,Tanzania,ev,,wikipedia,SO,,,,single
 SO,Somalia,TH,Thailand,ev,,wikipedia,SO,,,,official
 SO,Somalia,TL,Timor-Leste,voa,30,wikipedia,SO,,,,single
-SO,Somalia,TG,Togo,ev,15,wikipedia,SO,,,,single
+SO,Somalia,TG,Togo,vf,30,curated,SO,,,,official
 SO,Somalia,TO,Tonga,vr,,wikipedia,SO,,,,single
 SO,Somalia,TT,Trinidad and Tobago,vr,,wikipedia,SO,,,,single
 SO,Somalia,TN,Tunisia,vr,,wikipedia,SO,,,,single
@@ -34000,7 +34000,7 @@ SS,South Sudan,TJ,Tajikistan,vr,,wikipedia,SS,,,,single
 SS,South Sudan,TZ,Tanzania,vf,90,wikipedia,SS,,,,agree
 SS,South Sudan,TH,Thailand,vr,,wikipedia,SS,,,,official
 SS,South Sudan,TL,Timor-Leste,voa,30,wikipedia,SS,,,,single
-SS,South Sudan,TG,Togo,ev,15,wikipedia,SS,,,,single
+SS,South Sudan,TG,Togo,vf,30,curated,SS,,,,official
 SS,South Sudan,TO,Tonga,vr,,wikipedia,SS,,,,single
 SS,South Sudan,TT,Trinidad and Tobago,vr,,wikipedia,SS,,,,single
 SS,South Sudan,TN,Tunisia,vr,,wikipedia,SS,,,,single
@@ -34205,7 +34205,7 @@ ST,São Tomé and Príncipe,TJ,Tajikistan,vr,,wikipedia,ST,,,,single
 ST,São Tomé and Príncipe,TZ,Tanzania,ev,,wikipedia,ST,,,,single
 ST,São Tomé and Príncipe,TH,Thailand,ev,,wikipedia,ST,,,,official
 ST,São Tomé and Príncipe,TL,Timor-Leste,voa,30,wikipedia,ST,,,,single
-ST,São Tomé and Príncipe,TG,Togo,ev,15,wikipedia,ST,,,,single
+ST,São Tomé and Príncipe,TG,Togo,vf,30,curated,ST,,,,official
 ST,São Tomé and Príncipe,TO,Tonga,vr,,wikipedia,ST,,,,single
 ST,São Tomé and Príncipe,TT,Trinidad and Tobago,ev,,wikipedia,ST,,,,single
 ST,São Tomé and Príncipe,TN,Tunisia,vr,,wikipedia,ST,,,,single
@@ -34820,7 +34820,7 @@ SZ,Eswatini,TJ,Tajikistan,ev,,wikipedia,SZ,,,,single
 SZ,Eswatini,TZ,Tanzania,vf,90,wikipedia,SZ,,,,agree
 SZ,Eswatini,TH,Thailand,ev,,wikipedia,SZ,,,,official
 SZ,Eswatini,TL,Timor-Leste,voa,30,wikipedia,SZ,,,,single
-SZ,Eswatini,TG,Togo,ev,15,wikipedia,SZ,,,,single
+SZ,Eswatini,TG,Togo,vf,30,curated,SZ,,,,official
 SZ,Eswatini,TO,Tonga,vr,,wikipedia,SZ,,,,single
 SZ,Eswatini,TT,Trinidad and Tobago,vf,,wikipedia,SZ,,,,single
 SZ,Eswatini,TN,Tunisia,vr,,wikipedia,SZ,,,,single
@@ -34901,7 +34901,7 @@ TD,Chad,DO,Dominican Republic,vr,,wikipedia,TD,,,,single
 TD,Chad,EC,Ecuador,ev,,wikipedia,TD,,,,single
 TD,Chad,EG,Egypt,vr,,wikipedia,TD,,,,single
 TD,Chad,SV,El Salvador,ev,,wikipedia,TD,,,,single
-TD,Chad,GQ,Equatorial Guinea,vf,90,wikipedia,TD,,,,single
+TD,Chad,GQ,Equatorial Guinea,vf,90,wikipedia,TD,,,,agree
 TD,Chad,ER,Eritrea,vr,,wikipedia,TD,,,,single
 TD,Chad,EE,Estonia,vr,,wikipedia,TD,,,,official
 TD,Chad,SZ,Eswatini,vr,,wikipedia,TD,,,,single
@@ -35025,7 +35025,7 @@ TD,Chad,TJ,Tajikistan,ev,,wikipedia,TD,,,,single
 TD,Chad,TZ,Tanzania,ev,,wikipedia,TD,,,,single
 TD,Chad,TH,Thailand,ev,,wikipedia,TD,,,,official
 TD,Chad,TL,Timor-Leste,voa,30,wikipedia,TD,,,,single
-TD,Chad,TG,Togo,ev,15,wikipedia,TD,,,,single
+TD,Chad,TG,Togo,vf,30,curated,TD,,,,official
 TD,Chad,TO,Tonga,vr,,wikipedia,TD,,,,single
 TD,Chad,TT,Trinidad and Tobago,vr,,wikipedia,TD,,,,single
 TD,Chad,TN,Tunisia,vr,,wikipedia,TD,,,,single
@@ -36132,7 +36132,7 @@ TN,Tunisia,DO,Dominican Republic,vr,,wikipedia,TN,,,,single
 TN,Tunisia,EC,Ecuador,vf,90,wikipedia,TN,,,,single
 TN,Tunisia,EG,Egypt,vr,,wikipedia,TN,,,,single
 TN,Tunisia,SV,El Salvador,vr,,wikipedia,TN,,,,single
-TN,Tunisia,GQ,Equatorial Guinea,vf,30,wikipedia,TN,,,,single
+TN,Tunisia,GQ,Equatorial Guinea,vf,30,wikipedia,TN,,,,agree
 TN,Tunisia,ER,Eritrea,vr,,wikipedia,TN,,,,single
 TN,Tunisia,EE,Estonia,vr,,wikipedia,TN,,,,official
 TN,Tunisia,SZ,Eswatini,vr,,wikipedia,TN,,,,single
@@ -37187,7 +37187,7 @@ TW,Taiwan,IQ,Iraq,ev,,wikipedia,TW,,,,single
 TW,Taiwan,IE,Ireland,vf,90,wikipedia,TW,,,,single
 TW,Taiwan,IL,Israel,ev,,wikipedia,TW,,,,single
 TW,Taiwan,IT,Italy,vf,90,wikipedia,TW,,,,official
-TW,Taiwan,JM,Jamaica,vr,,wikipedia,TW,,,,conflict
+TW,Taiwan,JM,Jamaica,voa,,curated,TW,,,,official
 TW,Taiwan,JP,Japan,vf,90,wikipedia,TW,,,,official
 TW,Taiwan,JO,Jordan,ev,,wikipedia,TW,,,,single
 TW,Taiwan,KZ,Kazakhstan,vr,,wikipedia,TW,,,,single
@@ -37485,7 +37485,7 @@ TZ,Tanzania,TW,Taiwan,vr,,wikipedia,TZ,,,,single
 TZ,Tanzania,TJ,Tajikistan,ev,45,wikipedia,TZ,,,,single
 TZ,Tanzania,TH,Thailand,ev,30,wikipedia,TZ,,,,official
 TZ,Tanzania,TL,Timor-Leste,voa,30,wikipedia,TZ,,,,single
-TZ,Tanzania,TG,Togo,ev,15,wikipedia,TZ,,,,single
+TZ,Tanzania,TG,Togo,vf,30,curated,TZ,,,,official
 TZ,Tanzania,TO,Tonga,vr,,wikipedia,TZ,,,,single
 TZ,Tanzania,TT,Trinidad and Tobago,vr,,wikipedia,TZ,,,,single
 TZ,Tanzania,TN,Tunisia,vr,,wikipedia,TZ,,,,single
@@ -37896,7 +37896,7 @@ UG,Uganda,TJ,Tajikistan,vr,,wikipedia,UG,,,,single
 UG,Uganda,TZ,Tanzania,vf,90,wikipedia,UG,,,,agree
 UG,Uganda,TH,Thailand,ev,,wikipedia,UG,,,,official
 UG,Uganda,TL,Timor-Leste,voa,30,wikipedia,UG,,,,single
-UG,Uganda,TG,Togo,ev,15,wikipedia,UG,,,,single
+UG,Uganda,TG,Togo,vf,30,curated,UG,,,,official
 UG,Uganda,TO,Tonga,vr,,wikipedia,UG,,,,single
 UG,Uganda,TT,Trinidad and Tobago,vr,,wikipedia,UG,,,,single
 UG,Uganda,TN,Tunisia,vr,,wikipedia,UG,,,,single
@@ -39852,7 +39852,7 @@ XK,Kosovo,IQ,Iraq,ev,,wikipedia,XK,,,,single
 XK,Kosovo,IE,Ireland,vr,,wikipedia,XK,,,,single
 XK,Kosovo,IL,Israel,ev,90,wikipedia,XK,,,,single
 XK,Kosovo,IT,Italy,vf,90,wikipedia,XK,,,,official
-XK,Kosovo,JM,Jamaica,vr,,wikipedia,XK,,,,single
+XK,Kosovo,JM,Jamaica,voa,,curated,XK,,,,official
 XK,Kosovo,JP,Japan,vr,,wikipedia,XK,,,,official
 XK,Kosovo,JO,Jordan,ev,,wikipedia,XK,,,,single
 XK,Kosovo,KZ,Kazakhstan,vr,,wikipedia,XK,,,,single
@@ -40560,7 +40560,7 @@ ZA,South Africa,TJ,Tajikistan,ev,60,wikipedia,ZA,,,,single
 ZA,South Africa,TZ,Tanzania,vf,90,wikipedia,ZA,,,,agree
 ZA,South Africa,TH,Thailand,vf,30,wikipedia,ZA,,,,official
 ZA,South Africa,TL,Timor-Leste,voa,30,wikipedia,ZA,,,,single
-ZA,South Africa,TG,Togo,ev,15,wikipedia,ZA,,,,single
+ZA,South Africa,TG,Togo,vf,30,curated,ZA,,,,official
 ZA,South Africa,TO,Tonga,vr,,wikipedia,ZA,,,,single
 ZA,South Africa,TT,Trinidad and Tobago,vf,90,wikipedia,ZA,,,,single
 ZA,South Africa,TN,Tunisia,vf,90,wikipedia,ZA,,,,agree
@@ -40766,7 +40766,7 @@ ZM,Zambia,TJ,Tajikistan,vr,,wikipedia,ZM,,,,single
 ZM,Zambia,TZ,Tanzania,vf,90,wikipedia,ZM,,,,agree
 ZM,Zambia,TH,Thailand,ev,,wikipedia,ZM,,,,official
 ZM,Zambia,TL,Timor-Leste,voa,30,wikipedia,ZM,,,,single
-ZM,Zambia,TG,Togo,ev,15,wikipedia,ZM,,,,single
+ZM,Zambia,TG,Togo,vf,30,curated,ZM,,,,official
 ZM,Zambia,TO,Tonga,vr,,wikipedia,ZM,,,,single
 ZM,Zambia,TT,Trinidad and Tobago,vf,,wikipedia,ZM,,,,single
 ZM,Zambia,TN,Tunisia,vr,,wikipedia,ZM,,,,single
@@ -40971,7 +40971,7 @@ ZW,Zimbabwe,TJ,Tajikistan,ev,,wikipedia,ZW,,,,single
 ZW,Zimbabwe,TZ,Tanzania,vf,30,wikipedia,ZW,,,,agree
 ZW,Zimbabwe,TH,Thailand,ev,60,wikipedia,ZW,,,,official
 ZW,Zimbabwe,TL,Timor-Leste,voa,30,wikipedia,ZW,,,,single
-ZW,Zimbabwe,TG,Togo,ev,7,wikipedia,ZW,,,,single
+ZW,Zimbabwe,TG,Togo,vf,30,curated,ZW,,,,official
 ZW,Zimbabwe,TO,Tonga,vr,,wikipedia,ZW,,,,single
 ZW,Zimbabwe,TT,Trinidad and Tobago,vf,,wikipedia,ZW,,,,single
 ZW,Zimbabwe,TN,Tunisia,vr,,wikipedia,ZW,,,,single
