@@ -74,6 +74,8 @@ EN in those four (engine ready — just add dict entries).
 
 ## What we did this arc, and how
 
+- **Round 60 (2026-12-30: rule watch triage #148):** ME to RU needs a visa from 30 Dec (Russian embassy in Podgorica, all passport types).
+  IN to MY switches to eVisa by itself on 1 Jan 2027 (Malaysian High Commission notice). Cuba, Rwanda and Mongolia items: no data change.
 - **Round 59 (2026-12-29: rule watch triage #146):** no data change. Mali and Niger edits match what we publish. Congo (law 23-2026, ETA for
   Africans) and Chad (visa waiver for Africans) both start on 1 Jan 2027 and wait in TODO.md for an official text.
 - **Round 58 (2026-12-29: rule watch triage #144):** Togo is visa-free for all African passports since 18 May 2026 (decree of 26 May,

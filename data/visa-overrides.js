@@ -225,6 +225,28 @@ Object.assign((window.STATUS_OVERRIDES["TR"] = window.STATUS_OVERRIDES["TR"] || 
     : { status: "vf", days: 90,
         note: "Ordinary passports with a chip, tourism or business. Entry only at Carrasco and Laguna del Sauce airports and the ports of Montevideo, Colonia and Carmelo." };
 
+// Montenegro → Russia: the 2008 travel agreement ends on 30 Dec 2026 after Montenegro left it, and from that day Montenegrins
+// enter on visas "with all types of passports". Source: Russian embassy in Podgorica, 30 Oct 2026, https://t.me/ambasadarusije/2297,
+// quoted by Tanjug (https://www.tanjug.rs/region/politika/293982/) and RBC. Montenegro is not among the 64 countries on Russia's
+// e-visa list (washington.mid.ru e-visa page, read 2026-12-30, #148), so this is a visa from a consulate.
+// For the changelog entry once the scrape shows it: effective 2026-12-30, announced 2026-10-30, leadAt 2026-12-29T23:33:04Z.
+(window.STATUS_OVERRIDES["ME"] = window.STATUS_OVERRIDES["ME"] || {})["RU"] = {
+  status: "vr", days: null,
+  note: "Visa required since 30 Dec 2026, for all passport types (Russian embassy in Podgorica). The 2008 visa-free agreement has ended.",
+};
+
+// India → Malaysia: the visa exemption ends and a visa is needed before arrival from 1 Jan 2027. Source: High Commission of
+// Malaysia in New Delhi, notice of 25 Nov 2026, https://www.kln.gov.my/web/ind_new-delhi/post/-9 (applications on the MyVISA
+// portal since 1 Dec). The same mission's page "eVISA of Indian Nationals" describes the eVISA issued through that portal:
+// https://www.kln.gov.my/web/ind_new-delhi/post/evisa-of-indian-nationals (both read 2026-12-30, #148).
+// The date is checked here, so the answer changes by itself.
+(window.STATUS_OVERRIDES["IN"] = window.STATUS_OVERRIDES["IN"] || {})["MY"] =
+  Date.now() < Date.parse("2026-12-31T16:00:00Z") // midnight in Malaysia (UTC+8)
+    ? { status: "vf", days: 30,
+        note: "Visa-free until 31 Dec 2026. From 1 Jan 2027 a visa is needed before arrival: apply for the eVISA on the MyVISA portal." }
+    : { status: "ev", days: null,
+        note: "Visa needed before arrival since 1 Jan 2027 (High Commission of Malaysia, New Delhi). Apply for the eVISA on the MyVISA portal, malaysiavisa.imi.gov.my." };
+
 // São Tomé and Príncipe, Djibouti, Micronesia → Barbados: no visa, maximum 90 days. Source: Barbados Ministry of Foreign
 // Affairs visa list, August 2022 (still the ministry's current list, read 2026-12-24, rule watch issue #122):
 // https://www.foreign.gov.bb/wp-content/uploads/2022/08/Updated-visa-list-August-2022.pdf
