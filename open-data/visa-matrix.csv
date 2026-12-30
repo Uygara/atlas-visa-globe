@@ -247,7 +247,7 @@ AE,United Arab Emirates,CD,Democratic Republic of the Congo,ev,7,wikipedia,AE,,,
 AE,United Arab Emirates,CR,Costa Rica,vf,90,wikipedia,AE,,,,agree
 AE,United Arab Emirates,CI,Côte d'Ivoire,ev,90,wikipedia,AE,,,,single
 AE,United Arab Emirates,HR,Croatia,vf,90,wikipedia,AE,,,,official
-AE,United Arab Emirates,CU,Cuba,vf,90,wikipedia,AE,,,,single
+AE,United Arab Emirates,CU,Cuba,vf,90,wikipedia,AE,,,,agree
 AE,United Arab Emirates,CY,Cyprus,vf,90,wikipedia,AE,,,,single
 AE,United Arab Emirates,CZ,Czech Republic,vf,90,wikipedia,AE,,,,official
 AE,United Arab Emirates,DK,Denmark,vf,90,wikipedia,AE,,,,official
@@ -2104,7 +2104,7 @@ AZ,Azerbaijan,SV,El Salvador,vr,,wikipedia,AZ,,,,single
 AZ,Azerbaijan,GQ,Equatorial Guinea,ev,,wikipedia,AZ,,,,single
 AZ,Azerbaijan,ER,Eritrea,vr,,wikipedia,AZ,,,,single
 AZ,Azerbaijan,EE,Estonia,vr,,wikipedia,AZ,,,,official
-AZ,Azerbaijan,SZ,Eswatini,vr,,wikipedia,AZ,,,,conflict
+AZ,Azerbaijan,SZ,Eswatini,vf,,curated,AZ,,,,official
 AZ,Azerbaijan,ET,Ethiopia,ev,90,wikipedia,AZ,,,,single
 AZ,Azerbaijan,FJ,Fiji,ev,,wikipedia,AZ,,,,single
 AZ,Azerbaijan,FI,Finland,vr,,wikipedia,AZ,,,,official
@@ -4828,7 +4828,7 @@ BS,Bahamas,MX,Mexico,vf,180,wikipedia,BS,,,,agree
 BS,Bahamas,FM,Micronesia,vf,30,wikipedia,BS,,,,single
 BS,Bahamas,MD,Moldova,vf,90,wikipedia,BS,,,,single
 BS,Bahamas,MC,Monaco,vf,90,wikipedia,BS,,,,single
-BS,Bahamas,MN,Mongolia,vr,,wikipedia,BS,,,,conflict
+BS,Bahamas,MN,Mongolia,ev,,curated,BS,,,,official
 BS,Bahamas,ME,Montenegro,vf,90,wikipedia,BS,,,,agree
 BS,Bahamas,MA,Morocco,vr,,wikipedia,BS,,,,single
 BS,Bahamas,MZ,Mozambique,ev,30,wikipedia,BS,,,,single
@@ -8108,7 +8108,7 @@ CU,Cuba,MX,Mexico,vr,,wikipedia,CU,,,,single
 CU,Cuba,FM,Micronesia,vf,30,wikipedia,CU,,,,single
 CU,Cuba,MD,Moldova,ev,,wikipedia,CU,,,,single
 CU,Cuba,MC,Monaco,vr,,wikipedia,CU,,,,single
-CU,Cuba,MN,Mongolia,vf,30,wikipedia,CU,,,,agree
+CU,Cuba,MN,Mongolia,vr,,curated,CU,,,,official
 CU,Cuba,ME,Montenegro,vr,,wikipedia,CU,,,,single
 CU,Cuba,MA,Morocco,vr,,wikipedia,CU,,,,single
 CU,Cuba,MZ,Mozambique,ev,30,wikipedia,CU,,,,single
@@ -10773,7 +10773,7 @@ ER,Eritrea,MX,Mexico,vr,,wikipedia,ER,,,,single
 ER,Eritrea,FM,Micronesia,vf,30,wikipedia,ER,,,,single
 ER,Eritrea,MD,Moldova,vr,,wikipedia,ER,,,,single
 ER,Eritrea,MC,Monaco,vr,,wikipedia,ER,,,,single
-ER,Eritrea,MN,Mongolia,vr,,wikipedia,ER,,,,conflict
+ER,Eritrea,MN,Mongolia,ev,,curated,ER,,,,official
 ER,Eritrea,ME,Montenegro,vr,,wikipedia,ER,,,,single
 ER,Eritrea,MA,Morocco,vr,,wikipedia,ER,,,,single
 ER,Eritrea,MZ,Mozambique,vr,,wikipedia,ER,,,,single
@@ -12618,7 +12618,7 @@ GD,Grenada,MX,Mexico,vr,,wikipedia,GD,,,,single
 GD,Grenada,FM,Micronesia,vf,30,wikipedia,GD,,,,single
 GD,Grenada,MD,Moldova,vf,90,wikipedia,GD,,,,single
 GD,Grenada,MC,Monaco,vf,90,wikipedia,GD,,,,single
-GD,Grenada,MN,Mongolia,vr,,wikipedia,GD,,,,conflict
+GD,Grenada,MN,Mongolia,ev,,curated,GD,,,,official
 GD,Grenada,ME,Montenegro,vf,90,wikipedia,GD,,,,agree
 GD,Grenada,MA,Morocco,ev,30,wikipedia,GD,,,,single
 GD,Grenada,MZ,Mozambique,ev,30,wikipedia,GD,,,,single
@@ -16298,7 +16298,7 @@ IN,India,LU,Luxembourg,vr,,wikipedia,IN,,,,official
 IN,India,MG,Madagascar,ev,90,wikipedia,IN,,,,single
 IN,India,MW,Malawi,ev,30,wikipedia,IN,,,,single
 IN,India,MY,Malaysia,vf,30,curated,IN,,,,official
-IN,India,MV,Maldives,vf,90,wikipedia,IN,,,,single
+IN,India,MV,Maldives,vr,,wikipedia,IN,2026-12-30,,,single
 IN,India,ML,Mali,vr,,wikipedia,IN,,,,single
 IN,India,MT,Malta,vr,,wikipedia,IN,,,,official
 IN,India,MH,Marshall Islands,voa,90,wikipedia,IN,,,,agree
@@ -16865,7 +16865,7 @@ IS,Iceland,SV,El Salvador,vf,90,wikipedia,IS,,,,single
 IS,Iceland,GQ,Equatorial Guinea,ev,,wikipedia,IS,,,,single
 IS,Iceland,ER,Eritrea,vr,,wikipedia,IS,,,,single
 IS,Iceland,EE,Estonia,idc,,wikipedia,IS,,,,official
-IS,Iceland,SZ,Eswatini,vr,,wikipedia,IS,,,,single
+IS,Iceland,SZ,Eswatini,vf,,curated,IS,,,,official
 IS,Iceland,ET,Ethiopia,ev,90,wikipedia,IS,,,,single
 IS,Iceland,FJ,Fiji,vf,120,wikipedia,IS,,,,official
 IS,Iceland,FI,Finland,idc,,wikipedia,IS,,,,official
@@ -24027,7 +24027,7 @@ MN,Mongolia,CD,Democratic Republic of the Congo,ev,7,wikipedia,MN,,,,single
 MN,Mongolia,CR,Costa Rica,vr,,wikipedia,MN,,,,single
 MN,Mongolia,CI,Côte d'Ivoire,ev,90,wikipedia,MN,,,,single
 MN,Mongolia,HR,Croatia,vr,,wikipedia,MN,,,,official
-MN,Mongolia,CU,Cuba,vf,30,wikipedia,MN,,,,agree
+MN,Mongolia,CU,Cuba,vf,30,wikipedia,MN,,,,single
 MN,Mongolia,CY,Cyprus,vr,,wikipedia,MN,,,,single
 MN,Mongolia,CZ,Czech Republic,vr,,wikipedia,MN,,,,official
 MN,Mongolia,DK,Denmark,vr,,wikipedia,MN,,,,official
@@ -27525,7 +27525,7 @@ NR,Nauru,SV,El Salvador,ev,,wikipedia,NR,,,,single
 NR,Nauru,GQ,Equatorial Guinea,ev,,wikipedia,NR,,,,single
 NR,Nauru,ER,Eritrea,vr,,wikipedia,NR,,,,single
 NR,Nauru,EE,Estonia,vr,,wikipedia,NR,,,,official
-NR,Nauru,SZ,Eswatini,vr,,wikipedia,NR,,,,conflict
+NR,Nauru,SZ,Eswatini,vf,,curated,NR,,,,official
 NR,Nauru,ET,Ethiopia,ev,90,wikipedia,NR,,,,single
 NR,Nauru,FJ,Fiji,vf,120,wikipedia,NR,,,,official
 NR,Nauru,FI,Finland,vr,,wikipedia,NR,,,,official
@@ -35867,7 +35867,7 @@ TL,Timor-Leste,YE,Yemen,vr,,wikipedia,TL,,,,single
 TL,Timor-Leste,ZM,Zambia,ev,,wikipedia,TL,,,,single
 TL,Timor-Leste,ZW,Zimbabwe,ev,,wikipedia,TL,,,,single
 TL,Timor-Leste,HK,Hong Kong,vf,7,curated,TL,,,,official
-TL,Timor-Leste,MO,Macao,ev,,wikipedia,TL,,,,single
+TL,Timor-Leste,MO,Macao,voa,30,curated,TL,,,,official
 TL,Timor-Leste,EH,Western Sahara,vr,,curated,TL,,,,single
 TL,Timor-Leste,GL,Greenland,vf,90,curated,TL,,,,single
 TL,Timor-Leste,NC,New Caledonia,vf,90,curated,TL,,,,single
@@ -37052,7 +37052,7 @@ TV,Tuvalu,SM,San Marino,vf,90,wikipedia,TV,,,,single
 TV,Tuvalu,ST,São Tomé and Príncipe,ev,,wikipedia,TV,,,,single
 TV,Tuvalu,SA,Saudi Arabia,vr,,wikipedia,TV,,,,single
 TV,Tuvalu,SN,Senegal,voa,90,wikipedia,TV,,,,agree
-TV,Tuvalu,RS,Serbia,vr,,wikipedia,TV,,,,conflict
+TV,Tuvalu,RS,Serbia,vf,90,curated,TV,,,,official
 TV,Tuvalu,XK,Kosovo,vf,90,wikipedia,TV,,,,agree
 TV,Tuvalu,XN,Northern Cyprus,vf,90,wikipedia,TV,,,,single
 TV,Tuvalu,SC,Seychelles,voa,90,wikipedia,TV,,,,single
@@ -37302,7 +37302,7 @@ TW,Taiwan,YE,Yemen,ev,,wikipedia,TW,,,,single
 TW,Taiwan,ZM,Zambia,ev,,wikipedia,TW,,,,single
 TW,Taiwan,ZW,Zimbabwe,ev,,wikipedia,TW,,,,single
 TW,Taiwan,HK,Hong Kong,ev,,wikipedia,TW,,,,official
-TW,Taiwan,MO,Macao,ev,,wikipedia,TW,,,,conflict
+TW,Taiwan,MO,Macao,voa,30,curated,TW,,,,official
 TW,Taiwan,EH,Western Sahara,vr,,curated,TW,,,,single
 TW,Taiwan,GL,Greenland,vf,90,curated,TW,,,,single
 TW,Taiwan,NC,New Caledonia,vf,90,curated,TW,,,,single
@@ -37629,7 +37629,7 @@ UA,Ukraine,MX,Mexico,ev,180,wikipedia,UA,,,,agree
 UA,Ukraine,FM,Micronesia,vf,30,wikipedia,UA,,,,single
 UA,Ukraine,MD,Moldova,vf,90,wikipedia,UA,,,,single
 UA,Ukraine,MC,Monaco,vf,90,wikipedia,UA,,,,single
-UA,Ukraine,MN,Mongolia,vr,,wikipedia,UA,,,2019-11-08,conflict
+UA,Ukraine,MN,Mongolia,vr,,curated,UA,,,2019-11-08,official
 UA,Ukraine,ME,Montenegro,vf,90,wikipedia,UA,,,,agree
 UA,Ukraine,MA,Morocco,vr,,wikipedia,UA,,,,single
 UA,Ukraine,MZ,Mozambique,ev,30,wikipedia,UA,,,,single
@@ -38654,7 +38654,7 @@ VA,Vatican City,MX,Mexico,vf,180,wikipedia,VA,,,,single
 VA,Vatican City,FM,Micronesia,vf,30,wikipedia,VA,,,,single
 VA,Vatican City,MD,Moldova,vf,90,wikipedia,VA,,,,single
 VA,Vatican City,MC,Monaco,vf,90,wikipedia,VA,,,,single
-VA,Vatican City,MN,Mongolia,vr,,wikipedia,VA,,,,conflict
+VA,Vatican City,MN,Mongolia,ev,,curated,VA,,,,official
 VA,Vatican City,ME,Montenegro,vf,90,wikipedia,VA,,,,agree
 VA,Vatican City,MA,Morocco,vr,,wikipedia,VA,,,,single
 VA,Vatican City,MZ,Mozambique,ev,30,wikipedia,VA,,,,single

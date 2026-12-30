@@ -8,6 +8,14 @@
 
 window.CHANGELOG = [
   {
+    date: "2026-12-30",
+    title: "IN → MV: vf → vr",
+    affects: { dest: "MV", passports: ["IN"] },
+    statusFrom: "vf", statusTo: "vr",
+    detectedAt: "2026-12-30T18:47:40Z",
+    source: {"page":"Visa_requirements_for_Indian_citizens","revid":1394086751,"editedAt":"2026-12-30T17:05:26Z"},
+  },
+  {
     date: "2026-12-29",
     title: "AU → RU: vr → ev",
     affects: { dest: "RU", passports: ["AU"] },
