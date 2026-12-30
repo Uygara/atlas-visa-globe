@@ -401,6 +401,53 @@ for (const p of ["LI", "MW"]) {
   };
 }
 
+// Azerbaijan, Nauru, Iceland → Eswatini: on the list of nationals exempt from an entry visa of the High Commission of Eswatini in
+// Kuala Lumpur, https://swazilandkualalumpur.org/consular_services/visa.php (undated and old: it still names Yugoslavia; read
+// 2026-12-30, #150). Second source: the destination's Wikipedia page for AZ and NR, the Brussels embassy's list for IS.
+// Burkina Faso and China are only on the Kuala Lumpur list, so they stay unchanged.
+for (const p of ["AZ", "NR", "IS"]) {
+  (window.STATUS_OVERRIDES[p] = window.STATUS_OVERRIDES[p] || {})["SZ"] = {
+    status: "vf", days: null,
+    note: "No visa needed (High Commission of Eswatini in Kuala Lumpur). The page does not state a stay limit.",
+  };
+}
+
+// Tuvalu → Serbia: "No visas required for visits of up to 90 days within period of 180 days", ordinary passports.
+// https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/tuvalu (read 2026-12-30, #150). Agreement signed Nov 2024.
+(window.STATUS_OVERRIDES["TV"] = window.STATUS_OVERRIDES["TV"] || {})["RS"] = {
+  status: "vf", days: 90,
+  note: "No visa for up to 90 days within 180 days (Serbian Ministry of Foreign Affairs).",
+};
+
+// Ukraine → Mongolia: the exemption (up to 90 days) is only for travellers "with official invitation", so an ordinary visit
+// needs a visa. https://en.consul.mn/visa/c/83 (read 2026-12-30, #150). Ukraine is not on the e-visa list either.
+(window.STATUS_OVERRIDES["UA"] = window.STATUS_OVERRIDES["UA"] || {})["MN"] = {
+  status: "vr", days: null,
+  note: "Visa required, unless you hold an official invitation: then up to 90 days without a visa (Mongolian consular service).",
+};
+
+// Bahamas, Grenada, Vatican City, Eritrea → Mongolia: on the immigration agency's list of countries eligible for the e-visa,
+// https://immigration.gov.mn/en/evisa-country-list/ (read 2026-12-30, #150). We showed visa required.
+for (const p of ["BS", "GD", "VA", "ER"]) {
+  (window.STATUS_OVERRIDES[p] = window.STATUS_OVERRIDES[p] || {})["MN"] = {
+    status: "ev", days: null,
+    note: "Can apply for the e-visa online (Mongolian immigration agency).",
+  };
+}
+
+// Taiwan, Timor-Leste → Macao: neither is among the 87 exempt countries, and neither is on the list that must get a visa in
+// advance, so an entry permit is issued at the border, up to 30 days. Macao has no e-visa, which we showed. Documents issued by
+// the PRC authorities, such as the Mainland Travel Permit for Taiwan Residents, are exempt.
+// Public Security Police page: https://www.gov.mo/en/?p=31394 (read 2026-12-30, #150).
+(window.STATUS_OVERRIDES["TW"] = window.STATUS_OVERRIDES["TW"] || {})["MO"] = {
+  status: "voa", days: 30,
+  note: "Entry permit at the border with a Taiwan passport. Holders of a Mainland Travel Permit for Taiwan Residents do not need one (Macao Public Security Police).",
+};
+(window.STATUS_OVERRIDES["TL"] = window.STATUS_OVERRIDES["TL"] || {})["MO"] = {
+  status: "voa", days: 30,
+  note: "Entry permit issued at the border (Macao Public Security Police).",
+};
+
 // Cameroon → Vanuatu: under "Countries that need a visitor visa" on the immigration department's page,
 // https://immigration.gov.vu/visa-exempted-countries/ (read 2026-12-28, #142). We showed visa-free. Same answer as the other
 // countries on that list: apply online and be approved before travel.

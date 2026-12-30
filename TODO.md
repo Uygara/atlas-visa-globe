@@ -24,6 +24,9 @@
    27 Aralık (#137): Yeşil Burun Adaları'nın iki resmî listesi (gov.cv) tümüyle işlendi; iki listede de olmayan ülkelerde
    (IN, TR, CM, RW, TW vb.) eski cevap duruyor. MU ve MH→UA vizesiz oldu, IN→UZ e-Vize olarak doğrulandı. AB, İngiltere, ABD, Kanada
    veya Brezilya oturum izni olanlar Yeşil Burun vizesinden muaf (Despacho 244/GMAI, III.3 b); oturum izni katmanına henüz eklenmedi.
+   30 Aralık (#150): AZ, NR, IS→SZ vizesiz (Esvatini'nin Kuala Lumpur Yüksek Komiserliği listesi), TV→RS vizesiz, BS, GD, VA, ER→MN e-Vize,
+   TW, TL→MO kapıda izin; UA→MN `vr` doğrulandı. Kuyrukta açık: ML→MA, TG→MA, SZ→KI, AG→BJ, TM→TN (ilk ikisi ve TM→TN Chrome bekliyor), XK→EC. PS→MN: Wikipedia
+   e-Vize yazdı (bizdeki cevap da bu), ama Moğolistan göçmenlik listesinde (immigration.gov.mn/en/evisa-country-list) Filistin yok; yeni liste çıkınca bak.
    29 Aralık (#144): Togo 18 Mayıs 2026'dan beri bütün Afrikalılara vizesiz (hükümet sitesi), 36 pasaport düzeldi. RW→BW vizesiz; XK, PS, TW→JM
    kapıda vize. Kuyruktan RU→TG, RU→IR, TM→KZ kapandı (bizdeki cevap doğru). Açık: **TG→MA** (Togo Dışişleri 9 Eylül 2022'de yürürlükte dedi, yalnız basın
    aktarıyor; Fas'ın geçici AEVM şartı 25 Ocak 2026'da bitti; consulat.ma listesini Chrome ile oku), **SZ→KI** (turizm sitesindeki liste Esvatini'yi
@@ -31,10 +34,10 @@
    yazdı, bizde vizesiz; Ekvador resmî metni bulunamadı). Jamaika'nın Mart 2025 listesi HN ve ME için de 30 gün vizesizlik yazıyor
    (ME: ABD/Kanada/İngiltere/Schengen vizesi şartıyla), bizde `vr`: koşullarıyla birlikte işle.
    28 Aralık (#142): en eski 10 çiftten 6'sı resmî kaynakla kapandı. Açık kalan: **ML→MA** (Mali Dışişleri duyurusunu haberler aktarıyor,
-   resmî metin araçla açılamıyor; Chrome ile gouvernement.ml'yi oku), **AG→BJ** (yürürlük metni yok), **AZ, NR→SZ** (Brüksel Büyükelçiliği
-   listesinde yoklar, ama o liste eksik: Almanya ve Fransa da yok). Aynı liste IS ve NG'yi vizesiz sayıyor, bizde vr: ikinci kaynak bekliyor.
-   26 Aralık (#132): kuyruktan 21 çelişki kapandı. Açık kalan iki eski çift: **AG→BJ** (anlaşma Eylül 2025'te imzalandı, yürürlükte olduğunu
-   söyleyen resmî metin yok) ve **AZ→SZ** (Esvatini'nin resmî sayfalarında ülke listesi yok; LI, MW, NR→SZ de aynı kaynağı bekliyor).
+   resmî metin araçla açılamıyor; Chrome ile gouvernement.ml'yi oku), **AG→BJ** (yürürlük metni yok).
+   Brüksel Büyükelçiliği listesi NG→SZ'yi vizesiz sayıyor, bizde vr: Kuala Lumpur listesinde yok, ikinci kaynak bekliyor.
+   26 Aralık (#132): kuyruktan 21 çelişki kapandı. Açık kalan: **AG→BJ** (anlaşma Eylül 2025'te imzalandı, yürürlükte olduğunu
+   söyleyen resmî metin yok).
    25 Aralık (#129): **Laos** politika sayfası IQ, LB, SS ve SD için yalnız üç havalimanında (Vientiane, Luang Prabang, Pakse), otel rezervasyonuyla
    kapıda vize yazdı. Kaynak yalnız Timatic atfı, Laos'un resmî sitelerinde ülke listesi yok; veri değişmedi. Resmî liste okununca karar ver.
    19 Aralık: Doğu Libya hükümeti (Hammad, karar 178, Bingazi Benina havalimanı genelgesi, 25 Kasım) Türk vatandaşlarına vize
