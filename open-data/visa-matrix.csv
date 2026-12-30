@@ -16297,7 +16297,7 @@ IN,India,LT,Lithuania,vr,,wikipedia,IN,,,,official
 IN,India,LU,Luxembourg,vr,,wikipedia,IN,,,,official
 IN,India,MG,Madagascar,ev,90,wikipedia,IN,,,,single
 IN,India,MW,Malawi,ev,30,wikipedia,IN,,,,single
-IN,India,MY,Malaysia,vf,30,wikipedia,IN,,,,agree
+IN,India,MY,Malaysia,vf,30,curated,IN,,,,official
 IN,India,MV,Maldives,vf,90,wikipedia,IN,,,,single
 IN,India,ML,Mali,vr,,wikipedia,IN,,,,single
 IN,India,MT,Malta,vr,,wikipedia,IN,,,,official
@@ -22896,7 +22896,7 @@ ME,Montenegro,PL,Poland,vf,90,wikipedia,ME,,,,official
 ME,Montenegro,PT,Portugal,vf,90,wikipedia,ME,,,,official
 ME,Montenegro,QA,Qatar,ev,30,wikipedia,ME,,,,single
 ME,Montenegro,RO,Romania,vf,90,wikipedia,ME,,,,official
-ME,Montenegro,RU,Russia,vf,30,wikipedia,ME,,,,agree
+ME,Montenegro,RU,Russia,vr,,curated,ME,,,,official
 ME,Montenegro,RW,Rwanda,ev,30,wikipedia,ME,,,,single
 ME,Montenegro,KN,Saint Kitts and Nevis,ev,,wikipedia,ME,,,,single
 ME,Montenegro,LC,Saint Lucia,vf,90,wikipedia,ME,,,,agree
@@ -29429,7 +29429,7 @@ PS,Palestine,MX,Mexico,vr,,wikipedia,PS,,,,single
 PS,Palestine,FM,Micronesia,vf,30,wikipedia,PS,,,,single
 PS,Palestine,MD,Moldova,ev,,wikipedia,PS,,,,single
 PS,Palestine,MC,Monaco,vr,,wikipedia,PS,,,,single
-PS,Palestine,MN,Mongolia,ev,,wikipedia,PS,,,,single
+PS,Palestine,MN,Mongolia,ev,,wikipedia,PS,,,,agree
 PS,Palestine,ME,Montenegro,vr,,wikipedia,PS,,,,single
 PS,Palestine,MA,Morocco,vr,,wikipedia,PS,,,,single
 PS,Palestine,MZ,Mozambique,ev,30,wikipedia,PS,,,,single
