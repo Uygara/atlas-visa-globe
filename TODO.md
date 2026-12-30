@@ -62,6 +62,9 @@
    kayıtlarına zamanları ekle: ME→RU effective 2026-12-30, announced 2026-10-30, leadAt 2026-12-29T23:33:04Z; IN→MY effective 2027-01-01.
    Moğolistan 34 ülkenin 30 günlük muafiyetini 2028 sonuna uzattı (karar 498, VisasNews aktarıyor); bizdeki cevap değişmiyor, resmî metin
    (legalinfo.mn, lawId=17977881221482) açılamadı.
+   30 Aralık (#152): **CU→MN `vr` oldu** (Moğol konsolosluk servisi: yalnız diplomatik ve resmî pasaport muaf). Tarama değişikliği görünce
+   kaydı bir kural değişikliği değil, düzeltmedir. MN→CU vizesiz kalıyor; Wikipedia, Küba e-Vize sitesinin Moğollardan e-Vize istediğini
+   yazıyor, o siteden doğrulanamadı.
    22 Aralık (#117): Fas ↔ Ermenistan diplomatik ve özel pasaport anlaşması imzalandı (Armenpress), yürürlük tarihi yok. Vietnam'ın
    Khanh Hoa muafiyeti (karar 325/NQ-CP, 31 Aralık 2027'ye kadar) yalnız en az 2 kişilik Çinli tur gruplarına: CN→VN `ev` kalıyor.
    İlk günlerde çift haberleri gürültülü olursa `backend/pair-news.js` filtresini sıkılaştır. Gecikme: `node tools/latency-report.js`.

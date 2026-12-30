@@ -74,6 +74,8 @@ EN in those four (engine ready — just add dict entries).
 
 ## What we did this arc, and how
 
+- **Round 62 (2026-12-30: rule watch triage #152):** CU to MN now needs a visa: the exemption covers diplomatic and official passports only.
+  MN to CU stays visa-free (Mongolian and Cuban foreign ministry lists). AE to CU already matched the UAE ministry's page.
 - **Round 61 (2026-12-30: rule watch triage #150):** AZ, NR and IS to SZ visa-free, TV to RS visa-free, BS, GD, VA and ER to MN eVisa,
   TW and TL to MO on arrival (Macao has no e-visa). UA to MN confirmed as visa required. Five queue pairs stay open, listed in TODO.md.
 - **Round 60 (2026-12-30: rule watch triage #148):** ME to RU needs a visa from 30 Dec (Russian embassy in Podgorica, all passport types).

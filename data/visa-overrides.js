@@ -426,6 +426,15 @@ for (const p of ["AZ", "NR", "IS"]) {
   note: "Visa required, unless you hold an official invitation: then up to 90 days without a visa (Mongolian consular service).",
 };
 
+// Cuba → Mongolia: the 2001 agreement is not symmetrical. Mongolians enter Cuba with any passport, but Cubans are exempt only
+// with diplomatic and official passports: https://en.consul.mn/visa/c/83 (read 2026-12-30, #152), and the Cuban foreign
+// ministry's list of waiver agreements (cubaminrex.cu, 2018) leaves ordinary Cuban passports out as well. Cuba is not on the
+// e-visa list either (https://immigration.gov.mn/en/evisa-country-list/).
+(window.STATUS_OVERRIDES["CU"] = window.STATUS_OVERRIDES["CU"] || {})["MN"] = {
+  status: "vr", days: null,
+  note: "Visa required for ordinary passports. Only diplomatic and official passports are exempt, up to 30 days (Mongolian consular service).",
+};
+
 // Bahamas, Grenada, Vatican City, Eritrea → Mongolia: on the immigration agency's list of countries eligible for the e-visa,
 // https://immigration.gov.mn/en/evisa-country-list/ (read 2026-12-30, #150). We showed visa required.
 for (const p of ["BS", "GD", "VA", "ER"]) {
