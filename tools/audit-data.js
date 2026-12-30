@@ -41,16 +41,10 @@ const EXPIRING = [
   { what: "Vietnam Resolution 229/NQ-CP 45-day exemption (CZ/LU/SK → VN overrides; 12 countries)", ends: "2028-08-14" },
   { what: "North Macedonia visa-or-permit holder entry (_PERMIT_GLOBAL_UPGRADES MK rows)", ends: "2026-12-31" },
   { what: "Ireland Short Stay Visa Waiver Programme (IE rows in data/visa-conditions.js)", ends: "2026-12-31" },
-  // Bernama 7 Dec 2026 (Deputy Home Minister, Dewan Negara): Indians need a visa for Malaysia from 1 Jan 2027.
-  // On that date add an IN → MY STATUS_OVERRIDES row unless the scraped data already changed.
-  { what: "Malaysia 30-day visa exemption for Indian nationals (IN → MY)", ends: "2026-12-31" },
   // mfa.gov.by/en/visa/freemove/europe/ (read 13 Dec 2026): "until December 31, 2027 inclusive" (rule-change #86).
   { what: "Belarus visa-free entry for 38 European countries (scraped BY rows)", ends: "2027-12-31" },
   // mfa.gov.az/en/category/visa/visa-free-countries, group IV (read 23 Dec 2026, rule-change #119).
   { what: "Azerbaijan visa-free entry for Bosnia and Herzegovina and Singapore (BA, SG → AZ)", ends: "2027-08-01" },
-  // Russian embassy in Podgorica (t.me/ambasadarusije/2297), quoted by Mediazona on 1 Nov 2026: the 2008 agreement
-  // ends on 30 Dec 2026 and Montenegrins need a visa from that day. Then add an ME → RU "vr" override (issue #117).
-  { what: "Russia visa-free entry for Montenegrin citizens (ME → RU)", ends: "2026-12-29" },
 ];
 for (const e of EXPIRING) {
   const d = days(e.ends);
@@ -263,6 +257,8 @@ const EU = new Set(["AT","BE","BG","HR","CY","CZ","DK","EE","FI","FR","DE","GR",
     ["SR", "CL", "vf", "Chilean consular visa table 2025: no visa, agreement in force since 20 May 2022, read 23 Dec 2026"],
     ["LC", "VE", "vf", "Venezuelan Consulate General in Bilbao: no tourist visa up to 90 days, read 23 Dec 2026"],
     ["CN", "UY", Date.now() < Date.parse("2027-01-01T03:00:00Z") ? "vr" : "vf", "Uruguay: visa-free from 1 Jan 2027 (Xinhua, 24 Dec 2026)"],
+    ["ME", "RU", "vr", "Russian embassy in Podgorica: visas for all passport types from 30 Dec 2026, read 30 Dec 2026"],
+    ["IN", "MY", Date.now() < Date.parse("2026-12-31T16:00:00Z") ? "vf" : "ev", "High Commission of Malaysia, New Delhi: visa needed from 1 Jan 2027, read 30 Dec 2026"],
     ...["ST", "DJ", "FM"].map((p) => [p, "BB", "vf", "Barbados MFA visa list, August 2022: no visa, 90 days, read 24 Dec 2026"]),
     ["ST", "AO", "vf", "Angolan Presidential Decree 153/21: ordinary passports, 90 days, read 24 Dec 2026"],
     ["UA", "RU", "vf", "Russian Decree 734 of 29 Sep 2023, explained on a gosuslugi.ru page, read 24 Dec 2026"],

@@ -55,9 +55,10 @@
    muafiyet yazıyor, AM için vize istiyor; BZ için ters yönde vizesiz diyor. Daha yeni ikinci bir resmî kaynak bulununca bu altısını düzelt.
    24 Aralık (#122): AB, Gürcistan'ın diplomatik/hizmet/resmî pasaport
    askısını 24 ay uzatıyor (Komisyon); umuma mahsus pasaport etkilenmiyor.
-   **30 Aralık 2026: Rusya, Karadağ vatandaşlarına vize getiriyor** (#117; Rusya'nın Podgoritsa Büyükelçiliği, Mediazona aktardı:
-   2008 anlaşması o gün bitiyor). Site bugün doğru olarak ME→RU vizesiz 30 gün diyor. O gün Rus Dışişleri ya da büyükelçilik metniyle
-   doğrula, ME→RU `vr` override ve denetim satırı ekle; diplomatik/hizmet pasaportlarını ayrıca kontrol et. Denetim uyarıyor.
+   **ME→RU 30 Aralık'ta `vr` oldu, IN→MY 1 Ocak 2027'de kendiliğinden `ev` olur** (#148). Tarama değişikliği görünce `data/changelog.js`
+   kayıtlarına zamanları ekle: ME→RU effective 2026-12-30, announced 2026-10-30, leadAt 2026-12-29T23:33:04Z; IN→MY effective 2027-01-01.
+   Moğolistan 34 ülkenin 30 günlük muafiyetini 2028 sonuna uzattı (karar 498, VisasNews aktarıyor); bizdeki cevap değişmiyor, resmî metin
+   (legalinfo.mn, lawId=17977881221482) açılamadı.
    22 Aralık (#117): Fas ↔ Ermenistan diplomatik ve özel pasaport anlaşması imzalandı (Armenpress), yürürlük tarihi yok. Vietnam'ın
    Khanh Hoa muafiyeti (karar 325/NQ-CP, 31 Aralık 2027'ye kadar) yalnız en az 2 kişilik Çinli tur gruplarına: CN→VN `ev` kalıyor.
    İlk günlerde çift haberleri gürültülü olursa `backend/pair-news.js` filtresini sıkılaştır. Gecikme: `node tools/latency-report.js`.
@@ -205,7 +206,6 @@
 
 ## Veri ve içerik
 
-- [ ] **1 Oca 2027 · IN → MY vize**: Malezya'nın Hintlilere 30 günlük muafiyeti bitiyor (Bernama, 7 Ara 2026, İçişleri Bakan Yardımcısı; resmî: Malezya Yeni Delhi Yüksek Komiserliği "Notice on visa facility for Indian nationals", 25 Kas 2026, kln.gov.my/web/ind_new-delhi; başvuru MyVISA, 1 Ara'dan beri). O gün MyVISA sayfasından türü (eVisa/vize) oku, `STATUS_OVERRIDES` satırı + changelog. audit-data.js EXPIRING satırı hatırlatır.
 - [ ] **1 Oca 2027 · Afrikalılar → Kongo (CG): vize kalkıyor, elektronik izin (ETA) geliyor**: basına göre yasa çıktı (26 Aralık 2026 tarihli 23-2026 sayılı yasa), 28 Aralık Bakanlar Kurulu e-Vize ve ETA kararnamesini kabul etti; vizesiz Afrikalılar yola çıkmadan ETA alacak (Vox Congo, 28 Aralık; Les Dépêches de Brazzaville, 26 Aralık; #144, #146). Resmî metin okunamadı; interieur.gouv.cg/e-services/evisa Afrikalılar için kural yazmıyor. O gün interieur.gouv.cg ETA sayfasını ya da 28 Aralık Bakanlar Kurulu özetini (adiac-congo.com, ACI) oku; ETA zorunluysa Afrika pasaportlarına CG için `eta` yaz (zaten vizesiz olanları ayrıca doğrula) + changelog + audit. Resmî metin yoksa uygulama.
 - [ ] **1 Oca 2027 · Afrikalılar → Çad (TD) vizesiz**: Cumhurbaşkanı Déby 15 Temmuz 2026'da duyurdu (Les Dépêches de Brazzaville, 16 Temmuz; #146). Uygulama kararnamesi, süre ve şart bulunamadı. O gün Çad Cumhurbaşkanlığı ya da Dışişleri metnini oku; yürürlükteyse override + changelog + audit. Resmî metin yoksa uygulama.
 - [ ] **1 Oca 2027 · KKTC'ye kimlikle giriş**: T.C. kimlik kartının girişte en az 60 gün geçerliliği olmalı, yoksa pasaport gerekiyor (haberler KKTC Muhaceret Dairesi duyurusuna dayandırıyor; resmî metin okunamadı). Vize durumu değişmiyor. Resmî metin okununca TR→XN notuna ekle.
