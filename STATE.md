@@ -74,6 +74,8 @@ EN in those four (engine ready — just add dict entries).
 
 ## What we did this arc, and how
 
+- **Round 61 (2026-12-30: rule watch triage #150):** AZ, NR and IS to SZ visa-free, TV to RS visa-free, BS, GD, VA and ER to MN eVisa,
+  TW and TL to MO on arrival (Macao has no e-visa). UA to MN confirmed as visa required. Five queue pairs stay open, listed in TODO.md.
 - **Round 60 (2026-12-30: rule watch triage #148):** ME to RU needs a visa from 30 Dec (Russian embassy in Podgorica, all passport types).
   IN to MY switches to eVisa by itself on 1 Jan 2027 (Malaysian High Commission notice). Cuba, Rwanda and Mongolia items: no data change.
 - **Round 59 (2026-12-29: rule watch triage #146):** no data change. Mali and Niger edits match what we publish. Congo (law 23-2026, ETA for
