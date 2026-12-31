@@ -74,6 +74,8 @@ EN in those four (engine ready — just add dict entries).
 
 ## What we did this arc, and how
 
+- **Round 63 (2026-12-31: rule watch triage #154):** ML to MA is visa-free (Malian government: no AEVM since 27 Apr 2026). UZ to TM, AE to GQ
+  and SZ to KI closed as "ours right". Open: TG to MA, AG to BJ, TM to TN, XK to EC. gouvernement.ml now opens with WebFetch.
 - **Round 62 (2026-12-30: rule watch triage #152):** CU to MN now needs a visa: the exemption covers diplomatic and official passports only.
   MN to CU stays visa-free (Mongolian and Cuban foreign ministry lists). AE to CU already matched the UAE ministry's page.
 - **Round 61 (2026-12-30: rule watch triage #150):** AZ, NR and IS to SZ visa-free, TV to RS visa-free, BS, GD, VA and ER to MN eVisa,

@@ -435,6 +435,17 @@ for (const p of ["AZ", "NR", "IS"]) {
   note: "Visa required for ordinary passports. Only diplomatic and official passports are exempt, up to 30 days (Mongolian consular service).",
 };
 
+// Mali → Morocco: the electronic travel authorisation (AEVM) no longer applies to any Malian national since 27 Apr 2026. Source:
+// Malian government site, 24 Apr 2026, quoting letter 077/26/FA of the Moroccan embassy in Bamako:
+// https://gouvernement.ml/cooperation-mali-maroc-fin-de-lautorisation-electronique-de-voyage-aevm/ (read 2026-12-31, #154).
+// The AEVM was a pre-arrival check for visa-exempt travellers, not a visa. The notice names no length of stay; the 90 days are
+// the ones the passport page already gave. For the changelog entry once the scrape shows it: effective 2026-04-27,
+// announced 2026-04-23, a late correction on our side.
+(window.STATUS_OVERRIDES["ML"] = window.STATUS_OVERRIDES["ML"] || {})["MA"] = {
+  status: "vf", days: 90,
+  note: "Visa-free. The electronic travel authorisation (AEVM) has not been required since 27 Apr 2026 (Government of Mali).",
+};
+
 // Bahamas, Grenada, Vatican City, Eritrea → Mongolia: on the immigration agency's list of countries eligible for the e-visa,
 // https://immigration.gov.mn/en/evisa-country-list/ (read 2026-12-30, #150). We showed visa required.
 for (const p of ["BS", "GD", "VA", "ER"]) {
