@@ -446,6 +446,25 @@ for (const p of ["AZ", "NR", "IS"]) {
   note: "Visa-free. The electronic travel authorisation (AEVM) has not been required since 27 Apr 2026 (Government of Mali).",
 };
 
+// Palestine → Mongolia: not among the 97 countries eligible for the e-visa (https://immigration.gov.mn/en/evisa-country-list/)
+// and not on the consular service's list of exemptions (https://en.consul.mn/visa/c/83). Both read 2026-12-31 (#156). We showed e-visa.
+(window.STATUS_OVERRIDES["PS"] = window.STATUS_OVERRIDES["PS"] || {})["MN"] = {
+  status: "vr", days: null,
+  note: "Visa required. Palestine is not on Mongolia's e-visa country list (Mongolian immigration agency).",
+};
+
+// Lithuania, Latvia, Slovakia → Belarus: length of stay only. The visa-free regime for 38 countries is extended for 2027: up to
+// 90 days from entry for Poland, Lithuania and Latvia, up to 30 days for the others, 90 days in a calendar year in total.
+// President of Belarus, 25 Nov 2026 (read 2026-12-31, #156):
+// https://president.gov.by/be/events/prezident-prynau-rasenne-ab-padauzenni-na-2027-god-bazvizu-u-adnosinah-da-gramadzan-38-krain
+// We showed 30 days for Lithuania and Latvia, and 90 for Slovakia.
+for (const [p, days] of [["LT", 90], ["LV", 90], ["SK", 30]]) {
+  (window.STATUS_OVERRIDES[p] = window.STATUS_OVERRIDES[p] || {})["BY"] = {
+    status: "vf", days,
+    note: `Visa-free for up to ${days} days per entry and 90 days per calendar year, extended for 2027 (President of Belarus).`,
+  };
+}
+
 // Bahamas, Grenada, Vatican City, Eritrea → Mongolia: on the immigration agency's list of countries eligible for the e-visa,
 // https://immigration.gov.mn/en/evisa-country-list/ (read 2026-12-30, #150). We showed visa required.
 for (const p of ["BS", "GD", "VA", "ER"]) {
