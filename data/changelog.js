@@ -8,6 +8,22 @@
 
 window.CHANGELOG = [
   {
+    date: "2026-12-31",
+    title: "SG → GA: ev → vf",
+    affects: { dest: "GA", passports: ["SG"] },
+    statusFrom: "ev", statusTo: "vf",
+    detectedAt: "2026-12-31T18:42:59Z",
+    source: {"page":"Visa_requirements_for_Singaporean_citizens","revid":1394244964,"editedAt":"2026-12-31T16:31:56Z"},
+  },
+  {
+    date: "2026-12-31",
+    title: "SG → SY: ev → voa",
+    affects: { dest: "SY", passports: ["SG"] },
+    statusFrom: "ev", statusTo: "voa",
+    detectedAt: "2026-12-31T18:42:59Z",
+    source: {"page":"Visa_requirements_for_Singaporean_citizens","revid":1394244964,"editedAt":"2026-12-31T16:31:56Z"},
+  },
+  {
     date: "2026-12-29",
     title: "AU → RU: vr → ev",
     affects: { dest: "RU", passports: ["AU"] },
@@ -2780,15 +2796,15 @@ window.CHANGELOG = [
   },
   {
     date: "2026-06-14",
-    title: "KW → IE: vr → ev",
-    affects: { dest: "IE", passports: ["KW"] },
-    statusFrom: "vr", statusTo: "ev",
-  },
-  {
-    date: "2026-06-14",
     title: "SG → GA: vf → ev",
     affects: { dest: "GA", passports: ["SG"] },
     statusFrom: "vf", statusTo: "ev",
+  },
+  {
+    date: "2026-06-14",
+    title: "KW → IE: vr → ev",
+    affects: { dest: "IE", passports: ["KW"] },
+    statusFrom: "vr", statusTo: "ev",
   },
   {
     date: "2026-06-14",

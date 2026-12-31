@@ -79,6 +79,10 @@ const RAW_PASSPORTS = {
         120
       ],
       [
+        "GA",
+        30
+      ],
+      [
         "GE",
         365
       ],
@@ -232,10 +236,6 @@ const RAW_PASSPORTS = {
         90
       ],
       [
-        "GA",
-        90
-      ],
-      [
         "GH",
         90
       ],
@@ -315,7 +315,6 @@ const RAW_PASSPORTS = {
         30
       ],
       "SS",
-      "SY",
       [
         "TJ",
         30
@@ -383,6 +382,7 @@ const RAW_PASSPORTS = {
         "SB",
         90
       ],
+      "SY",
       [
         "TO",
         31
@@ -2060,7 +2060,7 @@ const RAW_PASSPORTS = {
       ],
       [
         "KG",
-        60
+        30
       ],
       [
         "LS",

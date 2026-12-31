@@ -1,5 +1,5 @@
 rank,passport_iso2,passport_name,no_advance_visa_count,easy_access_count,idc_count,vf_count,eta_count,ev_count,voa_count,vr_count,ban_count
-1,SG,Singapore,154,194,0,134,7,40,13,11,0
+1,SG,Singapore,156,194,0,135,7,38,14,11,0
 2,HK,Hong Kong,153,191,0,138,1,38,14,14,0
 3,AE,United Arab Emirates,152,195,5,126,4,43,17,10,0
 4,MY,Malaysia,149,193,0,129,4,44,16,10,2
@@ -156,9 +156,9 @@ rank,passport_iso2,passport_name,no_advance_visa_count,easy_access_count,idc_cou
 155,KG,Kyrgyzstan,40,100,0,26,0,60,14,105,0
 156,ML,Mali,40,96,0,31,0,56,9,109,0
 157,MR,Mauritania,40,95,0,27,0,55,13,110,0
-158,IN,India,39,111,0,27,1,72,11,94,0
-159,AO,Angola,39,98,0,28,0,59,11,107,0
-159,GQ,Equatorial Guinea,39,98,0,24,0,59,15,107,0
+158,AO,Angola,39,98,0,28,0,59,11,107,0
+158,GQ,Equatorial Guinea,39,98,0,24,0,59,15,107,0
+160,IN,India,38,111,0,26,1,73,11,94,0
 161,EG,Egypt,38,103,0,22,0,65,16,102,0
 162,JO,Jordan,38,101,0,26,0,63,12,104,0
 163,DZ,Algeria,38,99,0,26,0,61,12,106,0
@@ -185,7 +185,7 @@ rank,passport_iso2,passport_name,no_advance_visa_count,easy_access_count,idc_cou
 184,MM,Myanmar,27,89,0,17,0,62,10,116,0
 185,LY,Libya,26,94,0,16,0,68,10,111,0
 186,ER,Eritrea,26,83,0,14,0,57,12,118,4
-187,PS,Palestine,24,100,0,11,0,76,13,104,1
+187,PS,Palestine,24,99,0,11,0,75,13,105,1
 188,HT,Haiti,24,95,0,12,0,71,12,110,0
 189,LK,Sri Lanka,24,89,0,16,0,65,8,116,0
 190,BD,Bangladesh,24,83,0,16,0,59,8,120,2

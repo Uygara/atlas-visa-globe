@@ -11980,7 +11980,7 @@ FR,France,KI,Kiribati,vf,90,wikipedia,FR,,,,single
 FR,France,KP,North Korea,vr,,wikipedia,FR,,,,single
 FR,France,KR,South Korea,vf,90,curated,FR,,,,official
 FR,France,KW,Kuwait,ev,90,wikipedia,FR,,,,single
-FR,France,KG,Kyrgyzstan,vf,60,wikipedia,FR,,,,single
+FR,France,KG,Kyrgyzstan,vf,30,wikipedia,FR,,,,single
 FR,France,LA,Laos,ev,30,wikipedia,FR,,,,single
 FR,France,LV,Latvia,idc,,wikipedia,FR,,,,official
 FR,France,LB,Lebanon,voa,30,wikipedia,FR,,,,single
@@ -16297,7 +16297,7 @@ IN,India,LT,Lithuania,vr,,wikipedia,IN,,,,official
 IN,India,LU,Luxembourg,vr,,wikipedia,IN,,,,official
 IN,India,MG,Madagascar,ev,90,wikipedia,IN,,,,single
 IN,India,MW,Malawi,ev,30,wikipedia,IN,,,,single
-IN,India,MY,Malaysia,vf,30,curated,IN,,,,official
+IN,India,MY,Malaysia,ev,,curated,IN,,,,official
 IN,India,MV,Maldives,vf,90,wikipedia,IN,,,,single
 IN,India,ML,Mali,vr,,wikipedia,IN,,,,single
 IN,India,MT,Malta,vr,,wikipedia,IN,,,,official
@@ -21334,7 +21334,7 @@ LT,Lithuania,BS,Bahamas,vf,90,wikipedia,LT,,,,single
 LT,Lithuania,BH,Bahrain,ev,14,wikipedia,LT,,,,single
 LT,Lithuania,BD,Bangladesh,voa,30,wikipedia,LT,,,,single
 LT,Lithuania,BB,Barbados,vf,90,wikipedia,LT,,,,single
-LT,Lithuania,BY,Belarus,vf,30,wikipedia,LT,,,,single
+LT,Lithuania,BY,Belarus,vf,90,curated,LT,,,,official
 LT,Lithuania,BE,Belgium,idc,,wikipedia,LT,,,,official
 LT,Lithuania,BZ,Belize,vf,90,wikipedia,LT,,,,single
 LT,Lithuania,BJ,Benin,ev,30,wikipedia,LT,,,,single
@@ -21744,7 +21744,7 @@ LV,Latvia,BS,Bahamas,vf,90,wikipedia,LV,,,,single
 LV,Latvia,BH,Bahrain,ev,14,wikipedia,LV,,,,single
 LV,Latvia,BD,Bangladesh,voa,30,wikipedia,LV,,,,single
 LV,Latvia,BB,Barbados,vf,90,wikipedia,LV,,,,single
-LV,Latvia,BY,Belarus,vf,30,wikipedia,LV,,,,single
+LV,Latvia,BY,Belarus,vf,90,curated,LV,,,,official
 LV,Latvia,BE,Belgium,idc,,wikipedia,LV,,,,official
 LV,Latvia,BZ,Belize,vf,30,wikipedia,LV,,,,single
 LV,Latvia,BJ,Benin,ev,30,wikipedia,LV,,,,single
@@ -29429,7 +29429,7 @@ PS,Palestine,MX,Mexico,vr,,wikipedia,PS,,,,single
 PS,Palestine,FM,Micronesia,vf,30,wikipedia,PS,,,,single
 PS,Palestine,MD,Moldova,ev,,wikipedia,PS,,,,single
 PS,Palestine,MC,Monaco,vr,,wikipedia,PS,,,,single
-PS,Palestine,MN,Mongolia,ev,,wikipedia,PS,,,,agree
+PS,Palestine,MN,Mongolia,vr,,curated,PS,,,,official
 PS,Palestine,ME,Montenegro,vr,,wikipedia,PS,,,,single
 PS,Palestine,MA,Morocco,vr,,wikipedia,PS,,,,single
 PS,Palestine,MZ,Mozambique,ev,30,wikipedia,PS,,,,single
@@ -32245,7 +32245,7 @@ SG,Singapore,ET,Ethiopia,ev,90,wikipedia,SG,,,,single
 SG,Singapore,FJ,Fiji,vf,120,wikipedia,SG,,,,official
 SG,Singapore,FI,Finland,vf,90,wikipedia,SG,,,,official
 SG,Singapore,FR,France,vf,90,wikipedia,SG,,,,official
-SG,Singapore,GA,Gabon,ev,90,wikipedia,SG,2026-06-14,,,single
+SG,Singapore,GA,Gabon,vf,30,wikipedia,SG,2026-12-31,,,single
 SG,Singapore,GM,Gambia,vf,90,wikipedia,SG,,,,single
 SG,Singapore,GE,Georgia,vf,365,wikipedia,SG,,,,agree
 SG,Singapore,DE,Germany,vf,90,wikipedia,SG,,,,official
@@ -32354,7 +32354,7 @@ SG,Singapore,SD,Sudan,vr,,wikipedia,SG,,,,single
 SG,Singapore,SR,Suriname,vf,90,wikipedia,SG,,,,single
 SG,Singapore,SE,Sweden,vf,90,wikipedia,SG,,,,official
 SG,Singapore,CH,Switzerland,vf,90,wikipedia,SG,,,,official
-SG,Singapore,SY,Syria,ev,,wikipedia,SG,,,,single
+SG,Singapore,SY,Syria,voa,,wikipedia,SG,2026-12-31,,,single
 SG,Singapore,TW,Taiwan,vf,90,wikipedia,SG,,,,single
 SG,Singapore,TJ,Tajikistan,ev,30,wikipedia,SG,,,,single
 SG,Singapore,TZ,Tanzania,vf,90,wikipedia,SG,,,,agree
@@ -32609,7 +32609,7 @@ SK,Slovakia,BS,Bahamas,vf,90,wikipedia,SK,,,,single
 SK,Slovakia,BH,Bahrain,ev,14,wikipedia,SK,,,,single
 SK,Slovakia,BD,Bangladesh,voa,30,wikipedia,SK,,,,single
 SK,Slovakia,BB,Barbados,vf,90,wikipedia,SK,,,,single
-SK,Slovakia,BY,Belarus,vf,90,wikipedia,SK,,,,single
+SK,Slovakia,BY,Belarus,vf,30,curated,SK,,,,official
 SK,Slovakia,BE,Belgium,idc,,wikipedia,SK,,,,official
 SK,Slovakia,BZ,Belize,vf,90,wikipedia,SK,,,,single
 SK,Slovakia,BJ,Benin,ev,30,wikipedia,SK,,,,single
