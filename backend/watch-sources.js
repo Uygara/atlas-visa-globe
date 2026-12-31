@@ -130,6 +130,8 @@ const CHROME_LINES = [
   /^Last updated:\s*\d{1,2}\.\d{1,2}\.\d{4}\.?$/i,
   // gov.mo republish stamp ("Last modified: 2026-12-17 17:22", issue #98).
   /^Last modified:\s*\d{4}-\d{2}-\d{2} \d{1,2}:\d{2}$/i,
+  // WordPress.com footer credit, reworded between loads (palauconsulate.org.uk, issue #156).
+  /^(Blog at|Create a free website or blog at) WordPress\.com\.?$/i,
   /^imunify-bot-check$/i,
   // Bare news-feed dates ("4 December 2026"), e.g. the fm.gov.om sidebar (issue #62).
   /^\d{1,2} (January|February|March|April|May|June|July|August|September|October|November|December) \d{4}$/i,

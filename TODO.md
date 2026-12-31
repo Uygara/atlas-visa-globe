@@ -62,6 +62,11 @@
    30 Aralık (#152): **CU→MN `vr` oldu** (Moğol konsolosluk servisi: yalnız diplomatik ve resmî pasaport muaf). Tarama değişikliği görünce
    kaydı bir kural değişikliği değil, düzeltmedir. MN→CU vizesiz kalıyor; Wikipedia, Küba e-Vize sitesinin Moğollardan e-Vize istediğini
    yazıyor, o siteden doğrulanamadı.
+   31 Aralık (#156): **PS→MN `vr` oldu** (Moğol göçmenlik listesi; düzeltmedir, kural değişikliği değil). Belarus'un 38 ülkelik vizesizliği
+   2027'ye uzadı; LT ve LV 90, SK 30 güne düzeltildi. Çin 17 Aralık'ta Tunusluları Hainan'ın vizesiz listesine ekledi (81 ülke,
+   en.nia.gov.cn/n147413/c243794/content.html): yalnız Hainan için, TN→CN `vr` kalıyor; site Hainan istisnasını hiçbir pasaportta göstermiyor.
+   Tayland, Japonların 30 günlük iş seyahati muafiyetini 2027 sonuna uzattı (Resmî Gazete, 28 Aralık, metin okunamadı): JP→TH zaten vizesiz,
+   ama TH notu "yalnızca turizm" diyor; gazete metni okununca Japonya için not ekle.
    22 Aralık (#117): Fas ↔ Ermenistan diplomatik ve özel pasaport anlaşması imzalandı (Armenpress), yürürlük tarihi yok. Vietnam'ın
    Khanh Hoa muafiyeti (karar 325/NQ-CP, 31 Aralık 2027'ye kadar) yalnız en az 2 kişilik Çinli tur gruplarına: CN→VN `ev` kalıyor.
    İlk günlerde çift haberleri gürültülü olursa `backend/pair-news.js` filtresini sıkılaştır. Gecikme: `node tools/latency-report.js`.
