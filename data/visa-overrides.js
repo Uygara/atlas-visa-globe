@@ -284,6 +284,42 @@ for (const p of ("DZ AO BJ BW BF BI CV KM CD DJ EG ER SZ ET GM GH GN GW KE LS LR
   };
 }
 
+// African passports → Chad: no visa since 1 Jan 2027. Decree 2249/PR/PM/MSPI/2026 of 29 Sep 2026, Official Gazette of Chad,
+// September 2026, pages 7-12 (copy: https://transitionautchad.online/wp-content/uploads/2026/10/JOURNAL-SEPTEMBRE-2026.pdf):
+// art. 6 nationals of African states recognised by Chad, every passport type; art. 7 free online travel declaration, not an
+// authorisation; art. 11 stay of 30 days; art. 13-16 CEMAC and CEEAC nationals follow the free-movement agreements; art. 70
+// in force on 1 Jan 2027. The gazette copy is on a third-party site, so each passport below was also checked against the
+// exempt list of the government e-visa portal, https://evisa.td/ (both read 2027-01-01, rule watch issue #161).
+// Left out: KM, SZ, MU, ST, SC (covered by the decree's wording, but not on the portal's list) and CM, CF, CG, GA, GQ
+// (already visa-free). For the changelog entries once the scrape shows them: effective 2027-01-01, announced 2026-07-16,
+// leadAt 2027-01-01T12:42:27Z.
+for (const p of ("DZ BJ BW BF CV CI DJ EG ER ET GM GH GN GW KE LS LR LY MG MW ML MR MA MZ NA NE NG SN SL SO ZA SS SD TZ TG " +
+  "TN UG ZM ZW").split(" ")) {
+  (window.STATUS_OVERRIDES[p] = window.STATUS_OVERRIDES[p] || {})["TD"] = {
+    status: "vf", days: 30,
+    note: "No visa for African citizens under a decree in force since 1 Jan 2027 (no. 2249 of 29 Sep 2026). A free online travel declaration is required before departure, and a yellow fever certificate.",
+  };
+}
+// CEEAC members outside CEMAC: the decree's 30-day limit does not apply to them and it ties the stay to agreements, so no number.
+for (const p of ["AO", "BI", "CD", "RW"]) {
+  (window.STATUS_OVERRIDES[p] = window.STATUS_OVERRIDES[p] || {})["TD"] = {
+    status: "vf", days: null,
+    note: "No visa for African citizens under a decree in force since 1 Jan 2027 (no. 2249 of 29 Sep 2026). The length of stay follows the Central African free-movement agreements: ask the Chadian embassy. A free online travel declaration is required before departure, and a yellow fever certificate.",
+  };
+}
+// Other passports on the same portal list (https://evisa.td/, read 2027-01-01, #161). The portal gives no length of stay.
+for (const p of ["BB", "DM", "FM", "KW", "VC", "SR"]) {
+  (window.STATUS_OVERRIDES[p] = window.STATUS_OVERRIDES[p] || {})["TD"] = {
+    status: "vf", days: null,
+    note: "On the visa-exempt list of Chad's official e-visa portal, evisa.td (read 1 Jan 2027). The portal does not state the length of stay.",
+  };
+}
+// Hong Kong → Chad: not on that list any more, and everyone not listed applies for an e-visa.
+(window.STATUS_OVERRIDES["HK"] = window.STATUS_OVERRIDES["HK"] || {})["TD"] = {
+  status: "ev", days: null,
+  note: "Not on the visa-exempt list of Chad's official e-visa portal, evisa.td (read 1 Jan 2027).",
+};
+
 // São Tomé and Príncipe, Djibouti, Micronesia → Barbados: no visa, maximum 90 days. Source: Barbados Ministry of Foreign
 // Affairs visa list, August 2022 (still the ministry's current list, read 2026-12-24, rule watch issue #122):
 // https://www.foreign.gov.bb/wp-content/uploads/2022/08/Updated-visa-list-August-2022.pdf

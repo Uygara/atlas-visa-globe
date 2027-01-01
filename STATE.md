@@ -74,6 +74,9 @@ EN in those four (engine ready — just add dict entries).
 
 ## What we did this arc, and how
 
+- **Round 65 (2027-01-01: rule watch triage #161):** Chad is visa-free for 43 African passports (decree 2249 of 29 Sep 2026, confirmed on
+  evisa.td), 30 days, with an online travel declaration. From the same portal list: BB, DM, FM, KW, VC and SR visa-free, HK eVisa. KM, SZ, MU,
+  ST and SC wait because the portal does not list them. atpe.td and evisa.td open from a GitHub runner; presidence.td answers 403.
 - **Round 64 (2027-01-01: rule watch triage #158):** KW, SA and QA to AL moved from visa-free to eVisa (Albanian government). 47 African passports
   to CG moved to ETA (law 23-2026). North Macedonia's US/UK/CA rule extended to 31 Dec 2027, Ireland's UK-visa waiver to 31 Mar 2027. AG to BJ
   closed. Open: TG to MA, TM to TN; Chad for Africans waits for a legal text. The merge of #159 was not deployed at first (see RULE-WATCH.md step 6).
