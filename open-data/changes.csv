@@ -1,4 +1,6 @@
 date,passport_iso2,destination_iso2,from,to,detected_at,effective_date,announced,source_url,source_edited_at
+2027-01-01,CN,UY,vr,vf,,2027-01-01,2026-12-23,,
+2027-01-01,IN,MY,vf,ev,,2027-01-01,2026-11-25,,
 2026-12-31,SG,GA,ev,vf,2026-12-31T18:42:59Z,,,https://en.wikipedia.org/w/index.php?title=Visa_requirements_for_Singaporean_citizens&oldid=1394244964,2026-12-31T16:31:56Z
 2026-12-31,SG,SY,ev,voa,2026-12-31T18:42:59Z,,,https://en.wikipedia.org/w/index.php?title=Visa_requirements_for_Singaporean_citizens&oldid=1394244964,2026-12-31T16:31:56Z
 2026-12-29,AU,RU,vr,ev,2026-12-29T01:51:46Z,,,https://en.wikipedia.org/w/index.php?title=Visa_requirements_for_Australian_citizens&oldid=1393777652,2026-12-29T01:36:06Z
