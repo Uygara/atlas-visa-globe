@@ -107,6 +107,9 @@ Order: "Signed agreements in the news" first, then "Pending-agreement list chang
 6. Commit with the source in the message, `git pull --rebase`, push. Comment on the issue with what was
    applied (commit hash) and what was dismissed and why, then close it. Close it too when nothing in it
    was a real rule change.
+   A squash merge copies every branch commit message, so a "skip ci" tag on a temporary probe commit stops the
+   Cloudflare deploy of the merge (#158, 1 Jan 2027). Pass your own `commit_message` when merging, and check that the
+   build of the merge commit ran and was not "skipped".
 7. When Wikipedia catches up and the scraped value matches, the override can stay; it is harmless.
 
 Noise: if one watched page changes on every run without a real edit, add the pattern to
