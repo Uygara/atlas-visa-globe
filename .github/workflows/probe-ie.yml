@@ -1,0 +1,21 @@
+name: probe-ie
+on:
+  push:
+    branches: [claude/project-thread-fb6m1p]
+permissions:
+  contents: write
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          sudo apt-get install -y poppler-utils >/dev/null 2>&1 || true
+          mkdir probe-out
+          i=0
+          for u in https://www.irishstatutebook.ie/eli/2026/si/691/made/en/print https://www.irishstatutebook.ie/eli/2026/si/691/made/en/pdf https://www.irishimmigration.ie/coming-to-visit-ireland/short-stay-visa-waiver-programme/; do
+            i=$((i+1)); curl -sSL -m 40 -o f$i -w "$u %{http_code} %{content_type}\n" "$u" >> probe-out/status.txt 2>&1 || true
+            if file f$i | grep -q PDF; then pdftotext f$i probe-out/$i.txt; else sed 's/<[^>]*>/ /g' f$i | grep -v '^\s*$' | head -400 > probe-out/$i.txt; fi
+          done
+          git config user.name probe; git config user.email probe@users.noreply.github.com
+          git add probe-out && git commit -m "probe output [skip ci]" && git push
