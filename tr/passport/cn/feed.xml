@@ -5,8 +5,15 @@
   <link>https://travelnow.info/tr/passport/cn/</link>
   <description>Çin pasaportuyla giriş kuralı değişen ülkeler. Kamuya açık vize politikası kaynaklarının (çoğunlukla Wikipedia) günlük karşılaştırmasından. Yola çıkmadan önce resmî kaynağa bak.</description>
   <language>tr</language>
-  <lastBuildDate>Fri, 06 Nov 2026 00:00:00 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 00:00:00 GMT</lastBuildDate>
   <atom:link href="https://travelnow.info/tr/passport/cn/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Uruguay: Vize gerekli → Vizesiz</title>
+    <link>https://travelnow.info/tr/visa/uy/</link>
+    <guid isPermaLink="false">travelnow-CN-UY-2027-01-01-vf</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    <description>Çin pasaportu için Uruguay: önce vize gerekli, şimdi vizesiz. 1 Ocak 2027 tarihli günlük veri kontrolünde görüldü.</description>
+  </item>
   <item>
     <title>Senegal: Varışta vize → Vizesiz</title>
     <link>https://travelnow.info/tr/visa/sn/</link>
