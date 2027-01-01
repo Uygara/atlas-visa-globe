@@ -39,8 +39,10 @@ const EXPIRING = [
   // Extended on 1 Dec 2026 for 49 countries to 31 Dec 2028 (cs.mfa.gov.cn/zyxx/202612/t20261201_12070696.html).
   { what: "China unilateral visa-free scheme (ENTRY_CAVEATS.CN note)", ends: "2028-12-31" },
   { what: "Vietnam Resolution 229/NQ-CP 45-day exemption (CZ/LU/SK → VN overrides; 12 countries)", ends: "2028-08-14" },
-  { what: "North Macedonia visa-or-permit holder entry (_PERMIT_GLOBAL_UPGRADES MK rows)", ends: "2026-12-31" },
-  { what: "Ireland Short Stay Visa Waiver Programme (IE rows in data/visa-conditions.js)", ends: "2026-12-31" },
+  // mfa.gov.mk/mk-MK/konzularni-uslugi/informacii-za-vlez-vo-rsm: US, UK and CA documents, 1 Jan to 31 Dec 2027 (read 1 Jan 2027, #158).
+  { what: "North Macedonia entry with a US, UK or Canadian visa or permit (_PERMIT_GLOBAL_UPGRADES MK rows)", ends: "2027-12-31" },
+  // S.I. No. 691 of 2026 (read 1 Jan 2027, #158).
+  { what: "Ireland Short Stay Visa Waiver Programme (IE rows in data/visa-conditions.js)", ends: "2027-03-31" },
   // mfa.gov.by/en/visa/freemove/europe/ (read 13 Dec 2026): "until December 31, 2027 inclusive" (rule-change #86).
   { what: "Belarus visa-free entry for 38 European countries (scraped BY rows)", ends: "2027-12-31" },
   // mfa.gov.az/en/category/visa/visa-free-countries, group IV (read 23 Dec 2026, rule-change #119).
@@ -257,6 +259,10 @@ const EU = new Set(["AT","BE","BG","HR","CY","CZ","DK","EE","FI","FR","DE","GR",
     ["SR", "CL", "vf", "Chilean consular visa table 2025: no visa, agreement in force since 20 May 2022, read 23 Dec 2026"],
     ["LC", "VE", "vf", "Venezuelan Consulate General in Bilbao: no tourist visa up to 90 days, read 23 Dec 2026"],
     ["CN", "UY", Date.now() < Date.parse("2027-01-01T03:00:00Z") ? "vr" : "vf", "Uruguay: visa-free from 1 Jan 2027 (Xinhua, 24 Dec 2026)"],
+    ["KW", "AL", "ev", "Albanian Council of Ministers, 18 Dec 2026: visa needed from 1 Jan 2027, read 1 Jan 2027"],
+    ...["SA", "QA"].map((p) => [p, "AL", "ev", "Albanian Interior Ministry: tourist exemption ended 31 Dec 2026, read 1 Jan 2027"]),
+    ...["ZA", "NG", "MA", "SN", "RW", "ET", "CD", "AO"].map((p) => [p, "CG", "eta", "Congo, law 23-2026 and Council of Ministers of 28 Dec 2026: no visa from 1 Jan 2027, e-TA needed, read 1 Jan 2027"]),
+    ["CM", "CG", "vf", "Cameroon was already visa-free for the Congo"],
     ["ME", "RU", "vr", "Russian embassy in Podgorica: visas for all passport types from 30 Dec 2026, read 30 Dec 2026"],
     ["IN", "MY", Date.now() < Date.parse("2026-12-31T16:00:00Z") ? "vf" : "ev", "High Commission of Malaysia, New Delhi: visa needed from 1 Jan 2027, read 30 Dec 2026"],
     ...["ST", "DJ", "FM"].map((p) => [p, "BB", "vf", "Barbados MFA visa list, August 2022: no visa, 90 days, read 24 Dec 2026"]),

@@ -8,6 +8,25 @@
 
 window.CHANGELOG = [
   {
+    date: "2027-01-01",
+    title: "CN → UY: vr → vf",
+    affects: { dest: "UY", passports: ["CN"] },
+    statusFrom: "vr", statusTo: "vf",
+    effective: "2027-01-01",
+    announced: "2026-12-23",
+    leadAt: "2026-12-24T00:17:54Z",
+    ref: "Uruguayan government resolution announced 23 Dec 2026 (Xinhua, 24 Dec 2026); in force 1 Jan 2027",
+  },
+  {
+    date: "2027-01-01",
+    title: "IN → MY: vf → ev",
+    affects: { dest: "MY", passports: ["IN"] },
+    statusFrom: "vf", statusTo: "ev",
+    effective: "2027-01-01",
+    announced: "2026-11-25",
+    ref: "High Commission of Malaysia in New Delhi, notice of 25 Nov 2026: visa needed from 1 Jan 2027",
+  },
+  {
     date: "2026-12-31",
     title: "SG → GA: ev → vf",
     affects: { dest: "GA", passports: ["SG"] },

@@ -24,7 +24,7 @@
    (IN, TR, CM, RW, TW vb.) eski cevap duruyor. MU ve MH→UA vizesiz oldu, IN→UZ e-Vize olarak doğrulandı. AB, İngiltere, ABD, Kanada
    veya Brezilya oturum izni olanlar Yeşil Burun vizesinden muaf (Despacho 244/GMAI, III.3 b); oturum izni katmanına henüz eklenmedi.
    30 Aralık (#150): AZ, NR, IS→SZ vizesiz (Esvatini'nin Kuala Lumpur Yüksek Komiserliği listesi), TV→RS vizesiz, BS, GD, VA, ER→MN e-Vize,
-   TW, TL→MO kapıda izin; UA→MN `vr` doğrulandı. Kuyrukta açık (31 Aralık, #154): TG→MA, AG→BJ, TM→TN (TG→MA ve TM→TN Chrome bekliyor), XK→EC. PS→MN: Wikipedia
+   TW, TL→MO kapıda izin; UA→MN `vr` doğrulandı. Kuyrukta açık: TG→MA, TM→TN (Chrome bekliyor), XK→EC. PS→MN: Wikipedia
    e-Vize yazdı (bizdeki cevap da bu), ama Moğolistan göçmenlik listesinde (immigration.gov.mn/en/evisa-country-list) Filistin yok; yeni liste çıkınca bak.
    29 Aralık (#144): Togo 18 Mayıs 2026'dan beri bütün Afrikalılara vizesiz (hükümet sitesi), 36 pasaport düzeldi. RW→BW vizesiz; XK, PS, TW→JM
    kapıda vize. Kuyruktan RU→TG, RU→IR, TM→KZ kapandı (bizdeki cevap doğru). Açık: **TG→MA** (Togo Dışişleri 9 Eylül 2022'de yürürlükte dedi, yalnız basın
@@ -47,16 +47,18 @@
    süre ve tarih yok: SA→RS ev kalıyor. Sırp sayfası ya da Službeni glasnik kararı değişince uygula. HK ↔ KZ 30 gün protokolü
    17 Aralık'ta imzalandı (The Standard), yürürlük tarihi yok. **Suriye** politika sayfası 19 Aralık'ta yeniden yazıldı
    (20 değişiklik); diff okunamadı, çapraz kontrol çelişki çıkarırsa bak.
-   **1 Ocak 2027: Uruguay, Çin vatandaşlarına vizesiz** (#122; Xinhua, 24 Aralık; çipli umuma mahsus pasaport, 90 gün, 5 giriş kapısı).
-   CN→UY override'ı tarihi kendisi kontrol ediyor, 1 Ocak'ta `vf` olur. O gün `data/changelog.js`'e tarihli kaydı ekle
-   (effective 2027-01-01, announced 2026-12-23, leadAt 2026-12-24T00:17:54Z).
+   **1 Ocak 2027 (#158):** KW, SA, QA→AL `ev` oldu (Arnavutluk Bakanlar Kurulu 18 Aralık; SA ve QA turist muafiyeti 31 Aralık'ta bitti). Tarama
+   değişikliği görünce changelog kayıtlarına zamanları ekle (tarihler `data/visa-overrides.js` yorumunda). Arnavutluk 2025 ve 2026'da 15 Nisan'da
+   mevsimlik muafiyet verdi: mart ve nisanda kryeministria.al kararlarına bak. 47 Afrika pasaportu→CG `eta` oldu (yasa 23-2026); e-TA ücreti
+   ve geçiş kuralları yayımlanınca notu güncelle, CM CF TD GQ GA CI için e-TA gerekip gerekmediğini doğrula. CN→UY ve IN→MY changelog'a girdi.
+   AG→BJ kapandı (Antigua Bakanlar Kurulu: anlaşma yalnız diplomatik ve resmî pasaport). Kuyrukta TG→MA ve TM→TN kaldı.
    25 Aralık (#126): Tunus Dışişleri tablosu Chrome'da okundu (back.diplomatie.gov.tn/storage/files/P5nMb6XXgrCwfKkpTn1HGTz6gglY8yKxRzvDd2Fp.pdf).
    Tarihsiz, Haziran 2024'ten eski. Sitenin vizesiz dediği AZ, GE, IN, BJ için yalnız organize gruba (BJ için ayrıca eğitim ve tedaviye)
    muafiyet yazıyor, AM için vize istiyor; BZ için ters yönde vizesiz diyor. Daha yeni ikinci bir resmî kaynak bulununca bu altısını düzelt.
    24 Aralık (#122): AB, Gürcistan'ın diplomatik/hizmet/resmî pasaport
    askısını 24 ay uzatıyor (Komisyon); umuma mahsus pasaport etkilenmiyor.
-   **ME→RU 30 Aralık'ta `vr` oldu, IN→MY 1 Ocak 2027'de kendiliğinden `ev` olur** (#148). Tarama değişikliği görünce `data/changelog.js`
-   kayıtlarına zamanları ekle: ME→RU effective 2026-12-30, announced 2026-10-30, leadAt 2026-12-29T23:33:04Z; IN→MY effective 2027-01-01.
+   **ME→RU 30 Aralık'ta `vr` oldu** (#148). Tarama değişikliği görünce `data/changelog.js`
+   kaydına zamanları ekle: effective 2026-12-30, announced 2026-10-30, leadAt 2026-12-29T23:33:04Z.
    Moğolistan 34 ülkenin 30 günlük muafiyetini 2028 sonuna uzattı (karar 498, VisasNews aktarıyor); bizdeki cevap değişmiyor, resmî metin
    (legalinfo.mn, lawId=17977881221482) açılamadı.
    30 Aralık (#152): **CU→MN `vr` oldu** (Moğol konsolosluk servisi: yalnız diplomatik ve resmî pasaport muaf). Tarama değişikliği görünce
@@ -99,8 +101,8 @@
 0b. **Özellik işleri `docs/ROADMAP.md`den** (Aşama 0 → 3). Sıradaki: **D10 doğruluk denetimi devamı** (ROADMAP): dijital göçebe vizelerinin kalan 4 programı (AL CY IS CV; rakamsız duruyor,
    tarayıcı panelinden oku), Kore'nin 22 ülkelik K-ETA muafiyeti dışında "vizesiz" görünen 24 pasaport (AE CH PT GR vb.; resmî kaynakla doğrula) ve Malezya SSS v11, Kore'nin güncel F-1-D sayfası, İspanya tutarı (2.442 € / 2.849 € çelişkisi);
    resmî başvuru bilgilerini (`data/official-sources.js`, şu an 18 kayıt + Schengen) sıradaki ülkelere genişlet (liste ROADMAP D10);
-   yatırımla vatandaşlıkta "Source (report)" satırlarını resmî sayfayla doğrula (GD, PT, GR, TR, EG, JO, KH, NR); BAE, Güney Kore ve Çin listeleri, Nauru. 31 Aralık 2026'da İrlanda'nın İngiltere vizesi programı ve Kuzey Makedonya'nın vize/oturum muafiyeti de bitiyor (denetim uyarır). Günlük denetim `node tools/audit-data.js`; sorun çıkarsa GitHub'da "data-audit" issue açılır.
-   **1 Ocak 2027:** K. Makedonya (ABD/İngiltere/Kanada vizesi satırları; Schengen satırı kalır) ve İrlanda'nın İngiltere vizesi programı için uzatma 14 Aralık'ta yoktu; yine yoksa satırları kaldır. D6 İpek'te. Bildirimler canlı (27 Kasım): `node tools/usage-report.js` ile push cihaz sayısını izle;
+   yatırımla vatandaşlıkta "Source (report)" satırlarını resmî sayfayla doğrula (GD, PT, GR, TR, EG, JO, KH, NR); BAE, Güney Kore ve Çin listeleri, Nauru. Günlük denetim `node tools/audit-data.js`; sorun çıkarsa GitHub'da "data-audit" issue açılır.
+   **Uzatıldı (#158):** K. Makedonya'nın ABD/İngiltere/Kanada vizesi kuralı 31 Aralık 2027'ye (mfa.gov.mk), İrlanda'nın İngiltere vizesi programı 31 Mart 2027'ye (S.I. 691/2026). D6 İpek'te. Bildirimler canlı (27 Kasım): `node tools/usage-report.js` ile push cihaz sayısını izle;
    ROADMAP R6'nın kalanı (rehberlerde "bildirim al"), A3 ölçümü (GA4 `share_answer`), R5 deneyimleri (`node tools/experiences-review.js`). iVisa canlı (19 Kasım): GA4'te
    `affiliate_click` olayını izle, 19 Aralık'ta tıklama ve sipariş sayısını yaz. 17 Aralık'ta `/visa/` sayfalarının etkisini ölç
    ("visa requirements" aramaları bota benziyor, onlarsız bak: raporun "without bot-like" satırı).
@@ -214,8 +216,7 @@
 
 ## Veri ve içerik
 
-- [ ] **1 Oca 2027 · Afrikalılar → Kongo (CG): vize kalkıyor, elektronik izin (ETA) geliyor**: basına göre yasa çıktı (26 Aralık 2026 tarihli 23-2026 sayılı yasa), 28 Aralık Bakanlar Kurulu e-Vize ve ETA kararnamesini kabul etti; vizesiz Afrikalılar yola çıkmadan ETA alacak (Vox Congo, 28 Aralık; Les Dépêches de Brazzaville, 26 Aralık; #144, #146). Resmî metin okunamadı; interieur.gouv.cg/e-services/evisa Afrikalılar için kural yazmıyor. O gün interieur.gouv.cg ETA sayfasını ya da 28 Aralık Bakanlar Kurulu özetini (adiac-congo.com, ACI) oku; ETA zorunluysa Afrika pasaportlarına CG için `eta` yaz (zaten vizesiz olanları ayrıca doğrula) + changelog + audit. Resmî metin yoksa uygulama.
-- [ ] **1 Oca 2027 · Afrikalılar → Çad (TD) vizesiz**: Cumhurbaşkanı Déby 15 Temmuz 2026'da duyurdu (Les Dépêches de Brazzaville, 16 Temmuz; #146). Uygulama kararnamesi, süre ve şart bulunamadı. O gün Çad Cumhurbaşkanlığı ya da Dışişleri metnini oku; yürürlükteyse override + changelog + audit. Resmî metin yoksa uygulama.
+- [ ] **Bekliyor · Afrikalılar → Çad (TD) vizesiz**: Cumhurbaşkanı Déby 31 Aralık'taki yeni yıl mesajında 1 Ocak 2027'de başladığını yineledi (Alwihda Info; #158), devlet ajansı ATPE 9 Aralık'ta hazırlıkları yazdı. Kararname, kalış süresi ve şart hâlâ yok, resmî metin okunamadı; veri değişmedi. presidence.td, atpe.td ya da Çad Dışişleri metni çıkınca override + changelog + audit.
 - [ ] **1 Oca 2027 · KKTC'ye kimlikle giriş**: T.C. kimlik kartının girişte en az 60 gün geçerliliği olmalı, yoksa pasaport gerekiyor (haberler KKTC Muhaceret Dairesi duyurusuna dayandırıyor; resmî metin okunamadı). Vize durumu değişmiyor. Resmî metin okununca TR→XN notuna ekle.
 - [ ] **1 Tem 2027 · Kazakistan QazETA**: vizesiz 85 ülkenin vatandaşlarına ücretsiz elektronik izin zorunlu olacak (varıştan en az 72 saat önce, 180 gün geçerli; 30 Haziran'a kadar izinsiz gelen geri çevrilmiyor). 16 yaş altı, 65 yaş üstü ve başka gruplar muaf. Kaynak: Kazakistan Dışişleri, gov.kz/org/mfa/press/news/details/1341399 (2 Ara 2026) ve gov.kz/org/mfa-oslo/press/news/details/1324786. TR→KZ notunda var. O gün resmî ülke listesini oku, bu pasaportları KZ için `eta` yap (AEB vatandaşlarının durumunu ayrıca doğrula) + changelog + audit (#140).
 - [ ] **İzle · Azerbaycan ↔ Kolombiya, Dominik C., Antigua, St Kitts (normal pasaport)**: Meclis 18 Aralık'ta onayladı, Cumhurbaşkanı Aliyev'in imzaladığı onay yasaları 25 Aralık 2026'da duyuruldu (Report, APA, Trend; #129). Hiçbiri yürürlük tarihi vermiyor; AZ Dışişleri vizesiz listesinde (24 Aralık) dört ülke de yok. Nota değişimi bekleniyor: Azertac ya da Dışişleri "yürürlükte" deyince iki yönü de `vf` yap (#90, #98). AZ↔BJ ve AZ↔BD yalnız diplomatik/hizmet pasaportu.

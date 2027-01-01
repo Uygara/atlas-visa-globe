@@ -247,6 +247,43 @@ Object.assign((window.STATUS_OVERRIDES["TR"] = window.STATUS_OVERRIDES["TR"] || 
     : { status: "ev", days: null,
         note: "Visa needed before arrival since 1 Jan 2027 (High Commission of Malaysia, New Delhi). Apply for the eVISA on the MyVISA portal, malaysiavisa.imi.gov.my." };
 
+// Kuwait → Albania: visa needed from 1 Jan 2027. The Council of Ministers decision of 18 Dec 2026 deletes Kuwait from Annex 3
+// (visa-free) of Decision 858/2021 and adds it to Annex 4 (visa), with effect from 1 January 2027:
+// https://www.kryeministria.al/newsroom/vendime-te-miratuara-ne-mbledhjen-e-keshillit-te-ministrave-date-18-dhjetor-2026/
+// Saudi Arabia, Qatar → Albania: the tourist exemption ran from 15 Apr to 31 Dec 2026 (Interior Ministry visa regime page,
+// https://punetejashtme.gov.al/en/regjimi-i-vizave-per-te-huajt/, and the Council of Ministers decision of 19 Mar 2026). No
+// extension in the December 2026 decisions. All read 2027-01-01 (rule watch issue #158). If a new seasonal exemption is
+// decided (both 2025 and 2026 had one from 15 April), change these rows. Shown as e-visa like every other nationality that
+// needs a visa for Albania in this dataset.
+// For the changelog entries once the scrape shows them: KW effective 2027-01-01, announced 2026-12-18; SA, QA effective
+// 2027-01-01; leadAt 2027-01-01T03:14:00Z for all three.
+(window.STATUS_OVERRIDES["KW"] = window.STATUS_OVERRIDES["KW"] || {})["AL"] = {
+  status: "ev", days: null,
+  note: "Visa needed since 1 Jan 2027 (Albanian Council of Ministers, 18 Dec 2026). The visa-free entry for Kuwaiti citizens has ended.",
+};
+for (const p of ["SA", "QA"]) {
+  (window.STATUS_OVERRIDES[p] = window.STATUS_OVERRIDES[p] || {})["AL"] = {
+    status: "ev", days: null,
+    note: "Visa needed since 1 Jan 2027. The visa-free entry for tourists ran from 15 Apr to 31 Dec 2026 (Albanian Interior Ministry).",
+  };
+}
+
+// African passports → Republic of the Congo: no visa since 1 Jan 2027, but an electronic travel authorisation (e-TA).
+// Law 23-2026 of 26 Dec 2026, in the government's report of the Council of Ministers of 28 Dec 2026, which gives the start
+// date: https://www.adiac-congo.com/content/compte-rendu-du-conseil-des-ministres-du-lundi-28-decembre-172986
+// The government's report of 14 Oct 2026 says exempt Africans must present the authorisation ("sont tenus de présenter"):
+// https://sgg.cg/ccm/compte-rendu-cm-14-octobre-2026.pdf
+// Interior ministry e-TA page: for visa-exempt nationals, up to 90 days per entry, valid 24 months, answer within 3 days,
+// fee not published yet: https://interieur.gouv.cg/e-services/e-ta (all read 2027-01-01, #158).
+// Left out: passports that were already visa-free (CM, CF, TD, GQ, GA, CI).
+for (const p of ("DZ AO BJ BW BF BI CV KM CD DJ EG ER SZ ET GM GH GN GW KE LS LR LY MG MW ML MR MU MA MZ NA NE NG RW " +
+  "ST SN SC SL SO ZA SS SD TZ TG TN UG ZM ZW").split(" ")) {
+  (window.STATUS_OVERRIDES[p] = window.STATUS_OVERRIDES[p] || {})["CG"] = {
+    status: "eta", days: 90,
+    note: "No visa since 1 Jan 2027 for African citizens, but an electronic travel authorisation (e-TA) is needed before travel: interieur.gouv.cg/e-services/e-ta. The fee has not been published, and the government has not said how the first weeks will be handled, so ask your airline.",
+  };
+}
+
 // São Tomé and Príncipe, Djibouti, Micronesia → Barbados: no visa, maximum 90 days. Source: Barbados Ministry of Foreign
 // Affairs visa list, August 2022 (still the ministry's current list, read 2026-12-24, rule watch issue #122):
 // https://www.foreign.gov.bb/wp-content/uploads/2022/08/Updated-visa-list-August-2022.pdf
@@ -1017,7 +1054,7 @@ window._PERMIT_GLOBAL_UPGRADES = {
     AL: { status: "vf", days: 90 },    // Albania: multiple-entry visa (used once) or residence of Schengen, UK, US.
     BA: { status: "vf", days: 30 },    // Bosnia and Herzegovina: multiple-entry visa or residence of Schengen or US.
     ME: { status: "vf", days: 30 },    // Montenegro: visa or residence of Schengen, AU, CA, IE, JP, NZ, UK, US.
-    MK: { status: "vf", days: 15 },    // North Macedonia: temporary decision until 31 Dec 2026.
+    MK: { status: "vf", days: 15 },    // North Macedonia: Schengen rule is permanent; US, UK, CA rows are a temporary decision, 1 Jan to 31 Dec 2027 (mfa.gov.mk, read 2027-01-01).
     RS: { status: "vf", days: 90 },    // Serbia: multiple-entry visa or residence of Schengen, CY, IE, US; UK visa.
     MD: { status: "vf", days: 90 },    // Moldova: visa or residence of Schengen, CA, UK, US (90 in 180).
     XK: { status: "vf", days: 15 },    // Kosovo: only a multiple-entry Schengen visa or Schengen residence.

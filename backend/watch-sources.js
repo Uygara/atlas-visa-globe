@@ -132,6 +132,10 @@ const CHROME_LINES = [
   /^Last modified:\s*\d{4}-\d{2}-\d{2} \d{1,2}:\d{2}$/i,
   // WordPress.com footer credit, reworded between loads (palauconsulate.org.uk, issue #156).
   /^(Blog at|Create a free website or blog at) WordPress\.com\.?$/i,
+  // Footer copyright years, which all change on 1 January (issue #158: migration.gov.az, ntb.gov.np).
+  /^(©|&copy;|\(c\)|Copyright)\s*(©\s*)?\d{4}\b.{0,100}$/i,
+  // WordPress cookie banner, shown on some loads only (palauconsulate.org.uk, issue #158).
+  /^(Privacy & Cookies: This site uses cookies|To find out more, including how to control cookies|Cookie Policy$)/i,
   /^imunify-bot-check$/i,
   // Bare news-feed dates ("4 December 2026"), e.g. the fm.gov.om sidebar (issue #62).
   /^\d{1,2} (January|February|March|April|May|June|July|August|September|October|November|December) \d{4}$/i,
