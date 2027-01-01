@@ -134,6 +134,8 @@ const CHROME_LINES = [
   /^(Blog at|Create a free website or blog at) WordPress\.com\.?$/i,
   // Footer copyright years, which all change on 1 January (issue #158: migration.gov.az, ntb.gov.np).
   /^(©|&copy;|\(c\)|Copyright)\s*(©\s*)?\d{4}\b.{0,100}$/i,
+  // The same with the owner's name before the year (issue #161: punetejashtme.gov.al).
+  /^(©|&copy;|\(c\)|Copyright)\s.{0,80}\b20\d{2}\b.{0,40}$/i,
   // WordPress cookie banner, shown on some loads only (palauconsulate.org.uk, issue #158).
   /^(Privacy & Cookies: This site uses cookies|To find out more, including how to control cookies|Cookie Policy$)/i,
   /^imunify-bot-check$/i,
