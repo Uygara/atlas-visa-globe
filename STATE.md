@@ -74,6 +74,9 @@ EN in those four (engine ready — just add dict entries).
 
 ## What we did this arc, and how
 
+- **Round 64 (2027-01-01: rule watch triage #158):** KW, SA and QA to AL moved from visa-free to eVisa (Albanian government). 47 African passports
+  to CG moved to ETA (law 23-2026). North Macedonia's US/UK/CA rule extended to 31 Dec 2027, Ireland's UK-visa waiver to 31 Mar 2027. AG to BJ
+  closed. Open: TG to MA, TM to TN; Chad for Africans waits for a legal text. The merge of #159 was not deployed at first (see RULE-WATCH.md step 6).
 - **Round 63 (2026-12-31: rule watch triage #154):** ML to MA is visa-free (Malian government: no AEVM since 27 Apr 2026). UZ to TM, AE to GQ
   and SZ to KI closed as "ours right". Open: TG to MA, AG to BJ, TM to TN, XK to EC. gouvernement.ml now opens with WebFetch.
 - **Round 62 (2026-12-30: rule watch triage #152):** CU to MN now needs a visa: the exemption covers diplomatic and official passports only.
