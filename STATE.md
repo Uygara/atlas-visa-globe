@@ -74,6 +74,9 @@ EN in those four (engine ready — just add dict entries).
 
 ## What we did this arc, and how
 
+- **Round 66 (2027-01-02: rule watch triage #163):** TG to MA is visa-free, 90 days (Embassy of Togo in Morocco). JP, KR, NZ and PE to CN carry
+  a C-ETA note and switch to ETA by themselves on 1 Apr 2027 (Chinese embassies). Mongolia's exemption for 34 countries runs to 31 Dec 2028 and
+  Korea's to 31 Dec 2027: no data change, both are in the expiry audit. Bahrain's policy page was only reworded.
 - **Round 65 (2027-01-01: rule watch triage #161):** Chad is visa-free for 43 African passports (decree 2249 of 29 Sep 2026, confirmed on
   evisa.td), 30 days, with an online travel declaration. From the same portal list: BB, DM, FM, KW, VC and SR visa-free, HK eVisa. KM, SZ, MU,
   ST and SC wait because the portal does not list them. atpe.td and evisa.td open from a GitHub runner; presidence.td answers 403.

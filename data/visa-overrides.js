@@ -519,6 +519,33 @@ for (const p of ["AZ", "NR", "IS"]) {
   note: "Visa-free. The electronic travel authorisation (AEVM) has not been required since 27 Apr 2026 (Government of Mali).",
 };
 
+// Togo → Morocco: visa-free for ordinary passports, tourism or business, up to 90 days. Agreement of 21 Jul 2022, in force since
+// 9 Sep 2022 according to the Togolese foreign ministry. Source: site of the Togolese embassy in Morocco,
+// https://media.ambassadetogo.ma/fr/9/article/1924 (read 2027-01-02, #163); the state agency MAP reported the same ministry
+// notice (https://snrtnews.com/fr/article/entree-en-vigueur-de-laccord-de-suppression-de-visas-entre-le-togo-et-le-maroc-53332).
+// The passport page said visa required. A late correction on our side: effective 2022-09-09.
+(window.STATUS_OVERRIDES["TG"] = window.STATUS_OVERRIDES["TG"] || {})["MA"] = {
+  status: "vf", days: 90,
+  note: "Visa-free with an ordinary passport for tourism or business, up to 90 days (Embassy of Togo in Morocco).",
+};
+
+// Japan, South Korea, New Zealand, Peru → China: the visa-free entry (30 days) stays, but an online authorisation (C-ETA) opens
+// on 4 Jan 2027. Until 31 Mar 2027 travellers without it can still enter; from 1 Apr 2027, 00:00 Beijing time, they need the
+// C-ETA or a visa. Sources, Chinese embassies, 31 Dec 2026 (read 2027-01-02, #163):
+// https://nz.china-embassy.gov.cn/eng/lsfw/zytz/202612/t20261231_12089039.htm
+// https://jp.china-embassy.gov.cn/lsfw_0/lsbtz_138411/202612/t20261231_12089097.htm
+// https://kr.china-embassy.gov.cn/chn/lsfw/hzlxzyw/zgqz/202612/t20261231_12089612.htm
+// https://pe.china-embassy.gov.cn/chn/lsfws/bzzn/qz/202701/t20270101_12089783.htm
+// No fee has been published. The date is checked here, so the answer changes by itself.
+for (const p of ["JP", "KR", "NZ", "PE"]) {
+  (window.STATUS_OVERRIDES[p] = window.STATUS_OVERRIDES[p] || {})["CN"] =
+    Date.now() < Date.parse("2027-03-31T16:00:00Z") // midnight in Beijing (UTC+8)
+      ? { status: "vf", days: 30,
+          note: "Visa-free for up to 30 days with an ordinary passport. The online authorisation C-ETA opens on 4 Jan 2027 at consular.mfa.gov.cn/CETA. It is optional until 31 Mar 2027 and required from 1 Apr 2027." }
+      : { status: "eta", days: 30,
+          note: "No visa for up to 30 days with an ordinary passport, but since 1 Apr 2027 the online authorisation C-ETA is required before travel: consular.mfa.gov.cn/CETA. Without it you need a visa." };
+}
+
 // Palestine → Mongolia: not among the 97 countries eligible for the e-visa (https://immigration.gov.mn/en/evisa-country-list/)
 // and not on the consular service's list of exemptions (https://en.consul.mn/visa/c/83). Both read 2026-12-31 (#156). We showed e-visa.
 (window.STATUS_OVERRIDES["PS"] = window.STATUS_OVERRIDES["PS"] || {})["MN"] = {
