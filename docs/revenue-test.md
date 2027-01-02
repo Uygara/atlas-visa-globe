@@ -56,7 +56,7 @@ bağlı olmayan B2B taraftan gelmeli. Fikir sıralaması: https://claude.ai/arti
   Başlangıç 19 $/ay, Acente 49 $/ay, "önce konuşalım", "yalnızca ücretsizse". Kayıt `waitlist/{sha256("agency:" + e-posta)}`,
   `product: "agency"`, `org`, `site`. `node tools/usage-report.js` "Agency pilot requests" satırı acente adlarını listeler;
   e-posta Firebase konsolunda. Sayfa her talebe iki iş günü içinde dönüş sözü veriyor.
-- Asıl doğrulama satış görüşmesi: İpek 40 acente ve 10 vize danışmanına bu sayfanın bağlantısıyla yazar.
+- Asıl doğrulama satış görüşmesi: 40 acente ve 10 vize danışmanına bu sayfanın bağlantısıyla yazmak. Bunu üstlenen yok, beklemede.
   Ölçüt (4 hafta): 5 yazılı "öderim" ya da 3 ücretli pilot → markalı sürüm ve ödeme kurulur. 0-1 → B2B yönü yeniden düşünülür.
 - Markalı sürüm, kaynak etiketi ve değişiklik e-postası henüz yok; sayfa bunları "acente sürümü" olarak anlatıyor.
 

@@ -38,13 +38,12 @@ default to avoiding all of them. Made-up stats are never allowed.
 ## Session protocol (sessions get long and expensive, so keep every step light)
 **Features:** `docs/ROADMAP.md` is the feature inventory and holds the owner's product principles (reasons to
 come back, filter by passport, push changes by email/app, dated sources, traveller experiences). Judge every new
-feature idea by them and add it there. Two people edit the site with Claude (see `docs/ONBOARDING.md`), plus the
+feature idea by them and add it there. The owner is the only editor, next to the
 weekly autopilot (`docs/AUTOPILOT.md`): always `git pull --rebase` before pushing.
 **Start:** read `TODO.md` only (its first block says where to begin), then run
 `node tools/analytics-report.js` (GA4 + Search Console + Cloudflare in ~40 lines; the owner wants traffic
 followed) and mention anything notable in one line. Before changing a page or the map, also read what visitors do there:
-`node tools/behaviour-report.js` (`--days 28`, `--type "country pages"`), or without keys the draft release "behaviour-report". Then run `node tools/team-log.js` (the other editor's commits since
-your last one) and tell the owner in 3-5 plain lines what changed on the site and anything that needs their eye. `STATE.md` is short on purpose; older history is in
+`node tools/behaviour-report.js` (`--days 28`, `--type "country pages"`), or without keys the draft release "behaviour-report". `STATE.md` is short on purpose; older history is in
 `docs/STATE-archive.md`: grep it, never read it whole. `HANDOFF.md` and `ACCOUNT-SETUP.md` are archives.
 **During (token budget):**
 - Read files by range (offset/limit) or Grep; never `cat` big files or `grep -r` the repo from Bash.
