@@ -24,11 +24,10 @@
    (IN, TR, CM, RW, TW vb.) eski cevap duruyor. MU ve MH→UA vizesiz oldu, IN→UZ e-Vize olarak doğrulandı. AB, İngiltere, ABD, Kanada
    veya Brezilya oturum izni olanlar Yeşil Burun vizesinden muaf (Despacho 244/GMAI, III.3 b); oturum izni katmanına henüz eklenmedi.
    30 Aralık (#150): AZ, NR, IS→SZ vizesiz (Esvatini'nin Kuala Lumpur Yüksek Komiserliği listesi), TV→RS vizesiz, BS, GD, VA, ER→MN e-Vize,
-   TW, TL→MO kapıda izin; UA→MN `vr` doğrulandı. Kuyrukta açık: TG→MA, TM→TN (Chrome bekliyor), XK→EC. PS→MN: Wikipedia
+   TW, TL→MO kapıda izin; UA→MN `vr` doğrulandı. Kuyrukta açık: TM→TN (Chrome bekliyor), XK→EC. PS→MN: Wikipedia
    e-Vize yazdı (bizdeki cevap da bu), ama Moğolistan göçmenlik listesinde (immigration.gov.mn/en/evisa-country-list) Filistin yok; yeni liste çıkınca bak.
    29 Aralık (#144): Togo 18 Mayıs 2026'dan beri bütün Afrikalılara vizesiz (hükümet sitesi), 36 pasaport düzeldi. RW→BW vizesiz; XK, PS, TW→JM
-   kapıda vize. Kuyruktan RU→TG, RU→IR, TM→KZ kapandı (bizdeki cevap doğru). Açık: **TG→MA** (Togo Dışişleri 9 Eylül 2022'de yürürlükte dedi, yalnız basın
-   aktarıyor; Fas'ın geçici AEVM şartı 25 Ocak 2026'da bitti; consulat.ma listesini Chrome ile oku), **TM→TN** (Tunus PDF'i taranmış görüntü, Chrome ile oku), **XK→EC** (Wikipedia e-Vize
+   kapıda vize. Kuyruktan RU→TG, RU→IR, TM→KZ kapandı (bizdeki cevap doğru). Açık: **TM→TN** (Tunus PDF'i taranmış görüntü, Chrome ile oku), **XK→EC** (Wikipedia e-Vize
    yazdı, bizde vizesiz; Ekvador resmî metni bulunamadı). Jamaika'nın Mart 2025 listesi HN ve ME için de 30 gün vizesizlik yazıyor
    (ME: ABD/Kanada/İngiltere/Schengen vizesi şartıyla), bizde `vr`: koşullarıyla birlikte işle.
    28 Aralık (#142): en eski 10 çiftten 6'sı resmî kaynakla kapandı. Açık kalan: **AG→BJ** (yürürlük metni yok).
@@ -51,7 +50,10 @@
    değişikliği görünce changelog kayıtlarına zamanları ekle (tarihler `data/visa-overrides.js` yorumunda). Arnavutluk 2025 ve 2026'da 15 Nisan'da
    mevsimlik muafiyet verdi: mart ve nisanda kryeministria.al kararlarına bak. 47 Afrika pasaportu→CG `eta` oldu (yasa 23-2026); e-TA ücreti
    ve geçiş kuralları yayımlanınca notu güncelle, CM CF TD GQ GA CI için e-TA gerekip gerekmediğini doğrula. CN→UY ve IN→MY changelog'a girdi.
-   AG→BJ kapandı (Antigua Bakanlar Kurulu: anlaşma yalnız diplomatik ve resmî pasaport). Kuyrukta TG→MA ve TM→TN kaldı.
+   AG→BJ kapandı (Antigua Bakanlar Kurulu: anlaşma yalnız diplomatik ve resmî pasaport). Kuyrukta TM→TN kaldı.
+   **2 Ocak 2027 (#163):** JP, KR, NZ, PE→CN için **1 Nisan 2027**'de C-ETA zorunlu oluyor (Çin büyükelçilikleri, 31 Aralık). Cevap o gün
+   kendiliğinden `eta` olur; mart sonunda tarihin değişmediğini, ücreti ve listeye eklenen ülkeleri kontrol et. TG→MA vizesiz oldu, kuyrukta
+   yalnız TM→TN kaldı: Wikipedia "organize tur" listesini vizesiz saymış, Tunus PDF'inin Türkmenistan satırını Chrome ile oku.
    25 Aralık (#126): Tunus Dışişleri tablosu Chrome'da okundu (back.diplomatie.gov.tn/storage/files/P5nMb6XXgrCwfKkpTn1HGTz6gglY8yKxRzvDd2Fp.pdf).
    Tarihsiz, Haziran 2024'ten eski. Sitenin vizesiz dediği AZ, GE, IN, BJ için yalnız organize gruba (BJ için ayrıca eğitim ve tedaviye)
    muafiyet yazıyor, AM için vize istiyor; BZ için ters yönde vizesiz diyor. Daha yeni ikinci bir resmî kaynak bulununca bu altısını düzelt.

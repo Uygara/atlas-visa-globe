@@ -38,6 +38,10 @@ const EXPIRING = [
   { what: "Korea K-ETA exemption for 22 countries and regions (KR rows, data/visa-overrides.js)", ends: "2027-12-31" },
   // Extended on 1 Dec 2026 for 49 countries to 31 Dec 2028 (cs.mfa.gov.cn/zyxx/202612/t20261201_12070696.html).
   { what: "China unilateral visa-free scheme (ENTRY_CAVEATS.CN note)", ends: "2028-12-31" },
+  // Government Resolution 498 of 16 Dec 2026 replaces "2026" with "2028": legalinfo.mn/mn/detail?lawId=17977881221482 (read 2 Jan 2027, #163).
+  { what: "Mongolia visa-free entry for 34 countries (scraped MN rows)", ends: "2028-12-31" },
+  // Korean embassy in Ulaanbaatar, notice of 22 Dec 2026; end date from ikon.mn/n/3sh9, which quotes it (read 2 Jan 2027, #163).
+  { what: "Mongolia visa-free entry for South Korea, tourism (KR → MN)", ends: "2027-12-31" },
   { what: "Vietnam Resolution 229/NQ-CP 45-day exemption (CZ/LU/SK → VN overrides; 12 countries)", ends: "2028-08-14" },
   // mfa.gov.mk/mk-MK/konzularni-uslugi/informacii-za-vlez-vo-rsm: US, UK and CA documents, 1 Jan to 31 Dec 2027 (read 1 Jan 2027, #158).
   { what: "North Macedonia entry with a US, UK or Canadian visa or permit (_PERMIT_GLOBAL_UPGRADES MK rows)", ends: "2027-12-31" },
@@ -290,6 +294,8 @@ const EU = new Set(["AT","BE","BG","HR","CY","CZ","DK","EE","FI","FR","DE","GR",
     ["MN", "CU", "vf", "Mongolian MFA list (ikon.mn, Mar 2026) and Cuban MFA agreement list: ordinary passports, 30 days, read 30 Dec 2026"],
     ["PS", "MN", "vr", "Mongolian immigration agency: not on the e-visa country list, and not exempt, read 31 Dec 2026"],
     ...["LT", "LV", "SK"].map((p) => [p, "BY", "vf", "President of Belarus: visa-free regime for 38 countries extended for 2027, read 31 Dec 2026"]),
+    ["TG", "MA", "vf", "Embassy of Togo in Morocco: in force since 9 Sep 2022, ordinary passports, 90 days, read 2 Jan 2027"],
+    ...["JP", "KR", "NZ", "PE"].map((p) => [p, "CN", Date.now() < Date.parse("2027-03-31T16:00:00Z") ? "vf" : "eta", "Chinese embassies: C-ETA required from 1 Apr 2027, read 2 Jan 2027"]),
     ["ML", "MA", "vf", "Malian government: Morocco ended the AEVM for all Malians on 27 Apr 2026, read 31 Dec 2026"],
     ...["BS", "GD", "VA", "ER"].map((p) => [p, "MN", "ev", "Mongolian immigration agency e-visa country list, read 30 Dec 2026"]),
     ...["TW", "TL"].map((p) => [p, "MO", "voa", "Macao Public Security Police: not exempt, entry permit at the border, read 30 Dec 2026"]),
