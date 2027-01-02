@@ -16,6 +16,7 @@ const fs = require("fs");
 const path = require("path");
 const crypto = require("crypto");
 const { execFileSync } = require("child_process");
+const behaviour = require("./behaviour-report.js");
 
 const ROOT = path.resolve(__dirname, "..");
 const GA_PROPERTY = "540889655";
@@ -174,7 +175,7 @@ function goalBlock(series, source) {
   return L;
 }
 
-function compose({ ga, gaErr, cf, cfErr, fs: F, fsErr, ci, ciErr }) {
+function compose({ ga, gaErr, cf, cfErr, fs: F, fsErr, ci, ciErr, use, useErr }) {
   const L = [];
   const gaKeys = ga ? Object.keys(ga.days).sort() : [];
   const cfKeys = cf ? Object.keys(cf).sort() : [];
@@ -200,6 +201,7 @@ function compose({ ga, gaErr, cf, cfErr, fs: F, fsErr, ci, ciErr }) {
     L.push("Satış hunisi (dün / 7 gün): " + steps.map(([l, f]) => `${l} ${f(y.ev)}/${sum(week, (x) => f(x.ev))}`).join(", ") + ".");
     L.push(clicks.length ? "Gelir tıklamaları (dün / 7 gün): " + clicks.map(([l, a, b]) => `${l} ${a}/${b}`).join(", ") + "." : "Gelir tıklaması: son 7 günde yok.");
   } else L.push(`GA4 okunamadı: ${gaErr}`);
+  if (use) L.push(use); else if (useErr) L.push(`Sayfa kullanımı okunamadı: ${useErr}`);
   if (F) {
     const a = F.all;
     const rows = [["Randevu alarmı listesi", a.waitlist], ["Travel Pass listesi", a.travelPass], ["Acente talebi", a.agency], ["Yeni hesap", a.accounts], ["Bildirim cihazı", a.devices]]
@@ -219,6 +221,7 @@ if (require.main === module) (async () => {
   try { st.ga = await ga4(); } catch (e) { st.gaErr = e.message; }
   try { st.cf = await cloudflare(); } catch (e) { st.cfErr = e.message; }
   try { st.ci = ciFailures(); } catch (e) { st.ciErr = String(e.message).split("\n")[0].slice(0, 160); }
+  try { st.use = await behaviour.yesterdayLine(); } catch (e) { st.useErr = String(e.message).slice(0, 160); }
   try { st.fs = firestore(); } catch (e) { st.fsErr = String(e.message).split("\n")[0].slice(0, 200); }
   const { date, text } = compose(st);
   if (process.argv.includes("--json")) console.log(JSON.stringify({ date, made: new Date().toISOString(), text, data: { ga: st.ga || null, cf: st.cf || null } }));

@@ -118,6 +118,25 @@ service cloud.firestore {
         && (!('src' in request.resource.data) || (request.resource.data.src is string && request.resource.data.src.size() <= 40));
     }
 
+    // Anonymous page statistics (assets/page-stats.js): one document per page view, no visitor id. Anyone may
+    // add one; nobody can read, change or delete it from the web. tools/behaviour-report.js turns them into
+    // daily totals (pagestats_daily) with the Admin SDK and deletes the single documents after 90 days.
+    match /pagestats/{id} {
+      function text(k, max) { return request.resource.data[k] is string && request.resource.data[k].size() <= max; }
+      function num(k, lo, hi) { return request.resource.data[k] is int && request.resource.data[k] >= lo && request.resource.data[k] <= hi; }
+      allow create: if id.matches('[0-9a-f]{32}')
+        && request.resource.data.keys().hasOnly(['v', 'part', 'page', 'from', 'lang', 'dev', 'secs', 'depth', 'first', 'act', 'sec', 'clicks', 'at'])
+        && request.resource.data.keys().hasAll(['v', 'part', 'page', 'from', 'lang', 'dev', 'secs', 'depth', 'first', 'act', 'sec', 'clicks', 'at'])
+        && request.resource.data.v == 1
+        && request.resource.data.at == request.time
+        && num('part', 0, 4) && num('secs', 0, 1800) && num('depth', 0, 100) && num('first', -1, 1800)
+        && request.resource.data.act is bool
+        && text('page', 120) && request.resource.data.page.matches('/[A-Za-z0-9/_.-]*')
+        && text('from', 120) && text('lang', 2)
+        && request.resource.data.dev in ['phone', 'tablet', 'desktop']
+        && text('sec', 2000) && text('clicks', 2000);
+    }
+
     match /{document=**} {
       allow read, write: if false;
     }

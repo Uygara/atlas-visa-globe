@@ -12,6 +12,10 @@
    hangisi doğru, kontrol et. Seychelles sayfası (ics.gov.sc) 18 Aralık'ta kumar spam'i gösterdi: izleyici artık bunu okunamadı sayıyor. Kural takibi issue'su her gün en eski 10'unu listeliyor; her triage o 10'u resmî kaynaktan okuyup
    ya override ekler ya `data/conflict-reviews.json`'a "ours-right" yazar (`docs/RULE-WATCH.md`). Resmî kaynak daha sıkıysa
    harita zaten sıkı cevabı gösteriyor. Hedef: Ocak başında güçlü çelişki sayısı 0. Sayı `tools/audit-data.js` çıktısında.
+0001. **Sayfa kullanımı verisi (2 Ocak 2027):** her sayfada hangi bölüme kaç saniye bakıldığı, ne tıklandığı ve nereden gelindiği
+   çerezsiz kaydediliyor (`assets/page-stats.js`). Rapor: `node tools/behaviour-report.js --days 28` ya da `behaviour-report` taslak
+   sürümü. **16 Ocak'ta ilk değerlendirme:** 100+ görüntülemeli sayfa türlerinde en çok terk edilen ve en az ulaşılan bölümleri düzelt,
+   önceki değeri not et, iki hafta sonra karşılaştır.
 000. **Trafik planı (`docs/TRAFFIC-PLAN.md`):** her pazartesi "Ölçüm" tablosuna bir satır ekle. Veri:
    `gh api repos/Uygara/atlas-visa-globe/releases --jq '.[]|select(.name=="search-report").body'` (haftalık tık/gösterim +
    dizine girme örneklemi) ve daily-report. Karar 1 4 Aralık'ta erken alındı (1. parti %90 dizinde): 2. parti (PK BD EG GH KE VN)

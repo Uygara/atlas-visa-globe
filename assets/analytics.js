@@ -14,6 +14,7 @@
 // A no-op off production and before gtag exists, so callers never need to check.
 window.atlasTrack = function (name, params) {
   try { if (typeof window.gtag === "function") window.gtag("event", name, params || {}); } catch (_) {}
+  try { if (window.atlasStat) window.atlasStat(name, params || {}); } catch (_) {}
 };
 (function () {
   try {
@@ -47,6 +48,14 @@ window.atlasTrack = function (name, params) {
 (function () {
   var s = document.createElement("script");
   s.src = "/assets/plus-offer.js?v=20261225a";
+  s.defer = true;
+  document.head.appendChild(s);
+})();
+
+// Anonymous page statistics (sections read, seconds, clicks; no cookie, no id). See the file header.
+(function () {
+  var s = document.createElement("script");
+  s.src = "/assets/page-stats.js?v=20270102a";
   s.defer = true;
   document.head.appendChild(s);
 })();

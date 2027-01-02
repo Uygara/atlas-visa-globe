@@ -74,6 +74,13 @@ EN in those four (engine ready — just add dict entries).
 
 ## What we did this arc, and how
 
+**2 January 2027: page statistics (owner's ask).** `assets/page-stats.js` records each page view without cookies or ids: seconds per
+section, scroll depth, links and buttons used, clicks on things that do nothing, country and passport chosen on the map. It writes to
+Firestore `pagestats` (create only, 90 days); `tools/behaviour-report.js --rollup` in the daily report job makes `pagestats_daily`
+totals and the draft release "behaviour-report". Gotchas: GA4 shows almost nothing for Turkey and the EU (no consent banner, by the
+owner's choice), so these numbers come from our own records; text/plain body avoids a CORS preflight, which a closing page cannot finish;
+Playwright's request interception loses requests sent on close, so the test uses a local HTTPS server.
+
 - **Round 66 (2027-01-02: rule watch triage #163):** TG to MA is visa-free, 90 days (Embassy of Togo in Morocco). JP, KR, NZ and PE to CN carry
   a C-ETA note and switch to ETA by themselves on 1 Apr 2027 (Chinese embassies). Mongolia's exemption for 34 countries runs to 31 Dec 2028 and
   Korea's to 31 Dec 2027: no data change, both are in the expiry audit. Bahrain's policy page was only reworded.

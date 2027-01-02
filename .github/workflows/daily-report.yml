@@ -32,6 +32,23 @@ jobs:
         if: env.FIREBASE_SERVICE_ACCOUNT != ''
         with:
           node-version: "20"
+      # Page statistics (assets/page-stats.js): finished days become daily totals, page views older than 90 days
+      # are deleted, and the 7 and 28 day text goes to its own draft release, readable without keys.
+      - name: Page statistics
+        if: env.FIREBASE_SERVICE_ACCOUNT != ''
+        continue-on-error: true
+        run: |
+          set -e
+          node tools/behaviour-report.js --rollup
+          { node tools/behaviour-report.js --days 7; printf '\n\n----\n\n'; node tools/behaviour-report.js --days 28; } > behaviour.txt
+          head -c 100000 behaviour.txt > behaviour-cut.txt
+          id="$(gh api "repos/$GITHUB_REPOSITORY/releases?per_page=100" --jq '[.[] | select(.draft and .name == "behaviour-report")][0].id // empty')"
+          if [ -n "$id" ]; then
+            gh api -X PATCH "repos/$GITHUB_REPOSITORY/releases/$id" -F body=@behaviour-cut.txt > /dev/null
+          else
+            gh api -X POST "repos/$GITHUB_REPOSITORY/releases" -f tag_name=behaviour-report -f name=behaviour-report -F draft=true -F body=@behaviour-cut.txt > /dev/null
+          fi
+          echo "stored"
       - name: Build the report and store it in the draft release
         if: env.FIREBASE_SERVICE_ACCOUNT != ''
         run: |

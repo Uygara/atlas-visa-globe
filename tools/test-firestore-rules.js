@@ -103,6 +103,27 @@ async function t(name, fn) {
   await t("a Travel Pass entry still works", () => assertSucceeds(setDoc(doc(db(null), "waitlist", WL3),
     { email: "me@example.com", lang: "en", price: "29y", consent: true, product: "pass", passport: "TR" })));
 
+  // Anonymous page statistics: create only, fixed fields, bounded sizes.
+  const PS = (c) => c.repeat(32);
+  const stat = (over) => Object.assign({ v: 1, part: 0, page: "/visa/jp/", from: "search", lang: "en", dev: "phone", secs: 40, depth: 80, first: 5,
+    act: true, sec: "top:10:1|faq:30:1", clicks: "page>/visa/", at: serverTimestamp() }, over || {});
+  const put = (id, over) => setDoc(doc(db(null), "pagestats", id), stat(over));
+  await t("a page view can be recorded", () => assertSucceeds(put(PS("a"))));
+  await t("page views cannot be read, changed or deleted", async () => {
+    await assertFails(getDoc(doc(db(null), "pagestats", PS("a"))));
+    await assertFails(getDocs(collection(db("u1"), "pagestats")));
+    await assertFails(put(PS("a"), { secs: 41 }));
+    await assertFails(deleteDoc(doc(db(null), "pagestats", PS("a"))));
+  });
+  await t("a page view with an extra field is refused", () => assertFails(put(PS("b"), { email: "x@example.com" })));
+  await t("a page view with a query string is refused", () => assertFails(put(PS("b"), { page: "/visa/?q=x" })));
+  await t("oversized or impossible values are refused", async () => {
+    await assertFails(put(PS("b"), { clicks: "x".repeat(2001) }));
+    await assertFails(put(PS("b"), { secs: 99999 }));
+    await assertFails(put(PS("b"), { at: new Date(0) }));
+  });
+  await t("daily totals are closed to the web", () => assertFails(getDoc(doc(db("u1"), "pagestats_daily", "2027-01-01"))));
+
   await env.cleanup();
   console.log(`\n${n} passed${failed ? `, ${failed} FAILED` : ""}`);
   if (failed) process.exitCode = 1;
