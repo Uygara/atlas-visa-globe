@@ -44,6 +44,10 @@ visitors who stay (engaged sessions, pages per session), and a site with no brok
 
 ### 2. Numbers
 - `node tools/analytics-report.js` (run it from the main checkout, which holds `.secrets/`).
+- `node tools/behaviour-report.js --days 28`: what visitors look at, for how long, what they click, and clicks on things
+  that do nothing. Use it to choose and to judge changes: a section few people reach goes up or goes away, a
+  "clicked but nothing is there" entry becomes a link, and a page type many leave within 10 s gets its answer first.
+  Under 100 views of a page type, treat it as a hint. Write the before figure in the run log and check it again 2 weeks after.
 - Append one line to `.autopilot/metrics.tsv`: date, GA users, sessions, engaged %, SC clicks, SC impressions,
   CTR, avg position. Compare with the previous rows, not only last week.
 - `node tools/experiences-review.js`: traveller experiences (ROADMAP R5). The site refuses links, emails, @names and

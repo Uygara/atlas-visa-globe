@@ -42,7 +42,8 @@ feature idea by them and add it there. Two people edit the site with Claude (see
 weekly autopilot (`docs/AUTOPILOT.md`): always `git pull --rebase` before pushing.
 **Start:** read `TODO.md` only (its first block says where to begin), then run
 `node tools/analytics-report.js` (GA4 + Search Console + Cloudflare in ~40 lines; the owner wants traffic
-followed) and mention anything notable in one line. Then run `node tools/team-log.js` (the other editor's commits since
+followed) and mention anything notable in one line. Before changing a page or the map, also read what visitors do there:
+`node tools/behaviour-report.js` (`--days 28`, `--type "country pages"`), or without keys the draft release "behaviour-report". Then run `node tools/team-log.js` (the other editor's commits since
 your last one) and tell the owner in 3-5 plain lines what changed on the site and anything that needs their eye. `STATE.md` is short on purpose; older history is in
 `docs/STATE-archive.md`: grep it, never read it whole. `HANDOFF.md` and `ACCOUNT-SETUP.md` are archives.
 **During (token budget):**
@@ -66,6 +67,7 @@ Save durable lessons in memory (the auto-memory folder), not in this file.
   → compiled to `build/*.js` by `cd tools && node build.js` (CI also does it). Shared data layer: `data/*.js`.
 - Static pages get masthead/footer from `scripts/partials.js` via `node scripts/apply-chrome.js`.
   Turkish twins at `/tr/…`: `node scripts/build-tr.js` (`--check` fails on a stale twin; text in `scripts/tr-strings/`).
+  Anonymous page statistics (sections, seconds, clicks): `assets/page-stats.js`, read by `tools/behaviour-report.js`.
   Passport pages (EN + TR) and `sitemap.xml`: `node scripts/generate-seo.js`.
   **Rebuild order after editing pages:** `tools/build.js` → `apply-chrome.js` → `build-tr.js` → `generate-seo.js`.
 - Data jobs (`backend/`): `scraper.js` (visa maps), `fetch-variants.js` (diplomatic/official passports),
@@ -76,7 +78,7 @@ Save durable lessons in memory (the auto-memory folder), not in this file.
   (`git grep -l "<old stamp>"`), then run the rebuild order above.
 
 ## Tests
-`node tools/test-account-sync.js` · `node backend/test-dispatch-push.js` · `node backend/test-tr-mfa.js` · `node scripts/build-tr.js --check`.
+`node tools/test-page-stats.js` (`--unit` without a browser) · `node tools/test-account-sync.js` · `node backend/test-dispatch-push.js` · `node backend/test-tr-mfa.js` · `node scripts/build-tr.js --check`.
 UI: puppeteer-core in `tools/` against `python -m http.server 8000` (launch config "Static site (Python)"; the
 app bundle is "App www (Python)" on 8001).
 
