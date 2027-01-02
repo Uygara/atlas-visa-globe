@@ -24,6 +24,8 @@ Newest run first. Each entry 10 lines or fewer. Playbook: `docs/AUTOPILOT.md`.
 - Worktree fix: `backend/node_modules` was a broken symlink; now a junction, so backend/test-changelog.js runs (9 passed).
 - Left: 15 unused tr-strings; plus pages have no h1. ME→RU changes 30 Dec and several rules on 1 Jan (TODO): the rule-watch triage handles them.
 - Owner: revenue-test decision is overdue; approve three Instagram posts (12-21, 12-28, 01-04).
+- 2027-01-02 light run: clean. Walk 48 visits, 0 errors (known 3p-err on /passport-validity/; /itinerary/ desktop 6.5 s, once).
+  Closed: plus pages do have an h1 (plus-page.js writes it; noindex). Kept: the unused tr-strings, mostly revenue-test copy, until the owner decides.
 
 ### 2026-12-21 · weekly run 7 (revenue test on; light run, no subagents)
 - Numbers (7 days to 12-20): GA users 9.0k (2.8k), engaged 1%: Iran 4.3k, US 3.9k, SG 764, all direct and desktop, so bots. Cloudflare without
