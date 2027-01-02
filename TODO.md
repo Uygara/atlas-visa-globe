@@ -108,7 +108,7 @@
    tarayıcı panelinden oku), Kore'nin 22 ülkelik K-ETA muafiyeti dışında "vizesiz" görünen 24 pasaport (AE CH PT GR vb.; resmî kaynakla doğrula) ve Malezya SSS v11, Kore'nin güncel F-1-D sayfası, İspanya tutarı (2.442 € / 2.849 € çelişkisi);
    resmî başvuru bilgilerini (`data/official-sources.js`, şu an 18 kayıt + Schengen) sıradaki ülkelere genişlet (liste ROADMAP D10);
    yatırımla vatandaşlıkta "Source (report)" satırlarını resmî sayfayla doğrula (GD, PT, GR, TR, EG, JO, KH, NR); BAE, Güney Kore ve Çin listeleri, Nauru. Günlük denetim `node tools/audit-data.js`; sorun çıkarsa GitHub'da "data-audit" issue açılır.
-   **Uzatıldı (#158):** K. Makedonya'nın ABD/İngiltere/Kanada vizesi kuralı 31 Aralık 2027'ye (mfa.gov.mk), İrlanda'nın İngiltere vizesi programı 31 Mart 2027'ye (S.I. 691/2026). D6 İpek'te. Bildirimler canlı (27 Kasım): `node tools/usage-report.js` ile push cihaz sayısını izle;
+   **Uzatıldı (#158):** K. Makedonya'nın ABD/İngiltere/Kanada vizesi kuralı 31 Aralık 2027'ye (mfa.gov.mk), İrlanda'nın İngiltere vizesi programı 31 Mart 2027'ye (S.I. 691/2026). Bildirimler canlı (27 Kasım): `node tools/usage-report.js` ile push cihaz sayısını izle;
    ROADMAP R6'nın kalanı (rehberlerde "bildirim al"), A3 ölçümü (GA4 `share_answer`), R5 deneyimleri (`node tools/experiences-review.js`). iVisa canlı (19 Kasım): GA4'te
    `affiliate_click` olayını izle, 19 Aralık'ta tıklama ve sipariş sayısını yaz. 17 Aralık'ta `/visa/` sayfalarının etkisini ölç
    ("visa requirements" aramaları bota benziyor, onlarsız bak: raporun "without bot-like" satırı).
@@ -143,9 +143,9 @@
 - [ ] **P3 · Google Ads (karar senin)**: hesap 646-445-2494 açık ama kampanya yok, ödeme yöntemi yok, para çıkmaz.
       Google'ın "300 $ kredi"si önce aynı tutarda harcama ister; bedava değil. Harcamak istersen plan hazır:
       `docs/ads/google-ads-plan.md` (anahtar kelimeler, reklam metni, günde 10 $). Bana "Google Ads'i kur" de.
-- [ ] **P2 · E-posta adresleri herkese açık depoda (İpek ile birlikte, 2 dk)**: depo herkese açık ve her commit'te
+- [ ] **P2 · E-posta adresleri herkese açık depoda (2 dk)**: depo herkese açık ve her commit'te
       yazanın e-postası görünüyor. Senin GitHub'ında "Keep my email addresses private" zaten açık; kalan tek adım kendi
-      bilgisayarında: `git config --global user.email "58884301+Uygara@users.noreply.github.com"`. İpek de aynısını yapmalı.
+      bilgisayarında: `git config --global user.email "58884301+Uygara@users.noreply.github.com"`.
       Eski commit'lerdeki adres kalır. Depoyu gizliye almak da bir seçenek (Settings → General → Danger Zone);
       Cloudflare ve GitHub Actions çalışmaya devam eder, ama Actions ücretsiz dakikası ayda 2000'e iner.
 - [ ] **P2 · Türkiye için çerez onayı**: Türkiye'den gelenlere artık yalnızca kişiselleştirilmemiş reklam gidiyor
@@ -176,7 +176,6 @@
 - [ ] **P3 · GA4'te hatalı özel boyut (10 sn)**: Özel tanımlar listesinde "passport destination via method platform"
       adlı, `campaign` parametresine bağlı bir boyut var (beş doğru boyut ayrıca kuruldu). Arşivlemek geri alınamadığı için
       bıraktım; satırdaki üç nokta → Archive. Zararı yok, yalnızca listede kafa karıştırır.
-- [ ] **P2 · İkinci editör**: `docs/ONBOARDING.md` bölüm 1 (GitHub, GA, Search Console, Cloudflare davetleri).
 
 - [ ] **P1 · Google Play Console hesabı (25 $)**: play.google.com/console, kişisel hesap, kimlik doğrulama. Yeni kişisel
       hesaplarda yayından önce **en az 12 test kullanıcısı 14 gün kesintisiz** kapalı testte olmalı: Android kullanan
