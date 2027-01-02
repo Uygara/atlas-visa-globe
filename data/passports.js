@@ -17703,10 +17703,6 @@ const RAW_PASSPORTS = {
         90
       ],
       [
-        "GM",
-        90
-      ],
-      [
         "DE",
         90
       ],
@@ -17877,7 +17873,11 @@ const RAW_PASSPORTS = {
         "VU",
         30
       ],
-      "VA"
+      "VA",
+      [
+        "ZM",
+        30
+      ]
     ],
     "voa": [
       [
@@ -17919,6 +17919,7 @@ const RAW_PASSPORTS = {
       "BR",
       "SV",
       "ER",
+      "GM",
       "GD",
       "JM",
       "KZ",

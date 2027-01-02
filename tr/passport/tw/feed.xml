@@ -5,8 +5,22 @@
   <link>https://travelnow.info/tr/passport/tw/</link>
   <description>Tayvan pasaportuyla giriş kuralı değişen ülkeler. Kamuya açık vize politikası kaynaklarının (çoğunlukla Wikipedia) günlük karşılaştırmasından. Yola çıkmadan önce resmî kaynağa bak.</description>
   <language>tr</language>
-  <lastBuildDate>Wed, 09 Dec 2026 00:00:00 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 02 Jan 2027 00:00:00 GMT</lastBuildDate>
   <atom:link href="https://travelnow.info/tr/passport/tw/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Gambiya: Vizesiz → Vize gerekli</title>
+    <link>https://travelnow.info/tr/visa/gm/</link>
+    <guid isPermaLink="false">travelnow-TW-GM-2027-01-02-vr</guid>
+    <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+    <description>Tayvan pasaportu için Gambiya: önce vizesiz, şimdi vize gerekli. 2 Ocak 2027 tarihli günlük veri kontrolünde görüldü.</description>
+  </item>
+  <item>
+    <title>Zambiya: e-Vize → Vizesiz</title>
+    <link>https://travelnow.info/tr/visa/zm/</link>
+    <guid isPermaLink="false">travelnow-TW-ZM-2027-01-02-vf</guid>
+    <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+    <description>Tayvan pasaportu için Zambiya: önce e-Vize, şimdi vizesiz. 2 Ocak 2027 tarihli günlük veri kontrolünde görüldü.</description>
+  </item>
   <item>
     <title>Endonezya: Varışta vize → e-Vize</title>
     <link>https://travelnow.info/tr/visa/id/</link>

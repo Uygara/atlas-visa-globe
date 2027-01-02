@@ -8,6 +8,22 @@
 
 window.CHANGELOG = [
   {
+    date: "2027-01-02",
+    title: "TW → GM: vf → vr",
+    affects: { dest: "GM", passports: ["TW"] },
+    statusFrom: "vf", statusTo: "vr",
+    detectedAt: "2027-01-02T11:27:27Z",
+    source: {"page":"Visa_requirements_for_Taiwanese_citizens","revid":1394521675,"editedAt":"2027-01-02T10:37:38Z"},
+  },
+  {
+    date: "2027-01-02",
+    title: "TW → ZM: ev → vf",
+    affects: { dest: "ZM", passports: ["TW"] },
+    statusFrom: "ev", statusTo: "vf",
+    detectedAt: "2027-01-02T11:27:27Z",
+    source: {"page":"Visa_requirements_for_Taiwanese_citizens","revid":1394521675,"editedAt":"2027-01-02T10:37:38Z"},
+  },
+  {
     date: "2027-01-01",
     title: "CN → UY: vr → vf",
     affects: { dest: "UY", passports: ["CN"] },
